@@ -1,0 +1,63 @@
+{
+  "maxGridError": 0,
+  "maxThresholdError": 5.551115123125783e-17,
+  "steps": [
+    1172,
+    1198,
+    1190,
+    1116
+  ],
+  "bindings": [
+    {
+      "title": "Dinâmica da dívida nos três exercícios",
+      "series": [
+        {
+          "name": "Custo constante",
+          "formula": "'Dinamica_divida'!$C$40:$C$50",
+          "categoryFormula": "'Dinamica_divida'!$B$40:$B$50"
+        },
+        {
+          "name": "Curva e vencimentos",
+          "formula": "'Dinamica_divida'!$D$40:$D$50",
+          "categoryFormula": "'Dinamica_divida'!$B$40:$B$50"
+        },
+        {
+          "name": "Estocástico: mediana",
+          "formula": "'Dinamica_divida'!$E$40:$E$50",
+          "categoryFormula": "'Dinamica_divida'!$B$40:$B$50"
+        },
+        {
+          "name": "Estocástico: P10",
+          "formula": "'Dinamica_divida'!$F$40:$F$50",
+          "categoryFormula": "'Dinamica_divida'!$B$40:$B$50"
+        },
+        {
+          "name": "Estocástico: P90",
+          "formula": "'Dinamica_divida'!$G$40:$G$50",
+          "categoryFormula": "'Dinamica_divida'!$B$40:$B$50"
+        }
+      ]
+    },
+    {
+      "title": "Quanto primário é necessário para atingir a meta de dívida?",
+      "series": [
+        {
+          "name": "Dívida ≤ 70% do PIB",
+          "formula": "'Primario_probabilidade'!$C$48:$C$4717"
+        },
+        {
+          "name": "Dívida ≤ 80% do PIB",
+          "formula": "'Primario_probabilidade'!$D$48:$D$4717"
+        },
+        {
+          "name": "Dívida ≤ 82,5% do PIB",
+          "formula": "'Primario_probabilidade'!$E$48:$E$4717"
+        },
+        {
+          "name": "Dívida ≤ 90% do PIB",
+          "formula": "'Primario_probabilidade'!$F$48:$F$4717"
+        }
+      ]
+    }
+  ]
+}

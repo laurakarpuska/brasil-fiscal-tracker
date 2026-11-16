@@ -84,3 +84,24 @@ Para cada trajetória, o código resolve o superávit que permite alcançar a d�
 Exemplo: dívida de até **80% do PIB em 2030**, com pelo menos **80% dos sorteios**, exige superávit constante de aproximadamente **8,28% do PIB por ano** nesta calibração. A exigência depende dos juros e do crescimento assumidos; o modelo não incorpora melhora dessas variáveis em resposta ao ajuste. Atingir o limite final não garante respeitá-lo nos anos intermediários.
 
 Dados: [trajetórias](data/results/debt_comparison.csv), [curvas de probabilidade](data/results/primary_probability_curve_2030.csv), [primários para 50%, 80% e 90%](data/results/primary_probability_targets_2030.csv) e [verificações](data/results/comparison_probability_validation_2030.json).
+
+## Gráficos editáveis em Excel
+
+[Baixar Graficos_Primario_Divida.xlsx](excel/Graficos_Primario_Divida.xlsx).
+
+O arquivo tem **duas abas, com um gráfico nativo por aba** e as séries na mesma planilha, abaixo de cada gráfico:
+
+- `Dinamica_divida`: três trajetórias centrais e limites P10/P90, de 2026 a 2036. As células usam pontos percentuais do PIB (82,5 significa 82,5% do PIB).
+- `Primario_probabilidade`: quatro metas de dívida em 2030 e suas coordenadas de primário/probabilidade, preservando os pontos da distribuição empírica. As células usam frações formatadas como porcentagem. Inclui o resumo de primário necessário para probabilidades de 50%, 80% e 90%.
+
+Os gráficos estão vinculados às células. Alterar as séries muda os gráficos, mas **não recalcula os modelos**. O quadro de primários necessários é o resultado arquivado, não uma sensibilidade interativa. As premissas continuam sendo as de 9/11/2026; não foram atualizadas nesta exportação.
+
+O visual mantém cores, escalas e legendas dos PNGs, com duas adaptações: a faixa P10–P90 é delimitada por linhas claras e o gráfico de probabilidade usa dispersão XY com marcadores. Não há imagens coladas no arquivo.
+
+O [construtor](scripts/build_excel_charts.mjs) usa Node e `@oai/artifact-tool` no runtime Codex. Executar com os caminhos absolutos da pasta e do diretório de saída:
+
+```bash
+node scripts/build_excel_charts.mjs /caminho/primario_e_divida /caminho/saida
+```
+
+[Validação numérica e referências das séries](excel/validation.json): curvas conferidas contra o CSV original, sem diferença; limiares com diferença máxima de arredondamento inferior a 1e-15.
