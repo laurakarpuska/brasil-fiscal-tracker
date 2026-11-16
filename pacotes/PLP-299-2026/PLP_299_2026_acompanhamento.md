@@ -41,6 +41,22 @@ As estimativas são atribuídas ao Executivo ou à imprensa, com data. Não são
 | M15 | Seguro rural | Considera atendidas exigências fiscais para medidas abrangidas | Facilitação da despesa; sem ganho quantificado | Apêndice |
 | M16 | Restos a pagar plurianuais | Preserva compromissos elegíveis contra cancelamento/bloqueio até fim de 2027 | Proteção de execução; não economia | Apêndice |
 
+## M01 — rastreabilidade das exceções ao corte de benefícios tributários
+
+**Status em 16/11/2026: já incluídas no texto-base aprovado pelo Senado em 12/11, mas ainda não convertidas em lei.** Não são apenas hipóteses veiculadas pela imprensa nem destaques futuros. As exceções foram incorporadas ao **substitutivo do relator Eduardo Braga** no Senado, durante a negociação legislativa. O texto preserva **CPRB (desoneração da folha), incentivos de TI/semicondutores e benefícios para veículos de pessoas com deficiência ou TEA**. A origem de cada exceção em emenda específica deve ser documentada separadamente antes de atribuir autoria individual.
+
+| Questão de auditoria | Situação verificada no corte | Evidência | O que permanece em aberto |
+|---|---|---|---|
+| As exceções já constam do texto? | **Sim, no substitutivo/texto-base aprovado em 12/11** | S2 (parecer/substitutivo), S3 (nota de comparação) | Aprovação definitiva, Câmara, sanção |
+| Quem as introduziu? | **Relator do Senado, ao incorporar mudanças no substitutivo** | S2; S3 | Rastrear emenda e autor de cada exceção |
+| São apenas propostas na imprensa? | **Não**; cobertura jornalística S4 é complementar, não a prova primária | S2; S4 | Novas exceções apenas aventadas devem ficar em linha separada |
+| A estimativa de R$ 15 bi foi revista para refletir as exceções? | **Não há revisão reconciliada documentada nesta base** | S3 e seção 6 | Solicitar memória de cálculo e baseline do Executivo |
+| A receita de R$ 15 bi está assegurada? | **Não**: é estimativa ex ante; não há lei definitiva nem arrecadação realizada | S1–S3 | Texto final, regulamentação, base efetiva e execução |
+
+**Redação para apresentação:** “Higher tax revenue; R$15bn estimate not revised for exemptions already added by the Senate rapporteur.”
+
+**Regra para todo o tracker:** cada ressalva deve identificar (i) se já consta de texto aprovado, substitutivo ou norma vigente; (ii) quem a introduziu, por qual ato e em que data; (iii) se é apenas proposta ou notícia; (iv) se a estimativa fiscal foi recalculada após a mudança; e (v) o próximo decisor. “Exemptions remain” sem essas qualificações é insuficiente.
+
 ## 3. O que está no texto-base aprovado em 12/11
 
 **Todos os itens ainda dependem da conclusão do processo legislativo.** As pendências de destaque são detalhadas na seção 5.
