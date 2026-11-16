@@ -2,6 +2,12 @@
 
 Repositório de acompanhamento das medidas fiscais, de sua proposta à execução.
 
+## Comece aqui
+
+- [Síntese atualizada do PLP 299/2026](tracker/pacotes/P20.md): quatro mecanismos, valores e incertezas.
+- [Diário de pesquisa](research_log/README.md): interpretações datadas, checks e questões abertas; separado do histórico legislativo.
+- [Metodologia](tracker/metodologia.md): status documental, estimativas e regras de não duplicação.
+
 ## PLP 299/2026
 
 Data de corte: **16/11/2026**. Texto-base aprovado no Senado; destaques pendentes.
@@ -17,6 +23,7 @@ A planilha tem um resumo vinculado às abas de cada medida, um quadro de destaqu
 2. Acrescentar evento ao histórico da medida e atualizar situação corrente.
 3. Reconciliar estimativas, sem confundir receita, adiamento, teto de pagamento e financiamento.
 4. Atualizar Excel e Markdown no mesmo commit sempre que possível.
+5. Ao concluir uma discussão substantiva, registrar no diário com data, fatos, hipóteses e pendências; sem duplicar a análise inteira nas fichas.
 
 As tabelas não devem ser somadas entre si. Aprovação do texto-base não equivale a lei nem a economia realizada. Não há atualização automática agendada.
 
