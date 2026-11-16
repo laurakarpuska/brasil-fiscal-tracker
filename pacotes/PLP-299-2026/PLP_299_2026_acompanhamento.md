@@ -145,4 +145,4 @@ Fonte de programação e objetos: S3. Confirmar ordem do dia e eventual retirada
 
 ## GitHub privado
 
-Sugestão de repositório: `brasil-fiscal-tracker`, visibilidade **Private**. Este arquivo pode ficar em `pacotes/2026-11/PLP_299_2026_acompanhamento.md`. O histórico de commits preserva cada atualização. Nenhuma atualização futura está agendada automaticamente.
+Sugestão de repositório: `brasil-fiscal-tracker`, visibilidade **Private**. Este arquivo pode ficar em `pacotes/PLP-299-2026/PLP_299_2026_acompanhamento.md`. O histórico de commits preserva cada atualização. Nenhuma atualização futura está agendada automaticamente.

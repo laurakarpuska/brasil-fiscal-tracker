@@ -6,8 +6,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 Data de corte: **16/11/2026**. Texto-base aprovado no Senado; destaques pendentes.
 
-- [Acompanhamento em Markdown](pacotes/2026-11/PLP_299_2026_acompanhamento.md)
-- [Planilha Excel](pacotes/2026-11/PLP_299_2026_acompanhamento.xlsx)
+- [Acompanhamento em Markdown](pacotes/PLP-299-2026/PLP_299_2026_acompanhamento.md)
+- [Planilha Excel](pacotes/PLP-299-2026/PLP_299_2026_acompanhamento.xlsx)
 
 A planilha tem um resumo vinculado às abas de cada medida, um quadro de destaques e fontes. As abas por medida preservam proposta, alterações, próximos passos, estimativas e histórico. Resultado observado permanece em branco até existir evidência de execução.
 
