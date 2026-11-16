@@ -4,7 +4,22 @@
 
 **A response with limited commitment.** We read PLP 299 as an effort to contain immediate budget pressures while protecting the government's main spending priorities. Much of the proposed relief requires further Executive decisions, some measures shift receipts or payments across years, and changes to the Kandir transfer arrangements could face legal challenges. These contingencies weaken the announcement's credibility as a commitment to lasting adjustment and give investors reason to discount the headline estimate. Reports of further measures, while this bill is still being negotiated, leave the scope of the government's response unsettled.
 
-**Delivery is the relevant comparison.** The comparison with earlier packages should focus on what survives negotiation, improves the fiscal balance relative to the existing budget baseline and persists after implementation. Earlier packages enacted tax changes and the 2024 minimum-wage and abono salarial rules, while IOF measures were revised and MP 1303 expired. PLP 299 advances another reduction in tax subsidies, but its discretionary spending measures offer less certainty about future restraint than the changes to benefit rules enacted in 2024. For asset prices, the relevant question is whether announcements and subsequent decisions change expectations about that delivery and the government's willingness to undertake further adjustment. Market movements around those events must also be assessed against monetary policy, global conditions and other domestic news. [6, 8–12]
+**Delivery is the relevant comparison.** The comparison with earlier packages should focus on what survives negotiation, improves the fiscal balance relative to the existing budget baseline and persists after implementation. Earlier packages enacted tax changes and the 2024 minimum-wage and abono salarial rules, while IOF measures were revised and MP 1303 expired. PLP 299 advances another reduction in tax subsidies, but its discretionary spending measures offer less certainty about future restraint than the changes to benefit rules enacted in 2024. [6, 8–12]
+
+## Fiscal rules: an additional layer
+
+**Existing rules constrain different decisions.** Brazil combines expenditure-growth limits, annual primary-balance targets and borrowing restrictions, while spending floors and benefit formulas constrain the composition of adjustment. Their coverage and enforcement differ. PLP 299 would add conditional controls to this system rather than consolidate it: the core architecture remains, and compliance with its rules would still not establish a lasting improvement in the debt trajectory.
+
+| Existing constraint | What it governs | What PLP 299 would change |
+|---|---|---|
+| **Expenditure framework** | Covered spending grows by inflation plus 0.6–2.5% in real terms, linked to revenue performance. | Adds a conditional 2% limit without permanently lowering future ceiling bases. |
+| **Primary target and execution controls** | Annual target, tolerance band and in-year restraint; authorized exclusions affect compliance. | Adds discretionary restraint and links it to possible restrictions on tax offsets. |
+| **Golden rule** | Restricts borrowing relative to capital expenditure, subject to congressional authorization. | The pending fund-balance provision would create financing headroom, not primary savings. |
+| **Spending floors and benefit formulas** | Determine minimum allocations and mandatory payments, limiting room to adjust other spending. | Leaves core constitutional floors and benefit formulas intact; changes selected spending calculations and payment schedules. |
+| **Commitment controls and corrective triggers** | LRF conditions on new spending and tax relief, personnel limits, and framework-specific restrictions. | Adds instruments without replacing the existing controls or automatically changing entitlements. |
+
+*Sources: Constitution; LRF; LC 200 and amendments; PLP 299. This is a map of mechanisms, not an assessment of current compliance. The full inventory and the quantitative monitoring template are maintained separately.*
+
 
 ## What the PLP would deliver
 
@@ -70,8 +85,6 @@ The PLP would deepen the broad reduction in covered benefits while preserving ex
 *Sources: official legislation and legislative records [1, 6, 8–12]. This table compares mechanisms and delivery conditions; it does not rank realized fiscal savings.*
 
 **Further measures remain prospective.** CNN reports preparations for a constitutional amendment targeting spending including Fundeb and the Federal District Constitutional Fund, with an estimated R$20bn impact in 2027, as well as IOF on new investments in selected tax-favored instruments, estimated at R$3–3.5bn. These amounts remain separate from the PLP. The scope, approval and implementation of any follow-up will matter more than adding its announced estimate to the current package. [13]
-
-**The market test is the credibility of delivery.** The comparison should ask whether fiscal milestones coincide with changes in expectations of additional, durable adjustment. We would track expectations and asset prices at announcement, legislative revision and implementation, with other news recorded alongside each event. Asset-price movements alone cannot establish that those expectations changed, or that fiscal news drove the move.
 
 ---
 
