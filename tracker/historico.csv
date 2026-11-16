@@ -1,30 +1,30 @@
 id_medida;data;ator;instrumento;alteracao
-M030|2025-05-22|Executivo|Decreto 12.466|Propõe tributação inicial de IOF-crédito
-M030|2025-06-11|Executivo|Decreto 12.499|Reduz componente fixo
-M030|2025-06-25|Congresso|Sustação|Susta alterações
-M030|2025-07-16|STF|Decisão|Restabelece versão de junho, ressalvado risco sacado
-M031|2025-05-22|Executivo|Decreto 12.466|Uniformiza modalidades cambiais em 3,5%
-M031|2025-07-16|STF|Decisão|Restabelece desenho de junho
-M032|2025-05-22|Executivo|Decreto 12.466|Aumenta incidências sobre investimento externo
-M032|2025-05-23|Executivo|Decreto 12.467|Reverte parte das incidências
-M033|2025-06-11|Executivo|Decreto 12.499|Mantém tributação de empréstimos externos curtos
-M033|2025-07-16|STF|Decisão|Restabelece versão de junho
-M034|2025-05-22|Executivo|Decreto 12.466|Equipara risco sacado a crédito
-M034|2025-06-25|Congresso|Sustação|Susta decretos do IOF
-M034|2025-07-16|STF|Exclusão|Não restabelece risco sacado
-M035|2025-05-22|Executivo|Decreto 12.466|Propõe IOF para grandes aportes VGBL
-M035|2025-06-11|Executivo|Decreto 12.499|Revê limites, com teto anual R$ 600 mil em 2026
-M036|2025-06-11|Executivo|Decreto 12.499|Inclui FIDC 0,38%
-M037|2025-06|Executivo|MP 1.303|Propõe alternativa de arrecadação
-M037|2025-10-08|Congresso|Perda eficácia|MP não convertida em lei
-M020|2024-11-27|Executivo|Anúncio|Propõe regra de salário mínimo
-M020|2024-12|Congresso|Lei 15.077|Aprova novo parâmetro
-M021|2024-11-27|Executivo|Anúncio|Propõe redução elegibilidade do abono
-M021|2024-12|Congresso|EC 135|Aprova regra
-M022|2024-11-27|Executivo|Anúncio|Propõe mudanças BPC
-M022|2024-12|Congresso|Lei 15.077|Aprova com mudanças
-M028|2025-03-18|Executivo|PL 1.087|Apresenta reforma IRPF
-M028|2025-11-26|Executivo|Lei 15.270|Sanção
-M039|2025-12|Congresso|LC 224|Aprova redução de benefícios
-M050|2026-11-11|Executivo|PLP 299|Propõe nova revisão tributária
-M050|2026-11-12|Senado|Texto-base|Aprovação inicial ainda não final
+M030;2025-05-22;Executivo;Decreto 12.466;Propõe tributação inicial de IOF-crédito
+M030;2025-06-11;Executivo;Decreto 12.499;Reduz componente fixo
+M030;2025-06-25;Congresso;Sustação;Susta alterações
+M030;2025-07-16;STF;Decisão;Restabelece versão de junho, ressalvado risco sacado
+M031;2025-05-22;Executivo;Decreto 12.466;Uniformiza modalidades cambiais em 3,5%
+M031;2025-07-16;STF;Decisão;Restabelece desenho de junho
+M032;2025-05-22;Executivo;Decreto 12.466;Aumenta incidências sobre investimento externo
+M032;2025-05-23;Executivo;Decreto 12.467;Reverte parte das incidências
+M033;2025-06-11;Executivo;Decreto 12.499;Mantém tributação de empréstimos externos curtos
+M033;2025-07-16;STF;Decisão;Restabelece versão de junho
+M034;2025-05-22;Executivo;Decreto 12.466;Equipara risco sacado a crédito
+M034;2025-06-25;Congresso;Sustação;Susta decretos do IOF
+M034;2025-07-16;STF;Exclusão;Não restabelece risco sacado
+M035;2025-05-22;Executivo;Decreto 12.466;Propõe IOF para grandes aportes VGBL
+M035;2025-06-11;Executivo;Decreto 12.499;Revê limites, com teto anual R$ 600 mil em 2026
+M036;2025-06-11;Executivo;Decreto 12.499;Inclui FIDC 0,38%
+M037;2025-06;Executivo;MP 1.303;Propõe alternativa de arrecadação
+M037;2025-10-08;Congresso;Perda eficácia;MP não convertida em lei
+M020;2024-11-27;Executivo;Anúncio;Propõe regra de salário mínimo
+M020;2024-12;Congresso;Lei 15.077;Aprova novo parâmetro
+M021;2024-11-27;Executivo;Anúncio;Propõe redução elegibilidade do abono
+M021;2024-12;Congresso;EC 135;Aprova regra
+M022;2024-11-27;Executivo;Anúncio;Propõe mudanças BPC
+M022;2024-12;Congresso;Lei 15.077;Aprova com mudanças
+M028;2025-03-18;Executivo;PL 1.087;Apresenta reforma IRPF
+M028;2025-11-26;Executivo;Lei 15.270;Sanção
+M039;2025-12;Congresso;LC 224;Aprova redução de benefícios
+M050;2026-11-11;Executivo;PLP 299;Propõe nova revisão tributária
+M050;2026-11-12;Senado;Texto-base;Aprovação inicial ainda não final
