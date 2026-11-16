@@ -204,3 +204,17 @@ A coluna agregada passou a mostrar **Efeito fiscal e principal ressalva**. As ve
 - **M10/M12:** destinação pela LOA e outra legislação são decisões concretas ainda necessárias, não simples ressalvas genéricas sobre implementação.
 
 Referência: dispositivos da Emenda 75 transcritos em S3, pp. 6–24. Revisão de interpretação e redação; preservados os históricos e o corte legislativo do acompanhamento.
+
+## 13. Precedente de 2024 e racional do vínculo entre os arts. 6º-C e 6º-F
+
+**Precedente documentado:** a MP 1.227/2024 tentou restringir compensações tributárias, especialmente o uso de créditos de PIS/Cofins, e enfrentou forte resistência empresarial e parlamentar. A parte relativa às compensações teve sua tramitação devolvida pelo presidente do Senado, Rodrigo Pacheco, em junho de 2024. **Não afirmar que a MP inteira foi devolvida**: distinguir os dispositivos devolvidos do restante do instrumento. Fontes a conferir por dispositivo: [Senado — busca MP 1227/2024](https://www25.senado.leg.br/web/atividade/materias) e atos de devolução publicados em junho de 2024.
+
+**Mudança no desenho em 2026:** o art. 6º-F do PLP 299 condiciona a restrição de compensações à adoção de contenção de despesas do art. 6º-C; o montante fica vinculado à redução de limites e ao contingenciamento da LRF. A proposta não é simplesmente uma repetição textual da MP 1.227: escopo de créditos, gatilhos e autorização devem ser comparados artigo a artigo. No corte de 16/11, o art. 6º-F constava do texto-base do Senado, mas havia destaque para suprimi-lo (RQS 783/2026). Fonte: Parecer 221/2026 (S2), nota informativa do Senado (S3).
+
+**Interpretação política — hipótese, não fato atribuído aos autores:** condicionar o ganho de caixa ao esforço de despesa pode enquadrar a medida como ajuste compartilhado e responder à resistência encontrada em 2024. Não há, nesta base, evidência direta de que esse tenha sido o motivo declarado para a vinculação.
+
+**Economia intertemporal:** limitar compensações eleva recolhimentos em dinheiro no presente, mas não equivale necessariamente a extinguir créditos ou aumentar permanentemente a obrigação tributária. A duração da restrição, a recuperação posterior dos créditos, a correção monetária e o efeito líquido sobre o primário futuro dependem do texto final e da aplicação. Não tratar o valor estimado de R$ 12,8–18,3 bilhões em 2027 como receita estrutural.
+
+**Para a apresentação:** “Near-term cash gain; similar 2024 proposal blocked by Congress. Now tied to spending restraint; Senate challenge pending.”
+
+**Pendência de auditoria:** anexar o ato específico de devolução parcial da MP 1.227, comparar o alcance dos créditos em 2024 e 2026 e registrar o resultado do destaque RQS 783. Não inferir que o vínculo seja exigência constitucional ou condição econômica necessária.
