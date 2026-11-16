@@ -8,6 +8,22 @@ Este arquivo acompanha propostas, alterações legislativas e implementação. A
 
 As estimativas são atribuídas ao Executivo ou à imprensa, com data. Não são avaliação causal nem verificação de execução. Valores em R$ bilhões, salvo indicação. Não somar tetos de pagamento, receitas, remanejamentos e margem de financiamento.
 
+## Resumo executivo — leitura em 16/11/2026
+
+**O headline de R$ 45,1–56,1 bi para 2027 ainda não é uma estimativa pós-Senado reconciliada.** O texto-base foi aprovado em 12/11, mas ainda há destaques e etapas legislativas pendentes. A tabela abaixo distingue mecanismo, estimativa e principal lacuna; detalhes e histórico permanecem nas seções seguintes.
+
+| Medida | Estimativa 2027 (R$ bi) | Natureza econômica | Principal incerteza |
+|---|---:|---|---|
+| **M01 — Corte de benefícios** | 15,0 | Receita tributária | Exceções já incluídas no substitutivo; valor não recalculado |
+| **M02 — REIDI** | 4,5 | Receita tributária | Comitê do Executivo e seleção de projetos |
+| **M03 — Contenção de despesas** | 12,8–18,3 | Despesa evitada no exercício | Sem lista de cortes/memória de cálculo por rubrica verificada; gatilho e limite real de 2% temporários |
+| **M04 — Restrição de compensações** | 12,8–18,3 | Arrecadação em dinheiro / timing | Art. 6º-F sob destaque de supressão; uso futuro dos créditos e regulamentação |
+| **Total anunciado** | **45,1–56,1** | **Efeitos heterogêneos** | **Não reconciliado após emendas; não é economia observada** |
+
+**Mapa jurídico dos dois componentes de R$ 12,8–18,3 bi:** **6º-C** autoriza contenção adicional; **6º-D** permite reduzir/cancelar despesas elegíveis; **6º-E** ajusta limites sem reduzir a base futura (**M03**). **6º-F** autoriza restringir compensações, condicionado à contenção (**M04**). O vínculo é legal e explícito, mas **não comprova a realização de dois ganhos de igual valor**. A regra de 2% não deve ser adicionada novamente ao total.
+
+**Tese de pesquisa:** o pacote pode melhorar o caixa e o primário de 2027 sem mudar estruturalmente a trajetória das despesas obrigatórias. Pressões de gasto e subsídios futuros são riscos de offset, não gastos já aprovados. Ver [diário de pesquisa de 16/11](../../research_log/2026-11-16.md) para os 11 argumentos, hipóteses e verificações pendentes.
+
 ## 1. Cronologia
 
 | Data | Evento | Resultado / próximo passo | Fonte |
