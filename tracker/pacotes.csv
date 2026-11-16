@@ -1,0 +1,22 @@
+ID;Data;Instrumento;Pacote/episódio;Proposta original;Destino até 16/11/2026;Limite da avaliação
+P00;2022-12;EC 126/2022;PEC da Transição;Espaço fiscal adicional R$ 145 bi 2023;Promulgada;Contexto, não ajuste
+P01;2023-01-12;MPs, atos e PLs;Primeiro pacote Haddad;R$ 242,7 bi 2023 (R$ 192,7 bi receitas + R$ 50 bi despesas);Parcial e disperso;Não confundir anúncio com realização
+P02;2023-03-30;PLP 93 -> LC 200/2023;Novo arcabouço fiscal;Limites reais de despesas e banda de metas;Aprovado, alterado depois;Regra, não economia de caixa
+P03;2023-08;MP 1184, MP 1185, PLs e PLOA;Pacote de receitas para 2024;R$ 168 bi brutos;Predominantemente aprovado, exceto JCP;Medidas têm destinos distintos
+P04;2023-11;STF e MP 1200;Precatórios extraordinários;R$ 92,4 bi pagos em dez/2023;Implementado, regras alteradas em 2025;Despesa e exclusão da meta
+P05;2023-12;MP 1202 -> Lei 14973;Folha, Perse e compensações;Reoneração e limites de benefícios;Desidratado e renegociado;Reoneração gradual aprovada
+P06;2024-04;PLDO -> LDO 2025;Revisão de metas;Meta 2025 zero e 2026 +0,25% PIB;Aprovado;Meta não é despesa
+P07;2024-05;DL 36 e MP 1218;Enchentes no RS;Pacote R$ 50,9 bi;Implementado, R$ 31,8 bi excluídos da meta em 2024;Exclusão não é economia
+P08;2024-07;RARDP;Bloqueios/contingenciamentos 2024;R$ 15 bi em julho;Aplicado e revisto;Houve bloqueio de R$ 2,9 bi em março
+P09;2024-11;EC 135, LC 211 e Lei 15077;Contenção de despesas;R$ 71,9 bi 2025–26;Aprovado com mudanças;Reestimativa R$ 69,8 bi, não execução
+P10;2025-03;PL 1087 -> Lei 15270;Reforma do IRPF;Custo R$ 25,8 bi e compensações R$ 34,1 bi;Aprovado para 2026;Reforma distributiva, não puro ajuste
+P11;2025-05;Decretos 12466, 12467, 12499, STF;IOF;R$ 20,5 bi 2025 e R$ 41 bi 2026;Executivo recuou, Congresso sustou, STF restabeleceu em parte;Após STF governo prevê R$ 27,8 bi 2026, IFI R$ 19,4 bi
+P12;2025-06;MP 1303;Receitas alternativas IOF;R$ 20,9 bi receita + R$ 10,6 bi economia em 2026;Perdeu eficácia em outubro;Não tratar projeção como realizada
+P13;2025-10;Lei 15265;Compensações tributárias;Recomposição de receita;Aprovado;Separar de MP 1303
+P14;2025-12;PLP 128 -> LC 224;Redução de benefícios tributários;Cerca R$ 20 bi por ano;Aprovado para 2026;Atribuição de receita ainda em aberto
+P15;2026-03;MP 1340 e decretos;Choque do diesel;Subsídio até R$ 10 bi, imposto exportação +R$ 15,6 bi, PIS/Cofins -R$ 21 bi;Implementado;Resposta a choque
+P16;2026-04;PLDO 2027;Meta e exclusões;Meta +0,5% PIB, R$ 65,7 bi deduções;Proposto no corte;Não aprovado no corte
+P17;2026-05;MP 1355;Novo Desenrola;Garantias FGO até R$ 5 bi;Implementação por etapas;Garantia não é despesa pelo nominal
+P18;2026-05;RARDP 2026;Bloqueios e contingenciamentos;R$ 23,7 bi maio, R$ 17,9 bi julho, R$ 13,6 bi setembro;Aplicados e revisados;Limite orçamentário não é poupança
+P19;2026-09;Anúncio social;Reajuste Bolsa Família;15%, R$ 5,8 bi 2026 e ~R$ 22 bi 2027;Anunciado/operacionalizado;Distinguir da contenção orçamentária
+P20;2026-11;PLP 299/2026;Ajuste e alterações de regras;R$ 50–60 bi 2027 segundo base Vinicius;Em tramitação;Texto-base não é aprovação final
