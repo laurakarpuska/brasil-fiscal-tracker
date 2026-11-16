@@ -1,0 +1,73 @@
+{
+  "horizon": 2030,
+  "simulations": 2000,
+  "workbook_max_abs_errors": {
+    "simple": 6.661338147750939e-16,
+    "curve": 4.440892098500626e-16,
+    "stochastic_paths": 2.6645352591003757e-15,
+    "quantiles": 5.10702591327572e-15
+  },
+  "probability_inversion_checked": true,
+  "threshold_checks": [
+    {
+      "target": 0.7,
+      "probability": 0.5,
+      "attained": 0.501
+    },
+    {
+      "target": 0.7,
+      "probability": 0.8,
+      "attained": 0.8005
+    },
+    {
+      "target": 0.7,
+      "probability": 0.9,
+      "attained": 0.9005
+    },
+    {
+      "target": 0.8,
+      "probability": 0.5,
+      "attained": 0.5005
+    },
+    {
+      "target": 0.8,
+      "probability": 0.8,
+      "attained": 0.8005
+    },
+    {
+      "target": 0.8,
+      "probability": 0.9,
+      "attained": 0.9005
+    },
+    {
+      "target": 0.825,
+      "probability": 0.5,
+      "attained": 0.5005
+    },
+    {
+      "target": 0.825,
+      "probability": 0.8,
+      "attained": 0.8
+    },
+    {
+      "target": 0.825,
+      "probability": 0.9,
+      "attained": 0.9015
+    },
+    {
+      "target": 0.9,
+      "probability": 0.5,
+      "attained": 0.5005
+    },
+    {
+      "target": 0.9,
+      "probability": 0.8,
+      "attained": 0.8005
+    },
+    {
+      "target": 0.9,
+      "probability": 0.9,
+      "attained": 0.901
+    }
+  ]
+}

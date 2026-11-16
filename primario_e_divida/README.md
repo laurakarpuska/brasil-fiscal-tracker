@@ -65,3 +65,22 @@ O valor informado **substitui o primário final daquele ano**, já após qualque
 ![Cenários condicionais de dívida até 2030](figures/blanchard_reduced_2030.png)
 
 Os R$45,1–56,1 bilhões reportados para o PLP equivalem a aproximadamente **0,31–0,39% do PIB de 2027 utilizado aqui**; R$20 bilhões equivalem a **0,14%**. Esta conversão apenas compara escalas. Não demonstra adicionalidade, permanência ou implementação dos valores, nem os adiciona automaticamente ao primário dos exercícios.
+
+## Comparação dos modelos e probabilidades de atingir a meta de dívida
+
+Dois gráficos complementares, gerados com os mesmos inputs:
+
+1. [Dinâmica da dívida nos três exercícios](figures/divida_tres_exercicios.png): as duas trajetórias determinísticas e a mediana estocástica, com faixa P10–P90, até 2036. Mantém o primário original, incluindo a pressão ilustrativa de R$40 bilhões em 2027.
+2. [Primário e probabilidade de atingir a meta em 2030](figures/primario_probabilidade_divida_2030.png): probabilidade simulada de dívida/PIB final até 70%, 80%, 82,5% ou 90%, conforme o superávit anual constante em 2027–2030. Esse superávit **substitui** a trajetória de primário; a pressão adicional não é somada novamente.
+
+```bash
+python scripts/plot_comparison_probability.py --horizon 2030
+```
+
+O horizonte da segunda figura pode ser alterado com `--horizon 2036`. Os arquivos de probabilidade incluem o horizonte no nome. Para preservar todos os resultados existentes, use também `--output-dir /tmp/graficos_divida_2036`.
+
+Para cada trajetória, o código resolve o superávit que permite alcançar a dívida-alvo. A probabilidade para cada superávit é a proporção dos 2.000 sorteios em que a dívida final fica igual ou abaixo do alvo. Os limites de primário usam a inversa da distribuição empírica (`inverted_cdf`), sem suavização estatística. A recursão da dívida verifica independentemente os resultados.
+
+Exemplo: dívida de até **80% do PIB em 2030**, com pelo menos **80% dos sorteios**, exige superávit constante de aproximadamente **8,28% do PIB por ano** nesta calibração. A exigência depende dos juros e do crescimento assumidos; o modelo não incorpora melhora dessas variáveis em resposta ao ajuste. Atingir o limite final não garante respeitá-lo nos anos intermediários.
+
+Dados: [trajetórias](data/results/debt_comparison.csv), [curvas de probabilidade](data/results/primary_probability_curve_2030.csv), [primários para 50%, 80% e 90%](data/results/primary_probability_targets_2030.csv) e [verificações](data/results/comparison_probability_validation_2030.json).
