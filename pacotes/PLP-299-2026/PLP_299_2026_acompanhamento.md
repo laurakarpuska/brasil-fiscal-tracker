@@ -146,3 +146,30 @@ Fonte de programação e objetos: S3. Confirmar ordem do dia e eventual retirada
 ## GitHub privado
 
 Sugestão de repositório: `brasil-fiscal-tracker`, visibilidade **Private**. Este arquivo pode ficar em `pacotes/PLP-299-2026/PLP_299_2026_acompanhamento.md`. O histórico de commits preserva cada atualização. Nenhuma atualização futura está agendada automaticamente.
+
+
+## 11. Conciliação econômica — metodologia incorporada em 16/11
+
+A planilha mantém cada medida e seu histórico como unidade de trabalho. A aba `Conciliacao_economica` consolida por fórmulas os campos das abas M01–M16; não substitui nem reescreve a análise local.
+
+Em cada medida foram acrescentados: classificação econômica, mecanismo, baseline sob legislação anterior, persistência, condições de implementação, sobreposição/perímetro, incorporação no PLOA e ganho incremental de 2027. Os últimos valores permanecem em branco até reconciliação documental. Não são zero.
+
+### Três conciliações
+
+1. **Primário de 2027:** receita adicional + despesa evitada + recebimentos antecipados + pagamentos adiados − despesas adicionais. Todos contra o mesmo baseline e sem duplicação.
+2. **Trajetória posterior:** reversão de créditos tributários, cronograma de pagamentos adiados, persistência dos tributos e despesas posteriores autorizadas.
+3. **Financiamento e regras:** utilização de saldos, margem de regra de ouro e exclusões/flexibilizações de metas ou limites são mostradas separadamente.
+
+### Hipóteses que precisam ser fechadas
+
+- M01/M02: base tributável, exceções, vigência, autorizações existentes e possível sobreposição.
+- M03: contenção incremental além da que já seria necessária; não adicionar o limite de 2% como outra medida.
+- M04: efeito de caixa e aproveitamento posterior de créditos. O vínculo jurídico com M03 não constitui, por si só, dupla contagem.
+- M05/M06: cronograma e perímetro. Menor transferência federal também reduz receita de outros entes; o resultado federal não é automaticamente o resultado consolidado.
+- M05–M08: verificar se os efeitos já compõem M03 antes de adicionar qualquer valor.
+- M09/M10: distinguir financiamento/realoção de fonte de redução efetiva de despesa.
+- M11/M12: planejamento e prazos para nova legislação não equivalem a economia executada.
+- M13–M16: quantificar apenas gasto incremental e distinguir primário integral de resultado para cumprimento da meta.
+- Todas: apurar o que já constava do PLOA. Não aplicar desconto arbitrário às estimativas oficiais para produzir um total próprio.
+
+**Leitura provisória:** a soma anunciada de M01–M04 continua preservada. O ganho incremental conciliado fica pendente enquanto faltarem baseline, cobertura e tratamento de cada medida. As classificações econômicas são análise nossa, não nova pontuação oficial ou atualização da tramitação.
