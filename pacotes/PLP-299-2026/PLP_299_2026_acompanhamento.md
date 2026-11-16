@@ -218,3 +218,25 @@ Referência: dispositivos da Emenda 75 transcritos em S3, pp. 6–24. Revisão d
 **Para a apresentação:** “Near-term cash gain; similar 2024 proposal blocked by Congress. Now tied to spending restraint; Senate challenge pending.”
 
 **Pendência de auditoria:** anexar o ato específico de devolução parcial da MP 1.227, comparar o alcance dos créditos em 2024 e 2026 e registrar o resultado do destaque RQS 783. Não inferir que o vínculo seja exigência constitucional ou condição econômica necessária.
+
+## 14. Subsídios a combustíveis: compromisso vigente, risco para 2027 e exceção à meta (corte 16/11/2026)
+
+**Três fatos diferentes — não somar nem tratar como decisão única:**
+
+| Data | Natureza / status | Fato verificado | Relevância fiscal | Fonte |
+|---|---|---|---|---|
+| 23/10/2026 | **Sinalização política, não extensão aprovada** | Dario Durigan admitiu a possibilidade de manter subsídios a combustíveis em **2027**, condicionada a petróleo caro e receitas adicionais do setor | Risco de novas despesas/renúncias que absorvam receitas; **sem valor aprovado ou estimativa específica para 2027** | F1 |
+| 13/11/2026 | **Decisão administrativa efetiva** | Fazenda deixou expirar a subvenção adicional de **R$ 1,40/litro** ao diesel importado; manteve a subvenção de **R$ 2,12/litro** ao diesel rodoviário, prorrogada em 27/10 até **26/11** | Evitar dizer que todos os subsídios foram encerrados; R$ 1,40 e R$ 2,12 são **valores por litro, não impacto agregado** | F2; F4 |
+| 11–12/11/2026 | **Dispositivo no PLP 299; não é economia** | Proposta de excluir até **R$ 10,5 bilhões** de despesas com subvenção ao diesel da apuração da **meta fiscal de 2026** | Despesa continua existindo e afetando primário efetivo e dívida; altera **apuração da meta**, não elimina o gasto | F3; S2 |
+
+**Interpretação econômica:** o pacote pode melhorar receitas e caixa, mas o Executivo pode assumir ou prolongar despesas e renúncias simultaneamente. A sinalização sobre combustíveis é um exemplo de **risco de offset**, não evidência de que R$ 10,5 bilhões serão gastos em 2027. O valor de R$ 10,5 bilhões é o **limite da exclusão da meta de 2026**, não o custo aprovado para 2027. Distinguir **despesa autorizada**, **despesa efetivamente paga**, **exclusão da meta**, **subsídio por litro** e **promessa condicional futura**.
+
+**Para o slide:** “Fiscal gains may be absorbed by other spending: fuel subsidies remain in place, and a 2027 extension has been discussed but not approved.”
+
+**Acompanhamento:** verificar em 26/11 eventual nova prorrogação da subvenção de R$ 2,12/litro; confirmar qualquer proposta formal para 2027, custo e fonte de financiamento; monitorar redação final da exclusão de R$ 10,5 bilhões no PLP 299.
+
+**Fontes externas, com data:**
+- **F1 — Reuters/UOL, 23/10/2026, fala de Durigan:** https://economia.uol.com.br/noticias/reuters/2026/10/23/governo-deve-manter-subsidios-a-combustiveis-em-2027-se-cotacao-do-petroleo-seguir-alta-diz-durigan.htm
+- **F2 — Agência Brasil, 13/11/2026, encerramento de R$ 1,40 e manutenção de R$ 2,12:** https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-nao-renova-subsidio-de-r-140-ao-diesel-importado
+- **F3 — Agência Brasil, 11/11/2026, exclusão de até R$ 10,5 bi da meta:** https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/projeto-quer-retirar-r-105-bi-em-subsidios-ao-diesel-da-meta-fiscal
+- **F4 — UOL, 13/11/2026, prazo até 26/11:** https://economia.uol.com.br/colunas/jessica-sant-ana/2026/11/13/governo-nao-renova-subvencao-de-r-140-ao-diesel.htm
