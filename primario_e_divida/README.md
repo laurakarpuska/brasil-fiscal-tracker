@@ -1,0 +1,67 @@
+# Primário e dívida: três exercícios reproduzíveis
+
+Esta pasta organiza os exercícios da planilha **Brasil_Fiscal_Divida_Integrado.xlsx, de 9 de novembro de 2026**. O código Python reproduz os resultados arquivados sem alterar a planilha. É uma análise de cenários condicionais, **não uma projeção atualizada da dívida nem uma estimativa do impacto do PLP 299**.
+
+## Resultados de referência
+
+DBGG em % do PIB; dívida inicial de **82,5% em 2026**, projeção da IFI disponível no exercício original.
+
+| Exercício | Hipótese de financiamento | 2027 | 2030 |
+| --- | --- | ---: | ---: |
+| Custo constante | Custo nominal anual de 13,05% | 88,68 | 110,13 |
+| Curva e vencimentos | Custo construído com a curva ANBIMA e a composição da dívida | 88,46 | 111,80 |
+| Estocástico reduzido | 2.000 trajetórias; mediana, com faixa P10–P90 entre parênteses | 88,72 (84,77–93,05) | 112,31 (96,32–128,01) |
+
+O cenário original inclui **R$40 bilhões de pressão fiscal ilustrativa em 2027**, sem tratá-los como despesa aprovada. Não incorpora receitas ou economias do PLP 299. A curva tem data de 4 de novembro de 2026; os dados e as premissas não são atualizados durante a execução.
+
+## Como reproduzir
+
+Na pasta `primario_e_divida`:
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/run_models.py
+```
+
+O programa refaz as tabelas e os três gráficos, verifica a identidade da dívida e compara todas as 2.000 trajetórias com os resultados originais. Não precisa de Excel, MATLAB ou acesso à internet.
+
+Para retirar apenas a pressão adicional de R$40 bilhões e preservar os resultados de referência:
+
+```bash
+python scripts/run_models.py --without-extra-pressure --output-dir /tmp/divida_sem_pressao
+```
+
+Para usar outro primário, forneça um CSV com as colunas `year,primary_surplus_ratio`, por exemplo `2027,0.01` para superávit de 1% do PIB em 2027:
+
+```bash
+python scripts/run_models.py --primary-csv /caminho/primario.csv --output-dir /tmp/divida_alternativa
+```
+
+O valor informado **substitui o primário final daquele ano**, já após qualquer pressão adicional. Anos não informados preservam o cenário original. Todos os juros, taxas de crescimento e razões fiscais nos CSVs são **frações**: `0.01 = 1%`; valores positivos do primário representam superávit.
+
+## Arquivos
+
+| Pasta ou arquivo | Conteúdo |
+| --- | --- |
+| [sources/](sources/) | Planilha e código MATLAB originais preservados; [fontes](sources/sources.csv) e [proveniência/hash](sources/provenance.json) |
+| [data/inputs/](data/inputs/) | Premissas anuais, histórico 2000–2025, matriz dos sorteios originais e resultados de referência |
+| [scripts/run_models.py](scripts/run_models.py) | Reprodução dos três modelos, testes de primário e gráficos |
+| [data/results/annual_results.csv](data/results/annual_results.csv) | Dívida anual, quantis e primário que estabiliza a dívida em cada ano |
+| [data/results/constant_primary_targets.csv](data/results/constant_primary_targets.csv) | Primário constante necessário para atingir razões dívida/PIB de 82,5%, 80% ou 70% em 2030 e 2036 |
+| [data/results/run_summary.json](data/results/run_summary.json) | Cenário executado, hashes dos inputs e verificações numéricas |
+| [figures/](figures/) | Leques 2026–2030 e 2026–2036; comparação do primário em 2027 |
+| [docs/metodologia.md](docs/metodologia.md) | Equações, calibração, diferenças entre os testes e limitações |
+
+## Como interpretar
+
+- As trajetórias compartilham o mesmo primário e diferem no custo de financiamento. Não há queda endógena dos juros ou mudança no crescimento em resposta ao ajuste fiscal.
+- O primário estabilizador de 2027 é **5,20% do PIB** no modelo simples e **4,98%** no modelo de curva. Esses valores dependem das hipóteses de juros e crescimento; não são uma exigência universal de estabilização.
+- Os testes de **primário constante são níveis que substituem a trajetória original**, não ajustes incrementais sobre ela. Atingir uma dívida final específica não significa estabilizar a dívida em todos os anos intermediários.
+- Os percentis são condicionais ao modelo e à calibração histórica. **Não são probabilidades de default soberano** nem intervalos de confiança de uma previsão oficial.
+- A cobertura do primário usa uma aproximação do setor público para a dinâmica da DBGG. A ponte de cobertura não está integralmente calibrada. As projeções da IFI também combinam vintages de junho e outubro de 2026.
+
+### Gráfico curto para a nota
+
+![Cenários condicionais de dívida até 2030](figures/blanchard_reduced_2030.png)
+
+Os R$45,1–56,1 bilhões reportados para o PLP equivalem a aproximadamente **0,31–0,39% do PIB de 2027 utilizado aqui**; R$20 bilhões equivalem a **0,14%**. Esta conversão apenas compara escalas. Não demonstra adicionalidade, permanência ou implementação dos valores, nem os adiciona automaticamente ao primário dos exercícios.

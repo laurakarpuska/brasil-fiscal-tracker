@@ -1,0 +1,42 @@
+{
+  "snapshot_date": "2026-11-09",
+  "scenario": "original",
+  "initial_debt_ratio": 0.825,
+  "extra_pressure_on": true,
+  "primary_overrides": {},
+  "plp299_gains_included": false,
+  "original_workbook_sha256": "e558b019dbeace4282f9190c77500d2d9c098052414743ca68304d5f45f3c7c1",
+  "input_sha256": {
+    "assumptions.csv": "020c9e7f48835c21e0164e182d5e670857ec7da3459a3433f7339685de1ee611",
+    "historical_centered_shocks.csv": "e4ba214c1e20034f300ff81078136151c8a7510c0828d7f492cb854ce8ddc308",
+    "history_2000_2025.csv": "fd47a856708e3304fe43eb32d4ae6ed3af627e7f23cc502e4ce3db016c7fcb61",
+    "metadata.json": "b877d41924a96a514d5bdd6b1d6a73c5e15740964bf3b25b1bfac13879da9ffb",
+    "reference_results.npz": "5d4c367a2170a0473a8c8cd229809dc547bdec8fbb2b80b4c4a7c7bc3a3f9c47",
+    "shocks.csv": "daf59f80ab1a7eaebc1e08503fdfa39e66f0ddd73bdfe48f10196f34b78786a6"
+  },
+  "terminal_year": 2036,
+  "terminal_debt_simple": 1.7177564961286997,
+  "terminal_debt_curve": 1.794415012322733,
+  "terminal_debt_stochastic_p10_p50_p90": [
+    1.4300720300110583,
+    1.7713990628004779,
+    2.18725188148854
+  ],
+  "constant_primary_to_initial_debt_p50_p80": [
+    0.05742796400015503,
+    0.07088874124550638
+  ],
+  "validation": {
+    "finite_results": true,
+    "path_count": 2000,
+    "horizon_years": 10,
+    "debt_identity_max_abs_error": 1.214306433183765e-16,
+    "constant_primary_terminal_target_max_abs_error": 1.6653345369377348e-15,
+    "workbook_simple_max_abs_error": 6.661338147750939e-16,
+    "workbook_curve_max_abs_error": 4.440892098500626e-16,
+    "workbook_stochastic_paths_max_abs_error": 2.6645352591003757e-15,
+    "workbook_quantiles_max_abs_error": 5.10702591327572e-15,
+    "workbook_required_constant_primary_max_abs_error": 1.8041124150158794e-16,
+    "workbook_replication": "passed"
+  }
+}

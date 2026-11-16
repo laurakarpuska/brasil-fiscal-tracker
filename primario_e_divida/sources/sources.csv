@@ -1,0 +1,9 @@
+id,source,vintage,url,local_path,note
+S01,Planilha original dos três exercícios,2026-11-09,https://chatgpt.com/library?file_id=libfile_fde3_f-1ebaa7990d1c8191a6ae3fa649e037f1_98162024d47c8191a4cfef8551113d3d&account_id=personal,sources/Brasil_Fiscal_Divida_Integrado.xlsx,Fonte dos inputs e resultados de referência; arquivo preservado sem alterações
+S02,IFI RAF117 — 2027 e projeção inicial de dívida,2026-10,https://www12.senado.leg.br/ifi/pdf/raf117_out2026.pdf,,Referência registrada no Excel: p.57; R$40bn de pressões p.3. Não baixado novamente nesta organização.
+S03,IFI RAF113 — primário e PIB 2028–2036,2026-06,https://www12.senado.leg.br/ifi/pdf/raf113_jun2026.pdf,,Referência registrada no Excel: tabelas15 e17. Vintages diferentes explicitados.
+S04,ANBIMA — curva zero cupom,2026-11-04,https://www.anbima.com.br/informacoes/est-termo/CZ.asp,,Snapshot e cálculos originais na aba Curva e custo do Excel; não é cotação atual
+S05,BCB — DBGG por indexador,2026-08,https://www.bcb.gov.br/content/estatisticas/Documents/Tabelas_especiais/Dbggindexp.xlsx,,Estoque/composição e custo implícito usados no exercício original
+S06,BCB SGS — histórico anual preparado,2026-11-05,https://www3.bcb.gov.br/sgspub/,data/inputs/history_2000_2025.csv,"Séries4390(Selic),433(IPCA),7326(PIB real),1207(PIB nominal). Dados anuais previamente preparados; pandemia incluída."
+S07,Código MATLAB ilustrativo original,2026-11-09,,sources/SDSA_Ilustrativo_MATLAB.zip,Arquivo original preservado; novo script Python reproduz os três modelos e testes.
+S08,"Blanchard — Fiscal Policy under Low Interest Rates, cap.4",2022,https://fiscal-policy-under-low-interest-rates.pubpub.org/pub/cjlwfw6d/release/3,,Motivação metodológica; o modelo reduzido não é réplica estrutural da especificação de Blanchard.

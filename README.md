@@ -4,6 +4,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [Exercícios de primário e dinâmica da dívida](primario_e_divida/README.md): três modelos, planilha original, premissas, fontes, scripts e gráficos reproduzíveis.
 - [Síntese atualizada do PLP 299/2026](tracker/pacotes/P20.md): quatro mecanismos, valores e incertezas.
 - [Metodologia](tracker/metodologia.md): status documental, estimativas e regras de não duplicação.
 

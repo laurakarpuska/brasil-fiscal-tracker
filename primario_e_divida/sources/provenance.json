@@ -1,0 +1,43 @@
+{
+  "packaged_date": "2026-11-16",
+  "model_snapshot_date": "2026-11-09",
+  "original_workbook_unchanged": true,
+  "source_collection_status": "Archived source files and workbook references; not a new download of all official sources.",
+  "files": [
+    {
+      "path": "sources/Brasil_Fiscal_Divida_Integrado.xlsx",
+      "bytes": 762435,
+      "sha256": "e558b019dbeace4282f9190c77500d2d9c098052414743ca68304d5f45f3c7c1"
+    },
+    {
+      "path": "sources/SDSA_Ilustrativo_MATLAB.zip",
+      "bytes": 20460,
+      "sha256": "737294c0541c538a63e2817630716b18074d5b1aa776d4ec2f4705bc4fe04a44"
+    },
+    {
+      "path": "data/inputs/history_2000_2025.csv",
+      "bytes": 2105,
+      "sha256": "fd47a856708e3304fe43eb32d4ae6ed3af627e7f23cc502e4ce3db016c7fcb61"
+    },
+    {
+      "path": "data/inputs/historical_centered_shocks.csv",
+      "bytes": 1294,
+      "sha256": "e4ba214c1e20034f300ff81078136151c8a7510c0828d7f492cb854ce8ddc308"
+    },
+    {
+      "path": "data/inputs/assumptions.csv",
+      "bytes": 1547,
+      "sha256": "020c9e7f48835c21e0164e182d5e670857ec7da3459a3433f7339685de1ee611"
+    },
+    {
+      "path": "data/inputs/shocks.csv",
+      "bytes": 428019,
+      "sha256": "daf59f80ab1a7eaebc1e08503fdfa39e66f0ddd73bdfe48f10196f34b78786a6"
+    },
+    {
+      "path": "data/inputs/reference_results.npz",
+      "bytes": 129520,
+      "sha256": "5d4c367a2170a0473a8c8cd229809dc547bdec8fbb2b80b4c4a7c7bc3a3f9c47"
+    }
+  ]
+}
