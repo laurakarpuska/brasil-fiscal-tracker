@@ -1,0 +1,148 @@
+# PLP 299/2026 — acompanhamento das medidas
+
+**Data de corte: 16/11/2026. Próxima conciliação: votação prevista para 17/11/2026.**
+
+## Como usar
+
+Este arquivo acompanha propostas, alterações legislativas e implementação. Aprovação do texto-base não equivale a aprovação definitiva, sanção, regulamentação ou economia realizada. “Retirado” não significa rejeitado em votação nominal. Os mesmos IDs identificam cada medida em todas as tabelas; as tabelas não devem ser somadas entre si.
+
+As estimativas são atribuídas ao Executivo ou à imprensa, com data. Não são avaliação causal nem verificação de execução. Valores em R$ bilhões, salvo indicação. Não somar tetos de pagamento, receitas, remanejamentos e margem de financiamento.
+
+## 1. Cronologia
+
+| Data | Evento | Resultado / próximo passo | Fonte |
+|---|---|---|---|
+| 11/11/2026 | Apresentação por Jaques Wagner (PT-BA) e primeiro substitutivo de Eduardo Braga (MDB-AM) | Início do processo; distinguir projeto original do primeiro parecer | S1; versão de trabalho fornecida |
+| 12/11/2026 | Senado aprova texto-base, Emenda 75 | 45 a 31; ressalvados destaques; ainda não é aprovação definitiva | S1–S3 |
+| 13/11/2026 | Nota técnica de Daniel Veloso Couri publicada no portal do Senado | Compara versões e identifica pendências; análise do autor, não posição institucional | S3 |
+| 16/11/2026 | Corte deste acompanhamento | Quatro destaques aguardam votação; depois, Câmara | S1; S3 |
+| 17/11/2026 | Continuação prevista da votação | PENDENTE — preencher somente após conferir resultado e texto | S1; S3 |
+
+## 2. Propostas de partida — inventário
+
+**Referência desta tabela:** pacote apresentado em 11/11, conforme nossa nota de trabalho. Ela preserva o ponto de partida, mas não atribui automaticamente todas as redações ao projeto original do Executivo: onde necessário, a comparação artigo a artigo entre original e primeiro substitutivo permanece pendente.
+
+| ID | Medida proposta | Mecanismo | Número e natureza | Onde estava na nota |
+|---|---|---|---|---|
+| M01 | Redução adicional dos benefícios tributários abrangidos | Parâmetro do corte passa de 10% a 20%; fórmulas variam por incentivo | 15,0: receita adicional estimada em 2027 | Tabela principal |
+| M02 | Limite do REIDI | Limita incentivos à infraestrutura; comitê seleciona projetos | 4,5: receita adicional estimada, não valor do teto | Tabela principal |
+| M03 | Contenção adicional e limite condicional de crescimento real de 2% | Autoriza esforço além do piso da banda; limita crescimento no ano de ativação; preserva base futura | 12,8–18,3: contenção estimada em 2027; não somar o gatilho de 2% novamente | Tabela principal + texto |
+| M04 | Restrição às compensações tributárias | Após adoção da contenção adicional, permite limitar créditos usados para quitar tributos; aumenta pagamento em dinheiro | 12,8–18,3: receita em caixa estimada em 2027 | Tabela principal |
+| M05 | Reprogramação da Lei Kandir | Reduz parcelas correntes e redistribui diferença; preserva montante nominal | 4,0 para 1,0: parcelas anuais, não estimativa integral do pacote | Texto + apêndice |
+| M06 | Limite da compensação previdenciária | Limita transferências entre RGPS e RPPS; não corta aposentadorias individuais | 3,0 anuais em 2027–30, com correção: teto de pagamento | Texto + apêndice |
+| M07 | Limite de equalização do PROEX | Restringe subsídio de juros às exportações, não principal de todo crédito exportador | 1,0 anual até 2030: teto de despesa | Texto + apêndice |
+| M08 | Regras de despesas vinculadas à receita | Estende restrições e exclui receita específica do imposto de exportação de petróleo de bases de despesa | Sem pontuação própria na tabela de 2027 | Texto + apêndice |
+| M09 | Desvinculação de superávits financeiros | Libera até 40% de saldos elegíveis para custear obrigações constitucionais | 100,0: margem da regra de ouro atribuída à medida, não primário | Texto + apêndice |
+| M10 | Uso de recursos do FNDCT | Permite financiar bolsas e formação de pesquisadores por dotação anual | Mudança de fonte; não garante economia agregada | Texto + apêndice |
+| M11 | Projeções e plano para despesas obrigatórias | Exige planejamento de convergência do crescimento ao limite | Sem corte imediato de benefícios | Apêndice |
+| M12 | Supersalários | Prazo de 120 dias para apreciar legislação sobre verbas indenizatórias | Depende de outra lei; não há corte imediato | Apêndice |
+| M13 | Investimentos fora do limite | Autoriza investimento posterior associado à contenção anterior; sujeito à meta primária | Flexibilização de gasto; não receita | Texto + apêndice |
+| M14 | Exclusão do subsídio ao diesel | Retira despesas elegíveis do cálculo de cumprimento da meta de 2026 | Até 10,5: exclusão da meta, não economia | Apêndice |
+| M15 | Seguro rural | Considera atendidas exigências fiscais para medidas abrangidas | Facilitação da despesa; sem ganho quantificado | Apêndice |
+| M16 | Restos a pagar plurianuais | Preserva compromissos elegíveis contra cancelamento/bloqueio até fim de 2027 | Proteção de execução; não economia | Apêndice |
+
+## 3. O que está no texto-base aprovado em 12/11
+
+**Todos os itens ainda dependem da conclusão do processo legislativo.** As pendências de destaque são detalhadas na seção 5.
+
+| ID | Situação no texto-base | Mudança / regra relevante | Próximo decisor ou ato | Fonte |
+|---|---|---|---|---|
+| M01 | Mantido com exceções | Preserva CPRB, incentivos de TI/semicondutores e veículos de pessoas com deficiência/TEA | Congresso; sanção; aplicação nas datas legais | S2; S4 |
+| M02 | Mantido | Teto baseado no demonstrativo de 2026, corrigido por IPCA | Executivo cria comitê e define projetos | S2 |
+| M03 | Mantido com alcance mais restrito | Despesas elegíveis do Executivo; proteções adicionais; cancelamento nos termos da LOA. Redução não integra base futura | Executivo, a partir do relatório bimestral, escolhe contenção dentro da lei | S2; S3 |
+| M04 | Mantido, destacado | Compensação de débitos com créditos de outros tributos; depende do art. 6º-C. Limite monetário vinculado à redução do limite e à contenção da LRF | Senado decide destaque; depois Executivo define percentuais e créditos | S2; S3 |
+| M05 | Alterado, destacado | Diferença de cada parcela de 2027–30 começa a ser entregue no ano seguinte, até 2037; não apenas em 2031–37 | Senado decide destaque; execução posterior dos repasses | S2; S3 |
+| M06 | Mantido, destacado | Teto de 3,0 com correção; não é redução do benefício individual | Senado decide destaque; execução dos pagamentos | S2; S3 |
+| M07 | Mantido | Limite de 1,0 anual da equalização até 2030 | Execução orçamentária e aplicação aos compromissos elegíveis | S2 |
+| M08 | Alterado | FCDF preservado; exclusão é do imposto de exportação de petróleo. Identificar separadamente restrições de base e redução do limite | Aplicação das regras orçamentárias; conferir baseline | S2; S3 |
+| M10 | Mantido | FNDCT pode custear bolsas de ensino superior e pesquisa e formação científica | LOA e execução | S2 |
+| M12 | Alterado | Economia de outros Poderes pode financiar recomposição de seus quadros, sem redução de limites | Congresso precisa aprovar lei específica; LDO e execução | S2 |
+| M13 | Alterado | Inclui referência a investimentos das bancadas; permanece sujeito à meta primária | Executivo abre crédito se cumpridas condições | S2 |
+| M14 | Mantido | Até 10,5 fora da apuração de cumprimento da meta de 2026 | Aplicação na apuração fiscal após aprovação | S2 |
+| M15 | Mantido | Flexibilização de requisitos para medidas abrangidas de seguro rural | Aplicação administrativa após aprovação | S2 |
+| M16 | Ampliado | Proteção abrange bloqueio e termos de execução descentralizada | Execução orçamentária; acompanhar pagamentos efetivos | S2; S3 |
+
+## 4. O que saiu — não confundir retirada com rejeição final
+
+| ID | Dispositivo | Situação em 16/11 | Consequência para a nota | Fonte |
+|---|---|---|---|---|
+| M09 | Uso de até 40% dos superávits financeiros vinculados | Suprimido do texto-base; tentativa de reinserção pendente | Retirar do conjunto vigente do texto-base; não apresentar 100,0 de margem como entrega assegurada | S3; S4 |
+| M11 | Projeções e plano de convergência de obrigatórias | Suprimido do texto-base | Não afirmar que o texto aprovado impõe esse planejamento | S3 |
+
+Não há nesta tabela afirmação de rejeição nominal definitiva desses dispositivos. Para registrar “rejeitado”, inserir evento, votação e fonte que o comprovem.
+
+## 5. Destaques previstos para 17/11 — quadro de conciliação
+
+“Objeto” identifica o efeito pretendido; o sentido de um voto sim/não deve ser conferido no requerimento e na proclamação da sessão.
+
+| ID | Objeto da votação separada | Se a mudança pretendida prevalecer | Resultado em 17/11 | Fonte do resultado |
+|---|---|---|---|---|
+| M05 | Supressão da reprogramação Kandir — RQS 776/2026 | Cai a mudança do cronograma | PENDENTE | — |
+| M06 | Supressão do teto da compensação previdenciária — RQS 775/2026 | Cai o teto especial | PENDENTE | — |
+| M04 | Supressão do art. 6º-F — RQS 783/2026 | Cai a autorização adicional para restringir compensações | PENDENTE | — |
+| M09 | Emenda 40: reinserção da desvinculação de superávit financeiro | Volta a autorização, conforme redação efetivamente aprovada | PENDENTE | — |
+
+Fonte de programação e objetos: S3. Confirmar ordem do dia e eventual retirada ou alteração dos destaques antes de preencher.
+
+## 6. Reconciliação financeira
+
+| Grupo | Estimativa de 2027 | Tratamento |
+|---|---:|---|
+| M01 + M02 | 19,5 | Receita estimada por mudanças tributárias; execução e exceções importam |
+| M03 | 12,8–18,3 | Contenção estimada; não somar novamente limite de 2% |
+| M04 | 12,8–18,3 | Caixa tributário; não confundir com extinção dos créditos |
+| Soma dos quatro componentes | 45,1–56,1 | Faixa apresentada no parecer de 12/11; não é economia realizada |
+| Demais dispositivos | Sem total reconciliado aqui | Não adicionar automaticamente; podem remanejar, postergar ou permitir gasto |
+| M09 / regra de ouro | 100,0 citado no parecer | Financiamento, não primário; dispositivo fora do texto-base e em disputa |
+
+**Correção da nota anterior:** a faixa de 43–54 e a diferença de 2,1 pertencem à versão anterior. O parecer de 12/11 apresenta 45,1–56,1. A nota técnica alerta que as estimativas não foram revistas para todas as alterações legislativas. Não usar a soma como validação da arrecadação após as exceções.
+
+**Contas para a próxima rodada:** se M04 sair, retirar sua parcela de 12,8–18,3 do quadro de cenários, mantendo claro que isso é subtração mecânica, não novo cálculo oficial. Se M09 voltar, não adicionar 100,0 ao primário. Se Kandir ou compensação previdenciária saírem, verificar sobreposição e baseline antes de alterar o total.
+
+## 7. Fora deste PLP
+
+| ID | Proposta / pressão | Situação | Valor citado | Próximo passo / ressalva | Fonte |
+|---|---|---|---|---|---|
+| E01 | PEC envolvendo Fundeb e FCDF | Reportada, ainda dependente de aval e texto | Cerca de 20,0; cenário otimista | Não tratar como fase aprovada; acompanhar apresentação | S6; S7 |
+| E02 | IOF sobre novas aplicações em instrumentos favorecidos | Reportado para 2027 | 3,0–3,5 | Conferir ato, incidência, datas e exclusão do estoque | S7 |
+| E03 | Pressões anteriores de Bolsa Família, bets e microempreendedores | Contexto da nota, fora do pacote | 40,0 atribuído à IFI na nota anterior | Atribuição e composição ainda precisam ser reconfirmadas no documento original | PENDENTE |
+
+## 8. Questões técnicas e de implementação
+
+- **Créditos:** distinguir corte de crédito-incentivo em M01 de restrição de compensação em M04. A falta de cancelamento expresso em M04 não garante prazo de utilização posterior.
+- **Contenção:** distinguir autorização para agir da obrigação de cumprir o limite após ativação. Não chamar todo o mecanismo de automático nem de puramente discricionário.
+- **Kandir:** atraso preserva obrigação nominal; avaliar risco de contestação sem apresentar ação judicial como já existente.
+- **Compensações:** há oposição empresarial e pedido de exclusão; precedente político de 2024 e transição PIS/Cofins–CBS importam. Não inferir decisão judicial futura.
+- **REIDI:** limite legal não elimina decisões administrativas de seleção de projetos.
+- **Primário:** separar ganho anual, persistência, adiamento, remanejamento e exclusão de meta. Não atribuir causalmente variações de mercado ao pacote sem identificação.
+
+## 9. Procedimento para atualizar após cada votação
+
+1. Consultar tramitação, resultado nominal e texto efetivamente aprovado; notícias contextualizam, mas não substituem redação legal.
+2. Preencher resultado dos destaques, data, fonte e dispositivo final.
+3. Atualizar a tabela de estado corrente mantendo os mesmos IDs.
+4. Registrar diferenças no histórico abaixo; não apagar o ponto de partida.
+5. Reconciliar estimativas e suas bases; marcar “não reestimado” quando necessário.
+6. Separar etapas seguintes: Câmara, retorno ao Senado se necessário, sanção/vetos, regulamentação, execução e resultado observado.
+7. Fazer um commit por atualização substantiva, por exemplo: `Atualiza PLP 299 após destaques de 17-11-2026`.
+
+## 10. Histórico de alterações deste arquivo
+
+| Data | Mudança | Fonte / evidência |
+|---|---|---|
+| 16/11/2026 | Criação do acompanhamento; distinção entre nota de 11/11, texto-base de 12/11 e destaques pendentes | S1–S7; nota fornecida |
+| 17/11/2026 | A preencher após votação; não presume que ela ocorrerá | — |
+
+## Fontes
+
+- **S1 — Senado, tramitação e documentos do PLP:** https://www25.senado.leg.br/web/atividade/materias/-/materia/176328
+- **S2 — Parecer 221/2026, substitutivo:** https://legis.senado.gov.br/sdleg-getter/documento/download/e4b23c0b-5465-4e0c-a80d-d4f656468969
+- **S3 — Nota informativa de Daniel Veloso Couri, 13/11, comparação e destaques:** https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf
+- **S4 — Folha, explicação das medidas, atualizada em 12/11:** https://www1.folha.uol.com.br/mercado/2026/11/entenda-ponto-a-ponto-o-plano-moretti-proposta-de-ajuste-fiscal-do-governo-lula.shtml
+- **S5 — Folha, reação empresarial às compensações, 12/11:** https://www1.folha.uol.com.br/mercado/2026/11/entidades-empresariais-criticam-proposta-prevista-no-plano-moretti-que-limita-compensacao-de-tributos.shtml
+- **S6 — Folha, PEC em discussão, 13/11:** https://www1.folha.uol.com.br/mercado/2026/11/equipe-economica-quer-propor-a-lula-pec-para-mirar-gastos-fora-dos-limites-do-arcabouco.shtml
+- **S7 — CNN, PEC e IOF reportados em 12/11:** https://www.cnnbrasil.com.br/blogs/daniel-rittner/economia/money/macroeconomia/segunda-rodada-de-ajuste-fiscal-tera-pec-com-impacto-de-r-20-bilhoes/
+
+## GitHub privado
+
+Sugestão de repositório: `brasil-fiscal-tracker`, visibilidade **Private**. Este arquivo pode ficar em `pacotes/2026-11/PLP_299_2026_acompanhamento.md`. O histórico de commits preserva cada atualização. Nenhuma atualização futura está agendada automaticamente.
