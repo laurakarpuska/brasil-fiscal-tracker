@@ -162,7 +162,7 @@ Em cada medida foram acrescentados: classificação econômica, mecanismo, basel
 
 ### Hipóteses que precisam ser fechadas
 
-- M01/M02: base tributável, exceções, vigência, autorizações existentes e possível sobreposição.
+- M01: fórmulas, exceções e regras de início já constam do texto (arts. 4º e 15); conferir versão final e estimar a base econômica realizada. M02: teto definido no art. 9º; seleção de projetos depende de comitê instituído pelo Executivo, sem prazo específico no artigo.
 - M03: contenção incremental além da que já seria necessária; não adicionar o limite de 2% como outra medida.
 - M04: efeito de caixa e aproveitamento posterior de créditos. O vínculo jurídico com M03 não constitui, por si só, dupla contagem.
 - M05/M06: cronograma e perímetro. Menor transferência federal também reduz receita de outros entes; o resultado federal não é automaticamente o resultado consolidado.
@@ -173,3 +173,18 @@ Em cada medida foram acrescentados: classificação econômica, mecanismo, basel
 - Todas: apurar o que já constava do PLOA. Não aplicar desconto arbitrário às estimativas oficiais para produzir um total próprio.
 
 **Leitura provisória:** a soma anunciada de M01–M04 continua preservada. O ganho incremental conciliado fica pendente enquanto faltarem baseline, cobertura e tratamento de cada medida. As classificações econômicas são análise nossa, não nova pontuação oficial ou atualização da tramitação.
+
+
+## 12. Clareza de implementação — revisão de 16/11
+
+A coluna agregada passou a mostrar **Efeito fiscal e principal ressalva**. As verificações de sobreposição foram preservadas no campo 39 de cada medida. Os campos 46–51 detalham efeito, conteúdo já fixado, decisor/ato restante, quando, questão jurídica e referência ao dispositivo.
+
+- **M01:** vigência não está à livre escolha do Executivo. O art. 15 prevê, para o corte do art. 4º, primeiro dia do quarto mês subsequente à publicação para tributos sujeitos à noventena; demais tributos, 1º/1/2027. Alcance e exceções estão no texto, sujeito à conclusão legislativa; arrecadação efetiva continua sendo estimativa.
+- **M02/M04:** há atos executivos específicos ainda necessários — comitê/projetos no REIDI e percentuais nas compensações. Os dispositivos não fixam prazo para editar esses atos.
+- **M05:** cronograma legal já definido no texto; potencial disputa decorre da revisão de arranjo homologado pelo STF. Não afirmamos que exista ação ajuizada.
+- **M06:** não presumir adiamento do excedente: o art. 7º também declara inexistência de obrigação futura decorrente da aplicação da lei. A compatibilização com os créditos previdenciários exige esclarecimento.
+- **M08:** aplicação a obrigação constitucional, especialmente saúde, exige análise distinta de uma vinculação legal; regras e datas do dispositivo não eliminam essa questão.
+- **M09/M11:** dispositivos retirados não têm execução assegurada.
+- **M10/M12:** destinação pela LOA e outra legislação são decisões concretas ainda necessárias, não simples ressalvas genéricas sobre implementação.
+
+Referência: dispositivos da Emenda 75 transcritos em S3, pp. 6–24. Revisão de interpretação e redação; preservados os históricos e o corte legislativo do acompanhamento.
