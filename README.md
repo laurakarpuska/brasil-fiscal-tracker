@@ -19,3 +19,12 @@ A planilha tem um resumo vinculado às abas de cada medida, um quadro de destaqu
 4. Atualizar Excel e Markdown no mesmo commit sempre que possível.
 
 As tabelas não devem ser somadas entre si. Aprovação do texto-base não equivale a lei nem a economia realizada. Não há atualização automática agendada.
+
+## Tracker 2023–2026
+
+- [Planilha consolidada, com resumo e 55 abas individuais](tracker/tracker_fiscal_2023_2026.xlsx)
+- [Índice navegável de pacotes e medidas](tracker/index.md)
+- [Base editável: pacotes](tracker/pacotes.csv), [medidas](tracker/medidas.csv) e [histórico](tracker/historico.csv)
+- [Critérios, limitações e pendências](tracker/metodologia.md)
+
+Estrutura: **pacote → medida → alteração política**. São 21 episódios (incluindo PEC da Transição como contexto), 55 medidas e 60 abas no workbook. **A versão inicial é um esqueleto preenchido com a classificação e as etapas identificadas**, não uma auditoria exaustiva de todas as tramitações ou dos impactos realizados. Campos sem estimativa verificável permanecem pendentes. Fontes-base: [Excel e pesquisa de Vinicius](https://github.com/vgm236/lula-fiscal-packages). Os dados originais e análises existentes do PLP 299 foram mantidos.
