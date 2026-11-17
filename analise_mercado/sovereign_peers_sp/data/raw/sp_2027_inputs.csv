@@ -1,0 +1,10 @@
+country,iso3,year,lt_fc_rating,report_date,gross_debt_gdp_pct,revenue_gdp_pct,interest_revenue_pct,source_id,source_url
+Brazil,BRA,2027,BB,2025-06-05,85.4,35.7,16.0,13502650,https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/13502650
+South Africa,ZAF,2027,BB,2025-11-14,78.2,28.6,18.0,101656635,https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101656635
+Mexico,MEX,2027,BBB,2026-05-12,57.5,21.3,15.3,101685300,https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101685300
+Honduras,HND,2027,BB-,2026-11-05,41.4,24.4,9.1,3655733,https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3655733
+India,IND,2027,BBB,2026-08-27,82.4,21.7,23.4,3618793,https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3618793
+Italy,ITA,2027,BBB+,2026-11-13,137.0,48.0,9.2,3660036,https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3660036
+Angola,AGO,2027,B-,2026-08-14,50.2,13.0,27.9,3612169,https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3612169
+Kuwait,KWT,2027,AA-,2026-05-22,31.8,35.6,3.0,101687316,https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101687316
+Poland,POL,2027,A-,2026-05-08,69.8,43.8,7.1,101682629,https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101682629
