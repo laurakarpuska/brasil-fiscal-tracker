@@ -1,0 +1,25 @@
+﻿cenario;ordem;id;descricao;sinal;valor;unidade;status;source_id;observacao
+PLOA_2027;1;gnd6;Amortização orçamentária;+;2658.8;BRL_bn;disponivel;S02;"Inclui atualização monetária e carteira BCB; não acrescentar correção novamente."
+PLOA_2027;2;gnd2;Juros e encargos orçamentários;+;826.2;BRL_bn;disponivel;S02;"Manter juros pagos ao BCB; diferente de juros nominais por competência."
+PLOA_2027;3;servico_orcamentario;Serviço orçamentário da dívida;subtotal;3485.0;BRL_bn;disponivel;S02;"Subtotal conhecido de dotações propostas; não é necessidade de mercado."
+PLOA_2027;4;principal_bcb_sem_caixa;Principal BCB rolado sem caixa;-;;BRL_bn;pendente;hipotese;"Magnitude positiva a subtrair; somente principal rolado sem caixa, mantendo juros do BCB."
+PLOA_2027;5;ajuste_orcamento_caixa;Ajuste entre orçamento e caixa;+/-;;BRL_bn;pendente;hipotese;"Assinado: + aumenta pagamentos; - reduz. Conciliar autorização com caixa, perímetro e fluxos das emissões no próprio ano/recompras; não reaplicar a retirada do principal BCB."
+PLOA_2027;6;servico_caixa;Serviço em caixa após conciliação;subtotal;;BRL_bn;pendente;calculo;Bloqueado enquanto a base temporal não estiver conciliada ou faltarem ajustes.
+PLOA_2027;7;primario;Primário integral do cenário;-;18.6;BRL_bn;disponivel;S02;"Proposta do Executivo; primário integral. Superávit positivo reduz a necessidade."
+PLOA_2027;8;demais_usos_financeiros;Demais usos financeiros;+;;BRL_bn;pendente;hipotese;"Magnitude positiva a somar; somente fluxos não incluídos nas demais linhas."
+PLOA_2027;9;receitas_financeiras_sem_emissao;Receitas financeiras sem emissão;-;;BRL_bn;pendente;hipotese;"Magnitude positiva a deduzir; somente entradas financeiras do ano, fora do primário. Exclui uso do colchão."
+PLOA_2027;10;necessidade_antes_caixa;Necessidade antes da gestão do colchão;total;;BRL_bn;pendente;calculo;Serviço em caixa - primário + outros usos - receitas financeiras.
+PLOA_2027;11;variacao_colchao;Variação desejada do colchão;+/-;;BRL_bn;pendente;hipotese;"Assinado: + formação de caixa; - uso de caixa acumulado."
+PLOA_2027;12;emissao;Necessidade analítica de emissão;total;;BRL_bn;pendente;calculo;"Necessidade antes do colchão + sua variação; não é PAF 2027 oficial."
+IFI_2027;1;gnd6;Amortização orçamentária;+;2658.8;BRL_bn;disponivel;S02;"Inclui atualização monetária e carteira BCB; não acrescentar correção novamente."
+IFI_2027;2;gnd2;Juros e encargos orçamentários;+;826.2;BRL_bn;disponivel;S02;"Manter juros pagos ao BCB; diferente de juros nominais por competência."
+IFI_2027;3;servico_orcamentario;Serviço orçamentário da dívida;subtotal;3485.0;BRL_bn;disponivel;S02;"Subtotal conhecido de dotações propostas; não é necessidade de mercado."
+IFI_2027;4;principal_bcb_sem_caixa;Principal BCB rolado sem caixa;-;;BRL_bn;pendente;hipotese;"Magnitude positiva a subtrair; somente principal rolado sem caixa, mantendo juros do BCB."
+IFI_2027;5;ajuste_orcamento_caixa;Ajuste entre orçamento e caixa;+/-;;BRL_bn;pendente;hipotese;"Assinado: + aumenta pagamentos; - reduz. Conciliar autorização com caixa, perímetro e fluxos das emissões no próprio ano/recompras; não reaplicar a retirada do principal BCB."
+IFI_2027;6;servico_caixa;Serviço em caixa após conciliação;subtotal;;BRL_bn;pendente;calculo;Bloqueado enquanto a base temporal não estiver conciliada ou faltarem ajustes.
+IFI_2027;7;primario;Primário integral do cenário;-;-86.1;BRL_bn;disponivel;S04;"Alternativa ao cenário PLOA; não somar ambos. Superávit positivo reduz a necessidade."
+IFI_2027;8;demais_usos_financeiros;Demais usos financeiros;+;;BRL_bn;pendente;hipotese;"Magnitude positiva a somar; somente fluxos não incluídos nas demais linhas."
+IFI_2027;9;receitas_financeiras_sem_emissao;Receitas financeiras sem emissão;-;;BRL_bn;pendente;hipotese;"Magnitude positiva a deduzir; somente entradas financeiras do ano, fora do primário. Exclui uso do colchão."
+IFI_2027;10;necessidade_antes_caixa;Necessidade antes da gestão do colchão;total;;BRL_bn;pendente;calculo;Serviço em caixa - primário + outros usos - receitas financeiras.
+IFI_2027;11;variacao_colchao;Variação desejada do colchão;+/-;;BRL_bn;pendente;hipotese;"Assinado: + formação de caixa; - uso de caixa acumulado."
+IFI_2027;12;emissao;Necessidade analítica de emissão;total;;BRL_bn;pendente;calculo;"Necessidade antes do colchão + sua variação; não é PAF 2027 oficial."

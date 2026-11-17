@@ -1,0 +1,5 @@
+﻿segmento;principal_sem_atualizacao;atualizacao_monetaria;principal_com_atualizacao;juros_reais_encargos;juros_nominais_encargos;servico_total;unidade;source_id;localizacao;observacao
+interna_mercado;1287.325907946;341.262897700;1628.588805646;447.696444210;788.959341910;2076.285249856;BRL_bn;S05;p.50 PDF;"Estimativa original do PLOA 2026; não execução atualizada"
+carteira_BCB;391.274786257;123.072337811;514.347124068;161.964853821;285.037191632;676.311977889;BRL_bn;S05;p.50 PDF;"Separada do diagnóstico de mercado; seus juros não são necessariamente dispensáveis na conta do Tesouro"
+externa_contratual;7.822554731;0;7.822554731;4.953432513;4.953432513;12.775987244;BRL_bn;S05;p.50 PDF;Valores convertidos para BRL conforme tabela original
+externa_mobiliaria;29.139732220;0;29.139732220;28.107040914;28.107040914;57.246773134;BRL_bn;S05;p.50 PDF;Valores convertidos para BRL conforme tabela original

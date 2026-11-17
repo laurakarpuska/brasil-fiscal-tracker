@@ -1,0 +1,6 @@
+﻿id;ano;primario_brl_bi;pib_brl_bi;primario_pct_pib;sinal_na_necessidade;source_id;observacao
+IFI_2026;2026;-60.3;13667.1;-0.4412;60.3;S04;"Projeção IFI; primário integral."
+RARDP_2026_pre;2026;-80.9368;13649.13;-0.5930;80.9368;S03;Antes do contingenciamento.
+RARDP_2026_apos;2026;-67.2914;13649.13;-0.4930;67.2914;S03;"Cálculo aritmético condicionado à entrega do contingenciamento; não é nova projeção independente."
+PLOA_2027;2027;18.6;14782.9;0.1258;-18.6;S02;"Proposta do Executivo; primário integral."
+IFI_2027;2027;-86.1;14533.4;-0.5924;86.1;S04;"Alternativa ao cenário PLOA; não somar ambos."

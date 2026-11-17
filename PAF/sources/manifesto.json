@@ -1,0 +1,29 @@
+{
+  "descricao": "Impressões digitais dos PDFs consultados. Os arquivos brutos não são versionados nesta pasta; links oficiais estão em fontes.csv. Uma mudança no hash exige verificar se mudou o documento, não implica erro por si só.",
+  "arquivos": [
+    {
+      "source_id": "S01",
+      "sha256": "3d89dea657b4c11014760eb92ef130e3ba412e8be65e330d9587a98c4d9782d9",
+      "bytes": 1673154,
+      "verificado_em": "2026-11-17"
+    },
+    {
+      "source_id": "S02",
+      "sha256": "78497a07614caa247821a9ec4653ab7d632e248ea230e4a750e10ec57db0ebed",
+      "bytes": 894016,
+      "verificado_em": "2026-11-17"
+    },
+    {
+      "source_id": "S05",
+      "sha256": "2e9e1fc0f1f5e1df66bce41342081ccfa457518c38b3b3c5b8c28c5e04cde182",
+      "bytes": 10276015,
+      "verificado_em": "2026-11-17"
+    },
+    {
+      "source_id": "S06",
+      "sha256": "2069f7211063952a6e0bab76c664da6a6ddb7edd73367d67607115f44f39384b",
+      "bytes": 11033292,
+      "verificado_em": "2026-11-17"
+    }
+  ]
+}

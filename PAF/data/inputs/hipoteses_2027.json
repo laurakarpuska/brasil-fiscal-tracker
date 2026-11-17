@@ -1,0 +1,28 @@
+{
+  "data_corte": "2026-11-17",
+  "unidade": "BRL_bn",
+  "objetivo": "Necessidade analítica de financiamento em mercado no ano-calendário; não PAF 2027 oficial.",
+  "base_temporal_conciliada": false,
+  "ajustes": {
+    "principal_bcb_sem_caixa": null,
+    "ajuste_orcamento_caixa": null,
+    "demais_usos_financeiros": null,
+    "receitas_financeiras_sem_emissao": null,
+    "variacao_colchao": null
+  },
+  "convencoes": {
+    "principal_bcb_sem_caixa": "Magnitude positiva a subtrair; somente principal rolado sem caixa, mantendo juros do BCB.",
+    "ajuste_orcamento_caixa": "Assinado: + aumenta pagamentos; - reduz. Conciliar autorização com caixa, perímetro e fluxos das emissões no próprio ano/recompras; não reaplicar a retirada do principal BCB.",
+    "demais_usos_financeiros": "Magnitude positiva a somar; somente fluxos não incluídos nas demais linhas.",
+    "receitas_financeiras_sem_emissao": "Magnitude positiva a deduzir; somente entradas financeiras do ano, fora do primário. Exclui uso do colchão.",
+    "variacao_colchao": "Assinado: + formação de caixa; - uso de caixa acumulado.",
+    "primario": "Nos dados, positivo = superávit e negativo = déficit; na necessidade de financiamento entra com sinal invertido."
+  },
+  "cenario_proprio": {
+    "primario_integral": null,
+    "pib_nominal": null,
+    "justificativa": null
+  },
+  "regra_ausencia": "null significa não apurado; não substituir por zero. Zero exige fonte ou hipótese explícita.",
+  "base_temporal_nota": "Marcar true apenas após conciliar orçamento com todos os pagamentos do ano-calendário. O PAF 2026 usa vencimentos do estoque inicial e não inclui fluxos gerados pelas emissões do próprio ano nem recompras; portanto não é comparação automática."
+}

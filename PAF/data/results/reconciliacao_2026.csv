@@ -1,0 +1,14 @@
+﻿id;ano;valor;unidade;source_id;natureza;observacao
+paf26_principal_mercado;2026;1190.5;BRL_bn;S01;plano_oficial;"Principal da dívida em mercado; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_juros_mercado;2026;381.2;BRL_bn;S01;plano_oficial;"Juros efetivos da dívida em mercado; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_vencimentos_mercado;2026;1571.8;BRL_bn;S01;plano_oficial;"Vencimentos em mercado: principal e juros; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_juros_bcb;2026;150.4;BRL_bn;S01;plano_oficial;"Encargos da carteira do Banco Central; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_servico_total;2026;1722.1;BRL_bn;S01;plano_oficial;"Total publicado de pagamentos da dívida; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_garantias;2026;6.5;BRL_bn;S01;plano_oficial;"Honras de garantias; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_outras_despesas;2026;336.0;BRL_bn;S01;plano_oficial;"Outras despesas orçamentárias financiadas por emissão; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_recursos;2026;386.7;BRL_bn;S01;plano_oficial;"Recursos orçamentários não provenientes de emissão destinados à dívida; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_necessidade_liquida;2026;1677.9;BRL_bn;S01;plano_oficial;"Necessidade líquida publicada; serviço previsto do estoque de 31/12/2025; não é execução observada."
+paf26_residual_vencimentos;2026;0.1;BRL_bn;S01;calculo;"Vencimentos publicados menos principal e juros em mercado; arredondamento."
+paf26_residual_servico;2026;-0.1;BRL_bn;S01;calculo;"Serviço total publicado menos vencimentos em mercado e juros do BCB; arredondamento."
+paf26_necessidade_calculada;2026;1677.9;BRL_bn;S01;calculo;"Serviço total + garantias + outras despesas - recursos; não adicionar primário separado."
+paf26_residual_necessidade;2026;0.0;BRL_bn;S01;calculo;Necessidade publicada menos necessidade calculada.

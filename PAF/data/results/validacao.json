@@ -1,0 +1,23 @@
+{
+  "aprovado": true,
+  "verificacoes": {
+    "ponte_paf2026_fecha": true,
+    "residuais_arredondamento_ate_01": true,
+    "subtotal_orcamentario_2027_correto": true,
+    "bcb_ausente_bloqueia_totais": true,
+    "base_temporal_false_bloqueia_mesmo_com_numeros": true,
+    "primario_ifi_substitui_ploa": true,
+    "resultados_2027_respeitam_bloqueio": true
+  },
+  "base_temporal_conciliada": false,
+  "ajustes_pendentes": [
+    "principal_bcb_sem_caixa",
+    "ajuste_orcamento_caixa",
+    "demais_usos_financeiros",
+    "receitas_financeiras_sem_emissao",
+    "variacao_colchao"
+  ],
+  "residual_vencimentos_brl_bi": "0.1",
+  "residual_servico_brl_bi": "-0.1",
+  "residual_necessidade_brl_bi": "0.0"
+}

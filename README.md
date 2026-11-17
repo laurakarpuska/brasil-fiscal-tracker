@@ -4,6 +4,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [PAF e necessidades de financiamento 2026–2027](PAF/README.md): fontes oficiais, cálculos e pendências da conciliação; o total de mercado de 2027 ainda está em construção.
 - [Exercícios de primário e dinâmica da dívida](primario_e_divida/README.md): três modelos, planilha original, premissas, fontes, scripts e gráficos reproduzíveis.
 - [Síntese atualizada do PLP 299/2026](tracker/pacotes/P20.md): quatro mecanismos, valores e incertezas.
 - [Metodologia](tracker/metodologia.md): status documental, estimativas e regras de não duplicação.
