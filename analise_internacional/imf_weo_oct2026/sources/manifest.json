@@ -1,0 +1,20 @@
+{
+  "source": "International Monetary Fund — World Economic Outlook, October 2026",
+  "original_filename": "WEOOct2026all.xlsx",
+  "source_provenance": "Original Excel uploaded by the user in this conversation",
+  "source_bytes": 5480592,
+  "source_sha256": "2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c",
+  "source_git_blob_sha1": "49c35ea215a40648f7be016987ee1f694de0b1ab",
+  "original_panel_sha256": "d279b93e20c17653e50a4868a11abcd8cdc2751a4de4ec57dc30455e2270372d",
+  "official_url": "https://data.imf.org/-/media/iData/External-Storage/Documents/0FA3DC49A04D446E9D69DBEB29979E1C/en/WEOOct2026all.xlsx",
+  "mirror_url": "https://raw.githubusercontent.com/hshuriye/IMF-World-Economic-Outlook-2026/main/WEOOct2026all.xlsx",
+  "mirror_policy": "Transport fallback only; accepted only with exact checksum match to user upload",
+  "indicator": "GGXWDG_NGDP",
+  "country_group": "G200",
+  "years": [2010, 2030],
+  "country_weighting": "equal",
+  "brazil_included_in_reference_distribution": true,
+  "missing_values": "not imputed",
+  "rating_filter": null,
+  "audit_date": "2026-11-17"
+}

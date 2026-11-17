@@ -1,0 +1,30 @@
+name: One-time import of the audited WEO October 2026 dataset
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-weo-oct2026-once.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: contains(github.event.head_commit.message, 'Import audited WEO October 2026')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install plotting dependencies
+        run: python -m pip install -r analise_internacional/imf_weo_oct2026/requirements.txt
+      - name: Retrieve checksum-matched workbook and reproduce validated data and figures
+        run: python analise_internacional/imf_weo_oct2026/scripts/build.py --download-if-missing
+      - name: Publish only the requested dataset and research figures
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add analise_internacional/imf_weo_oct2026/data analise_internacional/imf_weo_oct2026/figures
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish verified IMF workbook, debt panel and two figures [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main
