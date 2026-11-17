@@ -1,0 +1,36 @@
+{
+  "source_sha256": "2aa4f70a05931197b41ed7e0202dc56eee8d816858ac14521e4f8f5dbc38696c",
+  "panel_sha256": "d279b93e20c17653e50a4868a11abcd8cdc2751a4de4ec57dc30455e2270372d",
+  "vintage": "IMF WEO October 2026",
+  "indicator": "GGXWDG_NGDP",
+  "group_code": "G200",
+  "membership": 154,
+  "panel_countries": 151,
+  "panel_rows": 3111,
+  "countries_2027": 144,
+  "brazil_2027": 99.291,
+  "median_2027": 52.664,
+  "share_below_brazil_2027_pct": 93.05555555555556,
+  "missing_all_years": [
+    "SOM",
+    "VEN",
+    "YEM"
+  ],
+  "missing_2027": [
+    "AFG",
+    "ECU",
+    "ERI",
+    "LBN",
+    "SEN",
+    "SOM",
+    "SYR",
+    "VEN",
+    "WBG",
+    "YEM"
+  ],
+  "weights": "equal country weight; Brazil included",
+  "sample": "unbalanced by availability",
+  "imputation": "none",
+  "outlier_exclusion": "none",
+  "rating_filter": "none"
+}

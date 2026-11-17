@@ -1,0 +1,3112 @@
+iso3,country,year,debt_gdp
+BGD,Bangladesh,2010,29.623
+BGD,Bangladesh,2011,29.393
+BGD,Bangladesh,2012,29.078
+BGD,Bangladesh,2013,28.344
+BGD,Bangladesh,2014,28.683
+BGD,Bangladesh,2015,28.206
+BGD,Bangladesh,2016,27.72
+BGD,Bangladesh,2017,28.306
+BGD,Bangladesh,2018,29.553
+BGD,Bangladesh,2019,31.951
+BGD,Bangladesh,2020,34.509
+BGD,Bangladesh,2021,35.614
+BGD,Bangladesh,2022,37.863
+BGD,Bangladesh,2023,39.726
+BGD,Bangladesh,2024,40.972
+BGD,Bangladesh,2025,42.033
+BGD,Bangladesh,2026,40.475
+BGD,Bangladesh,2027,40.429
+BGD,Bangladesh,2028,42.828
+BGD,Bangladesh,2029,45.467
+BGD,Bangladesh,2030,47.634
+BTN,Bhutan,2010,55.813
+BTN,Bhutan,2011,62.331
+BTN,Bhutan,2012,71.471
+BTN,Bhutan,2013,87.441
+BTN,Bhutan,2014,89.788
+BTN,Bhutan,2015,90.157
+BTN,Bhutan,2016,102.987
+BTN,Bhutan,2017,104.079
+BTN,Bhutan,2018,103.394
+BTN,Bhutan,2019,100.775
+BTN,Bhutan,2020,116.01
+BTN,Bhutan,2021,124.47
+BTN,Bhutan,2022,119.859
+BTN,Bhutan,2023,117.18
+BTN,Bhutan,2024,108.717
+BTN,Bhutan,2025,102.561
+BTN,Bhutan,2026,116.152
+BTN,Bhutan,2027,116.717
+BTN,Bhutan,2028,115.687
+BTN,Bhutan,2029,127.89
+BTN,Bhutan,2030,122.066
+BRN,Brunei Darussalam,2010,1.113
+BRN,Brunei Darussalam,2011,2.129
+BRN,Brunei Darussalam,2012,2.101
+BRN,Brunei Darussalam,2013,2.209
+BRN,Brunei Darussalam,2014,3.231
+BRN,Brunei Darussalam,2015,2.953
+BRN,Brunei Darussalam,2016,3.005
+BRN,Brunei Darussalam,2017,2.582
+BRN,Brunei Darussalam,2018,1.899
+BRN,Brunei Darussalam,2019,1.821
+BRN,Brunei Darussalam,2020,2.158
+BRN,Brunei Darussalam,2021,1.434
+BRN,Brunei Darussalam,2022,1.326
+BRN,Brunei Darussalam,2023,1.672
+BRN,Brunei Darussalam,2024,1.568
+BRN,Brunei Darussalam,2025,1.643
+BRN,Brunei Darussalam,2026,1.325
+BRN,Brunei Darussalam,2027,1.375
+BRN,Brunei Darussalam,2028,1.417
+BRN,Brunei Darussalam,2029,1.417
+BRN,Brunei Darussalam,2030,1.345
+KHM,Cambodia,2010,23.531
+KHM,Cambodia,2011,23.738
+KHM,Cambodia,2012,24.962
+KHM,Cambodia,2013,24.555
+KHM,Cambodia,2014,24.026
+KHM,Cambodia,2015,23.396
+KHM,Cambodia,2016,22.025
+KHM,Cambodia,2017,22.853
+KHM,Cambodia,2018,21.308
+KHM,Cambodia,2019,21.242
+KHM,Cambodia,2020,25.52
+KHM,Cambodia,2021,26.391
+KHM,Cambodia,2022,25.283
+KHM,Cambodia,2023,26.278
+KHM,Cambodia,2024,26.132
+KHM,Cambodia,2025,25.538
+KHM,Cambodia,2026,25.11
+KHM,Cambodia,2027,25.32
+KHM,Cambodia,2028,24.894
+KHM,Cambodia,2029,25.432
+KHM,Cambodia,2030,25.706
+CHN,"China, People's Republic of",2010,33.055
+CHN,"China, People's Republic of",2011,32.981
+CHN,"China, People's Republic of",2012,33.861
+CHN,"China, People's Republic of",2013,36.586
+CHN,"China, People's Republic of",2014,39.408
+CHN,"China, People's Republic of",2015,40.88
+CHN,"China, People's Republic of",2016,49.988
+CHN,"China, People's Republic of",2017,53.734
+CHN,"China, People's Republic of",2018,55.72
+CHN,"China, People's Republic of",2019,59.878
+CHN,"China, People's Republic of",2020,70.612
+CHN,"China, People's Republic of",2021,72.081
+CHN,"China, People's Republic of",2022,77.253
+CHN,"China, People's Republic of",2023,84.084
+CHN,"China, People's Republic of",2024,90.505
+CHN,"China, People's Republic of",2025,98.609
+CHN,"China, People's Republic of",2026,104.369
+CHN,"China, People's Republic of",2027,109.125
+CHN,"China, People's Republic of",2028,113.223
+CHN,"China, People's Republic of",2029,116.445
+CHN,"China, People's Republic of",2030,119.451
+FJI,"Fiji, Republic of",2010,53.355
+FJI,"Fiji, Republic of",2011,50.977
+FJI,"Fiji, Republic of",2012,48.625
+FJI,"Fiji, Republic of",2013,47.399
+FJI,"Fiji, Republic of",2014,46.207
+FJI,"Fiji, Republic of",2015,44.275
+FJI,"Fiji, Republic of",2016,44.556
+FJI,"Fiji, Republic of",2017,43.427
+FJI,"Fiji, Republic of",2018,45.768
+FJI,"Fiji, Republic of",2019,49.484
+FJI,"Fiji, Republic of",2020,65.808
+FJI,"Fiji, Republic of",2021,86.656
+FJI,"Fiji, Republic of",2022,91.494
+FJI,"Fiji, Republic of",2023,82.82
+FJI,"Fiji, Republic of",2024,78.801
+FJI,"Fiji, Republic of",2025,77.142
+FJI,"Fiji, Republic of",2026,78.884
+FJI,"Fiji, Republic of",2027,81.777
+FJI,"Fiji, Republic of",2028,84.312
+FJI,"Fiji, Republic of",2029,86.011
+FJI,"Fiji, Republic of",2030,86.986
+IND,India,2010,67.675
+IND,India,2011,68.699
+IND,India,2012,68.132
+IND,India,2013,67.991
+IND,India,2014,67.601
+IND,India,2015,69.699
+IND,India,2016,69.745
+IND,India,2017,70.69
+IND,India,2018,71.58
+IND,India,2019,76.54
+IND,India,2020,90.395
+IND,India,2021,85.536
+IND,India,2022,84.406
+IND,India,2023,84.749
+IND,India,2024,84.805
+IND,India,2025,84.261
+IND,India,2026,83.079
+IND,India,2027,81.274
+IND,India,2028,79.849
+IND,India,2029,78.393
+IND,India,2030,76.982
+IDN,Indonesia,2010,26.363
+IDN,Indonesia,2011,23.106
+IDN,Indonesia,2012,22.955
+IDN,Indonesia,2013,24.884
+IDN,Indonesia,2014,24.645
+IDN,Indonesia,2015,27.013
+IDN,Indonesia,2016,27.955
+IDN,Indonesia,2017,29.396
+IDN,Indonesia,2018,30.423
+IDN,Indonesia,2019,30.563
+IDN,Indonesia,2020,39.747
+IDN,Indonesia,2021,41.14
+IDN,Indonesia,2022,40.141
+IDN,Indonesia,2023,39.601
+IDN,Indonesia,2024,40.165
+IDN,Indonesia,2025,40.88
+IDN,Indonesia,2026,41.698
+IDN,Indonesia,2027,41.555
+IDN,Indonesia,2028,41.371
+IDN,Indonesia,2029,41.527
+IDN,Indonesia,2030,41.606
+KIR,Kiribati,2010,9.43
+KIR,Kiribati,2011,8.802
+KIR,Kiribati,2012,8.135
+KIR,Kiribati,2013,8.86
+KIR,Kiribati,2014,8.975
+KIR,Kiribati,2015,18.795
+KIR,Kiribati,2016,21.231
+KIR,Kiribati,2017,20.159
+KIR,Kiribati,2018,18.983
+KIR,Kiribati,2019,18.509
+KIR,Kiribati,2020,20.978
+KIR,Kiribati,2021,17.329
+KIR,Kiribati,2022,16.248
+KIR,Kiribati,2023,11.306
+KIR,Kiribati,2024,8.899
+KIR,Kiribati,2025,7.951
+KIR,Kiribati,2026,7.74
+KIR,Kiribati,2027,15.702
+KIR,Kiribati,2028,20.905
+KIR,Kiribati,2029,28.158
+KIR,Kiribati,2030,32.358
+LAO,Lao People's Democratic Republic,2010,49.315
+LAO,Lao People's Democratic Republic,2011,43.005
+LAO,Lao People's Democratic Republic,2012,46.103
+LAO,Lao People's Democratic Republic,2013,49.493
+LAO,Lao People's Democratic Republic,2014,53.534
+LAO,Lao People's Democratic Republic,2015,53.052
+LAO,Lao People's Democratic Republic,2016,54.474
+LAO,Lao People's Democratic Republic,2017,57.198
+LAO,Lao People's Democratic Republic,2018,60.588
+LAO,Lao People's Democratic Republic,2019,69.129
+LAO,Lao People's Democratic Republic,2020,75.42
+LAO,Lao People's Democratic Republic,2021,92.207
+LAO,Lao People's Democratic Republic,2022,115.72
+LAO,Lao People's Democratic Republic,2023,108.783
+LAO,Lao People's Democratic Republic,2024,99.165
+LAO,Lao People's Democratic Republic,2025,88.778
+LAO,Lao People's Democratic Republic,2026,79.783
+LAO,Lao People's Democratic Republic,2027,71.919
+LAO,Lao People's Democratic Republic,2028,66.534
+LAO,Lao People's Democratic Republic,2029,61.805
+LAO,Lao People's Democratic Republic,2030,57.54
+MYS,Malaysia,2010,51.212
+MYS,Malaysia,2011,51.898
+MYS,Malaysia,2012,53.788
+MYS,Malaysia,2013,55.656
+MYS,Malaysia,2014,55.373
+MYS,Malaysia,2015,56.971
+MYS,Malaysia,2016,55.787
+MYS,Malaysia,2017,54.395
+MYS,Malaysia,2018,55.646
+MYS,Malaysia,2019,57.083
+MYS,Malaysia,2020,67.693
+MYS,Malaysia,2021,69.162
+MYS,Malaysia,2022,65.464
+MYS,Malaysia,2023,69.662
+MYS,Malaysia,2024,69.806
+MYS,Malaysia,2025,70.5
+MYS,Malaysia,2026,69.244
+MYS,Malaysia,2027,68.753
+MYS,Malaysia,2028,67.738
+MYS,Malaysia,2029,66.741
+MYS,Malaysia,2030,65.858
+MDV,Maldives,2010,52.748
+MDV,Maldives,2011,51.863
+MDV,Maldives,2012,57.123
+MDV,Maldives,2013,55.949
+MDV,Maldives,2014,55.065
+MDV,Maldives,2015,54.978
+MDV,Maldives,2016,62.028
+MDV,Maldives,2017,63.78
+MDV,Maldives,2018,70.663
+MDV,Maldives,2019,77.212
+MDV,Maldives,2020,150.283
+MDV,Maldives,2021,123.428
+MDV,Maldives,2022,111.588
+MDV,Maldives,2023,122.434
+MDV,Maldives,2024,133.364
+MDV,Maldives,2025,129.376
+MDV,Maldives,2026,130.674
+MDV,Maldives,2027,130.306
+MDV,Maldives,2028,130.063
+MDV,Maldives,2029,130.062
+MDV,Maldives,2030,130.467
+MHL,"Marshall Islands, Republic of the",2010,38.83
+MHL,"Marshall Islands, Republic of the",2011,35.918
+MHL,"Marshall Islands, Republic of the",2012,37.556
+MHL,"Marshall Islands, Republic of the",2013,33.353
+MHL,"Marshall Islands, Republic of the",2014,34.943
+MHL,"Marshall Islands, Republic of the",2015,33.875
+MHL,"Marshall Islands, Republic of the",2016,29.214
+MHL,"Marshall Islands, Republic of the",2017,26.532
+MHL,"Marshall Islands, Republic of the",2018,24.687
+MHL,"Marshall Islands, Republic of the",2019,25.127
+MHL,"Marshall Islands, Republic of the",2020,21.669
+MHL,"Marshall Islands, Republic of the",2021,19.875
+MHL,"Marshall Islands, Republic of the",2022,19.559
+MHL,"Marshall Islands, Republic of the",2023,17.154
+MHL,"Marshall Islands, Republic of the",2024,14.295
+MHL,"Marshall Islands, Republic of the",2025,8.751
+MHL,"Marshall Islands, Republic of the",2026,13.915
+MHL,"Marshall Islands, Republic of the",2027,12.637
+MHL,"Marshall Islands, Republic of the",2028,11.991
+MHL,"Marshall Islands, Republic of the",2029,11.503
+MHL,"Marshall Islands, Republic of the",2030,11.096
+FSM,"Micronesia, Federated States of",2010,29.369
+FSM,"Micronesia, Federated States of",2011,28.599
+FSM,"Micronesia, Federated States of",2012,27.291
+FSM,"Micronesia, Federated States of",2013,27.941
+FSM,"Micronesia, Federated States of",2014,28.37
+FSM,"Micronesia, Federated States of",2015,25.969
+FSM,"Micronesia, Federated States of",2016,24.573
+FSM,"Micronesia, Federated States of",2017,23.923
+FSM,"Micronesia, Federated States of",2018,20.295
+FSM,"Micronesia, Federated States of",2019,19.144
+FSM,"Micronesia, Federated States of",2020,20.167
+FSM,"Micronesia, Federated States of",2021,15.692
+FSM,"Micronesia, Federated States of",2022,12.936
+FSM,"Micronesia, Federated States of",2023,12.762
+FSM,"Micronesia, Federated States of",2024,10.361
+FSM,"Micronesia, Federated States of",2025,8.772
+FSM,"Micronesia, Federated States of",2026,7.661
+FSM,"Micronesia, Federated States of",2027,7.399
+FSM,"Micronesia, Federated States of",2028,7.695
+FSM,"Micronesia, Federated States of",2029,8.184
+FSM,"Micronesia, Federated States of",2030,8.834
+MNG,Mongolia,2010,30.975
+MNG,Mongolia,2011,32.653
+MNG,Mongolia,2012,43.692
+MNG,Mongolia,2013,49.423
+MNG,Mongolia,2014,43.963
+MNG,Mongolia,2015,50.547
+MNG,Mongolia,2016,78.678
+MNG,Mongolia,2017,86.898
+MNG,Mongolia,2018,76.539
+MNG,Mongolia,2019,66.837
+MNG,Mongolia,2020,83.392
+MNG,Mongolia,2021,67.323
+MNG,Mongolia,2022,64.536
+MNG,Mongolia,2023,46.705
+MNG,Mongolia,2024,44.091
+MNG,Mongolia,2025,45.035
+MNG,Mongolia,2026,44.144
+MNG,Mongolia,2027,48.323
+MNG,Mongolia,2028,53.581
+MNG,Mongolia,2029,56.538
+MNG,Mongolia,2030,59.464
+MMR,Myanmar,2010,54.39
+MMR,Myanmar,2011,49.937
+MMR,Myanmar,2012,47.98
+MMR,Myanmar,2013,44.846
+MMR,Myanmar,2014,34.483
+MMR,Myanmar,2015,36.603
+MMR,Myanmar,2016,35.701
+MMR,Myanmar,2017,41.878
+MMR,Myanmar,2018,39.916
+MMR,Myanmar,2019,37.625
+MMR,Myanmar,2020,49.109
+MMR,Myanmar,2021,63.418
+MMR,Myanmar,2022,55.965
+MMR,Myanmar,2023,53.205
+MMR,Myanmar,2024,50.667
+MMR,Myanmar,2025,51.949
+MMR,Myanmar,2026,53.309
+MMR,Myanmar,2027,54.586
+MMR,Myanmar,2028,55.285
+MMR,Myanmar,2029,55.261
+MMR,Myanmar,2030,55.683
+NRU,"Naoero, Republic of",2010,298.885
+NRU,"Naoero, Republic of",2011,236.821
+NRU,"Naoero, Republic of",2012,157.311
+NRU,"Naoero, Republic of",2013,166.893
+NRU,"Naoero, Republic of",2014,147.655
+NRU,"Naoero, Republic of",2015,112.968
+NRU,"Naoero, Republic of",2016,86.35
+NRU,"Naoero, Republic of",2017,77.972
+NRU,"Naoero, Republic of",2018,71.056
+NRU,"Naoero, Republic of",2019,59.57
+NRU,"Naoero, Republic of",2020,56.269
+NRU,"Naoero, Republic of",2021,24.164
+NRU,"Naoero, Republic of",2022,18.891
+NRU,"Naoero, Republic of",2023,19.244
+NRU,"Naoero, Republic of",2024,16.462
+NRU,"Naoero, Republic of",2025,12.157
+NRU,"Naoero, Republic of",2026,2.561
+NRU,"Naoero, Republic of",2027,1.587
+NRU,"Naoero, Republic of",2028,1.155
+NRU,"Naoero, Republic of",2029,0.429
+NRU,"Naoero, Republic of",2030,0.124
+NPL,Nepal,2010,35.391
+NPL,Nepal,2011,32.425
+NPL,Nepal,2012,34.515
+NPL,Nepal,2013,31.899
+NPL,Nepal,2014,27.551
+NPL,Nepal,2015,25.73
+NPL,Nepal,2016,24.957
+NPL,Nepal,2017,24.989
+NPL,Nepal,2018,31.088
+NPL,Nepal,2019,34.03
+NPL,Nepal,2020,43.307
+NPL,Nepal,2021,43.285
+NPL,Nepal,2022,42.73
+NPL,Nepal,2023,46.962
+NPL,Nepal,2024,47.904
+NPL,Nepal,2025,47.429
+NPL,Nepal,2026,49.364
+NPL,Nepal,2027,50.646
+NPL,Nepal,2028,50.97
+NPL,Nepal,2029,49.872
+NPL,Nepal,2030,48.831
+PLW,"Palau, Republic of",2010,29.503
+PLW,"Palau, Republic of",2011,26.471
+PLW,"Palau, Republic of",2012,15.57
+PLW,"Palau, Republic of",2013,25.771
+PLW,"Palau, Republic of",2014,35.897
+PLW,"Palau, Republic of",2015,28.882
+PLW,"Palau, Republic of",2016,35.091
+PLW,"Palau, Republic of",2017,35.265
+PLW,"Palau, Republic of",2018,33.501
+PLW,"Palau, Republic of",2019,33.739
+PLW,"Palau, Republic of",2020,55.519
+PLW,"Palau, Republic of",2021,73.51
+PLW,"Palau, Republic of",2022,70.086
+PLW,"Palau, Republic of",2023,71.199
+PLW,"Palau, Republic of",2024,60.083
+PLW,"Palau, Republic of",2025,52.837
+PLW,"Palau, Republic of",2026,53.79
+PLW,"Palau, Republic of",2027,55.495
+PLW,"Palau, Republic of",2028,53.511
+PLW,"Palau, Republic of",2029,50.639
+PLW,"Palau, Republic of",2030,45.766
+PNG,Papua New Guinea,2010,17.286
+PNG,Papua New Guinea,2011,16.278
+PNG,Papua New Guinea,2012,19.124
+PNG,Papua New Guinea,2013,24.89
+PNG,Papua New Guinea,2014,26.895
+PNG,Papua New Guinea,2015,29.931
+PNG,Papua New Guinea,2016,33.74
+PNG,Papua New Guinea,2017,32.484
+PNG,Papua New Guinea,2018,36.676
+PNG,Papua New Guinea,2019,38.215
+PNG,Papua New Guinea,2020,48.68
+PNG,Papua New Guinea,2021,53.807
+PNG,Papua New Guinea,2022,49.231
+PNG,Papua New Guinea,2023,54.799
+PNG,Papua New Guinea,2024,53.335
+PNG,Papua New Guinea,2025,51.624
+PNG,Papua New Guinea,2026,46.761
+PNG,Papua New Guinea,2027,42.017
+PNG,Papua New Guinea,2028,39.065
+PNG,Papua New Guinea,2029,36.568
+PNG,Papua New Guinea,2030,34.147
+PHL,Philippines,2010,47.587
+PHL,Philippines,2011,45.434
+PHL,Philippines,2012,45.691
+PHL,Philippines,2013,43.863
+PHL,Philippines,2014,40.299
+PHL,Philippines,2015,39.688
+PHL,Philippines,2016,37.376
+PHL,Philippines,2017,38.13
+PHL,Philippines,2018,37.147
+PHL,Philippines,2019,36.973
+PHL,Philippines,2020,51.644
+PHL,Philippines,2021,57.005
+PHL,Philippines,2022,57.389
+PHL,Philippines,2023,56.484
+PHL,Philippines,2024,56.623
+PHL,Philippines,2025,59.13
+PHL,Philippines,2026,60.541
+PHL,Philippines,2027,60.512
+PHL,Philippines,2028,60.438
+PHL,Philippines,2029,59.664
+PHL,Philippines,2030,58.235
+WSM,Samoa,2010,40.281
+WSM,Samoa,2011,41.526
+WSM,Samoa,2012,50.928
+WSM,Samoa,2013,54.08
+WSM,Samoa,2014,54.874
+WSM,Samoa,2015,56.366
+WSM,Samoa,2016,48.994
+WSM,Samoa,2017,46.684
+WSM,Samoa,2018,49.405
+WSM,Samoa,2019,44.291
+WSM,Samoa,2020,43.186
+WSM,Samoa,2021,45.446
+WSM,Samoa,2022,40.966
+WSM,Samoa,2023,31.808
+WSM,Samoa,2024,25.263
+WSM,Samoa,2025,21.214
+WSM,Samoa,2026,18.649
+WSM,Samoa,2027,19.278
+WSM,Samoa,2028,20.558
+WSM,Samoa,2029,22.249
+WSM,Samoa,2030,23.518
+SLB,Solomon Islands,2010,21.635
+SLB,Solomon Islands,2011,18.103
+SLB,Solomon Islands,2012,13.266
+SLB,Solomon Islands,2013,11.569
+SLB,Solomon Islands,2014,10.143
+SLB,Solomon Islands,2015,7.876
+SLB,Solomon Islands,2016,7.535
+SLB,Solomon Islands,2017,8.77
+SLB,Solomon Islands,2018,7.948
+SLB,Solomon Islands,2019,7.82
+SLB,Solomon Islands,2020,12.839
+SLB,Solomon Islands,2021,15.741
+SLB,Solomon Islands,2022,16.559
+SLB,Solomon Islands,2023,23.055
+SLB,Solomon Islands,2024,26.586
+SLB,Solomon Islands,2025,29.627
+SLB,Solomon Islands,2026,32.1
+SLB,Solomon Islands,2027,34.134
+SLB,Solomon Islands,2028,34.846
+SLB,Solomon Islands,2029,35.355
+SLB,Solomon Islands,2030,35.746
+LKA,Sri Lanka,2010,68.731
+LKA,Sri Lanka,2011,69.428
+LKA,Sri Lanka,2012,67.504
+LKA,Sri Lanka,2013,69.457
+LKA,Sri Lanka,2014,69.561
+LKA,Sri Lanka,2015,76.334
+LKA,Sri Lanka,2016,75.0
+LKA,Sri Lanka,2017,72.26
+LKA,Sri Lanka,2018,83.585
+LKA,Sri Lanka,2019,82.594
+LKA,Sri Lanka,2020,96.881
+LKA,Sri Lanka,2021,102.669
+LKA,Sri Lanka,2022,115.942
+LKA,Sri Lanka,2023,109.897
+LKA,Sri Lanka,2024,100.179
+LKA,Sri Lanka,2025,96.799
+LKA,Sri Lanka,2026,95.23
+LKA,Sri Lanka,2027,91.822
+LKA,Sri Lanka,2028,90.102
+LKA,Sri Lanka,2029,87.378
+LKA,Sri Lanka,2030,84.722
+THA,Thailand,2010,39.831
+THA,Thailand,2011,39.116
+THA,Thailand,2012,41.929
+THA,Thailand,2013,42.191
+THA,Thailand,2014,43.334
+THA,Thailand,2015,42.559
+THA,Thailand,2016,41.745
+THA,Thailand,2017,41.777
+THA,Thailand,2018,41.941
+THA,Thailand,2019,41.063
+THA,Thailand,2020,49.434
+THA,Thailand,2021,58.367
+THA,Thailand,2022,60.548
+THA,Thailand,2023,62.236
+THA,Thailand,2024,62.913
+THA,Thailand,2025,64.685
+THA,Thailand,2026,67.199
+THA,Thailand,2027,68.524
+THA,Thailand,2028,69.068
+THA,Thailand,2029,69.416
+THA,Thailand,2030,69.641
+TLS,"Timor-Leste, Democratic Republic of",2012,0.002
+TLS,"Timor-Leste, Democratic Republic of",2013,0.456
+TLS,"Timor-Leste, Democratic Republic of",2014,1.524
+TLS,"Timor-Leste, Democratic Republic of",2015,2.95
+TLS,"Timor-Leste, Democratic Republic of",2016,4.705
+TLS,"Timor-Leste, Democratic Republic of",2017,6.705
+TLS,"Timor-Leste, Democratic Republic of",2018,9.312
+TLS,"Timor-Leste, Democratic Republic of",2019,9.506
+TLS,"Timor-Leste, Democratic Republic of",2020,10.091
+TLS,"Timor-Leste, Democratic Republic of",2021,6.527
+TLS,"Timor-Leste, Democratic Republic of",2022,7.625
+TLS,"Timor-Leste, Democratic Republic of",2023,12.17
+TLS,"Timor-Leste, Democratic Republic of",2024,13.579
+TLS,"Timor-Leste, Democratic Republic of",2025,13.251
+TLS,"Timor-Leste, Democratic Republic of",2026,13.903
+TLS,"Timor-Leste, Democratic Republic of",2027,13.897
+TLS,"Timor-Leste, Democratic Republic of",2028,13.828
+TLS,"Timor-Leste, Democratic Republic of",2029,13.839
+TLS,"Timor-Leste, Democratic Republic of",2030,13.91
+TON,Tonga,2010,44.732
+TON,Tonga,2011,51.853
+TON,Tonga,2012,60.047
+TON,Tonga,2013,48.915
+TON,Tonga,2014,47.356
+TON,Tonga,2015,51.115
+TON,Tonga,2016,49.382
+TON,Tonga,2017,44.718
+TON,Tonga,2018,45.47
+TON,Tonga,2019,41.619
+TON,Tonga,2020,41.562
+TON,Tonga,2021,42.786
+TON,Tonga,2022,40.076
+TON,Tonga,2023,36.886
+TON,Tonga,2024,31.722
+TON,Tonga,2025,26.929
+TON,Tonga,2026,23.982
+TON,Tonga,2027,28.387
+TON,Tonga,2028,35.317
+TON,Tonga,2029,44.23
+TON,Tonga,2030,53.967
+TUV,Tuvalu,2010,21.075
+TUV,Tuvalu,2011,19.114
+TUV,Tuvalu,2012,19.292
+TUV,Tuvalu,2013,17.805
+TUV,Tuvalu,2014,16.401
+TUV,Tuvalu,2015,14.381
+TUV,Tuvalu,2016,11.497
+TUV,Tuvalu,2017,11.928
+TUV,Tuvalu,2018,11.663
+TUV,Tuvalu,2019,11.306
+TUV,Tuvalu,2020,11.503
+TUV,Tuvalu,2021,10.671
+TUV,Tuvalu,2022,6.046
+TUV,Tuvalu,2023,5.798
+TUV,Tuvalu,2024,6.116
+TUV,Tuvalu,2025,2.823
+TUV,Tuvalu,2026,2.513
+TUV,Tuvalu,2027,2.794
+TUV,Tuvalu,2028,2.734
+TUV,Tuvalu,2029,2.731
+TUV,Tuvalu,2030,2.776
+VUT,Vanuatu,2010,18.282
+VUT,Vanuatu,2011,19.254
+VUT,Vanuatu,2012,17.429
+VUT,Vanuatu,2013,16.364
+VUT,Vanuatu,2014,17.801
+VUT,Vanuatu,2015,32.221
+VUT,Vanuatu,2016,37.575
+VUT,Vanuatu,2017,46.385
+VUT,Vanuatu,2018,40.025
+VUT,Vanuatu,2019,39.785
+VUT,Vanuatu,2020,42.929
+VUT,Vanuatu,2021,42.168
+VUT,Vanuatu,2022,39.156
+VUT,Vanuatu,2023,39.239
+VUT,Vanuatu,2024,39.053
+VUT,Vanuatu,2025,36.157
+VUT,Vanuatu,2026,36.603
+VUT,Vanuatu,2027,37.544
+VUT,Vanuatu,2028,39.098
+VUT,Vanuatu,2029,40.793
+VUT,Vanuatu,2030,42.37
+VNM,Vietnam,2010,37.287
+VNM,Vietnam,2011,36.185
+VNM,Vietnam,2012,38.33
+VNM,Vietnam,2013,41.413
+VNM,Vietnam,2014,43.395
+VNM,Vietnam,2015,46.117
+VNM,Vietnam,2016,47.88
+VNM,Vietnam,2017,46.621
+VNM,Vietnam,2018,43.798
+VNM,Vietnam,2019,40.993
+VNM,Vietnam,2020,41.319
+VNM,Vietnam,2021,39.237
+VNM,Vietnam,2022,34.923
+VNM,Vietnam,2023,34.277
+VNM,Vietnam,2024,31.166
+VNM,Vietnam,2025,30.483
+VNM,Vietnam,2026,28.277
+VNM,Vietnam,2027,26.208
+VNM,Vietnam,2028,25.256
+VNM,Vietnam,2029,24.554
+VNM,Vietnam,2030,24.347
+ALB,Albania,2010,57.72
+ALB,Albania,2011,59.413
+ALB,Albania,2012,62.144
+ALB,Albania,2013,70.391
+ALB,Albania,2014,71.992
+ALB,Albania,2015,72.953
+ALB,Albania,2016,71.963
+ALB,Albania,2017,70.666
+ALB,Albania,2018,68.452
+ALB,Albania,2019,66.775
+ALB,Albania,2020,75.097
+ALB,Albania,2021,74.653
+ALB,Albania,2022,64.673
+ALB,Albania,2023,57.952
+ALB,Albania,2024,54.517
+ALB,Albania,2025,53.757
+ALB,Albania,2026,49.736
+ALB,Albania,2027,48.557
+ALB,Albania,2028,47.818
+ALB,Albania,2029,47.144
+ALB,Albania,2030,46.458
+BLR,"Belarus, Republic of",2010,36.805
+BLR,"Belarus, Republic of",2011,58.223
+BLR,"Belarus, Republic of",2012,36.946
+BLR,"Belarus, Republic of",2013,36.859
+BLR,"Belarus, Republic of",2014,38.791
+BLR,"Belarus, Republic of",2015,53.007
+BLR,"Belarus, Republic of",2016,53.482
+BLR,"Belarus, Republic of",2017,53.16
+BLR,"Belarus, Republic of",2018,47.515
+BLR,"Belarus, Republic of",2019,40.999
+BLR,"Belarus, Republic of",2020,47.493
+BLR,"Belarus, Republic of",2021,41.182
+BLR,"Belarus, Republic of",2022,40.844
+BLR,"Belarus, Republic of",2023,40.724
+BLR,"Belarus, Republic of",2024,38.699
+BLR,"Belarus, Republic of",2025,31.258
+BLR,"Belarus, Republic of",2026,31.124
+BLR,"Belarus, Republic of",2027,30.192
+BLR,"Belarus, Republic of",2028,29.447
+BLR,"Belarus, Republic of",2029,28.429
+BLR,"Belarus, Republic of",2030,27.654
+BIH,Bosnia and Herzegovina,2010,42.205
+BIH,Bosnia and Herzegovina,2011,40.941
+BIH,Bosnia and Herzegovina,2012,43.557
+BIH,Bosnia and Herzegovina,2013,43.755
+BIH,Bosnia and Herzegovina,2014,47.14
+BIH,Bosnia and Herzegovina,2015,46.414
+BIH,Bosnia and Herzegovina,2016,44.874
+BIH,Bosnia and Herzegovina,2017,39.347
+BIH,Bosnia and Herzegovina,2018,35.066
+BIH,Bosnia and Herzegovina,2019,33.488
+BIH,Bosnia and Herzegovina,2020,37.178
+BIH,Bosnia and Herzegovina,2021,36.203
+BIH,Bosnia and Herzegovina,2022,31.298
+BIH,Bosnia and Herzegovina,2023,29.078
+BIH,Bosnia and Herzegovina,2024,28.889
+BIH,Bosnia and Herzegovina,2025,28.763
+BIH,Bosnia and Herzegovina,2026,31.441
+BIH,Bosnia and Herzegovina,2027,33.662
+BIH,Bosnia and Herzegovina,2028,36.168
+BIH,Bosnia and Herzegovina,2029,38.859
+BIH,Bosnia and Herzegovina,2030,40.951
+HUN,Hungary,2010,80.174
+HUN,Hungary,2011,80.468
+HUN,Hungary,2012,78.364
+HUN,Hungary,2013,77.22
+HUN,Hungary,2014,76.491
+HUN,Hungary,2015,75.724
+HUN,Hungary,2016,74.646
+HUN,Hungary,2017,72.002
+HUN,Hungary,2018,68.816
+HUN,Hungary,2019,64.988
+HUN,Hungary,2020,78.687
+HUN,Hungary,2021,76.215
+HUN,Hungary,2022,74.078
+HUN,Hungary,2023,73.306
+HUN,Hungary,2024,73.472
+HUN,Hungary,2025,74.572
+HUN,Hungary,2026,78.734
+HUN,Hungary,2027,81.394
+HUN,Hungary,2028,83.501
+HUN,Hungary,2029,85.065
+HUN,Hungary,2030,86.487
+KOS,"Kosovo, Republic of",2010,6.452
+KOS,"Kosovo, Republic of",2011,5.569
+KOS,"Kosovo, Republic of",2012,8.559
+KOS,"Kosovo, Republic of",2013,9.425
+KOS,"Kosovo, Republic of",2014,11.19
+KOS,"Kosovo, Republic of",2015,13.424
+KOS,"Kosovo, Republic of",2016,14.472
+KOS,"Kosovo, Republic of",2017,16.379
+KOS,"Kosovo, Republic of",2018,17.137
+KOS,"Kosovo, Republic of",2019,17.669
+KOS,"Kosovo, Republic of",2020,24.259
+KOS,"Kosovo, Republic of",2021,23.089
+KOS,"Kosovo, Republic of",2022,21.436
+KOS,"Kosovo, Republic of",2023,18.628
+KOS,"Kosovo, Republic of",2024,17.916
+KOS,"Kosovo, Republic of",2025,17.485
+KOS,"Kosovo, Republic of",2026,18.116
+KOS,"Kosovo, Republic of",2027,18.758
+KOS,"Kosovo, Republic of",2028,19.668
+KOS,"Kosovo, Republic of",2029,20.735
+KOS,"Kosovo, Republic of",2030,21.755
+MDA,"Moldova, Republic of",2010,25.475
+MDA,"Moldova, Republic of",2011,24.201
+MDA,"Moldova, Republic of",2012,31.333
+MDA,"Moldova, Republic of",2013,29.974
+MDA,"Moldova, Republic of",2014,35.363
+MDA,"Moldova, Republic of",2015,42.096
+MDA,"Moldova, Republic of",2016,39.678
+MDA,"Moldova, Republic of",2017,34.86
+MDA,"Moldova, Republic of",2018,31.8
+MDA,"Moldova, Republic of",2019,28.792
+MDA,"Moldova, Republic of",2020,36.633
+MDA,"Moldova, Republic of",2021,33.639
+MDA,"Moldova, Republic of",2022,35.042
+MDA,"Moldova, Republic of",2023,34.945
+MDA,"Moldova, Republic of",2024,38.777
+MDA,"Moldova, Republic of",2025,39.198
+MDA,"Moldova, Republic of",2026,41.751
+MDA,"Moldova, Republic of",2027,43.642
+MDA,"Moldova, Republic of",2028,46.09
+MDA,"Moldova, Republic of",2029,47.681
+MDA,"Moldova, Republic of",2030,48.599
+MNE,Montenegro,2010,42.028
+MNE,Montenegro,2011,45.929
+MNE,Montenegro,2012,53.625
+MNE,Montenegro,2013,55.725
+MNE,Montenegro,2014,60.098
+MNE,Montenegro,2015,67.384
+MNE,Montenegro,2016,64.676
+MNE,Montenegro,2017,64.876
+MNE,Montenegro,2018,71.042
+MNE,Montenegro,2019,77.354
+MNE,Montenegro,2020,106.373
+MNE,Montenegro,2021,84.554
+MNE,Montenegro,2022,69.01
+MNE,Montenegro,2023,58.38
+MNE,Montenegro,2024,59.832
+MNE,Montenegro,2025,63.5
+MNE,Montenegro,2026,66.769
+MNE,Montenegro,2027,61.127
+MNE,Montenegro,2028,61.775
+MNE,Montenegro,2029,62.45
+MNE,Montenegro,2030,63.706
+MKD,"North Macedonia, Republic of",2010,24.277
+MKD,"North Macedonia, Republic of",2011,27.742
+MKD,"North Macedonia, Republic of",2012,33.679
+MKD,"North Macedonia, Republic of",2013,34.08
+MKD,"North Macedonia, Republic of",2014,38.125
+MKD,"North Macedonia, Republic of",2015,38.006
+MKD,"North Macedonia, Republic of",2016,39.797
+MKD,"North Macedonia, Republic of",2017,39.432
+MKD,"North Macedonia, Republic of",2018,40.436
+MKD,"North Macedonia, Republic of",2019,40.461
+MKD,"North Macedonia, Republic of",2020,50.83
+MKD,"North Macedonia, Republic of",2021,52.751
+MKD,"North Macedonia, Republic of",2022,50.928
+MKD,"North Macedonia, Republic of",2023,50.587
+MKD,"North Macedonia, Republic of",2024,54.005
+MKD,"North Macedonia, Republic of",2025,52.605
+MKD,"North Macedonia, Republic of",2026,53.79
+MKD,"North Macedonia, Republic of",2027,54.596
+MKD,"North Macedonia, Republic of",2028,54.738
+MKD,"North Macedonia, Republic of",2029,54.989
+MKD,"North Macedonia, Republic of",2030,55.428
+POL,"Poland, Republic of",2010,53.748
+POL,"Poland, Republic of",2011,54.78
+POL,"Poland, Republic of",2012,54.472
+POL,"Poland, Republic of",2013,56.859
+POL,"Poland, Republic of",2014,51.13
+POL,"Poland, Republic of",2015,51.056
+POL,"Poland, Republic of",2016,54.129
+POL,"Poland, Republic of",2017,50.444
+POL,"Poland, Republic of",2018,48.234
+POL,"Poland, Republic of",2019,45.211
+POL,"Poland, Republic of",2020,56.585
+POL,"Poland, Republic of",2021,53.014
+POL,"Poland, Republic of",2022,48.787
+POL,"Poland, Republic of",2023,49.521
+POL,"Poland, Republic of",2024,54.847
+POL,"Poland, Republic of",2025,59.682
+POL,"Poland, Republic of",2026,66.602
+POL,"Poland, Republic of",2027,70.732
+POL,"Poland, Republic of",2028,73.744
+POL,"Poland, Republic of",2029,76.99
+POL,"Poland, Republic of",2030,79.793
+ROU,Romania,2010,30.164
+ROU,Romania,2011,32.597
+ROU,Romania,2012,36.167
+ROU,Romania,2013,39.262
+ROU,Romania,2014,40.474
+ROU,Romania,2015,39.354
+ROU,Romania,2016,39.548
+ROU,Romania,2017,37.107
+ROU,Romania,2018,36.418
+ROU,Romania,2019,36.767
+ROU,Romania,2020,49.537
+ROU,Romania,2021,51.805
+ROU,Romania,2022,51.902
+ROU,Romania,2023,52.595
+ROU,Romania,2024,57.468
+ROU,Romania,2025,60.447
+ROU,Romania,2026,62.64
+ROU,Romania,2027,64.886
+ROU,Romania,2028,66.107
+ROU,Romania,2029,68.113
+ROU,Romania,2030,69.828
+RUS,Russian Federation,2010,10.105
+RUS,Russian Federation,2011,10.34
+RUS,Russian Federation,2012,11.167
+RUS,Russian Federation,2013,12.348
+RUS,Russian Federation,2014,15.136
+RUS,Russian Federation,2015,15.286
+RUS,Russian Federation,2016,14.849
+RUS,Russian Federation,2017,14.311
+RUS,Russian Federation,2018,13.62
+RUS,Russian Federation,2019,13.748
+RUS,Russian Federation,2020,19.162
+RUS,Russian Federation,2021,16.529
+RUS,Russian Federation,2022,15.134
+RUS,Russian Federation,2023,15.19
+RUS,Russian Federation,2024,14.758
+RUS,Russian Federation,2025,16.587
+RUS,Russian Federation,2026,19.309
+RUS,Russian Federation,2027,22.19
+RUS,Russian Federation,2028,24.806
+RUS,Russian Federation,2029,27.164
+RUS,Russian Federation,2030,29.144
+SRB,"Serbia, Republic of",2010,42.449
+SRB,"Serbia, Republic of",2011,45.976
+SRB,"Serbia, Republic of",2012,57.954
+SRB,"Serbia, Republic of",2013,61.166
+SRB,"Serbia, Republic of",2014,63.474
+SRB,"Serbia, Republic of",2015,67.078
+SRB,"Serbia, Republic of",2016,64.978
+SRB,"Serbia, Republic of",2017,55.257
+SRB,"Serbia, Republic of",2018,51.137
+SRB,"Serbia, Republic of",2019,49.454
+SRB,"Serbia, Republic of",2020,54.325
+SRB,"Serbia, Republic of",2021,53.637
+SRB,"Serbia, Republic of",2022,50.897
+SRB,"Serbia, Republic of",2023,45.666
+SRB,"Serbia, Republic of",2024,44.064
+SRB,"Serbia, Republic of",2025,42.229
+SRB,"Serbia, Republic of",2026,42.937
+SRB,"Serbia, Republic of",2027,42.914
+SRB,"Serbia, Republic of",2028,42.766
+SRB,"Serbia, Republic of",2029,42.174
+SRB,"Serbia, Republic of",2030,41.565
+TUR,"Türkiye, Republic of",2010,38.62
+TUR,"Türkiye, Republic of",2011,34.773
+TUR,"Türkiye, Republic of",2012,30.816
+TUR,"Türkiye, Republic of",2013,29.548
+TUR,"Türkiye, Republic of",2014,27.367
+TUR,"Türkiye, Republic of",2015,26.455
+TUR,"Türkiye, Republic of",2016,27.018
+TUR,"Türkiye, Republic of",2017,26.927
+TUR,"Türkiye, Republic of",2018,28.826
+TUR,"Türkiye, Republic of",2019,31.195
+TUR,"Türkiye, Republic of",2020,38.297
+TUR,"Türkiye, Republic of",2021,38.91
+TUR,"Türkiye, Republic of",2022,29.433
+TUR,"Türkiye, Republic of",2023,28.251
+TUR,"Türkiye, Republic of",2024,23.56
+TUR,"Türkiye, Republic of",2025,23.665
+TUR,"Türkiye, Republic of",2026,22.45
+TUR,"Türkiye, Republic of",2027,22.645
+TUR,"Türkiye, Republic of",2028,23.15
+TUR,"Türkiye, Republic of",2029,24.138
+TUR,"Türkiye, Republic of",2030,25.057
+UKR,Ukraine,2010,39.131
+UKR,Ukraine,2011,35.531
+UKR,Ukraine,2012,36.141
+UKR,Ukraine,2013,38.99
+UKR,Ukraine,2014,70.317
+UKR,Ukraine,2015,79.331
+UKR,Ukraine,2016,79.513
+UKR,Ukraine,2017,71.62
+UKR,Ukraine,2018,60.353
+UKR,Ukraine,2019,50.452
+UKR,Ukraine,2020,60.505
+UKR,Ukraine,2021,48.917
+UKR,Ukraine,2022,77.717
+UKR,Ukraine,2023,81.209
+UKR,Ukraine,2024,89.677
+UKR,Ukraine,2025,107.119
+UKR,Ukraine,2026,111.825
+UKR,Ukraine,2027,110.294
+UKR,Ukraine,2028,109.634
+UKR,Ukraine,2029,107.251
+UKR,Ukraine,2030,102.116
+ATG,Antigua and Barbuda,2010,79.398
+ATG,Antigua and Barbuda,2011,81.127
+ATG,Antigua and Barbuda,2012,76.929
+ATG,Antigua and Barbuda,2013,85.38
+ATG,Antigua and Barbuda,2014,91.887
+ATG,Antigua and Barbuda,2015,92.125
+ATG,Antigua and Barbuda,2016,83.061
+ATG,Antigua and Barbuda,2017,88.176
+ATG,Antigua and Barbuda,2018,84.333
+ATG,Antigua and Barbuda,2019,81.588
+ATG,Antigua and Barbuda,2020,100.465
+ATG,Antigua and Barbuda,2021,92.951
+ATG,Antigua and Barbuda,2022,82.446
+ATG,Antigua and Barbuda,2023,74.534
+ATG,Antigua and Barbuda,2024,71.578
+ATG,Antigua and Barbuda,2025,70.218
+ATG,Antigua and Barbuda,2026,66.768
+ATG,Antigua and Barbuda,2027,65.838
+ATG,Antigua and Barbuda,2028,64.682
+ATG,Antigua and Barbuda,2029,63.142
+ATG,Antigua and Barbuda,2030,61.425
+ARG,Argentina,2010,43.454
+ARG,Argentina,2011,38.935
+ARG,Argentina,2012,40.436
+ARG,Argentina,2013,43.496
+ARG,Argentina,2014,44.697
+ARG,Argentina,2015,52.563
+ARG,Argentina,2016,53.06
+ARG,Argentina,2017,57.028
+ARG,Argentina,2018,85.246
+ARG,Argentina,2019,89.84
+ARG,Argentina,2020,103.816
+ARG,Argentina,2021,81.043
+ARG,Argentina,2022,84.303
+ARG,Argentina,2023,153.375
+ARG,Argentina,2024,84.585
+ARG,Argentina,2025,80.064
+ARG,Argentina,2026,69.349
+ARG,Argentina,2027,70.424
+ARG,Argentina,2028,65.633
+ARG,Argentina,2029,60.317
+ARG,Argentina,2030,56.675
+ABW,"Aruba, Kingdom of the Netherlands",2010,54.662
+ABW,"Aruba, Kingdom of the Netherlands",2011,59.347
+ABW,"Aruba, Kingdom of the Netherlands",2012,65.533
+ABW,"Aruba, Kingdom of the Netherlands",2013,70.032
+ABW,"Aruba, Kingdom of the Netherlands",2014,77.709
+ABW,"Aruba, Kingdom of the Netherlands",2015,74.177
+ABW,"Aruba, Kingdom of the Netherlands",2016,75.387
+ABW,"Aruba, Kingdom of the Netherlands",2017,75.825
+ABW,"Aruba, Kingdom of the Netherlands",2018,73.31
+ABW,"Aruba, Kingdom of the Netherlands",2019,72.076
+ABW,"Aruba, Kingdom of the Netherlands",2020,116.805
+ABW,"Aruba, Kingdom of the Netherlands",2021,109.353
+ABW,"Aruba, Kingdom of the Netherlands",2022,95.984
+ABW,"Aruba, Kingdom of the Netherlands",2023,82.95
+ABW,"Aruba, Kingdom of the Netherlands",2024,72.513
+ABW,"Aruba, Kingdom of the Netherlands",2025,64.765
+ABW,"Aruba, Kingdom of the Netherlands",2026,59.618
+ABW,"Aruba, Kingdom of the Netherlands",2027,56.081
+ABW,"Aruba, Kingdom of the Netherlands",2028,53.305
+ABW,"Aruba, Kingdom of the Netherlands",2029,50.915
+ABW,"Aruba, Kingdom of the Netherlands",2030,48.733
+BHS,"Bahamas, The",2010,33.883
+BHS,"Bahamas, The",2011,35.262
+BHS,"Bahamas, The",2012,37.589
+BHS,"Bahamas, The",2013,44.173
+BHS,"Bahamas, The",2014,47.489
+BHS,"Bahamas, The",2015,49.702
+BHS,"Bahamas, The",2016,51.057
+BHS,"Bahamas, The",2017,54.604
+BHS,"Bahamas, The",2018,61.44
+BHS,"Bahamas, The",2019,60.168
+BHS,"Bahamas, The",2020,71.835
+BHS,"Bahamas, The",2021,90.608
+BHS,"Bahamas, The",2022,84.54
+BHS,"Bahamas, The",2023,77.951
+BHS,"Bahamas, The",2024,73.045
+BHS,"Bahamas, The",2025,71.742
+BHS,"Bahamas, The",2026,70.201
+BHS,"Bahamas, The",2027,65.388
+BHS,"Bahamas, The",2028,62.897
+BHS,"Bahamas, The",2029,60.535
+BHS,"Bahamas, The",2030,58.251
+BRB,Barbados,2010,90.329
+BRB,Barbados,2011,94.389
+BRB,Barbados,2012,103.477
+BRB,Barbados,2013,111.683
+BRB,Barbados,2014,115.077
+BRB,Barbados,2015,122.476
+BRB,Barbados,2016,127.143
+BRB,Barbados,2017,134.587
+BRB,Barbados,2018,107.162
+BRB,Barbados,2019,101.555
+BRB,Barbados,2020,129.56
+BRB,Barbados,2021,108.564
+BRB,Barbados,2022,103.968
+BRB,Barbados,2023,104.122
+BRB,Barbados,2024,98.903
+BRB,Barbados,2025,96.189
+BRB,Barbados,2026,93.766
+BRB,Barbados,2027,88.36
+BRB,Barbados,2028,84.26
+BRB,Barbados,2029,80.338
+BRB,Barbados,2030,76.556
+BLZ,Belize,2010,68.417
+BLZ,Belize,2011,66.219
+BLZ,Belize,2012,63.133
+BLZ,Belize,2013,62.78
+BLZ,Belize,2014,61.544
+BLZ,Belize,2015,65.077
+BLZ,Belize,2016,70.457
+BLZ,Belize,2017,78.108
+BLZ,Belize,2018,78.817
+BLZ,Belize,2019,78.353
+BLZ,Belize,2020,102.645
+BLZ,Belize,2021,81.761
+BLZ,Belize,2022,66.199
+BLZ,Belize,2023,66.62
+BLZ,Belize,2024,64.262
+BLZ,Belize,2025,66.926
+BLZ,Belize,2026,64.633
+BLZ,Belize,2027,65.78
+BLZ,Belize,2028,66.485
+BLZ,Belize,2029,66.277
+BLZ,Belize,2030,65.816
+BOL,Bolivia,2010,32.809
+BOL,Bolivia,2011,30.544
+BOL,Bolivia,2012,30.71
+BOL,Bolivia,2013,30.996
+BOL,Bolivia,2014,31.796
+BOL,Bolivia,2015,33.964
+BOL,Bolivia,2016,38.202
+BOL,Bolivia,2017,41.864
+BOL,Bolivia,2018,44.167
+BOL,Bolivia,2019,48.872
+BOL,Bolivia,2020,67.497
+BOL,Bolivia,2021,68.705
+BOL,Bolivia,2022,69.174
+BOL,Bolivia,2023,78.281
+BOL,Bolivia,2024,83.219
+BOL,Bolivia,2025,83.317
+BOL,Bolivia,2026,100.177
+BOL,Bolivia,2027,95.122
+BOL,Bolivia,2028,93.003
+BOL,Bolivia,2029,88.94
+BOL,Bolivia,2030,85.264
+BRA,Brazil,2010,62.433
+BRA,Brazil,2011,60.634
+BRA,Brazil,2012,61.614
+BRA,Brazil,2013,59.595
+BRA,Brazil,2014,61.617
+BRA,Brazil,2015,71.73
+BRA,Brazil,2016,77.422
+BRA,Brazil,2017,82.745
+BRA,Brazil,2018,84.777
+BRA,Brazil,2019,87.118
+BRA,Brazil,2020,96.007
+BRA,Brazil,2021,88.934
+BRA,Brazil,2022,83.939
+BRA,Brazil,2023,84.001
+BRA,Brazil,2024,87.028
+BRA,Brazil,2025,93.329
+BRA,Brazil,2026,97.01
+BRA,Brazil,2027,99.291
+BRA,Brazil,2028,101.308
+BRA,Brazil,2029,103.192
+BRA,Brazil,2030,104.513
+CHL,Chile,2010,8.607
+CHL,Chile,2011,11.127
+CHL,Chile,2012,11.939
+CHL,Chile,2013,12.784
+CHL,Chile,2014,15.02
+CHL,Chile,2015,17.375
+CHL,Chile,2016,21.101
+CHL,Chile,2017,23.652
+CHL,Chile,2018,25.798
+CHL,Chile,2019,28.327
+CHL,Chile,2020,32.372
+CHL,Chile,2021,36.427
+CHL,Chile,2022,37.923
+CHL,Chile,2023,39.382
+CHL,Chile,2024,41.777
+CHL,Chile,2025,41.536
+CHL,Chile,2026,42.827
+CHL,Chile,2027,44.544
+CHL,Chile,2028,45.952
+CHL,Chile,2029,47.166
+CHL,Chile,2030,48.134
+COL,Colombia,2010,36.497
+COL,Colombia,2011,35.784
+COL,Colombia,2012,33.967
+COL,Colombia,2013,37.592
+COL,Colombia,2014,43.319
+COL,Colombia,2015,50.375
+COL,Colombia,2016,49.904
+COL,Colombia,2017,49.449
+COL,Colombia,2018,51.761
+COL,Colombia,2019,50.972
+COL,Colombia,2020,65.274
+COL,Colombia,2021,64.417
+COL,Colombia,2022,61.3
+COL,Colombia,2023,55.364
+COL,Colombia,2024,61.008
+COL,Colombia,2025,59.909
+COL,Colombia,2026,59.463
+COL,Colombia,2027,62.855
+COL,Colombia,2028,65.111
+COL,Colombia,2029,65.92
+COL,Colombia,2030,65.73
+CRI,Costa Rica,2010,28.09
+CRI,Costa Rica,2011,29.513
+CRI,Costa Rica,2012,33.741
+CRI,Costa Rica,2013,35.076
+CRI,Costa Rica,2014,37.436
+CRI,Costa Rica,2015,39.786
+CRI,Costa Rica,2016,44.056
+CRI,Costa Rica,2017,47.064
+CRI,Costa Rica,2018,51.717
+CRI,Costa Rica,2019,56.138
+CRI,Costa Rica,2020,66.474
+CRI,Costa Rica,2021,66.98
+CRI,Costa Rica,2022,61.426
+CRI,Costa Rica,2023,60.411
+CRI,Costa Rica,2024,58.91
+CRI,Costa Rica,2025,60.412
+CRI,Costa Rica,2026,61.839
+CRI,Costa Rica,2027,62.795
+CRI,Costa Rica,2028,63.259
+CRI,Costa Rica,2029,63.268
+CRI,Costa Rica,2030,63.009
+DMA,Dominica,2010,66.829
+DMA,Dominica,2011,69.681
+DMA,Dominica,2012,73.107
+DMA,Dominica,2013,73.927
+DMA,Dominica,2014,71.344
+DMA,Dominica,2015,68.178
+DMA,Dominica,2016,76.891
+DMA,Dominica,2017,84.195
+DMA,Dominica,2018,85.707
+DMA,Dominica,2019,97.79
+DMA,Dominica,2020,118.382
+DMA,Dominica,2021,116.252
+DMA,Dominica,2022,109.997
+DMA,Dominica,2023,101.258
+DMA,Dominica,2024,108.234
+DMA,Dominica,2025,99.856
+DMA,Dominica,2026,99.657
+DMA,Dominica,2027,97.061
+DMA,Dominica,2028,93.44
+DMA,Dominica,2029,90.179
+DMA,Dominica,2030,86.445
+DOM,Dominican Republic,2010,37.352
+DOM,Dominican Republic,2011,39.108
+DOM,Dominican Republic,2012,42.404
+DOM,Dominican Republic,2013,46.809
+DOM,Dominican Republic,2014,45.022
+DOM,Dominican Republic,2015,44.812
+DOM,Dominican Republic,2016,46.685
+DOM,Dominican Republic,2017,49.48
+DOM,Dominican Republic,2018,50.798
+DOM,Dominican Republic,2019,53.456
+DOM,Dominican Republic,2020,71.812
+DOM,Dominican Republic,2021,62.821
+DOM,Dominican Republic,2022,59.578
+DOM,Dominican Republic,2023,60.511
+DOM,Dominican Republic,2024,58.792
+DOM,Dominican Republic,2025,59.004
+DOM,Dominican Republic,2026,57.191
+DOM,Dominican Republic,2027,55.294
+DOM,Dominican Republic,2028,54.257
+DOM,Dominican Republic,2029,53.36
+DOM,Dominican Republic,2030,52.282
+ECU,Ecuador,2010,18.436
+ECU,Ecuador,2011,18.607
+ECU,Ecuador,2012,19.341
+ECU,Ecuador,2013,23.426
+ECU,Ecuador,2014,28.163
+ECU,Ecuador,2015,36.438
+ECU,Ecuador,2016,46.066
+ECU,Ecuador,2017,47.391
+ECU,Ecuador,2018,49.505
+ECU,Ecuador,2019,52.064
+ECU,Ecuador,2020,63.551
+ECU,Ecuador,2021,61.756
+ECU,Ecuador,2022,57.203
+ECU,Ecuador,2023,54.491
+ECU,Ecuador,2024,54.134
+ECU,Ecuador,2025,54.51
+SLV,El Salvador,2010,66.794
+SLV,El Salvador,2011,65.598
+SLV,El Salvador,2012,69.994
+SLV,El Salvador,2013,69.655
+SLV,El Salvador,2014,71.791
+SLV,El Salvador,2015,73.464
+SLV,El Salvador,2016,75.214
+SLV,El Salvador,2017,77.136
+SLV,El Salvador,2018,76.961
+SLV,El Salvador,2019,77.906
+SLV,El Salvador,2020,95.365
+SLV,El Salvador,2021,87.955
+SLV,El Salvador,2022,83.657
+SLV,El Salvador,2023,83.945
+SLV,El Salvador,2024,87.725
+SLV,El Salvador,2025,87.552
+SLV,El Salvador,2026,85.031
+SLV,El Salvador,2027,89.185
+SLV,El Salvador,2028,87.274
+SLV,El Salvador,2029,85.044
+SLV,El Salvador,2030,82.755
+GRD,Grenada,2010,96.216
+GRD,Grenada,2011,102.782
+GRD,Grenada,2012,101.501
+GRD,Grenada,2013,105.437
+GRD,Grenada,2014,99.34
+GRD,Grenada,2015,90.1
+GRD,Grenada,2016,81.568
+GRD,Grenada,2017,70.326
+GRD,Grenada,2018,68.536
+GRD,Grenada,2019,62.7
+GRD,Grenada,2020,89.493
+GRD,Grenada,2021,86.6
+GRD,Grenada,2022,79.274
+GRD,Grenada,2023,74.549
+GRD,Grenada,2024,72.772
+GRD,Grenada,2025,69.356
+GRD,Grenada,2026,66.793
+GRD,Grenada,2027,67.209
+GRD,Grenada,2028,67.507
+GRD,Grenada,2029,67.586
+GRD,Grenada,2030,67.341
+GTM,Guatemala,2010,24.006
+GTM,Guatemala,2011,23.769
+GTM,Guatemala,2012,24.557
+GTM,Guatemala,2013,25.035
+GTM,Guatemala,2014,24.697
+GTM,Guatemala,2015,24.77
+GTM,Guatemala,2016,24.906
+GTM,Guatemala,2017,25.07
+GTM,Guatemala,2018,26.405
+GTM,Guatemala,2019,26.414
+GTM,Guatemala,2020,31.491
+GTM,Guatemala,2021,30.585
+GTM,Guatemala,2022,28.993
+GTM,Guatemala,2023,27.226
+GTM,Guatemala,2024,26.318
+GTM,Guatemala,2025,26.702
+GTM,Guatemala,2026,27.499
+GTM,Guatemala,2027,28.437
+GTM,Guatemala,2028,29.175
+GTM,Guatemala,2029,29.721
+GTM,Guatemala,2030,30.16
+GUY,Guyana,2010,53.079
+GUY,Guyana,2011,51.673
+GUY,Guyana,2012,44.694
+GUY,Guyana,2013,41.44
+GUY,Guyana,2014,38.674
+GUY,Guyana,2015,42.201
+GUY,Guyana,2016,35.717
+GUY,Guyana,2017,35.186
+GUY,Guyana,2018,37.446
+GUY,Guyana,2019,34.162
+GUY,Guyana,2020,47.379
+GUY,Guyana,2021,38.882
+GUY,Guyana,2022,24.832
+GUY,Guyana,2023,26.65
+GUY,Guyana,2024,24.304
+GUY,Guyana,2025,28.907
+GUY,Guyana,2026,25.318
+GUY,Guyana,2027,26.037
+GUY,Guyana,2028,27.079
+GUY,Guyana,2029,27.944
+GUY,Guyana,2030,28.501
+HTI,Haiti,2010,24.902
+HTI,Haiti,2011,22.293
+HTI,Haiti,2012,24.057
+HTI,Haiti,2013,25.111
+HTI,Haiti,2014,21.354
+HTI,Haiti,2015,23.889
+HTI,Haiti,2016,24.386
+HTI,Haiti,2017,22.516
+HTI,Haiti,2018,24.113
+HTI,Haiti,2019,26.53
+HTI,Haiti,2020,22.321
+HTI,Haiti,2021,28.43
+HTI,Haiti,2022,29.168
+HTI,Haiti,2023,27.891
+HTI,Haiti,2024,15.114
+HTI,Haiti,2025,12.35
+HTI,Haiti,2026,10.538
+HTI,Haiti,2027,9.411
+HTI,Haiti,2028,9.256
+HTI,Haiti,2029,9.457
+HTI,Haiti,2030,9.876
+HND,Honduras,2010,23.371
+HND,Honduras,2011,26.048
+HND,Honduras,2012,28.392
+HND,Honduras,2013,38.59
+HND,Honduras,2014,36.343
+HND,Honduras,2015,39.281
+HND,Honduras,2016,40.338
+HND,Honduras,2017,42.176
+HND,Honduras,2018,43.241
+HND,Honduras,2019,44.066
+HND,Honduras,2020,54.317
+HND,Honduras,2021,52.736
+HND,Honduras,2022,46.936
+HND,Honduras,2023,42.045
+HND,Honduras,2024,42.175
+HND,Honduras,2025,40.336
+HND,Honduras,2026,43.975
+HND,Honduras,2027,42.334
+HND,Honduras,2028,41.262
+HND,Honduras,2029,40.219
+HND,Honduras,2030,39.173
+JAM,Jamaica,2010,137.824
+JAM,Jamaica,2011,135.937
+JAM,Jamaica,2012,140.255
+JAM,Jamaica,2013,135.226
+JAM,Jamaica,2014,134.404
+JAM,Jamaica,2015,115.926
+JAM,Jamaica,2016,106.906
+JAM,Jamaica,2017,95.102
+JAM,Jamaica,2018,88.256
+JAM,Jamaica,2019,87.72
+JAM,Jamaica,2020,101.271
+JAM,Jamaica,2021,86.275
+JAM,Jamaica,2022,70.167
+JAM,Jamaica,2023,66.546
+JAM,Jamaica,2024,62.463
+JAM,Jamaica,2025,65.973
+JAM,Jamaica,2026,64.329
+JAM,Jamaica,2027,64.012
+JAM,Jamaica,2028,63.202
+JAM,Jamaica,2029,62.449
+JAM,Jamaica,2030,61.527
+MEX,Mexico,2010,40.155
+MEX,Mexico,2011,41.167
+MEX,Mexico,2012,40.815
+MEX,Mexico,2013,44.066
+MEX,Mexico,2014,47.093
+MEX,Mexico,2015,50.973
+MEX,Mexico,2016,55.003
+MEX,Mexico,2017,52.521
+MEX,Mexico,2018,52.202
+MEX,Mexico,2019,51.869
+MEX,Mexico,2020,58.456
+MEX,Mexico,2021,56.695
+MEX,Mexico,2022,53.803
+MEX,Mexico,2023,52.745
+MEX,Mexico,2024,59.001
+MEX,Mexico,2025,61.67
+MEX,Mexico,2026,62.094
+MEX,Mexico,2027,62.895
+MEX,Mexico,2028,63.382
+MEX,Mexico,2029,63.963
+MEX,Mexico,2030,64.295
+NIC,Nicaragua,2010,30.347
+NIC,Nicaragua,2011,28.794
+NIC,Nicaragua,2012,27.852
+NIC,Nicaragua,2013,28.835
+NIC,Nicaragua,2014,28.69
+NIC,Nicaragua,2015,28.911
+NIC,Nicaragua,2016,30.923
+NIC,Nicaragua,2017,34.654
+NIC,Nicaragua,2018,39.091
+NIC,Nicaragua,2019,44.204
+NIC,Nicaragua,2020,49.16
+NIC,Nicaragua,2021,48.433
+NIC,Nicaragua,2022,45.919
+NIC,Nicaragua,2023,42.391
+NIC,Nicaragua,2024,37.865
+NIC,Nicaragua,2025,34.633
+NIC,Nicaragua,2026,31.738
+NIC,Nicaragua,2027,28.77
+NIC,Nicaragua,2028,28.372
+NIC,Nicaragua,2029,27.906
+NIC,Nicaragua,2030,27.011
+PAN,Panama,2010,38.464
+PAN,Panama,2011,35.906
+PAN,Panama,2012,31.306
+PAN,Panama,2013,30.778
+PAN,Panama,2014,32.949
+PAN,Panama,2015,34.064
+PAN,Panama,2016,34.03
+PAN,Panama,2017,34.298
+PAN,Panama,2018,36.265
+PAN,Panama,2019,42.456
+PAN,Panama,2020,62.354
+PAN,Panama,2021,57.964
+PAN,Panama,2022,56.199
+PAN,Panama,2023,54.418
+PAN,Panama,2024,57.814
+PAN,Panama,2025,56.582
+PAN,Panama,2026,56.369
+PAN,Panama,2027,55.943
+PAN,Panama,2028,54.916
+PAN,Panama,2029,53.458
+PAN,Panama,2030,51.612
+PRY,Paraguay,2010,12.976
+PRY,Paraguay,2011,11.052
+PRY,Paraguay,2012,12.312
+PRY,Paraguay,2013,13.495
+PRY,Paraguay,2014,15.589
+PRY,Paraguay,2015,18.613
+PRY,Paraguay,2016,19.39
+PRY,Paraguay,2017,19.847
+PRY,Paraguay,2018,22.331
+PRY,Paraguay,2019,25.768
+PRY,Paraguay,2020,36.899
+PRY,Paraguay,2021,37.513
+PRY,Paraguay,2022,40.636
+PRY,Paraguay,2023,41.039
+PRY,Paraguay,2024,44.633
+PRY,Paraguay,2025,38.194
+PRY,Paraguay,2026,36.561
+PRY,Paraguay,2027,37.927
+PRY,Paraguay,2028,37.13
+PRY,Paraguay,2029,36.599
+PRY,Paraguay,2030,36.246
+PER,Peru,2010,25.107
+PER,Peru,2011,23.107
+PER,Peru,2012,20.662
+PER,Peru,2013,19.902
+PER,Peru,2014,20.459
+PER,Peru,2015,23.688
+PER,Peru,2016,23.931
+PER,Peru,2017,24.799
+PER,Peru,2018,25.688
+PER,Peru,2019,26.501
+PER,Peru,2020,34.291
+PER,Peru,2021,35.526
+PER,Peru,2022,33.452
+PER,Peru,2023,32.408
+PER,Peru,2024,32.065
+PER,Peru,2025,30.145
+PER,Peru,2026,28.608
+PER,Peru,2027,29.04
+PER,Peru,2028,29.399
+PER,Peru,2029,29.777
+PER,Peru,2030,30.064
+KNA,St. Kitts and Nevis,2010,134.9
+KNA,St. Kitts and Nevis,2011,127.074
+KNA,St. Kitts and Nevis,2012,117.958
+KNA,St. Kitts and Nevis,2013,89.289
+KNA,St. Kitts and Nevis,2014,67.854
+KNA,St. Kitts and Nevis,2015,62.189
+KNA,St. Kitts and Nevis,2016,57.406
+KNA,St. Kitts and Nevis,2017,56.177
+KNA,St. Kitts and Nevis,2018,54.671
+KNA,St. Kitts and Nevis,2019,57.167
+KNA,St. Kitts and Nevis,2020,71.732
+KNA,St. Kitts and Nevis,2021,73.004
+KNA,St. Kitts and Nevis,2022,64.499
+KNA,St. Kitts and Nevis,2023,60.015
+KNA,St. Kitts and Nevis,2024,58.125
+KNA,St. Kitts and Nevis,2025,58.702
+KNA,St. Kitts and Nevis,2026,65.055
+KNA,St. Kitts and Nevis,2027,69.244
+KNA,St. Kitts and Nevis,2028,71.552
+KNA,St. Kitts and Nevis,2029,74.045
+KNA,St. Kitts and Nevis,2030,76.649
+LCA,St. Lucia,2010,52.349
+LCA,St. Lucia,2011,55.037
+LCA,St. Lucia,2012,60.199
+LCA,St. Lucia,2013,61.211
+LCA,St. Lucia,2014,61.825
+LCA,St. Lucia,2015,60.546
+LCA,St. Lucia,2016,60.205
+LCA,St. Lucia,2017,59.893
+LCA,St. Lucia,2018,60.33
+LCA,St. Lucia,2019,62.271
+LCA,St. Lucia,2020,93.93
+LCA,St. Lucia,2021,81.982
+LCA,St. Lucia,2022,73.881
+LCA,St. Lucia,2023,73.974
+LCA,St. Lucia,2024,75.944
+LCA,St. Lucia,2025,76.817
+LCA,St. Lucia,2026,78.11
+LCA,St. Lucia,2027,78.24
+LCA,St. Lucia,2028,78.392
+LCA,St. Lucia,2029,78.342
+LCA,St. Lucia,2030,78.131
+VCT,St. Vincent and the Grenadines,2010,61.098
+VCT,St. Vincent and the Grenadines,2011,63.989
+VCT,St. Vincent and the Grenadines,2012,67.809
+VCT,St. Vincent and the Grenadines,2013,70.018
+VCT,St. Vincent and the Grenadines,2014,75.069
+VCT,St. Vincent and the Grenadines,2015,75.966
+VCT,St. Vincent and the Grenadines,2016,78.06
+VCT,St. Vincent and the Grenadines,2017,69.539
+VCT,St. Vincent and the Grenadines,2018,69.256
+VCT,St. Vincent and the Grenadines,2019,67.95
+VCT,St. Vincent and the Grenadines,2020,81.679
+VCT,St. Vincent and the Grenadines,2021,88.261
+VCT,St. Vincent and the Grenadines,2022,88.58
+VCT,St. Vincent and the Grenadines,2023,91.262
+VCT,St. Vincent and the Grenadines,2024,102.838
+VCT,St. Vincent and the Grenadines,2025,107.741
+VCT,St. Vincent and the Grenadines,2026,111.64
+VCT,St. Vincent and the Grenadines,2027,117.088
+VCT,St. Vincent and the Grenadines,2028,121.753
+VCT,St. Vincent and the Grenadines,2029,125.528
+VCT,St. Vincent and the Grenadines,2030,129.427
+SUR,Suriname,2010,17.317
+SUR,Suriname,2011,18.738
+SUR,Suriname,2012,20.096
+SUR,Suriname,2013,27.902
+SUR,Suriname,2014,25.208
+SUR,Suriname,2015,41.175
+SUR,Suriname,2016,75.395
+SUR,Suriname,2017,73.029
+SUR,Suriname,2018,68.627
+SUR,Suriname,2019,84.027
+SUR,Suriname,2020,151.527
+SUR,Suriname,2021,118.347
+SUR,Suriname,2022,111.682
+SUR,Suriname,2023,92.283
+SUR,Suriname,2024,83.953
+SUR,Suriname,2025,96.87
+SUR,Suriname,2026,85.144
+SUR,Suriname,2027,72.082
+SUR,Suriname,2028,52.111
+SUR,Suriname,2029,35.392
+SUR,Suriname,2030,29.453
+TTO,Trinidad and Tobago,2010,28.902
+TTO,Trinidad and Tobago,2011,39.231
+TTO,Trinidad and Tobago,2012,32.9
+TTO,Trinidad and Tobago,2013,32.883
+TTO,Trinidad and Tobago,2014,37.123
+TTO,Trinidad and Tobago,2015,43.168
+TTO,Trinidad and Tobago,2016,53.33
+TTO,Trinidad and Tobago,2017,57.221
+TTO,Trinidad and Tobago,2018,58.123
+TTO,Trinidad and Tobago,2019,62.93
+TTO,Trinidad and Tobago,2020,81.639
+TTO,Trinidad and Tobago,2021,80.275
+TTO,Trinidad and Tobago,2022,69.953
+TTO,Trinidad and Tobago,2023,77.947
+TTO,Trinidad and Tobago,2024,80.981
+TTO,Trinidad and Tobago,2025,83.964
+TTO,Trinidad and Tobago,2026,84.61
+TTO,Trinidad and Tobago,2027,83.139
+TTO,Trinidad and Tobago,2028,81.631
+TTO,Trinidad and Tobago,2029,80.44
+TTO,Trinidad and Tobago,2030,80.037
+URY,Uruguay,2010,40.853
+URY,Uruguay,2011,41.259
+URY,Uruguay,2012,49.812
+URY,Uruguay,2013,49.976
+URY,Uruguay,2014,51.098
+URY,Uruguay,2015,57.76
+URY,Uruguay,2016,56.401
+URY,Uruguay,2017,55.821
+URY,Uruguay,2018,57.889
+URY,Uruguay,2019,59.628
+URY,Uruguay,2020,68.219
+URY,Uruguay,2021,64.079
+URY,Uruguay,2022,59.39
+URY,Uruguay,2023,63.019
+URY,Uruguay,2024,67.605
+URY,Uruguay,2025,65.609
+URY,Uruguay,2026,67.737
+URY,Uruguay,2027,68.7
+URY,Uruguay,2028,69.742
+URY,Uruguay,2029,69.758
+URY,Uruguay,2030,69.536
+AFG,"Afghanistan, Islamic Republic of",2010,7.697
+AFG,"Afghanistan, Islamic Republic of",2011,7.501
+AFG,"Afghanistan, Islamic Republic of",2012,6.759
+AFG,"Afghanistan, Islamic Republic of",2013,6.904
+AFG,"Afghanistan, Islamic Republic of",2014,8.7
+AFG,"Afghanistan, Islamic Republic of",2015,9.154
+AFG,"Afghanistan, Islamic Republic of",2016,8.437
+AFG,"Afghanistan, Islamic Republic of",2017,7.998
+AFG,"Afghanistan, Islamic Republic of",2018,7.384
+AFG,"Afghanistan, Islamic Republic of",2019,6.136
+AFG,"Afghanistan, Islamic Republic of",2020,7.331
+AFG,"Afghanistan, Islamic Republic of",2021,11.136
+AFG,"Afghanistan, Islamic Republic of",2022,10.643
+AFG,"Afghanistan, Islamic Republic of",2023,8.255
+AFG,"Afghanistan, Islamic Republic of",2024,8.912
+AFG,"Afghanistan, Islamic Republic of",2025,7.629
+DZA,Algeria,2010,9.513
+DZA,Algeria,2011,8.478
+DZA,Algeria,2012,8.583
+DZA,Algeria,2013,6.478
+DZA,Algeria,2014,6.853
+DZA,Algeria,2015,7.731
+DZA,Algeria,2016,18.094
+DZA,Algeria,2017,24.015
+DZA,Algeria,2018,34.493
+DZA,Algeria,2019,40.882
+DZA,Algeria,2020,45.967
+DZA,Algeria,2021,55.145
+DZA,Algeria,2022,48.068
+DZA,Algeria,2023,47.655
+DZA,Algeria,2024,48.069
+DZA,Algeria,2025,52.081
+DZA,Algeria,2026,51.802
+DZA,Algeria,2027,59.12
+DZA,Algeria,2028,66.092
+DZA,Algeria,2029,71.001
+DZA,Algeria,2030,75.289
+ARM,"Armenia, Republic of",2010,34.857
+ARM,"Armenia, Republic of",2011,36.941
+ARM,"Armenia, Republic of",2012,35.874
+ARM,"Armenia, Republic of",2013,37.611
+ARM,"Armenia, Republic of",2014,40.836
+ARM,"Armenia, Republic of",2015,45.483
+ARM,"Armenia, Republic of",2016,53.327
+ARM,"Armenia, Republic of",2017,55.083
+ARM,"Armenia, Republic of",2018,52.376
+ARM,"Armenia, Republic of",2019,51.032
+ARM,"Armenia, Republic of",2020,64.494
+ARM,"Armenia, Republic of",2021,60.908
+ARM,"Armenia, Republic of",2022,47.097
+ARM,"Armenia, Republic of",2023,48.493
+ARM,"Armenia, Republic of",2024,47.988
+ARM,"Armenia, Republic of",2025,46.943
+ARM,"Armenia, Republic of",2026,48.057
+ARM,"Armenia, Republic of",2027,48.442
+ARM,"Armenia, Republic of",2028,48.639
+ARM,"Armenia, Republic of",2029,47.46
+ARM,"Armenia, Republic of",2030,46.102
+AZE,"Azerbaijan, Republic of",2010,4.981
+AZE,"Azerbaijan, Republic of",2011,4.967
+AZE,"Azerbaijan, Republic of",2012,5.831
+AZE,"Azerbaijan, Republic of",2013,6.179
+AZE,"Azerbaijan, Republic of",2014,8.533
+AZE,"Azerbaijan, Republic of",2015,17.98
+AZE,"Azerbaijan, Republic of",2016,20.608
+AZE,"Azerbaijan, Republic of",2017,22.509
+AZE,"Azerbaijan, Republic of",2018,18.685
+AZE,"Azerbaijan, Republic of",2019,17.656
+AZE,"Azerbaijan, Republic of",2020,21.327
+AZE,"Azerbaijan, Republic of",2021,26.349
+AZE,"Azerbaijan, Republic of",2022,17.324
+AZE,"Azerbaijan, Republic of",2023,21.807
+AZE,"Azerbaijan, Republic of",2024,21.64
+AZE,"Azerbaijan, Republic of",2025,20.131
+AZE,"Azerbaijan, Republic of",2026,16.513
+AZE,"Azerbaijan, Republic of",2027,16.357
+AZE,"Azerbaijan, Republic of",2028,16.476
+AZE,"Azerbaijan, Republic of",2029,16.488
+AZE,"Azerbaijan, Republic of",2030,16.6
+BHR,"Bahrain, Kingdom of",2010,28.787
+BHR,"Bahrain, Kingdom of",2011,31.554
+BHR,"Bahrain, Kingdom of",2012,34.833
+BHR,"Bahrain, Kingdom of",2013,42.27
+BHR,"Bahrain, Kingdom of",2014,42.63
+BHR,"Bahrain, Kingdom of",2015,63.18
+BHR,"Bahrain, Kingdom of",2016,77.367
+BHR,"Bahrain, Kingdom of",2017,84.029
+BHR,"Bahrain, Kingdom of",2018,90.384
+BHR,"Bahrain, Kingdom of",2019,97.129
+BHR,"Bahrain, Kingdom of",2020,125.7
+BHR,"Bahrain, Kingdom of",2021,122.3
+BHR,"Bahrain, Kingdom of",2022,111.648
+BHR,"Bahrain, Kingdom of",2023,123.02
+BHR,"Bahrain, Kingdom of",2024,133.67
+BHR,"Bahrain, Kingdom of",2025,144.264
+BHR,"Bahrain, Kingdom of",2026,162.845
+BHR,"Bahrain, Kingdom of",2027,150.327
+BHR,"Bahrain, Kingdom of",2028,151.971
+BHR,"Bahrain, Kingdom of",2029,155.146
+BHR,"Bahrain, Kingdom of",2030,158.66
+DJI,Djibouti,2010,27.884
+DJI,Djibouti,2011,25.682
+DJI,Djibouti,2012,25.05
+DJI,Djibouti,2013,24.573
+DJI,Djibouti,2014,26.856
+DJI,Djibouti,2015,40.26
+DJI,Djibouti,2016,45.923
+DJI,Djibouti,2017,47.99
+DJI,Djibouti,2018,47.462
+DJI,Djibouti,2019,41.125
+DJI,Djibouti,2020,42.058
+DJI,Djibouti,2021,40.278
+DJI,Djibouti,2022,38.298
+DJI,Djibouti,2023,35.607
+DJI,Djibouti,2024,33.957
+DJI,Djibouti,2025,31.333
+DJI,Djibouti,2026,28.726
+DJI,Djibouti,2027,25.854
+DJI,Djibouti,2028,23.314
+DJI,Djibouti,2029,20.451
+DJI,Djibouti,2030,17.86
+EGY,"Egypt, Arab Republic of",2010,69.59
+EGY,"Egypt, Arab Republic of",2011,72.83
+EGY,"Egypt, Arab Republic of",2012,69.862
+EGY,"Egypt, Arab Republic of",2013,79.812
+EGY,"Egypt, Arab Republic of",2014,80.874
+EGY,"Egypt, Arab Republic of",2015,83.754
+EGY,"Egypt, Arab Republic of",2016,91.586
+EGY,"Egypt, Arab Republic of",2017,97.8
+EGY,"Egypt, Arab Republic of",2018,87.949
+EGY,"Egypt, Arab Republic of",2019,80.092
+EGY,"Egypt, Arab Republic of",2020,86.222
+EGY,"Egypt, Arab Republic of",2021,89.903
+EGY,"Egypt, Arab Republic of",2022,88.534
+EGY,"Egypt, Arab Republic of",2023,95.93
+EGY,"Egypt, Arab Republic of",2024,90.926
+EGY,"Egypt, Arab Republic of",2025,86.833
+EGY,"Egypt, Arab Republic of",2026,83.979
+EGY,"Egypt, Arab Republic of",2027,82.922
+EGY,"Egypt, Arab Republic of",2028,81.358
+EGY,"Egypt, Arab Republic of",2029,77.988
+EGY,"Egypt, Arab Republic of",2030,74.979
+GEO,Georgia,2010,31.448
+GEO,Georgia,2011,27.687
+GEO,Georgia,2012,28.123
+GEO,Georgia,2013,28.942
+GEO,Georgia,2014,30.335
+GEO,Georgia,2015,36.015
+GEO,Georgia,2016,39.465
+GEO,Georgia,2017,38.894
+GEO,Georgia,2018,38.221
+GEO,Georgia,2019,40.049
+GEO,Georgia,2020,59.559
+GEO,Georgia,2021,49.094
+GEO,Georgia,2022,39.199
+GEO,Georgia,2023,38.733
+GEO,Georgia,2024,35.497
+GEO,Georgia,2025,34.266
+GEO,Georgia,2026,33.059
+GEO,Georgia,2027,32.39
+GEO,Georgia,2028,32.145
+GEO,Georgia,2029,31.673
+GEO,Georgia,2030,31.533
+IRN,"Iran, Islamic Republic of",2010,12.768
+IRN,"Iran, Islamic Republic of",2011,10.618
+IRN,"Iran, Islamic Republic of",2012,11.746
+IRN,"Iran, Islamic Republic of",2013,10.183
+IRN,"Iran, Islamic Republic of",2014,10.902
+IRN,"Iran, Islamic Republic of",2015,32.065
+IRN,"Iran, Islamic Republic of",2016,45.945
+IRN,"Iran, Islamic Republic of",2017,43.184
+IRN,"Iran, Islamic Republic of",2018,41.586
+IRN,"Iran, Islamic Republic of",2019,44.619
+IRN,"Iran, Islamic Republic of",2020,47.099
+IRN,"Iran, Islamic Republic of",2021,39.914
+IRN,"Iran, Islamic Republic of",2022,34.453
+IRN,"Iran, Islamic Republic of",2023,29.643
+IRN,"Iran, Islamic Republic of",2024,31.229
+IRN,"Iran, Islamic Republic of",2025,35.578
+IRN,"Iran, Islamic Republic of",2026,39.141
+IRN,"Iran, Islamic Republic of",2027,40.206
+IRN,"Iran, Islamic Republic of",2028,40.812
+IRN,"Iran, Islamic Republic of",2029,41.674
+IRN,"Iran, Islamic Republic of",2030,42.72
+IRQ,Iraq,2010,53.533
+IRQ,Iraq,2011,40.719
+IRQ,Iraq,2012,34.782
+IRQ,Iraq,2013,31.987
+IRQ,Iraq,2014,27.565
+IRQ,Iraq,2015,48.335
+IRQ,Iraq,2016,60.301
+IRQ,Iraq,2017,55.874
+IRQ,Iraq,2018,44.363
+IRQ,Iraq,2019,41.712
+IRQ,Iraq,2020,72.455
+IRQ,Iraq,2021,54.715
+IRQ,Iraq,2022,38.974
+IRQ,Iraq,2023,42.078
+IRQ,Iraq,2024,45.651
+IRQ,Iraq,2025,52.786
+IRQ,Iraq,2026,71.09
+IRQ,Iraq,2027,65.201
+IRQ,Iraq,2028,62.847
+IRQ,Iraq,2029,65.275
+IRQ,Iraq,2030,68.659
+JOR,Jordan,2010,53.398
+JOR,Jordan,2011,56.143
+JOR,Jordan,2012,64.007
+JOR,Jordan,2013,68.761
+JOR,Jordan,2014,68.189
+JOR,Jordan,2015,71.381
+JOR,Jordan,2016,70.704
+JOR,Jordan,2017,69.132
+JOR,Jordan,2018,67.944
+JOR,Jordan,2019,69.376
+JOR,Jordan,2020,77.866
+JOR,Jordan,2021,79.899
+JOR,Jordan,2022,80.709
+JOR,Jordan,2023,81.031
+JOR,Jordan,2024,82.122
+JOR,Jordan,2025,83.579
+JOR,Jordan,2026,82.461
+JOR,Jordan,2027,81.43
+JOR,Jordan,2028,79.934
+JOR,Jordan,2029,78.35
+JOR,Jordan,2030,76.848
+KAZ,"Kazakhstan, Republic of",2010,10.683
+KAZ,"Kazakhstan, Republic of",2011,10.161
+KAZ,"Kazakhstan, Republic of",2012,12.125
+KAZ,"Kazakhstan, Republic of",2013,12.603
+KAZ,"Kazakhstan, Republic of",2014,14.496
+KAZ,"Kazakhstan, Republic of",2015,21.882
+KAZ,"Kazakhstan, Republic of",2016,19.677
+KAZ,"Kazakhstan, Republic of",2017,19.869
+KAZ,"Kazakhstan, Republic of",2018,20.259
+KAZ,"Kazakhstan, Republic of",2019,19.944
+KAZ,"Kazakhstan, Republic of",2020,26.357
+KAZ,"Kazakhstan, Republic of",2021,25.1
+KAZ,"Kazakhstan, Republic of",2022,23.524
+KAZ,"Kazakhstan, Republic of",2023,22.982
+KAZ,"Kazakhstan, Republic of",2024,24.377
+KAZ,"Kazakhstan, Republic of",2025,24.274
+KAZ,"Kazakhstan, Republic of",2026,23.816
+KAZ,"Kazakhstan, Republic of",2027,25.14
+KAZ,"Kazakhstan, Republic of",2028,26.903
+KAZ,"Kazakhstan, Republic of",2029,28.315
+KAZ,"Kazakhstan, Republic of",2030,29.015
+KWT,Kuwait,2010,6.161
+KWT,Kuwait,2011,4.641
+KWT,Kuwait,2012,3.602
+KWT,Kuwait,2013,3.092
+KWT,Kuwait,2014,3.429
+KWT,Kuwait,2015,4.604
+KWT,Kuwait,2016,9.884
+KWT,Kuwait,2017,19.619
+KWT,Kuwait,2018,14.262
+KWT,Kuwait,2019,10.517
+KWT,Kuwait,2020,10.23
+KWT,Kuwait,2021,7.197
+KWT,Kuwait,2022,2.951
+KWT,Kuwait,2023,3.133
+KWT,Kuwait,2024,2.911
+KWT,Kuwait,2025,14.648
+KWT,Kuwait,2026,26.572
+KWT,Kuwait,2027,28.479
+KWT,Kuwait,2028,31.841
+KWT,Kuwait,2029,34.724
+KWT,Kuwait,2030,36.543
+KGZ,Kyrgyz Republic,2010,59.699
+KGZ,Kyrgyz Republic,2011,50.056
+KGZ,Kyrgyz Republic,2012,50.478
+KGZ,Kyrgyz Republic,2013,47.125
+KGZ,Kyrgyz Republic,2014,53.597
+KGZ,Kyrgyz Republic,2015,67.087
+KGZ,Kyrgyz Republic,2016,59.073
+KGZ,Kyrgyz Republic,2017,58.786
+KGZ,Kyrgyz Republic,2018,54.818
+KGZ,Kyrgyz Republic,2019,48.848
+KGZ,Kyrgyz Republic,2020,63.643
+KGZ,Kyrgyz Republic,2021,56.201
+KGZ,Kyrgyz Republic,2022,46.822
+KGZ,Kyrgyz Republic,2023,41.95
+KGZ,Kyrgyz Republic,2024,36.23
+KGZ,Kyrgyz Republic,2025,39.448
+KGZ,Kyrgyz Republic,2026,34.008
+KGZ,Kyrgyz Republic,2027,32.243
+KGZ,Kyrgyz Republic,2028,31.381
+KGZ,Kyrgyz Republic,2029,30.808
+KGZ,Kyrgyz Republic,2030,31.109
+LBN,Lebanon,2010,136.829
+LBN,Lebanon,2011,134.386
+LBN,Lebanon,2012,131.057
+LBN,Lebanon,2013,135.437
+LBN,Lebanon,2014,138.479
+LBN,Lebanon,2015,140.944
+LBN,Lebanon,2016,147.942
+LBN,Lebanon,2017,150.405
+LBN,Lebanon,2018,153.987
+LBN,Lebanon,2019,171.916
+LBN,Lebanon,2020,158.119
+LBN,Lebanon,2021,357.451
+LBN,Lebanon,2022,260.317
+LBN,Lebanon,2023,175.563
+LBN,Lebanon,2024,152.002
+LBN,Lebanon,2025,139.414
+LBY,Libya,2010,11.988
+LBY,Libya,2011,4.179
+LBY,Libya,2012,2.669
+LBY,Libya,2013,25.889
+LBY,Libya,2014,60.204
+LBY,Libya,2015,69.405
+LBY,Libya,2016,89.464
+LBY,Libya,2017,91.823
+LBY,Libya,2018,95.885
+LBY,Libya,2019,110.33
+LBY,Libya,2020,238.013
+LBY,Libya,2021,98.373
+LBY,Libya,2022,77.591
+LBY,Libya,2023,91.595
+LBY,Libya,2024,115.308
+LBY,Libya,2025,153.796
+LBY,Libya,2026,125.189
+LBY,Libya,2027,132.139
+LBY,Libya,2028,149.157
+LBY,Libya,2029,158.64
+LBY,Libya,2030,166.516
+MRT,"Mauritania, Islamic Republic of",2010,43.947
+MRT,"Mauritania, Islamic Republic of",2011,38.839
+MRT,"Mauritania, Islamic Republic of",2012,39.317
+MRT,"Mauritania, Islamic Republic of",2013,40.734
+MRT,"Mauritania, Islamic Republic of",2014,49.542
+MRT,"Mauritania, Islamic Republic of",2015,59.888
+MRT,"Mauritania, Islamic Republic of",2016,57.554
+MRT,"Mauritania, Islamic Republic of",2017,55.664
+MRT,"Mauritania, Islamic Republic of",2018,59.182
+MRT,"Mauritania, Islamic Republic of",2019,57.687
+MRT,"Mauritania, Islamic Republic of",2020,56.489
+MRT,"Mauritania, Islamic Republic of",2021,54.45
+MRT,"Mauritania, Islamic Republic of",2022,50.124
+MRT,"Mauritania, Islamic Republic of",2023,48.599
+MRT,"Mauritania, Islamic Republic of",2024,45.23
+MRT,"Mauritania, Islamic Republic of",2025,40.381
+MRT,"Mauritania, Islamic Republic of",2026,38.317
+MRT,"Mauritania, Islamic Republic of",2027,38.518
+MRT,"Mauritania, Islamic Republic of",2028,38.188
+MRT,"Mauritania, Islamic Republic of",2029,38.287
+MRT,"Mauritania, Islamic Republic of",2030,39.124
+MAR,Morocco,2010,45.276
+MAR,Morocco,2011,48.555
+MAR,Morocco,2012,52.282
+MAR,Morocco,2013,57.076
+MAR,Morocco,2014,58.564
+MAR,Morocco,2015,58.394
+MAR,Morocco,2016,60.084
+MAR,Morocco,2017,60.261
+MAR,Morocco,2018,60.458
+MAR,Morocco,2019,60.27
+MAR,Morocco,2020,72.245
+MAR,Morocco,2021,69.351
+MAR,Morocco,2022,71.372
+MAR,Morocco,2023,68.433
+MAR,Morocco,2024,66.989
+MAR,Morocco,2025,66.56
+MAR,Morocco,2026,66.617
+MAR,Morocco,2027,66.153
+MAR,Morocco,2028,65.252
+MAR,Morocco,2029,63.878
+MAR,Morocco,2030,62.628
+OMN,Oman,2010,5.462
+OMN,Oman,2011,4.442
+OMN,Oman,2012,4.586
+OMN,Oman,2013,4.661
+OMN,Oman,2014,4.039
+OMN,Oman,2015,13.857
+OMN,Oman,2016,29.338
+OMN,Oman,2017,40.106
+OMN,Oman,2018,44.691
+OMN,Oman,2019,52.464
+OMN,Oman,2020,67.902
+OMN,Oman,2021,61.873
+OMN,Oman,2022,41.673
+OMN,Oman,2023,37.392
+OMN,Oman,2024,35.452
+OMN,Oman,2025,34.674
+OMN,Oman,2026,31.066
+OMN,Oman,2027,29.782
+OMN,Oman,2028,30.114
+OMN,Oman,2029,29.825
+OMN,Oman,2030,29.369
+PAK,Pakistan,2010,56.716
+PAK,Pakistan,2011,56.151
+PAK,Pakistan,2012,58.364
+PAK,Pakistan,2013,59.231
+PAK,Pakistan,2014,58.783
+PAK,Pakistan,2015,59.063
+PAK,Pakistan,2016,62.065
+PAK,Pakistan,2017,62.142
+PAK,Pakistan,2018,66.321
+PAK,Pakistan,2019,78.712
+PAK,Pakistan,2020,80.805
+PAK,Pakistan,2021,74.749
+PAK,Pakistan,2022,77.318
+PAK,Pakistan,2023,78.508
+PAK,Pakistan,2024,70.28
+PAK,Pakistan,2025,72.767
+PAK,Pakistan,2026,69.848
+PAK,Pakistan,2027,67.72
+PAK,Pakistan,2028,64.508
+PAK,Pakistan,2029,61.337
+PAK,Pakistan,2030,59.554
+QAT,Qatar,2010,30.425
+QAT,Qatar,2011,33.474
+QAT,Qatar,2012,32.118
+QAT,Qatar,2013,30.883
+QAT,Qatar,2014,24.912
+QAT,Qatar,2015,35.547
+QAT,Qatar,2016,46.707
+QAT,Qatar,2017,51.569
+QAT,Qatar,2018,52.177
+QAT,Qatar,2019,62.087
+QAT,Qatar,2020,72.614
+QAT,Qatar,2021,58.396
+QAT,Qatar,2022,42.565
+QAT,Qatar,2023,42.806
+QAT,Qatar,2024,41.401
+QAT,Qatar,2025,42.465
+QAT,Qatar,2026,46.396
+QAT,Qatar,2027,39.529
+QAT,Qatar,2028,37.606
+QAT,Qatar,2029,36.806
+QAT,Qatar,2030,35.992
+SAU,Saudi Arabia,2010,8.426
+SAU,Saudi Arabia,2011,5.309
+SAU,Saudi Arabia,2012,2.972
+SAU,Saudi Arabia,2013,2.083
+SAU,Saudi Arabia,2014,1.501
+SAU,Saudi Arabia,2015,5.472
+SAU,Saudi Arabia,2016,12.248
+SAU,Saudi Arabia,2017,15.946
+SAU,Saudi Arabia,2018,16.843
+SAU,Saudi Arabia,2019,20.338
+SAU,Saudi Arabia,2020,29.663
+SAU,Saudi Arabia,2021,25.455
+SAU,Saudi Arabia,2022,21.308
+SAU,Saudi Arabia,2023,22.984
+SAU,Saudi Arabia,2024,25.854
+SAU,Saudi Arabia,2025,31.806
+SAU,Saudi Arabia,2026,35.439
+SAU,Saudi Arabia,2027,37.311
+SAU,Saudi Arabia,2028,40.18
+SAU,Saudi Arabia,2029,43.062
+SAU,Saudi Arabia,2030,45.882
+SDN,Sudan,2010,74.568
+SDN,Sudan,2011,78.113
+SDN,Sudan,2012,117.671
+SDN,Sudan,2013,105.752
+SDN,Sudan,2014,84.426
+SDN,Sudan,2015,93.196
+SDN,Sudan,2016,109.93
+SDN,Sudan,2017,149.539
+SDN,Sudan,2018,209.809
+SDN,Sudan,2019,216.501
+SDN,Sudan,2020,278.771
+SDN,Sudan,2021,191.291
+SDN,Sudan,2022,188.965
+SDN,Sudan,2023,286.929
+SDN,Sudan,2024,282.263
+SDN,Sudan,2025,204.399
+SDN,Sudan,2026,334.411
+SDN,Sudan,2027,274.123
+SDN,Sudan,2028,235.549
+SDN,Sudan,2029,225.169
+SDN,Sudan,2030,212.007
+SYR,Syrian Arab Republic,2010,30.024
+TJK,"Tajikistan, Republic of",2010,36.838
+TJK,"Tajikistan, Republic of",2011,35.512
+TJK,"Tajikistan, Republic of",2012,32.462
+TJK,"Tajikistan, Republic of",2013,29.292
+TJK,"Tajikistan, Republic of",2014,27.892
+TJK,"Tajikistan, Republic of",2015,35.019
+TJK,"Tajikistan, Republic of",2016,42.179
+TJK,"Tajikistan, Republic of",2017,46.3
+TJK,"Tajikistan, Republic of",2018,46.295
+TJK,"Tajikistan, Republic of",2019,43.207
+TJK,"Tajikistan, Republic of",2020,50.94
+TJK,"Tajikistan, Republic of",2021,42.013
+TJK,"Tajikistan, Republic of",2022,31.793
+TJK,"Tajikistan, Republic of",2023,29.947
+TJK,"Tajikistan, Republic of",2024,24.906
+TJK,"Tajikistan, Republic of",2025,18.602
+TJK,"Tajikistan, Republic of",2026,18.255
+TJK,"Tajikistan, Republic of",2027,18.661
+TJK,"Tajikistan, Republic of",2028,19.719
+TJK,"Tajikistan, Republic of",2029,20.7
+TJK,"Tajikistan, Republic of",2030,21.51
+TUN,Tunisia,2010,38.803
+TUN,Tunisia,2011,43.336
+TUN,Tunisia,2012,49.04
+TUN,Tunisia,2013,45.628
+TUN,Tunisia,2014,50.733
+TUN,Tunisia,2015,52.401
+TUN,Tunisia,2016,58.908
+TUN,Tunisia,2017,67.099
+TUN,Tunisia,2018,72.908
+TUN,Tunisia,2019,67.297
+TUN,Tunisia,2020,77.708
+TUN,Tunisia,2021,79.728
+TUN,Tunisia,2022,82.985
+TUN,Tunisia,2023,83.982
+TUN,Tunisia,2024,85.61
+TUN,Tunisia,2025,81.739
+TUN,Tunisia,2026,86.119
+TUN,Tunisia,2027,89.825
+TUN,Tunisia,2028,90.863
+TUN,Tunisia,2029,90.781
+TUN,Tunisia,2030,89.656
+TKM,Turkmenistan,2010,7.036
+TKM,Turkmenistan,2011,14.758
+TKM,Turkmenistan,2012,17.943
+TKM,Turkmenistan,2013,20.351
+TKM,Turkmenistan,2014,15.971
+TKM,Turkmenistan,2015,18.951
+TKM,Turkmenistan,2016,21.083
+TKM,Turkmenistan,2017,24.695
+TKM,Turkmenistan,2018,22.515
+TKM,Turkmenistan,2019,17.721
+TKM,Turkmenistan,2020,15.357
+TKM,Turkmenistan,2021,12.286
+TKM,Turkmenistan,2022,7.138
+TKM,Turkmenistan,2023,5.459
+TKM,Turkmenistan,2024,4.112
+TKM,Turkmenistan,2025,3.074
+TKM,Turkmenistan,2026,2.936
+TKM,Turkmenistan,2027,2.803
+TKM,Turkmenistan,2028,2.677
+TKM,Turkmenistan,2029,2.557
+TKM,Turkmenistan,2030,2.493
+ARE,United Arab Emirates,2010,18.338
+ARE,United Arab Emirates,2011,20.407
+ARE,United Arab Emirates,2012,20.227
+ARE,United Arab Emirates,2013,15.252
+ARE,United Arab Emirates,2014,13.466
+ARE,United Arab Emirates,2015,15.611
+ARE,United Arab Emirates,2016,18.638
+ARE,United Arab Emirates,2017,21.167
+ARE,United Arab Emirates,2018,20.675
+ARE,United Arab Emirates,2019,25.817
+ARE,United Arab Emirates,2020,30.118
+ARE,United Arab Emirates,2021,35.667
+ARE,United Arab Emirates,2022,31.513
+ARE,United Arab Emirates,2023,31.909
+ARE,United Arab Emirates,2024,33.222
+ARE,United Arab Emirates,2025,33.863
+ARE,United Arab Emirates,2026,32.756
+ARE,United Arab Emirates,2027,30.797
+ARE,United Arab Emirates,2028,29.018
+ARE,United Arab Emirates,2029,27.369
+ARE,United Arab Emirates,2030,26.952
+UZB,"Uzbekistan, Republic of",2010,5.922
+UZB,"Uzbekistan, Republic of",2011,5.652
+UZB,"Uzbekistan, Republic of",2012,6.057
+UZB,"Uzbekistan, Republic of",2013,5.513
+UZB,"Uzbekistan, Republic of",2014,5.39
+UZB,"Uzbekistan, Republic of",2015,5.938
+UZB,"Uzbekistan, Republic of",2016,7.208
+UZB,"Uzbekistan, Republic of",2017,17.264
+UZB,"Uzbekistan, Republic of",2018,16.709
+UZB,"Uzbekistan, Republic of",2019,24.335
+UZB,"Uzbekistan, Republic of",2020,31.904
+UZB,"Uzbekistan, Republic of",2021,30.228
+UZB,"Uzbekistan, Republic of",2022,29.172
+UZB,"Uzbekistan, Republic of",2023,30.719
+UZB,"Uzbekistan, Republic of",2024,30.936
+UZB,"Uzbekistan, Republic of",2025,28.585
+UZB,"Uzbekistan, Republic of",2026,27.574
+UZB,"Uzbekistan, Republic of",2027,26.43
+UZB,"Uzbekistan, Republic of",2028,25.601
+UZB,"Uzbekistan, Republic of",2029,25.043
+UZB,"Uzbekistan, Republic of",2030,25.044
+WBG,West Bank and Gaza,2010,22.718
+WBG,West Bank and Gaza,2011,26.285
+WBG,West Bank and Gaza,2012,29.801
+WBG,West Bank and Gaza,2013,30.231
+WBG,West Bank and Gaza,2014,33.952
+WBG,West Bank and Gaza,2015,37.071
+WBG,West Bank and Gaza,2016,31.027
+WBG,West Bank and Gaza,2017,31.785
+WBG,West Bank and Gaza,2018,33.145
+WBG,West Bank and Gaza,2019,34.469
+WBG,West Bank and Gaza,2020,47.08
+WBG,West Bank and Gaza,2021,50.176
+WBG,West Bank and Gaza,2022,47.121
+WBG,West Bank and Gaza,2023,46.455
+WBG,West Bank and Gaza,2024,56.133
+WBG,West Bank and Gaza,2025,55.88
+AGO,Angola,2010,32.594
+AGO,Angola,2011,26.318
+AGO,Angola,2012,23.805
+AGO,Angola,2013,29.473
+AGO,Angola,2014,35.274
+AGO,Angola,2015,50.386
+AGO,Angola,2016,65.692
+AGO,Angola,2017,59.607
+AGO,Angola,2018,81.636
+AGO,Angola,2019,100.799
+AGO,Angola,2020,119.839
+AGO,Angola,2021,75.503
+AGO,Angola,2022,57.427
+AGO,Angola,2023,75.739
+AGO,Angola,2024,54.992
+AGO,Angola,2025,52.869
+AGO,Angola,2026,51.493
+AGO,Angola,2027,53.348
+AGO,Angola,2028,53.023
+AGO,Angola,2029,53.539
+AGO,Angola,2030,54.081
+BEN,Benin,2010,21.0
+BEN,Benin,2011,21.86
+BEN,Benin,2012,19.54
+BEN,Benin,2013,18.504
+BEN,Benin,2014,22.282
+BEN,Benin,2015,30.9
+BEN,Benin,2016,35.923
+BEN,Benin,2017,39.384
+BEN,Benin,2018,40.828
+BEN,Benin,2019,40.375
+BEN,Benin,2020,46.142
+BEN,Benin,2021,55.567
+BEN,Benin,2022,59.735
+BEN,Benin,2023,61.324
+BEN,Benin,2024,60.527
+BEN,Benin,2025,59.302
+BEN,Benin,2026,58.138
+BEN,Benin,2027,56.451
+BEN,Benin,2028,54.729
+BEN,Benin,2029,53.131
+BEN,Benin,2030,51.656
+BWA,Botswana,2010,26.547
+BWA,Botswana,2011,27.892
+BWA,Botswana,2012,26.448
+BWA,Botswana,2013,23.774
+BWA,Botswana,2014,23.936
+BWA,Botswana,2015,24.453
+BWA,Botswana,2016,22.341
+BWA,Botswana,2017,19.591
+BWA,Botswana,2018,19.641
+BWA,Botswana,2019,21.51
+BWA,Botswana,2020,23.504
+BWA,Botswana,2021,22.312
+BWA,Botswana,2022,20.003
+BWA,Botswana,2023,22.494
+BWA,Botswana,2024,30.457
+BWA,Botswana,2025,33.964
+BWA,Botswana,2026,40.263
+BWA,Botswana,2027,45.457
+BWA,Botswana,2028,49.945
+BWA,Botswana,2029,54.432
+BWA,Botswana,2030,59.084
+BFA,Burkina Faso,2010,23.694
+BFA,Burkina Faso,2011,24.504
+BFA,Burkina Faso,2012,25.211
+BFA,Burkina Faso,2013,25.901
+BFA,Burkina Faso,2014,26.086
+BFA,Burkina Faso,2015,31.252
+BFA,Burkina Faso,2016,32.854
+BFA,Burkina Faso,2017,33.885
+BFA,Burkina Faso,2018,38.114
+BFA,Burkina Faso,2019,41.734
+BFA,Burkina Faso,2020,45.002
+BFA,Burkina Faso,2021,55.479
+BFA,Burkina Faso,2022,59.165
+BFA,Burkina Faso,2023,56.818
+BFA,Burkina Faso,2024,57.247
+BFA,Burkina Faso,2025,53.172
+BFA,Burkina Faso,2026,50.975
+BFA,Burkina Faso,2027,50.937
+BFA,Burkina Faso,2028,50.983
+BFA,Burkina Faso,2029,50.4
+BFA,Burkina Faso,2030,49.961
+BDI,Burundi,2010,46.912
+BDI,Burundi,2011,42.662
+BDI,Burundi,2012,41.424
+BDI,Burundi,2013,37.864
+BDI,Burundi,2014,37.944
+BDI,Burundi,2015,39.926
+BDI,Burundi,2016,46.112
+BDI,Burundi,2017,46.919
+BDI,Burundi,2018,52.979
+BDI,Burundi,2019,60.092
+BDI,Burundi,2020,65.9
+BDI,Burundi,2021,66.359
+BDI,Burundi,2022,68.479
+BDI,Burundi,2023,60.382
+BDI,Burundi,2024,53.828
+BDI,Burundi,2025,42.008
+BDI,Burundi,2026,40.425
+BDI,Burundi,2027,41.096
+BDI,Burundi,2028,39.087
+BDI,Burundi,2029,37.599
+BDI,Burundi,2030,37.853
+CPV,Cabo Verde,2010,61.159
+CPV,Cabo Verde,2011,64.454
+CPV,Cabo Verde,2012,70.39
+CPV,Cabo Verde,2013,106.74
+CPV,Cabo Verde,2014,117.0
+CPV,Cabo Verde,2015,125.226
+CPV,Cabo Verde,2016,123.867
+CPV,Cabo Verde,2017,123.363
+CPV,Cabo Verde,2018,127.218
+CPV,Cabo Verde,2019,123.489
+CPV,Cabo Verde,2020,168.153
+CPV,Cabo Verde,2021,168.436
+CPV,Cabo Verde,2022,144.6
+CPV,Cabo Verde,2023,134.33
+CPV,Cabo Verde,2024,127.127
+CPV,Cabo Verde,2025,115.415
+CPV,Cabo Verde,2026,109.947
+CPV,Cabo Verde,2027,103.605
+CPV,Cabo Verde,2028,97.67
+CPV,Cabo Verde,2029,92.321
+CPV,Cabo Verde,2030,86.432
+CMR,Cameroon,2010,13.989
+CMR,Cameroon,2011,15.864
+CMR,Cameroon,2012,14.874
+CMR,Cameroon,2013,17.472
+CMR,Cameroon,2014,20.707
+CMR,Cameroon,2015,31.612
+CMR,Cameroon,2016,32.108
+CMR,Cameroon,2017,36.539
+CMR,Cameroon,2018,38.335
+CMR,Cameroon,2019,41.597
+CMR,Cameroon,2020,44.892
+CMR,Cameroon,2021,47.154
+CMR,Cameroon,2022,45.579
+CMR,Cameroon,2023,43.56
+CMR,Cameroon,2024,43.414
+CMR,Cameroon,2025,40.487
+CMR,Cameroon,2026,40.065
+CMR,Cameroon,2027,39.076
+CMR,Cameroon,2028,38.125
+CMR,Cameroon,2029,36.752
+CMR,Cameroon,2030,35.145
+CAF,Central African Republic,2010,13.561
+CAF,Central African Republic,2011,12.749
+CAF,Central African Republic,2012,23.225
+CAF,Central African Republic,2013,36.231
+CAF,Central African Republic,2014,39.873
+CAF,Central African Republic,2015,38.467
+CAF,Central African Republic,2016,35.513
+CAF,Central African Republic,2017,34.582
+CAF,Central African Republic,2018,35.34
+CAF,Central African Republic,2019,32.916
+CAF,Central African Republic,2020,29.646
+CAF,Central African Republic,2021,32.343
+CAF,Central African Republic,2022,34.21
+CAF,Central African Republic,2023,38.962
+CAF,Central African Republic,2024,41.62
+CAF,Central African Republic,2025,42.562
+CAF,Central African Republic,2026,43.482
+CAF,Central African Republic,2027,44.469
+CAF,Central African Republic,2028,45.324
+CAF,Central African Republic,2029,46.137
+CAF,Central African Republic,2030,47.066
+TCD,Chad,2010,22.856
+TCD,Chad,2011,22.323
+TCD,Chad,2012,19.968
+TCD,Chad,2013,22.285
+TCD,Chad,2014,29.444
+TCD,Chad,2015,31.312
+TCD,Chad,2016,40.163
+TCD,Chad,2017,39.102
+TCD,Chad,2018,33.84
+TCD,Chad,2019,38.42
+TCD,Chad,2020,41.627
+TCD,Chad,2021,41.664
+TCD,Chad,2022,32.084
+TCD,Chad,2023,32.221
+TCD,Chad,2024,31.44
+TCD,Chad,2025,33.319
+TCD,Chad,2026,31.088
+TCD,Chad,2027,29.631
+TCD,Chad,2028,28.567
+TCD,Chad,2029,27.262
+TCD,Chad,2030,25.898
+COM,"Comoros, Union of the",2010,30.147
+COM,"Comoros, Union of the",2011,27.562
+COM,"Comoros, Union of the",2012,24.956
+COM,"Comoros, Union of the",2013,10.464
+COM,"Comoros, Union of the",2014,12.023
+COM,"Comoros, Union of the",2015,13.615
+COM,"Comoros, Union of the",2016,15.724
+COM,"Comoros, Union of the",2017,19.434
+COM,"Comoros, Union of the",2018,17.516
+COM,"Comoros, Union of the",2019,22.396
+COM,"Comoros, Union of the",2020,25.469
+COM,"Comoros, Union of the",2021,27.87
+COM,"Comoros, Union of the",2022,30.573
+COM,"Comoros, Union of the",2023,32.392
+COM,"Comoros, Union of the",2024,31.889
+COM,"Comoros, Union of the",2025,30.507
+COM,"Comoros, Union of the",2026,34.737
+COM,"Comoros, Union of the",2027,34.09
+COM,"Comoros, Union of the",2028,32.773
+COM,"Comoros, Union of the",2029,30.806
+COM,"Comoros, Union of the",2030,29.438
+COD,"Congo, Democratic Republic of the",2010,31.796
+COD,"Congo, Democratic Republic of the",2011,7.814
+COD,"Congo, Democratic Republic of the",2012,7.584
+COD,"Congo, Democratic Republic of the",2013,8.26
+COD,"Congo, Democratic Republic of the",2014,8.741
+COD,"Congo, Democratic Republic of the",2015,10.212
+COD,"Congo, Democratic Republic of the",2016,10.58
+COD,"Congo, Democratic Republic of the",2017,8.421
+COD,"Congo, Democratic Republic of the",2018,9.191
+COD,"Congo, Democratic Republic of the",2019,9.721
+COD,"Congo, Democratic Republic of the",2020,12.804
+COD,"Congo, Democratic Republic of the",2021,15.58
+COD,"Congo, Democratic Republic of the",2022,16.638
+COD,"Congo, Democratic Republic of the",2023,17.186
+COD,"Congo, Democratic Republic of the",2024,17.254
+COD,"Congo, Democratic Republic of the",2025,20.426
+COD,"Congo, Democratic Republic of the",2026,23.68
+COD,"Congo, Democratic Republic of the",2027,26.907
+COD,"Congo, Democratic Republic of the",2028,28.352
+COD,"Congo, Democratic Republic of the",2029,30.029
+COD,"Congo, Democratic Republic of the",2030,31.494
+COG,"Congo, Republic of",2010,43.487
+COG,"Congo, Republic of",2011,34.39
+COG,"Congo, Republic of",2012,30.198
+COG,"Congo, Republic of",2013,33.937
+COG,"Congo, Republic of",2014,42.308
+COG,"Congo, Republic of",2015,70.935
+COG,"Congo, Republic of",2016,84.453
+COG,"Congo, Republic of",2017,88.479
+COG,"Congo, Republic of",2018,71.223
+COG,"Congo, Republic of",2019,78.49
+COG,"Congo, Republic of",2020,109.98
+COG,"Congo, Republic of",2021,95.671
+COG,"Congo, Republic of",2022,84.07
+COG,"Congo, Republic of",2023,98.263
+COG,"Congo, Republic of",2024,93.779
+COG,"Congo, Republic of",2025,100.422
+COG,"Congo, Republic of",2026,80.549
+COG,"Congo, Republic of",2027,77.605
+COG,"Congo, Republic of",2028,74.556
+COG,"Congo, Republic of",2029,69.456
+COG,"Congo, Republic of",2030,63.511
+CIV,Côte d'Ivoire,2010,45.612
+CIV,Côte d'Ivoire,2011,50.028
+CIV,Côte d'Ivoire,2012,24.693
+CIV,Côte d'Ivoire,2013,24.624
+CIV,Côte d'Ivoire,2014,26.71
+CIV,Côte d'Ivoire,2015,29.172
+CIV,Côte d'Ivoire,2016,31.118
+CIV,Côte d'Ivoire,2017,32.595
+CIV,Côte d'Ivoire,2018,35.317
+CIV,Côte d'Ivoire,2019,37.216
+CIV,Côte d'Ivoire,2020,46.315
+CIV,Côte d'Ivoire,2021,50.165
+CIV,Côte d'Ivoire,2022,56.035
+CIV,Côte d'Ivoire,2023,56.701
+CIV,Côte d'Ivoire,2024,59.46
+CIV,Côte d'Ivoire,2025,57.148
+CIV,Côte d'Ivoire,2026,57.762
+CIV,Côte d'Ivoire,2027,56.93
+CIV,Côte d'Ivoire,2028,55.344
+CIV,Côte d'Ivoire,2029,53.654
+CIV,Côte d'Ivoire,2030,52.173
+GNQ,"Equatorial Guinea, Republic of",2010,7.894
+GNQ,"Equatorial Guinea, Republic of",2011,7.17
+GNQ,"Equatorial Guinea, Republic of",2012,7.097
+GNQ,"Equatorial Guinea, Republic of",2013,6.272
+GNQ,"Equatorial Guinea, Republic of",2014,12.56
+GNQ,"Equatorial Guinea, Republic of",2015,31.657
+GNQ,"Equatorial Guinea, Republic of",2016,41.139
+GNQ,"Equatorial Guinea, Republic of",2017,36.235
+GNQ,"Equatorial Guinea, Republic of",2018,40.569
+GNQ,"Equatorial Guinea, Republic of",2019,43.189
+GNQ,"Equatorial Guinea, Republic of",2020,49.386
+GNQ,"Equatorial Guinea, Republic of",2021,42.293
+GNQ,"Equatorial Guinea, Republic of",2022,29.759
+GNQ,"Equatorial Guinea, Republic of",2023,38.45
+GNQ,"Equatorial Guinea, Republic of",2024,34.976
+GNQ,"Equatorial Guinea, Republic of",2025,35.373
+GNQ,"Equatorial Guinea, Republic of",2026,32.92
+GNQ,"Equatorial Guinea, Republic of",2027,35.959
+GNQ,"Equatorial Guinea, Republic of",2028,38.648
+GNQ,"Equatorial Guinea, Republic of",2029,40.885
+GNQ,"Equatorial Guinea, Republic of",2030,42.282
+ERI,"Eritrea, The State of",2010,201.787
+ERI,"Eritrea, The State of",2011,171.569
+ERI,"Eritrea, The State of",2012,171.577
+ERI,"Eritrea, The State of",2013,232.428
+ERI,"Eritrea, The State of",2014,204.483
+ERI,"Eritrea, The State of",2015,271.409
+ERI,"Eritrea, The State of",2016,251.228
+ERI,"Eritrea, The State of",2017,290.386
+ERI,"Eritrea, The State of",2018,267.092
+ERI,"Eritrea, The State of",2019,260.393
+SWZ,"Eswatini, Kingdom of",2010,14.245
+SWZ,"Eswatini, Kingdom of",2011,14.593
+SWZ,"Eswatini, Kingdom of",2012,14.815
+SWZ,"Eswatini, Kingdom of",2013,15.157
+SWZ,"Eswatini, Kingdom of",2014,14.058
+SWZ,"Eswatini, Kingdom of",2015,15.989
+SWZ,"Eswatini, Kingdom of",2016,20.112
+SWZ,"Eswatini, Kingdom of",2017,21.704
+SWZ,"Eswatini, Kingdom of",2018,26.46
+SWZ,"Eswatini, Kingdom of",2019,30.496
+SWZ,"Eswatini, Kingdom of",2020,37.687
+SWZ,"Eswatini, Kingdom of",2021,37.347
+SWZ,"Eswatini, Kingdom of",2022,39.456
+SWZ,"Eswatini, Kingdom of",2023,39.448
+SWZ,"Eswatini, Kingdom of",2024,40.014
+SWZ,"Eswatini, Kingdom of",2025,44.836
+SWZ,"Eswatini, Kingdom of",2026,52.475
+SWZ,"Eswatini, Kingdom of",2027,54.437
+SWZ,"Eswatini, Kingdom of",2028,54.301
+SWZ,"Eswatini, Kingdom of",2029,53.728
+SWZ,"Eswatini, Kingdom of",2030,51.286
+ETH,"Ethiopia, The Federal Democratic Republic of",2010,39.436
+ETH,"Ethiopia, The Federal Democratic Republic of",2011,44.565
+ETH,"Ethiopia, The Federal Democratic Republic of",2012,39.358
+ETH,"Ethiopia, The Federal Democratic Republic of",2013,44.104
+ETH,"Ethiopia, The Federal Democratic Republic of",2014,44.152
+ETH,"Ethiopia, The Federal Democratic Republic of",2015,50.743
+ETH,"Ethiopia, The Federal Democratic Republic of",2016,51.803
+ETH,"Ethiopia, The Federal Democratic Republic of",2017,55.278
+ETH,"Ethiopia, The Federal Democratic Republic of",2018,58.449
+ETH,"Ethiopia, The Federal Democratic Republic of",2019,54.699
+ETH,"Ethiopia, The Federal Democratic Republic of",2020,53.249
+ETH,"Ethiopia, The Federal Democratic Republic of",2021,53.784
+ETH,"Ethiopia, The Federal Democratic Republic of",2022,46.945
+ETH,"Ethiopia, The Federal Democratic Republic of",2023,38.735
+ETH,"Ethiopia, The Federal Democratic Republic of",2024,33.479
+ETH,"Ethiopia, The Federal Democratic Republic of",2025,43.259
+ETH,"Ethiopia, The Federal Democratic Republic of",2026,40.651
+ETH,"Ethiopia, The Federal Democratic Republic of",2027,37.01
+ETH,"Ethiopia, The Federal Democratic Republic of",2028,34.177
+ETH,"Ethiopia, The Federal Democratic Republic of",2029,31.82
+ETH,"Ethiopia, The Federal Democratic Republic of",2030,29.673
+GAB,Gabon,2010,21.295
+GAB,Gabon,2011,21.425
+GAB,Gabon,2012,21.442
+GAB,Gabon,2013,31.113
+GAB,Gabon,2014,34.063
+GAB,Gabon,2015,44.703
+GAB,Gabon,2016,64.495
+GAB,Gabon,2017,62.926
+GAB,Gabon,2018,62.342
+GAB,Gabon,2019,59.778
+GAB,Gabon,2020,83.04
+GAB,Gabon,2021,72.945
+GAB,Gabon,2022,65.589
+GAB,Gabon,2023,70.586
+GAB,Gabon,2024,70.879
+GAB,Gabon,2025,84.181
+GAB,Gabon,2026,83.739
+GAB,Gabon,2027,92.404
+GAB,Gabon,2028,101.906
+GAB,Gabon,2029,109.486
+GAB,Gabon,2030,116.807
+GMB,"Gambia, The",2010,42.949
+GMB,"Gambia, The",2011,49.241
+GMB,"Gambia, The",2012,49.492
+GMB,"Gambia, The",2013,58.244
+GMB,"Gambia, The",2014,71.086
+GMB,"Gambia, The",2015,69.369
+GMB,"Gambia, The",2016,80.948
+GMB,"Gambia, The",2017,86.979
+GMB,"Gambia, The",2018,83.596
+GMB,"Gambia, The",2019,82.967
+GMB,"Gambia, The",2020,85.888
+GMB,"Gambia, The",2021,83.113
+GMB,"Gambia, The",2022,83.93
+GMB,"Gambia, The",2023,77.37
+GMB,"Gambia, The",2024,75.895
+GMB,"Gambia, The",2025,73.668
+GMB,"Gambia, The",2026,67.434
+GMB,"Gambia, The",2027,70.4
+GMB,"Gambia, The",2028,64.742
+GMB,"Gambia, The",2029,60.109
+GMB,"Gambia, The",2030,55.69
+GHA,Ghana,2010,32.924
+GHA,Ghana,2011,31.221
+GHA,Ghana,2012,35.473
+GHA,Ghana,2013,42.93
+GHA,Ghana,2014,50.111
+GHA,Ghana,2015,53.896
+GHA,Ghana,2016,55.942
+GHA,Ghana,2017,56.984
+GHA,Ghana,2018,61.976
+GHA,Ghana,2019,62.927
+GHA,Ghana,2020,79.089
+GHA,Ghana,2021,86.875
+GHA,Ghana,2022,92.723
+GHA,Ghana,2023,79.092
+GHA,Ghana,2024,70.136
+GHA,Ghana,2025,48.81
+GHA,Ghana,2026,51.691
+GHA,Ghana,2027,50.844
+GHA,Ghana,2028,49.682
+GHA,Ghana,2029,49.032
+GHA,Ghana,2030,48.147
+GIN,Guinea,2010,51.936
+GIN,Guinea,2011,36.097
+GIN,Guinea,2012,16.651
+GIN,Guinea,2013,19.575
+GIN,Guinea,2014,20.125
+GIN,Guinea,2015,27.285
+GIN,Guinea,2016,25.898
+GIN,Guinea,2017,24.656
+GIN,Guinea,2018,26.017
+GIN,Guinea,2019,25.374
+GIN,Guinea,2020,29.018
+GIN,Guinea,2021,27.87
+GIN,Guinea,2022,25.732
+GIN,Guinea,2023,25.926
+GIN,Guinea,2024,32.039
+GIN,Guinea,2025,36.301
+GIN,Guinea,2026,34.756
+GIN,Guinea,2027,31.898
+GIN,Guinea,2028,27.961
+GIN,Guinea,2029,24.368
+GIN,Guinea,2030,22.151
+GNB,Guinea-Bissau,2010,61.726
+GNB,Guinea-Bissau,2011,45.619
+GNB,Guinea-Bissau,2012,47.388
+GNB,Guinea-Bissau,2013,49.645
+GNB,Guinea-Bissau,2014,60.115
+GNB,Guinea-Bissau,2015,56.347
+GNB,Guinea-Bissau,2016,59.095
+GNB,Guinea-Bissau,2017,51.783
+GNB,Guinea-Bissau,2018,59.068
+GNB,Guinea-Bissau,2019,65.129
+GNB,Guinea-Bissau,2020,77.592
+GNB,Guinea-Bissau,2021,78.797
+GNB,Guinea-Bissau,2022,80.69
+GNB,Guinea-Bissau,2023,79.39
+GNB,Guinea-Bissau,2024,82.427
+GNB,Guinea-Bissau,2025,75.105
+GNB,Guinea-Bissau,2026,73.91
+GNB,Guinea-Bissau,2027,72.033
+GNB,Guinea-Bissau,2028,70.082
+GNB,Guinea-Bissau,2029,68.237
+GNB,Guinea-Bissau,2030,66.614
+KEN,Kenya,2010,36.695
+KEN,Kenya,2011,35.687
+KEN,Kenya,2012,37.616
+KEN,Kenya,2013,39.756
+KEN,Kenya,2014,41.281
+KEN,Kenya,2015,45.832
+KEN,Kenya,2016,50.399
+KEN,Kenya,2017,53.866
+KEN,Kenya,2018,56.449
+KEN,Kenya,2019,59.085
+KEN,Kenya,2020,67.959
+KEN,Kenya,2021,68.232
+KEN,Kenya,2022,67.8
+KEN,Kenya,2023,73.405
+KEN,Kenya,2024,67.306
+KEN,Kenya,2025,71.269
+KEN,Kenya,2026,72.913
+KEN,Kenya,2027,73.766
+KEN,Kenya,2028,74.446
+KEN,Kenya,2029,74.429
+KEN,Kenya,2030,74.295
+LSO,"Lesotho, Kingdom of",2010,33.81
+LSO,"Lesotho, Kingdom of",2011,36.171
+LSO,"Lesotho, Kingdom of",2012,39.846
+LSO,"Lesotho, Kingdom of",2013,41.192
+LSO,"Lesotho, Kingdom of",2014,41.507
+LSO,"Lesotho, Kingdom of",2015,45.812
+LSO,"Lesotho, Kingdom of",2016,41.45
+LSO,"Lesotho, Kingdom of",2017,40.992
+LSO,"Lesotho, Kingdom of",2018,48.191
+LSO,"Lesotho, Kingdom of",2019,58.219
+LSO,"Lesotho, Kingdom of",2020,54.69
+LSO,"Lesotho, Kingdom of",2021,57.991
+LSO,"Lesotho, Kingdom of",2022,64.565
+LSO,"Lesotho, Kingdom of",2023,60.951
+LSO,"Lesotho, Kingdom of",2024,52.53
+LSO,"Lesotho, Kingdom of",2025,49.351
+LSO,"Lesotho, Kingdom of",2026,47.475
+LSO,"Lesotho, Kingdom of",2027,48.002
+LSO,"Lesotho, Kingdom of",2028,48.482
+LSO,"Lesotho, Kingdom of",2029,49.174
+LSO,"Lesotho, Kingdom of",2030,50.711
+LBR,Liberia,2010,25.396
+LBR,Liberia,2011,22.519
+LBR,Liberia,2012,20.504
+LBR,Liberia,2013,20.612
+LBR,Liberia,2014,24.332
+LBR,Liberia,2015,24.393
+LBR,Liberia,2016,27.957
+LBR,Liberia,2017,31.767
+LBR,Liberia,2018,36.222
+LBR,Liberia,2019,48.115
+LBR,Liberia,2020,58.453
+LBR,Liberia,2021,53.547
+LBR,Liberia,2022,54.438
+LBR,Liberia,2023,57.16
+LBR,Liberia,2024,56.368
+LBR,Liberia,2025,55.094
+LBR,Liberia,2026,53.958
+LBR,Liberia,2027,55.065
+LBR,Liberia,2028,53.576
+LBR,Liberia,2029,52.847
+LBR,Liberia,2030,52.31
+MDG,"Madagascar, Republic of",2010,32.341
+MDG,"Madagascar, Republic of",2011,29.947
+MDG,"Madagascar, Republic of",2012,30.435
+MDG,"Madagascar, Republic of",2013,36.243
+MDG,"Madagascar, Republic of",2014,37.848
+MDG,"Madagascar, Republic of",2015,44.062
+MDG,"Madagascar, Republic of",2016,40.281
+MDG,"Madagascar, Republic of",2017,40.13
+MDG,"Madagascar, Republic of",2018,42.896
+MDG,"Madagascar, Republic of",2019,41.253
+MDG,"Madagascar, Republic of",2020,52.871
+MDG,"Madagascar, Republic of",2021,49.44
+MDG,"Madagascar, Republic of",2022,49.836
+MDG,"Madagascar, Republic of",2023,52.149
+MDG,"Madagascar, Republic of",2024,49.805
+MDG,"Madagascar, Republic of",2025,47.747
+MDG,"Madagascar, Republic of",2026,49.763
+MDG,"Madagascar, Republic of",2027,50.626
+MDG,"Madagascar, Republic of",2028,50.913
+MDG,"Madagascar, Republic of",2029,50.859
+MDG,"Madagascar, Republic of",2030,49.915
+MWI,Malawi,2010,19.312
+MWI,Malawi,2011,19.983
+MWI,Malawi,2012,28.606
+MWI,Malawi,2013,35.347
+MWI,Malawi,2014,33.515
+MWI,Malawi,2015,35.455
+MWI,Malawi,2016,37.08
+MWI,Malawi,2017,39.975
+MWI,Malawi,2018,40.808
+MWI,Malawi,2019,41.187
+MWI,Malawi,2020,53.858
+MWI,Malawi,2021,66.546
+MWI,Malawi,2022,75.698
+MWI,Malawi,2023,84.529
+MWI,Malawi,2024,86.547
+MWI,Malawi,2025,96.563
+MWI,Malawi,2026,77.955
+MWI,Malawi,2027,75.008
+MWI,Malawi,2028,71.775
+MWI,Malawi,2029,69.62
+MWI,Malawi,2030,68.331
+MLI,Mali,2010,21.751
+MLI,Mali,2011,20.139
+MLI,Mali,2012,21.335
+MLI,Mali,2013,22.178
+MLI,Mali,2014,22.61
+MLI,Mali,2015,25.772
+MLI,Mali,2016,30.125
+MLI,Mali,2017,30.148
+MLI,Mali,2018,31.387
+MLI,Mali,2019,34.295
+MLI,Mali,2020,39.847
+MLI,Mali,2021,43.197
+MLI,Mali,2022,42.946
+MLI,Mali,2023,44.242
+MLI,Mali,2024,43.955
+MLI,Mali,2025,40.307
+MLI,Mali,2026,39.712
+MLI,Mali,2027,39.027
+MLI,Mali,2028,38.905
+MLI,Mali,2029,39.078
+MLI,Mali,2030,39.365
+MUS,Mauritius,2010,54.392
+MUS,Mauritius,2011,54.865
+MUS,Mauritius,2012,54.184
+MUS,Mauritius,2013,56.476
+MUS,Mauritius,2014,59.129
+MUS,Mauritius,2015,63.021
+MUS,Mauritius,2016,62.596
+MUS,Mauritius,2017,61.337
+MUS,Mauritius,2018,63.148
+MUS,Mauritius,2019,81.068
+MUS,Mauritius,2020,91.896
+MUS,Mauritius,2021,86.134
+MUS,Mauritius,2022,81.804
+MUS,Mauritius,2023,81.451
+MUS,Mauritius,2024,86.347
+MUS,Mauritius,2025,86.798
+MUS,Mauritius,2026,87.645
+MUS,Mauritius,2027,88.339
+MUS,Mauritius,2028,88.744
+MUS,Mauritius,2029,88.722
+MUS,Mauritius,2030,88.68
+MOZ,"Mozambique, Republic of",2010,38.551
+MOZ,"Mozambique, Republic of",2011,34.155
+MOZ,"Mozambique, Republic of",2012,36.679
+MOZ,"Mozambique, Republic of",2013,49.482
+MOZ,"Mozambique, Republic of",2014,63.403
+MOZ,"Mozambique, Republic of",2015,86.034
+MOZ,"Mozambique, Republic of",2016,124.808
+MOZ,"Mozambique, Republic of",2017,103.792
+MOZ,"Mozambique, Republic of",2018,105.525
+MOZ,"Mozambique, Republic of",2019,98.262
+MOZ,"Mozambique, Republic of",2020,119.966
+MOZ,"Mozambique, Republic of",2021,101.366
+MOZ,"Mozambique, Republic of",2022,97.307
+MOZ,"Mozambique, Republic of",2023,90.828
+MOZ,"Mozambique, Republic of",2024,91.192
+MOZ,"Mozambique, Republic of",2025,90.294
+MOZ,"Mozambique, Republic of",2026,91.024
+MOZ,"Mozambique, Republic of",2027,98.641
+MOZ,"Mozambique, Republic of",2028,104.82
+MOZ,"Mozambique, Republic of",2029,109.837
+MOZ,"Mozambique, Republic of",2030,108.826
+NAM,Namibia,2010,16.328
+NAM,Namibia,2011,27.45
+NAM,Namibia,2012,24.628
+NAM,Namibia,2013,26.113
+NAM,Namibia,2014,27.572
+NAM,Namibia,2015,42.09
+NAM,Namibia,2016,45.833
+NAM,Namibia,2017,43.829
+NAM,Namibia,2018,48.744
+NAM,Namibia,2019,57.568
+NAM,Namibia,2020,64.297
+NAM,Namibia,2021,69.604
+NAM,Namibia,2022,70.053
+NAM,Namibia,2023,67.244
+NAM,Namibia,2024,68.461
+NAM,Namibia,2025,67.549
+NAM,Namibia,2026,67.545
+NAM,Namibia,2027,67.785
+NAM,Namibia,2028,68.489
+NAM,Namibia,2029,69.183
+NAM,Namibia,2030,70.189
+NER,Niger,2010,15.078
+NER,Niger,2011,14.747
+NER,Niger,2012,18.13
+NER,Niger,2013,19.554
+NER,Niger,2014,22.086
+NER,Niger,2015,29.87
+NER,Niger,2016,32.827
+NER,Niger,2017,36.507
+NER,Niger,2018,37.01
+NER,Niger,2019,39.787
+NER,Niger,2020,44.971
+NER,Niger,2021,51.338
+NER,Niger,2022,50.674
+NER,Niger,2023,51.352
+NER,Niger,2024,48.059
+NER,Niger,2025,45.534
+NER,Niger,2026,46.276
+NER,Niger,2027,45.39
+NER,Niger,2028,44.788
+NER,Niger,2029,44.207
+NER,Niger,2030,43.769
+NGA,Nigeria,2010,6.67
+NGA,Nigeria,2011,12.378
+NGA,Nigeria,2012,12.482
+NGA,Nigeria,2013,12.988
+NGA,Nigeria,2014,15.765
+NGA,Nigeria,2015,14.93
+NGA,Nigeria,2016,17.376
+NGA,Nigeria,2017,18.005
+NGA,Nigeria,2018,20.377
+NGA,Nigeria,2019,21.44
+NGA,Nigeria,2020,25.723
+NGA,Nigeria,2021,26.624
+NGA,Nigeria,2022,29.838
+NGA,Nigeria,2023,36.336
+NGA,Nigeria,2024,39.333
+NGA,Nigeria,2025,36.062
+NGA,Nigeria,2026,34.647
+NGA,Nigeria,2027,32.752
+NGA,Nigeria,2028,32.875
+NGA,Nigeria,2029,32.519
+NGA,Nigeria,2030,32.24
+RWA,Rwanda,2010,19.039
+RWA,Rwanda,2011,18.942
+RWA,Rwanda,2012,19.333
+RWA,Rwanda,2013,27.031
+RWA,Rwanda,2014,29.534
+RWA,Rwanda,2015,33.451
+RWA,Rwanda,2016,41.538
+RWA,Rwanda,2017,46.071
+RWA,Rwanda,2018,49.171
+RWA,Rwanda,2019,52.775
+RWA,Rwanda,2020,66.658
+RWA,Rwanda,2021,66.182
+RWA,Rwanda,2022,59.033
+RWA,Rwanda,2023,61.608
+RWA,Rwanda,2024,63.443
+RWA,Rwanda,2025,64.681
+RWA,Rwanda,2026,63.379
+RWA,Rwanda,2027,63.366
+RWA,Rwanda,2028,63.347
+RWA,Rwanda,2029,62.04
+RWA,Rwanda,2030,60.96
+STP,"São Tomé and Príncipe, Democratic Republic of",2010,82.992
+STP,"São Tomé and Príncipe, Democratic Republic of",2011,86.018
+STP,"São Tomé and Príncipe, Democratic Republic of",2012,59.565
+STP,"São Tomé and Príncipe, Democratic Republic of",2013,76.849
+STP,"São Tomé and Príncipe, Democratic Republic of",2014,92.505
+STP,"São Tomé and Príncipe, Democratic Republic of",2015,101.128
+STP,"São Tomé and Príncipe, Democratic Republic of",2016,104.568
+STP,"São Tomé and Príncipe, Democratic Republic of",2017,92.298
+STP,"São Tomé and Príncipe, Democratic Republic of",2018,95.855
+STP,"São Tomé and Príncipe, Democratic Republic of",2019,98.638
+STP,"São Tomé and Príncipe, Democratic Republic of",2020,90.962
+STP,"São Tomé and Príncipe, Democratic Republic of",2021,85.058
+STP,"São Tomé and Príncipe, Democratic Republic of",2022,86.762
+STP,"São Tomé and Príncipe, Democratic Republic of",2023,73.231
+STP,"São Tomé and Príncipe, Democratic Republic of",2024,69.004
+STP,"São Tomé and Príncipe, Democratic Republic of",2025,59.127
+STP,"São Tomé and Príncipe, Democratic Republic of",2026,55.902
+STP,"São Tomé and Príncipe, Democratic Republic of",2027,54.209
+STP,"São Tomé and Príncipe, Democratic Republic of",2028,52.022
+STP,"São Tomé and Príncipe, Democratic Republic of",2029,49.648
+STP,"São Tomé and Príncipe, Democratic Republic of",2030,46.55
+SEN,Senegal,2010,34.6
+SEN,Senegal,2011,32.877
+SEN,Senegal,2012,34.489
+SEN,Senegal,2013,36.86
+SEN,Senegal,2014,42.366
+SEN,Senegal,2015,44.509
+SEN,Senegal,2016,47.524
+SEN,Senegal,2017,61.139
+SEN,Senegal,2018,61.523
+SEN,Senegal,2019,79.55
+SEN,Senegal,2020,90.514
+SEN,Senegal,2021,98.898
+SEN,Senegal,2022,106.941
+SEN,Senegal,2023,120.578
+SEN,Senegal,2024,136.142
+SEN,Senegal,2025,127.745
+SYC,Seychelles,2010,82.224
+SYC,Seychelles,2011,82.508
+SYC,Seychelles,2012,80.069
+SYC,Seychelles,2013,68.199
+SYC,Seychelles,2014,70.394
+SYC,Seychelles,2015,74.842
+SYC,Seychelles,2016,64.329
+SYC,Seychelles,2017,56.652
+SYC,Seychelles,2018,51.294
+SYC,Seychelles,2019,48.854
+SYC,Seychelles,2020,78.612
+SYC,Seychelles,2021,70.965
+SYC,Seychelles,2022,60.563
+SYC,Seychelles,2023,55.106
+SYC,Seychelles,2024,56.252
+SYC,Seychelles,2025,51.205
+SYC,Seychelles,2026,52.747
+SYC,Seychelles,2027,51.98
+SYC,Seychelles,2028,51.043
+SYC,Seychelles,2029,49.965
+SYC,Seychelles,2030,48.81
+SLE,Sierra Leone,2010,28.936
+SLE,Sierra Leone,2011,25.774
+SLE,Sierra Leone,2012,24.064
+SLE,Sierra Leone,2013,22.291
+SLE,Sierra Leone,2014,26.848
+SLE,Sierra Leone,2015,28.358
+SLE,Sierra Leone,2016,34.749
+SLE,Sierra Leone,2017,44.182
+SLE,Sierra Leone,2018,44.165
+SLE,Sierra Leone,2019,45.274
+SLE,Sierra Leone,2020,46.366
+SLE,Sierra Leone,2021,47.051
+SLE,Sierra Leone,2022,53.959
+SLE,Sierra Leone,2023,49.444
+SLE,Sierra Leone,2024,46.961
+SLE,Sierra Leone,2025,51.356
+SLE,Sierra Leone,2026,50.139
+SLE,Sierra Leone,2027,45.419
+SLE,Sierra Leone,2028,41.692
+SLE,Sierra Leone,2029,38.797
+SLE,Sierra Leone,2030,35.923
+ZAF,South Africa,2010,31.185
+ZAF,South Africa,2011,34.742
+ZAF,South Africa,2012,37.408
+ZAF,South Africa,2013,40.356
+ZAF,South Africa,2014,43.253
+ZAF,South Africa,2015,45.195
+ZAF,South Africa,2016,47.134
+ZAF,South Africa,2017,48.588
+ZAF,South Africa,2018,51.536
+ZAF,South Africa,2019,56.101
+ZAF,South Africa,2020,68.927
+ZAF,South Africa,2021,68.819
+ZAF,South Africa,2022,70.715
+ZAF,South Africa,2023,73.22
+ZAF,South Africa,2024,75.963
+ZAF,South Africa,2025,78.436
+ZAF,South Africa,2026,78.044
+ZAF,South Africa,2027,78.126
+ZAF,South Africa,2028,78.836
+ZAF,South Africa,2029,79.496
+ZAF,South Africa,2030,79.711
+SSD,"South Sudan, Republic of",2012,8.906
+SSD,"South Sudan, Republic of",2013,17.587
+SSD,"South Sudan, Republic of",2014,39.63
+SSD,"South Sudan, Republic of",2015,58.168
+SSD,"South Sudan, Republic of",2016,128.87
+SSD,"South Sudan, Republic of",2017,77.533
+SSD,"South Sudan, Republic of",2018,84.287
+SSD,"South Sudan, Republic of",2019,43.368
+SSD,"South Sudan, Republic of",2020,48.343
+SSD,"South Sudan, Republic of",2021,56.387
+SSD,"South Sudan, Republic of",2022,42.147
+SSD,"South Sudan, Republic of",2023,60.672
+SSD,"South Sudan, Republic of",2024,53.666
+SSD,"South Sudan, Republic of",2025,64.221
+SSD,"South Sudan, Republic of",2026,43.199
+SSD,"South Sudan, Republic of",2027,42.998
+SSD,"South Sudan, Republic of",2028,44.363
+SSD,"South Sudan, Republic of",2029,45.444
+SSD,"South Sudan, Republic of",2030,45.715
+TZA,"Tanzania, United Republic of",2010,27.611
+TZA,"Tanzania, United Republic of",2011,28.431
+TZA,"Tanzania, United Republic of",2012,30.046
+TZA,"Tanzania, United Republic of",2013,32.68
+TZA,"Tanzania, United Republic of",2014,36.409
+TZA,"Tanzania, United Republic of",2015,39.524
+TZA,"Tanzania, United Republic of",2016,39.797
+TZA,"Tanzania, United Republic of",2017,40.109
+TZA,"Tanzania, United Republic of",2018,42.032
+TZA,"Tanzania, United Republic of",2019,40.437
+TZA,"Tanzania, United Republic of",2020,41.269
+TZA,"Tanzania, United Republic of",2021,43.394
+TZA,"Tanzania, United Republic of",2022,44.854
+TZA,"Tanzania, United Republic of",2023,47.804
+TZA,"Tanzania, United Republic of",2024,49.955
+TZA,"Tanzania, United Republic of",2025,49.818
+TZA,"Tanzania, United Republic of",2026,48.132
+TZA,"Tanzania, United Republic of",2027,46.634
+TZA,"Tanzania, United Republic of",2028,45.197
+TZA,"Tanzania, United Republic of",2029,43.938
+TZA,"Tanzania, United Republic of",2030,42.857
+TGO,Togo,2010,33.454
+TGO,Togo,2011,36.977
+TGO,Togo,2012,34.342
+TGO,Togo,2013,41.624
+TGO,Togo,2014,45.287
+TGO,Togo,2015,52.713
+TGO,Togo,2016,59.909
+TGO,Togo,2017,57.106
+TGO,Togo,2018,58.025
+TGO,Togo,2019,54.933
+TGO,Togo,2020,61.407
+TGO,Togo,2021,63.287
+TGO,Togo,2022,62.976
+TGO,Togo,2023,64.012
+TGO,Togo,2024,66.169
+TGO,Togo,2025,64.859
+TGO,Togo,2026,64.659
+TGO,Togo,2027,63.019
+TGO,Togo,2028,61.55
+TGO,Togo,2029,60.173
+TGO,Togo,2030,58.875
+UGA,Uganda,2010,18.355
+UGA,Uganda,2011,17.959
+UGA,Uganda,2012,19.491
+UGA,Uganda,2013,22.08
+UGA,Uganda,2014,24.768
+UGA,Uganda,2015,28.022
+UGA,Uganda,2016,31.332
+UGA,Uganda,2017,33.566
+UGA,Uganda,2018,34.993
+UGA,Uganda,2019,38.04
+UGA,Uganda,2020,46.793
+UGA,Uganda,2021,50.335
+UGA,Uganda,2022,49.894
+UGA,Uganda,2023,50.356
+UGA,Uganda,2024,51.753
+UGA,Uganda,2025,53.21
+UGA,Uganda,2026,55.077
+UGA,Uganda,2027,54.859
+UGA,Uganda,2028,55.102
+UGA,Uganda,2029,56.019
+UGA,Uganda,2030,56.795
+ZMB,Zambia,2010,18.898
+ZMB,Zambia,2011,20.808
+ZMB,Zambia,2012,24.92
+ZMB,Zambia,2013,25.909
+ZMB,Zambia,2014,33.857
+ZMB,Zambia,2015,61.869
+ZMB,Zambia,2016,61.154
+ZMB,Zambia,2017,66.606
+ZMB,Zambia,2018,81.165
+ZMB,Zambia,2019,103.332
+ZMB,Zambia,2020,140.001
+ZMB,Zambia,2021,111.047
+ZMB,Zambia,2022,99.476
+ZMB,Zambia,2023,136.803
+ZMB,Zambia,2024,125.506
+ZMB,Zambia,2025,100.582
+ZMB,Zambia,2026,82.069
+ZMB,Zambia,2027,77.042
+ZMB,Zambia,2028,72.245
+ZMB,Zambia,2029,67.217
+ZMB,Zambia,2030,61.891
+ZWE,Zimbabwe,2010,33.185
+ZWE,Zimbabwe,2011,30.018
+ZWE,Zimbabwe,2012,27.173
+ZWE,Zimbabwe,2013,26.434
+ZWE,Zimbabwe,2014,29.202
+ZWE,Zimbabwe,2015,34.094
+ZWE,Zimbabwe,2016,35.054
+ZWE,Zimbabwe,2017,48.981
+ZWE,Zimbabwe,2018,32.957
+ZWE,Zimbabwe,2019,53.889
+ZWE,Zimbabwe,2020,56.811
+ZWE,Zimbabwe,2021,39.891
+ZWE,Zimbabwe,2022,66.79
+ZWE,Zimbabwe,2023,76.128
+ZWE,Zimbabwe,2024,70.412
+ZWE,Zimbabwe,2025,37.964
+ZWE,Zimbabwe,2026,33.528
+ZWE,Zimbabwe,2027,30.606
+ZWE,Zimbabwe,2028,30.221
+ZWE,Zimbabwe,2029,28.149
+ZWE,Zimbabwe,2030,26.697

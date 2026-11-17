@@ -1,0 +1,145 @@
+iso3,country,year,debt_gdp
+BRN,Brunei Darussalam,2027,1.375
+NRU,"Naoero, Republic of",2027,1.587
+TUV,Tuvalu,2027,2.794
+TKM,Turkmenistan,2027,2.803
+FSM,"Micronesia, Federated States of",2027,7.399
+HTI,Haiti,2027,9.411
+MHL,"Marshall Islands, Republic of the",2027,12.637
+TLS,"Timor-Leste, Democratic Republic of",2027,13.897
+KIR,Kiribati,2027,15.702
+AZE,"Azerbaijan, Republic of",2027,16.357
+TJK,"Tajikistan, Republic of",2027,18.661
+KOS,"Kosovo, Republic of",2027,18.758
+WSM,Samoa,2027,19.278
+RUS,Russian Federation,2027,22.19
+TUR,"Türkiye, Republic of",2027,22.645
+KAZ,"Kazakhstan, Republic of",2027,25.14
+KHM,Cambodia,2027,25.32
+DJI,Djibouti,2027,25.854
+GUY,Guyana,2027,26.037
+VNM,Vietnam,2027,26.208
+UZB,"Uzbekistan, Republic of",2027,26.43
+COD,"Congo, Democratic Republic of the",2027,26.907
+TON,Tonga,2027,28.387
+GTM,Guatemala,2027,28.437
+KWT,Kuwait,2027,28.479
+NIC,Nicaragua,2027,28.77
+PER,Peru,2027,29.04
+TCD,Chad,2027,29.631
+OMN,Oman,2027,29.782
+BLR,"Belarus, Republic of",2027,30.192
+ZWE,Zimbabwe,2027,30.606
+ARE,United Arab Emirates,2027,30.797
+GIN,Guinea,2027,31.898
+KGZ,Kyrgyz Republic,2027,32.243
+GEO,Georgia,2027,32.39
+NGA,Nigeria,2027,32.752
+BIH,Bosnia and Herzegovina,2027,33.662
+COM,"Comoros, Union of the",2027,34.09
+SLB,Solomon Islands,2027,34.134
+GNQ,"Equatorial Guinea, Republic of",2027,35.959
+ETH,"Ethiopia, The Federal Democratic Republic of",2027,37.01
+SAU,Saudi Arabia,2027,37.311
+VUT,Vanuatu,2027,37.544
+PRY,Paraguay,2027,37.927
+MRT,"Mauritania, Islamic Republic of",2027,38.518
+MLI,Mali,2027,39.027
+CMR,Cameroon,2027,39.076
+QAT,Qatar,2027,39.529
+IRN,"Iran, Islamic Republic of",2027,40.206
+BGD,Bangladesh,2027,40.429
+BDI,Burundi,2027,41.096
+IDN,Indonesia,2027,41.555
+PNG,Papua New Guinea,2027,42.017
+HND,Honduras,2027,42.334
+SRB,"Serbia, Republic of",2027,42.914
+SSD,"South Sudan, Republic of",2027,42.998
+MDA,"Moldova, Republic of",2027,43.642
+CAF,Central African Republic,2027,44.469
+CHL,Chile,2027,44.544
+NER,Niger,2027,45.39
+SLE,Sierra Leone,2027,45.419
+BWA,Botswana,2027,45.457
+TZA,"Tanzania, United Republic of",2027,46.634
+LSO,"Lesotho, Kingdom of",2027,48.002
+MNG,Mongolia,2027,48.323
+ARM,"Armenia, Republic of",2027,48.442
+ALB,Albania,2027,48.557
+MDG,"Madagascar, Republic of",2027,50.626
+NPL,Nepal,2027,50.646
+GHA,Ghana,2027,50.844
+BFA,Burkina Faso,2027,50.937
+SYC,Seychelles,2027,51.98
+AGO,Angola,2027,53.348
+STP,"São Tomé and Príncipe, Democratic Republic of",2027,54.209
+SWZ,"Eswatini, Kingdom of",2027,54.437
+MMR,Myanmar,2027,54.586
+MKD,"North Macedonia, Republic of",2027,54.596
+UGA,Uganda,2027,54.859
+LBR,Liberia,2027,55.065
+DOM,Dominican Republic,2027,55.294
+PLW,"Palau, Republic of",2027,55.495
+PAN,Panama,2027,55.943
+ABW,"Aruba, Kingdom of the Netherlands",2027,56.081
+BEN,Benin,2027,56.451
+CIV,Côte d'Ivoire,2027,56.93
+DZA,Algeria,2027,59.12
+PHL,Philippines,2027,60.512
+MNE,Montenegro,2027,61.127
+CRI,Costa Rica,2027,62.795
+COL,Colombia,2027,62.855
+MEX,Mexico,2027,62.895
+TGO,Togo,2027,63.019
+RWA,Rwanda,2027,63.366
+JAM,Jamaica,2027,64.012
+ROU,Romania,2027,64.886
+IRQ,Iraq,2027,65.201
+BHS,"Bahamas, The",2027,65.388
+BLZ,Belize,2027,65.78
+ATG,Antigua and Barbuda,2027,65.838
+MAR,Morocco,2027,66.153
+GRD,Grenada,2027,67.209
+PAK,Pakistan,2027,67.72
+NAM,Namibia,2027,67.785
+THA,Thailand,2027,68.524
+URY,Uruguay,2027,68.7
+MYS,Malaysia,2027,68.753
+KNA,St. Kitts and Nevis,2027,69.244
+GMB,"Gambia, The",2027,70.4
+ARG,Argentina,2027,70.424
+POL,"Poland, Republic of",2027,70.732
+LAO,Lao People's Democratic Republic,2027,71.919
+GNB,Guinea-Bissau,2027,72.033
+SUR,Suriname,2027,72.082
+KEN,Kenya,2027,73.766
+MWI,Malawi,2027,75.008
+ZMB,Zambia,2027,77.042
+COG,"Congo, Republic of",2027,77.605
+ZAF,South Africa,2027,78.126
+LCA,St. Lucia,2027,78.24
+IND,India,2027,81.274
+HUN,Hungary,2027,81.394
+JOR,Jordan,2027,81.43
+FJI,"Fiji, Republic of",2027,81.777
+EGY,"Egypt, Arab Republic of",2027,82.922
+TTO,Trinidad and Tobago,2027,83.139
+MUS,Mauritius,2027,88.339
+BRB,Barbados,2027,88.36
+SLV,El Salvador,2027,89.185
+TUN,Tunisia,2027,89.825
+LKA,Sri Lanka,2027,91.822
+GAB,Gabon,2027,92.404
+BOL,Bolivia,2027,95.122
+DMA,Dominica,2027,97.061
+MOZ,"Mozambique, Republic of",2027,98.641
+BRA,Brazil,2027,99.291
+CPV,Cabo Verde,2027,103.605
+CHN,"China, People's Republic of",2027,109.125
+UKR,Ukraine,2027,110.294
+BTN,Bhutan,2027,116.717
+VCT,St. Vincent and the Grenadines,2027,117.088
+MDV,Maldives,2027,130.306
+LBY,Libya,2027,132.139
+BHR,"Bahrain, Kingdom of",2027,150.327
+SDN,Sudan,2027,274.123
