@@ -1,0 +1,5 @@
+scenario,opening_dbgg_pct_gdp,primary_2027_pct_gdp,nominal_cost_2027,nominal_gdp_growth_2027,other_flows_pct_gdp,closing_dbgg_2027_pct_gdp,status
+archived_with_40bn_pressure,82.5,-0.9752280953,13.0457604339,6.3385795085,0,88.6788186351,archived_reproduced
+archived_without_40bn_pressure,82.5,-0.7,13.0457604339,6.3385795085,0,88.4035905398,conditional
+sep_2026_as_dec_proxy,82.95,-0.7,13.0457604339,6.3385795085,0,88.8822151519,not_a_forecast
+illustrative_dec_2026_83_5,83.5,-0.7,13.0457604339,6.3385795085,0,89.4650103486,not_a_forecast
