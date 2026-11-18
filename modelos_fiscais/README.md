@@ -30,3 +30,8 @@
 - A planilha de gráficos é um artefato de apresentação, não um modelo interativo de projeção.
 
 **Próxima entrega técnica:** publicar o tracker mensal apenas depois de preencher o histórico oficial e reconciliar o cenário de dívida com os exercícios existentes.
+
+## Acompanhamento mensal
+
+- [Estrutura e estado da planilha abaixo da linha](monthly/README.md): histórico BCB, três visões, premissas, reconciliação e validações pendentes.
+- [Reconciliação aritmética 2026–2027](reconciliacao_2026_2027.md): diferenças de ponto inicial, primário e custo de financiamento.
