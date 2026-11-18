@@ -4,6 +4,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [**Modelos fiscais — versões recomendadas e critérios de validação**](modelos_fiscais/README.md): distingue exercícios arquivados, sensibilidades reproduzíveis e tracker mensal ainda não validado.
+
 - [Brasil versus emergentes — FMI/WEO outubro de 2026](analise_internacional/imf_weo_oct2026/README.md): Excel original, painel de dívida/PIB, dois gráficos em PNG/SVG, metodologia e reprodução; 151 países no painel, 144 com projeção para 2027. Universo EMDE, sem filtro de rating.
 - [PAF e necessidades de financiamento 2026–2027](PAF/README.md): fontes oficiais, cálculos e pendências da conciliação; o total de mercado de 2027 ainda está em construção.
 - [Exercícios de primário e dinâmica da dívida](primario_e_divida/README.md): três modelos, planilha original, premissas, fontes, scripts e gráficos reproduzíveis.
