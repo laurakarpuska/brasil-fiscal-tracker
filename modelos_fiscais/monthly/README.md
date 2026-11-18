@@ -28,3 +28,14 @@ Updated 18 November 2026. **Working models; not yet a validated JPMorgan house f
 - Publish final monthly Excel and an update script together with reproducible validation output. Until then, **do not use a debt trajectory near 84% of GDP as the bank's baseline**.
 
 See also the [model index](../README.md).
+
+## Atualizador BCB (versão inicial)
+
+O script [update_bcb.py](update_bcb.py) baixa diretamente do SGS as séries identificadas de DBGG/PIB (13762), DLSP/PIB (4513) e estoque de DBGG em R$ milhões (13761), preservando os dados brutos, a unidade e a data da consulta em CSV. **Não atualiza o Excel automaticamente** e não supõe códigos não verificados para primário, juros ou ponte estoque-fluxo. A atualização do histórico completo permanece pendente.
+
+```bash
+python modelos_fiscais/monthly/update_bcb.py --start 2024-01-01
+python -m unittest modelos_fiscais.monthly.test_update_bcb
+```
+
+O script requer internet. A execução real contra a API e o teste automatizado **não foram validados neste ambiente**. Os cenários anuais em formato de dados estão em [reconciliation_scenarios.csv](../reconciliation_scenarios.csv).
