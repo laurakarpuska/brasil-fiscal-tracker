@@ -4,6 +4,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [**Receitas e despesas do governo central — histórico desde 1997 e PLOA × IFI 2027**](governo_central/README.md): comparação por rubrica, fontes oficiais e plano de harmonização da série longa.
+
 - [**Modelos fiscais — versões recomendadas e critérios de validação**](modelos_fiscais/README.md): distingue exercícios arquivados, sensibilidades reproduzíveis e tracker mensal ainda não validado.
 
 - [Brasil versus emergentes — FMI/WEO outubro de 2026](analise_internacional/imf_weo_oct2026/README.md): Excel original, painel de dívida/PIB, dois gráficos em PNG/SVG, metodologia e reprodução; 151 países no painel, 144 com projeção para 2027. Universo EMDE, sem filtro de rating.
