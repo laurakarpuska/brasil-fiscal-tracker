@@ -65,7 +65,7 @@ write.csv(data.frame(month=sample$month,actual=sample$interest_pct_gdp_annualize
 df$predicted <- NA_real_
 last <- tail(which(!is.na(df$interest_pct_gdp_annualized)),1)
 if(length(last)==0) stop("No observed target")
-for(i in seq.int(last+1,nrow(df))) {
+if(last < nrow(df)) for(i in seq.int(last+1,nrow(df))) {
   if(i<=1) next
   df$interest_lag[i] <- if(i-1==last) df$interest_pct_gdp_annualized[i-1] else df$predicted[i-1]
   if(anyNA(df[i,c("selic_lag","ipca_lag","fx_lag","interest_lag")])) stop("Missing forecast driver at ",df$month[i])
