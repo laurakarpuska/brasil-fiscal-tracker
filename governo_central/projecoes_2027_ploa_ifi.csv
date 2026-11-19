@@ -1,0 +1,17 @@
+category,component,ploa_2027_brl_bn,ifi_2027_brl_bn,notes
+revenue,Receita primaria bruta,3459.3,3395.1,
+revenue,Receitas administradas,2222.5,2208.1,
+revenue,Arrecadacao liquida RGPS,875.1,808.5,
+revenue,Receitas nao administradas,361.7,378.4,
+revenue,Transferencias a estados e municipios,-610.6,-674.3,negative sign
+revenue,Receita primaria liquida,2848.7,2720.8,
+spending,Despesa primaria total,2830.1,2806.9,
+mandatory_selected,Beneficios previdenciarios RGPS,1215.1,1239.2,
+mandatory_selected,Pessoal e encargos,474.1,457.1,
+mandatory_selected,BPC LOAS,154.2,161.9,
+mandatory_selected,Abono salarial e seguro desemprego,104.8,113.1,
+mandatory_selected,Complementacao Fundeb,73.9,66.7,
+mandatory_selected,Precatorios e sentencas judiciais,31.5,48.8,classification check before combining
+mandatory_selected,Outras obrigatorias com controle de fluxo,396.3,406.3,not total mandatory
+discretionary,Despesas discricionarias,266.8,240.4,
+balance,Resultado primario governo central,18.6,-86.1,
