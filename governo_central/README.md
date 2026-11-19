@@ -29,3 +29,18 @@ Publicar três saídas: **mensal nominal**, **12 meses acumulados** e **% PIB no
 3. Separar despesas pagas no exercício e restos a pagar; não confundir empenhado, liquidado e pago.
 4. Não duplicar precatórios nem misturar exclusões de meta com despesa efetiva.
 5. Manter a projeção IFI e a projeção do PLOA como vintages separadas; atualizar sem sobrescrever a versão histórica.
+
+## Atualização automática — RTN
+
+Script publicado: [update_rtn.py](update_rtn.py). Descobre a versão corrente da planilha histórica no catálogo oficial CKAN, baixa o XLSX e extrai as linhas mensais **preservando o nome da aba, o código e a descrição original da rubrica**, sem classificar automaticamente categorias que mudaram ao longo do tempo.
+
+```bash
+python -m pip install -r governo_central/requirements.txt
+python governo_central/update_rtn.py
+# Alternativa sem acesso ao catálogo, usando arquivo oficial já baixado:
+python governo_central/update_rtn.py --input /caminho/seriehistorica.xlsx
+```
+
+Arquivos de saída (gerados localmente em `governo_central/data/`): `rtn_source_latest.xlsx`, `rtn_monthly_long.csv` e `manifest.json` com fonte, data de coleta, hash e inventário das abas. **Não faz commit automático**; a atualização do GitHub deve ocorrer após revisão dos resultados.
+
+**Estado de validação:** código implementado, mas **download e extração não foram executados contra o arquivo oficial neste ambiente** (sem conexão de rede do runtime). O parser exige cabeçalhos mensais reconhecíveis e falha explicitamente se nenhum for encontrado. Ainda falta a etapa de harmonização de rubricas, séries 12m e % do PIB, e checagens de identidade do RTN. Não tratar a base longa como pronta para uso analítico antes dessa validação.
