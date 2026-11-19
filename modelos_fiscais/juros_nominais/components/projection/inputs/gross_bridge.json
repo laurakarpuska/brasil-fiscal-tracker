@@ -1,0 +1,142 @@
+{
+  "created_at_utc": "2026-11-19T19:50:30.226774+00:00",
+  "source": {
+    "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202610_Tabelas_de_estatisticas_fiscais.xlsx",
+    "file": "202610_Tabelas_de_estatisticas_fiscais.xlsx",
+    "sha256": "42ba800baa381f58dacb3fac2cdb7a3126d39c0af5fcf3c9450573db9700a04f",
+    "vintage": "2026-10",
+    "observation_month": "2026-09",
+    "units": "BRL million unless explicitly named pct, pp, ratio or bn",
+    "offset_convention": "zero-based row/column offsets when read with pandas header=None"
+  },
+  "interest_bridge": {
+    "window_start": "2025-10",
+    "window_end": "2026-09",
+    "months": 12,
+    "gross_interest_12m_brl_mn": 1273144.1318140703,
+    "nfsp_interest_12m_brl_mn": 1204960.76535507,
+    "gross_minus_nfsp_interest_12m_brl_mn": 68183.36645900039,
+    "nominal_gdp_12m_brl_mn_project": 13398451.0,
+    "nominal_gdp_12m_brl_mn_workbook": 13402023.7185814,
+    "gross_interest_12m_pct_gdp_project": 9.50217403350634,
+    "nfsp_interest_12m_pct_gdp_project": 8.993284114373147,
+    "gross_minus_nfsp_pp_gdp_project": 0.5088899191331923,
+    "gross_minus_nfsp_ratio_gdp_project": 0.0050888991913319226,
+    "gross_interest_12m_pct_gdp_workbook": 9.499640938919574,
+    "nfsp_interest_12m_pct_gdp_workbook": 8.990886679930563,
+    "gross_minus_nfsp_pp_gdp_workbook": 0.5087542589890116,
+    "gross_to_nfsp_interest_ratio": 1.056585549023174,
+    "gross_interest_location": {
+      "sheet": "Tabela 27",
+      "row_offsets": [
+        25,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "total_column_offset": 14,
+      "column_offsets": {
+        "fx_domestic": 2,
+        "fx_external": 3,
+        "igpm": 5,
+        "igpdi": 6,
+        "ipca": 7,
+        "selic": 9,
+        "tr": 10,
+        "tjlp_tlp": 11,
+        "fixed": 12,
+        "other": 13,
+        "total": 14
+      }
+    },
+    "workbook_gdp_location": {
+      "sheet": "Tabela 18",
+      "row_offset": 28,
+      "column_offset": 10
+    },
+    "nfsp_source": {
+      "file": "data/components_monthly.csv",
+      "sha256": "89f205e9bd01c2fe9cb37e1af72d53bc30f20fda2f49874a2e5fc3d973f46b5a",
+      "column": "total"
+    },
+    "macro_source": {
+      "file": "data/macro_monthly.csv",
+      "sha256": "b577d83ce3bca8ee5b568a038937c0da0f40f4e118ecfec4e25b791fb984e9dc",
+      "month": "2026-09",
+      "gdp_column": "nominal_gdp_12m_brl_mn",
+      "fx_column": "usdbrl",
+      "gdp_sgs_id": 4382,
+      "fx_sgs_id": 3696
+    }
+  },
+  "implicit_gross_interest_cost": {
+    "annual_pct": 13.034758417736114,
+    "sheet": "Tabela 24",
+    "row_offset": 9,
+    "column_offset": 8,
+    "note": "Official compounded implicit rate over 12 months; not interest sum divided by end-period debt."
+  },
+  "gross_fx": {
+    "reference_month": "2026-09",
+    "gross_debt_brl_mn": 11113782.5313017,
+    "fx_domestic_brl_mn": 21638.776721670005,
+    "fx_external_brl_mn": 485801.00351469,
+    "fx_total_brl_mn": 507439.78023636,
+    "fx_share_gross_debt_pct": 4.565860262310947,
+    "usdbrl_reference": 5.1809,
+    "constant_usd_equivalent_notional_mn": 97944.33018131212,
+    "sheet": "Tabela 21",
+    "row_offset": 36,
+    "stock_column_offset": 2,
+    "domestic_share_column_offset": 3,
+    "external_share_column_offset": 4,
+    "total_share_column_offset": 5,
+    "valuation_formula_brl_mn": "constant_usd_equivalent_notional_mn * (usdbrl_end_t - usdbrl_end_t_minus_1)",
+    "assumption": "Hold September 2026 FX-indexed principal constant in USD-equivalent units. This is a modeling approximation for a multi-currency debt basket, not a literal USD-only portfolio. Use annual end-year exchange-rate differences for 2027/28 to avoid revaluing the opening debt twice.",
+    "distinction": "FX-indexed gross debt differs from external debt by creditor residence."
+  },
+  "opening_2026": {
+    "year": 2026,
+    "gross_debt_ratio_gdp": 0.825,
+    "gross_debt_pct_gdp": 82.5,
+    "nominal_gdp_brl_bn": 13667.1,
+    "nominal_gdp_brl_mn": 13667100.0,
+    "gross_debt_brl_bn": 11275.3575,
+    "status": "IFI October 2026 projection for December 2026; not an observed end-year stock",
+    "gdp_derivation": "2027 nominal GDP / (1 + archived 2027 nominal GDP growth)",
+    "metadata_source": {
+      "file": "projection/inputs/archived_metadata.json",
+      "sha256": "b877d41924a96a514d5bdd6b1d6a73c5e15740964bf3b25b1bfac13879da9ffb",
+      "repository_url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/main/primario_e_divida/data/inputs/metadata.json"
+    },
+    "annual_assumptions_source": {
+      "file": "projection/inputs/annual_assumptions.csv",
+      "sha256": "bd2e7867189602cf77912f652cd07edd659e833a90317fb23c352df607befd7e",
+      "repository_url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/main/primario_e_divida/data/inputs/assumptions.csv"
+    }
+  },
+  "forecast_closure": {
+    "formula_in_ratios": "d_t = d_(t-1)/(1+g_t) + j_NFSP_t + bridge_ratio - primary_public_sector_ratio_t + gross_fx_valuation_brl_mn_t / nominal_gdp_brl_mn_t",
+    "fixed_interest_bridge_ratio": 0.0050888991913319226,
+    "primary_public_sector_ratios": {
+      "2027": -0.007,
+      "2028": -0.006
+    },
+    "primary_coverage_assumption": "Consolidated public-sector primary balance proxies general-government primary financing; coverage bridge is not fully calibrated.",
+    "other_stock_flow_adjustments_ratio": 0,
+    "illustrative_extra_pressure_in_base_brl_bn": 0,
+    "note": "Constant interest gap, constant FX principal and zero other stock-flow adjustments are explicit forecasting closures, not accounting identities or separately estimated forecasts. Archived effective-cost curve remains a separate comparison."
+  },
+  "monthly_extract": {
+    "file": "projection/inputs/gross_interest_12m_monthly.csv",
+    "sha256": "c4ed758ad7eb841a651505b8f3a6264b8a0c9d0d71e4b5ad595b42a295b0a518"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "snapshot_date": "2026-11-09",
+  "initial_debt_year": 2026,
+  "initial_debt_ratio": 0.825,
+  "initial_debt_status": "IFI October 2026 projection for December 2026; not an observed end-year stock",
+  "extra_pressure_default_on": true,
+  "extra_pressure_status": "Illustrative R$40bn adverse fiscal scenario in 2027, attributed in original workbook to IFI RAF117 p.3; not scored here as enacted spending",
+  "plp299_included": false,
+  "stochastic_paths": 2000,
+  "stochastic_horizon": 10,
+  "historical_window": "2000–2025",
+  "shock_method": "Centered log[(1+Selic)/((1+real GDP growth)*(1+GDP deflator))]; paired two-year moving blocks. Archived original draws used for exact replication.",
+  "original_preparation_seed": 20261109,
+  "interest_rate_snapshot": "ANBIMA 2026-11-04; August 2026 portfolio snapshot; 2035–36 carry forward 2034 effective cost",
+  "primary_source_vintages": "2027: IFI RAF117 Oct 2026. 2028–2036: IFI RAF113 Jun 2026. Public-sector balance proxies general government; coverage bridge not fully calibrated.",
+  "units": "All rates and debt/primary ratios are fractions; fiscal amounts BRL bn",
+  "original_workbook_sha256": "e558b019dbeace4282f9190c77500d2d9c098052414743ca68304d5f45f3c7c1",
+  "original_workbook_library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-1ebaa7990d1c8191a6ae3fa649e037f1_98162024d47c8191a4cfef8551113d3d&account_id=personal"
+}

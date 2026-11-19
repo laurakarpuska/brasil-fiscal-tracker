@@ -1,5 +1,7 @@
 # Juros nominais: componentes por indexador e exposição líquida
 
+**Projeção 2027–2028 concluída:** juros nominais de **9,46% e 9,34% do PIB**, respectivamente; DBGG de **88,29% e 93,47%**. Ver [projeção fiscal, premissas e sensibilidades](projection/README.md). A seção abaixo documenta a estimação e seu teste condicional histórico.
+
 ## Resultado
 
 A decomposição com estoques líquidos melhora a estimativa condicional dos juros nominais acumulados em 12 meses como proporção do PIB. No período de outubro/2023 a setembro/2026, o RMSE foi **0,650 ponto percentual do PIB**, ante **0,839** ao repetir o valor de 12 meses antes: redução de **22,6%**. Abrir os componentes e usar apenas taxas, sem exposições, não melhorou o desempenho.
@@ -113,6 +115,6 @@ Para atualizar todas as fontes oficiais, execute `python prepare_data.py --refre
 
 Saídas: `results/summary.json`, escores, diagnósticos, coeficientes HAC, previsões mensais, ajuste histórico, base analítica e gráfico. O procedimento foi executado, e uma recomputação independente reproduziu o RMSE principal com diferença inferior a 2e−14 pp.
 
-## Limite para projeções futuras
+## Projeções futuras
 
-Esta entrega fecha a estimação histórica e a avaliação condicional. Projeções para 2027/2028 exigem trajetórias mensais de indexadores, exposições líquidas, financiamento/rolagem e PIB. O custo agregado de financiamento da DPF nas premissas anuais do repositório não substitui uma trajetória de Selic nem determina os estoques líquidos por indexador. Nenhum número futuro foi preenchido com essa equivalência.
+As projeções de 2027/2028 estão concluídas em [projection/](projection/README.md), com Selic e câmbio do Focus de 13/11/2026, PIB e primário preservados do projeto, financiamento líquido endógeno aos juros e regra explícita de exposição. O fechamento da DBGG utiliza uma ponte observada entre juros brutos e líquidos, mantida constante como hipótese. O custo agregado da DPF arquivado permanece apenas como comparação separada.
