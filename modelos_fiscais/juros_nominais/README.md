@@ -24,3 +24,11 @@ Rscript modelos_fiscais/juros_nominais/estimate.R drivers_monthly.csv
 ## Hipóteses de trabalho do Year Ahead
 
 Juros NFSP/PIB 2026 9,1%; 2027 8,8%; 2028 8,5%. Esses números são **inputs de cenário** a serem confrontados com a regressão, não resultados estimados. Selic 2027 estável e 2028 queda de 200bps (nível exato e calendário ainda a informar); câmbio, IPCA e PIB nominal precisam de série de projeção da equipe.
+
+## Execução automatizada e pendências (19/11/2026)
+
+- [GitHub Actions: Estimate nominal interest (R)](../../.github/workflows/estimate-nominal-interest.yml) executa `check_inputs.R` e `estimate.R`, publica `betas.csv`, `in_sample.csv` e `monthly_projection.csv` como artefatos **somente após execução bem-sucedida**.
+- A entrada obrigatória é `modelos_fiscais/juros_nominais/drivers_monthly.csv` com histórico contínuo e cenário até 2028. O arquivo `drivers_template.csv` é apenas um modelo e não contém observações suficientes.
+- **Não foram executadas regressões neste turno:** o runtime não tem R instalado e a base macro mensal necessária ainda não foi preenchida. Nenhuma elasticidade estimada está disponível; não usar valores ilustrativos como betas.
+- A validação atual verifica integridade básica dos drivers, mas **não substitui backtest fora da amostra**, avaliação de estabilidade dos coeficientes, nem a conciliação com juros de 12 meses do BCB.
+- O workflow é manual (`workflow_dispatch`) ou acionado por mudança nos inputs/código; não realiza commit automático de resultados.
