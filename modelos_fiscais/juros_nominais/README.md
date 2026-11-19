@@ -28,3 +28,14 @@ Nenhuma projeção 2027–28 sai automaticamente da regressão, pois ainda reque
 
 - A série NFSP consolidada **não corresponde** ao custo contratual da DPF. O BCB exclui desvalorização cambial direta da dívida externa no conceito de juros, mas swaps e outros efeitos entram.
 - Checar mudanças de classificação, outliers, COVID, mudanças estruturais, autocorrelação e desempenho fora da amostra antes de aplicar betas.
+
+## Especificação principal revisada: juros acumulados em 12 meses / PIB (19/11/2026)
+
+**Decisão:** variável dependente oficial é a série BCB SGS **5760**, juros nominais do setor público consolidado acumulados em 12 meses em % do PIB. A regressão anterior sobre o fluxo mensal anualizado (`estimate.R`) passa a ser apenas benchmark e não deve determinar a projeção fiscal. A regressão principal está em [`estimate_rolling12.R`](estimate_rolling12.R).
+
+- Regressão em níveis: `juros_12m_PIB ~ juros_12m_PIB_lag12 + Selic_media_12m + IPCA_12m_media_12m + variacao_log_cambio_12m`.
+- As médias de Selic e IPCA são calculadas com 12 observações mensais. O câmbio é a variação logarítmica entre t e t-12, em %. O lag **12** da dependente reduz a persistência mecânica de usar a defasagem de apenas um mês sobre janelas sobrepostas.
+- Erros-padrão HAC Newey-West com 11 defasagens corrigem parte da autocorrelação causada pela janela móvel. Coeficientes não devem ser interpretados causalmente.
+- `results/rolling12/betas_hac11.csv` contém os parâmetros; `fitted_12m.csv` os ajustes; `diagnostics.csv` e `holdout_conditional.csv` a checagem dos últimos 36 meses contra benchmark do lag de 12 meses.
+- **O holdout é condicional às variáveis macro efetivamente observadas**, e não uma previsão genuinamente em tempo real: projeções ex ante exigem caminhos futuros para Selic, IPCA, câmbio e PIB, com vintages coerentes. Não inserir os betas no Year Ahead até avaliar estabilidade e precisão, inclusive crise, swaps e dívida.
+- O workflow produz arquivos como **artefatos do Actions**, sem commits automáticos de dados. O cenário de juros NFSP/PIB 9,1/8,8/8,5 permanece independente até revisão documentada.
