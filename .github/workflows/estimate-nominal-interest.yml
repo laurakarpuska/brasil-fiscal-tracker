@@ -24,7 +24,7 @@ jobs:
           Rscript -e 'x<-read.csv("modelos_fiscais/juros_nominais/data/drivers_history.csv");x<-x[complete.cases(x[,c("selic_pct_pa","ipca_12m_pct","usdbrl","nominal_gdp_12m_brl_bn","interest_brl_mn")]),];write.csv(x[,c("month","selic_pct_pa","ipca_12m_pct","usdbrl","nominal_gdp_12m_brl_bn")],"modelos_fiscais/juros_nominais/drivers_monthly.csv",row.names=FALSE)'
       - name: Validate inputs
         run: Rscript modelos_fiscais/juros_nominais/check_inputs.R modelos_fiscais/juros_nominais/drivers_monthly.csv
-      - name: Estimate historical model
+      - name: Estimate 12-month interest/GDP models
         run: Rscript modelos_fiscais/juros_nominais/estimate.R modelos_fiscais/juros_nominais/drivers_monthly.csv
       - name: Upload source data and estimates
         if: always()
