@@ -11,7 +11,7 @@ jobs:
   estimate:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: r-lib/actions/setup-r@v2
@@ -38,3 +38,13 @@ jobs:
             modelos_fiscais/juros_nominais/drivers_monthly.csv
             modelos_fiscais/juros_nominais/results/
           if-no-files-found: warn
+      - name: Commit verified historical data and regression outputs
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modelos_fiscais/juros_nominais/data/drivers_history.csv modelos_fiscais/juros_nominais/results/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update BCB nominal interest 12m history and regression results"
+            git push
+          fi
