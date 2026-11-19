@@ -39,3 +39,17 @@ Nenhuma projeção 2027–28 sai automaticamente da regressão, pois ainda reque
 - `results/rolling12/betas_hac11.csv` contém os parâmetros; `fitted_12m.csv` os ajustes; `diagnostics.csv` e `holdout_conditional.csv` a checagem dos últimos 36 meses contra benchmark do lag de 12 meses.
 - **O holdout é condicional às variáveis macro efetivamente observadas**, e não uma previsão genuinamente em tempo real: projeções ex ante exigem caminhos futuros para Selic, IPCA, câmbio e PIB, com vintages coerentes. Não inserir os betas no Year Ahead até avaliar estabilidade e precisão, inclusive crise, swaps e dívida.
 - O workflow produz arquivos como **artefatos do Actions**, sem commits automáticos de dados. O cenário de juros NFSP/PIB 9,1/8,8/8,5 permanece independente até revisão documentada.
+
+## Resultados efetivamente executados — 19/11/2026
+
+Run GitHub Actions [#44594754157](https://github.com/laurakarpuska/brasil-fiscal-tracker/actions/runs/44594754157) concluiu com sucesso e **gravou os arquivos no repositório** (caminho `data/drivers_history.csv` e `results/`). Fonte observada até setembro/2026.
+
+| Especificação | n | R² ajustado | Diagnóstico |
+|---|---:|---:|---|
+| Variação anual dos juros acumulados em 12 meses | 273 | 0,503 | SE originais OLS; não usar significância sem HAC |
+| Nível de 12 meses, sem lag dependente (benchmark) | 285 | 0,658 | SE originais OLS; janela sobreposta |
+| Nível de 12 meses com dependente defasada 12 meses e erros HAC(11) | 275 | 0,632 | **Holdout condicional de 36 meses: RMSE 1,606 pp vs 0,839 pp para baseline y(t-12)** |
+
+Na especificação HAC em nível: Selic média dos últimos 12 meses beta **0,209 pp do PIB por 1 pp da Selic** (HAC SE 0,035); IPCA média beta −0,010 (HAC SE 0,059); variação cambial 12m beta 0,0179 (HAC SE 0,0107). **Estatísticas preditivas insatisfatórias**: o modelo em nível perde do benchmark simples na amostra reservada, mesmo usando regressoras macro realizadas. R² histórico é insuficiente para escolher a projeção. Não traduzir coeficientes em elasticidades estruturais ou revisão automática dos 8,8% e 8,5%.
+
+Os outputs auditáveis estão em [`results/rolling12/`](results/rolling12/) e [`results/`](results/); os dados efetivos estão em [`data/drivers_history.csv`](data/drivers_history.csv). Próxima melhoria prioritária: modelos de variação anual com HAC, janelas de treinamento móveis, quebras estruturais e benchmark forte fora da amostra; depois alimentar a projeção com a trajetória da Selic, IPCA e câmbio.
