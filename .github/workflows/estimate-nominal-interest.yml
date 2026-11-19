@@ -1,26 +1,38 @@
-name: Estimate nominal interest (R)
+name: Download BCB history and estimate nominal interest (R)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '20 13 5 * *'
   push:
     paths:
-      - 'modelos_fiscais/juros_nominais/drivers_monthly.csv'
-      - 'modelos_fiscais/juros_nominais/estimate.R'
-      - 'modelos_fiscais/juros_nominais/check_inputs.R'
+      - 'modelos_fiscais/juros_nominais/*.R'
+      - '.github/workflows/estimate-nominal-interest.yml'
 jobs:
   estimate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: r-lib/actions/setup-r@v2
         with:
           use-public-rspm: true
+      - name: Download six historical BCB series
+        run: Rscript modelos_fiscais/juros_nominais/build_drivers.R
+      - name: Prepare historical estimation input
+        run: |
+          Rscript -e 'x<-read.csv("modelos_fiscais/juros_nominais/data/drivers_history.csv");x<-x[complete.cases(x[,c("selic_pct_pa","ipca_12m_pct","usdbrl","nominal_gdp_12m_brl_bn","interest_brl_mn")]),];write.csv(x[,c("month","selic_pct_pa","ipca_12m_pct","usdbrl","nominal_gdp_12m_brl_bn")],"modelos_fiscais/juros_nominais/drivers_monthly.csv",row.names=FALSE)'
       - name: Validate inputs
         run: Rscript modelos_fiscais/juros_nominais/check_inputs.R modelos_fiscais/juros_nominais/drivers_monthly.csv
-      - name: Estimate model
+      - name: Estimate historical model
         run: Rscript modelos_fiscais/juros_nominais/estimate.R modelos_fiscais/juros_nominais/drivers_monthly.csv
-      - name: Upload results
-        if: success()
+      - name: Upload source data and estimates
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: nominal-interest-r-results
-          path: modelos_fiscais/juros_nominais/results/
+          name: nominal-interest-history-and-estimates
+          path: |
+            modelos_fiscais/juros_nominais/data/drivers_history.csv
+            modelos_fiscais/juros_nominais/drivers_monthly.csv
+            modelos_fiscais/juros_nominais/results/
+          if-no-files-found: warn
