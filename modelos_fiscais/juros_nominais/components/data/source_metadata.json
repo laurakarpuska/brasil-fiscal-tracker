@@ -1,0 +1,85 @@
+{
+  "source_url": "https://www.bcb.gov.br/content/estatisticas/Documents/Tabelas_especiais/Dlspindexp.xlsx",
+  "sha256": "b2e63514d84ba98fbd64e8811af4c27e6af6d851d2c29ceb4ca512312603882c",
+  "unit": "BRL million; signed net positions/interest",
+  "note": "IPCA includes INPC. Other interest includes cash FX swap results. Net external positions include reserves, guarantees and external deposits. Dec2010 is labeled Dec in JurosR$.",
+  "DividaR$": {
+    "rows": 298,
+    "start": "2001-12",
+    "end": "2026-09",
+    "max_additivity_gap_million": 1.1175870895385742e-08,
+    "last_row": {
+      "month": "2026-09",
+      "fx_domestic": -28085.43487572996,
+      "fx_external": -1292204.8779606798,
+      "igpm": 87125.07199622,
+      "igpdi": 2111.6785845599998,
+      "ipca": 2164356.5870502098,
+      "selic": 6979874.101352909,
+      "tr": 25304.782324439995,
+      "tjlp_tlp": -817420.68552374,
+      "noninterest": 378292.50314467,
+      "fixed": 1879925.3662478894,
+      "other": 0.0,
+      "total": 9379279.092340749
+    }
+  },
+  "JurosR$": {
+    "rows": 298,
+    "start": "2001-12",
+    "end": "2026-09",
+    "max_additivity_gap_million": 3.997411113232374e-08,
+    "last_row": {
+      "month": "2026-09",
+      "fx_domestic": 18.94313173999967,
+      "fx_external": -1885.2356685099996,
+      "igpm": 1930.42499398,
+      "igpdi": 26.433799830000005,
+      "ipca": 16078.937986480001,
+      "selic": 76844.78310392001,
+      "tr": 175.46746889999997,
+      "tjlp_tlp": -1929.54233055,
+      "fixed": 19054.90781145,
+      "other": -2788.0360082299994,
+      "total": 107527.0842890099
+    }
+  },
+  "stocks_monthly.csv_vintage_comparison": {
+    "n_common": 109,
+    "max_abs_difference_by_column": {
+      "fixed": 7.05476850271225e-08,
+      "fx_domestic": 19906.72084290898,
+      "fx_external": 417.89333455986343,
+      "igpdi": 2.0004108591820113e-08,
+      "igpm": 5.1746610552072525e-08,
+      "ipca": 2.6716254017082974,
+      "noninterest": 417.8933345602709,
+      "other": 2.6716253999475157,
+      "selic": 5.653128027915955e-07,
+      "tjlp_tlp": 19906.72084307333,
+      "total": 6.50063157081604e-07,
+      "tr": 7.402850314974785e-07
+    }
+  },
+  "components_monthly.csv_vintage_comparison": {
+    "n_common": 298,
+    "max_abs_difference_by_column": {
+      "fixed": 2.5682311388663948e-08,
+      "fx_domestic": 167.58078855502538,
+      "fx_external": 140.3855048283964,
+      "igpdi": 2.8738419644014357e-08,
+      "igpm": 1.980617980734678e-08,
+      "ipca": 0.271902681128001,
+      "other": 0.2719026829184372,
+      "selic": 16.317379092512056,
+      "tjlp_tlp": 111.50057635544681,
+      "total": 1.1282827472314239e-07,
+      "tr": 16.3173791078506
+    }
+  },
+  "SGS4616_check": {
+    "n": 297,
+    "max_abs_gap_million": 0.02547191001212923,
+    "median_abs_gap_million": 0.0031885999997030012
+  }
+}
