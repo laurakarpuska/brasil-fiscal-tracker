@@ -1,0 +1,84 @@
+{
+  "gdp_input": {
+    "source_file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb/bcb_monthly.csv",
+    "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304",
+    "bytes": 65109,
+    "code": 4382,
+    "column": "gdp_12m_brl_million",
+    "first_month": "1990-02",
+    "last_month": "2026-10",
+    "values_retrieved_again": false,
+    "original_source": {
+      "code": 4382,
+      "column": "gdp_12m_brl_million",
+      "scope": "brazil_economy",
+      "concept": "nominal_gdp",
+      "aggregation": "rolling_12m",
+      "unit": "BRL_million",
+      "raw_file": "raw/4382.json",
+      "sha256": "e10dc806cfcd942023d43b88e2c68a4e6dec0e26e9d851a152ab2ce3247df106",
+      "bytes": 18295,
+      "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json",
+      "retrieved_at_utc": "2026-11-23T18:27:12.838626+00:00",
+      "timestamp_basis": "UTC immediately before HTTP request",
+      "method": "urllib.request.urlopen directly from official SGS API",
+      "http_status": 200,
+      "observation_count": 441,
+      "first_month": "1990-02",
+      "last_month": "2026-10",
+      "metadata_start_month": "1990-01",
+      "metadata_months_before_first_observation": [
+        "1990-01"
+      ],
+      "internal_missing_months": [],
+      "catalog_url": null,
+      "metadata_url": "https://www3.bcb.gov.br/sgspub/consultarmetadados/consultarMetadadosSeries.do?method=consultarMetadadosSeriesInternet&hdOidSerieSelecionada=4382"
+    }
+  },
+  "checks": [
+    {
+      "scope": "government_federal_and_central_bank",
+      "stock_code": 4468,
+      "ratio_code": 4503,
+      "gdp_code": 4382,
+      "formula": "100 * stock / rolling_12m_GDP",
+      "tolerance_absolute_pp": "0.005",
+      "observations_checked": 297,
+      "first_month": "2002-01",
+      "last_month": "2026-09",
+      "max_absolute_gap_pp": "0.00499449729233496179689174",
+      "max_gap_month": "2010-08",
+      "latest": {
+        "month": "2026-09",
+        "stock_brl_million": "8246515.91",
+        "gdp_brl_million": "13398451.0",
+        "published_pct_gdp": "61.55",
+        "derived_pct_gdp": "61.54827830470850697591833563"
+      },
+      "failures": [],
+      "status": "pass"
+    },
+    {
+      "scope": "consolidated_public_sector",
+      "stock_code": 4478,
+      "ratio_code": 4513,
+      "gdp_code": 4382,
+      "formula": "100 * stock / rolling_12m_GDP",
+      "tolerance_absolute_pp": "0.005",
+      "observations_checked": 298,
+      "first_month": "2001-12",
+      "last_month": "2026-09",
+      "max_absolute_gap_pp": "0.00496681623409831569067538",
+      "max_gap_month": "2021-10",
+      "latest": {
+        "month": "2026-09",
+        "stock_brl_million": "9379279.09",
+        "gdp_brl_million": "13398451.0",
+        "published_pct_gdp": "70.00",
+        "derived_pct_gdp": "70.00271217919146026656364978"
+      },
+      "failures": [],
+      "status": "pass"
+    }
+  ]
+}

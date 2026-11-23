@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "as_of_date": "2026-11-23",
+  "reference_month": "2026-10",
+  "purpose": "External primary-balance previews for reference and explicitly labelled scenarios, not observations added to SGS.",
+  "sources": [
+    {
+      "id": "ipea_html",
+      "file": "raw/ipea_october_primary_2026.html",
+      "url": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/11/estimativa-preliminar-do-resultado-primario-do-governo-central-em-outubro-de-2026/",
+      "expected": "html",
+      "publication_date": "2026-11-17",
+      "publication_date_basis": "Date printed on the article webpage",
+      "source_data_extraction_date": null,
+      "source_data_extraction_date_note": "Exact Siafi extraction date not stated in the article or linked PDF reviewed.",
+      "retrieved_at_utc": "2026-11-23T20:25:29.578381+00:00",
+      "timestamp_basis": "UTC immediately before HTTP GET",
+      "http_status": 200,
+      "resolved_url": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/11/estimativa-preliminar-do-resultado-primario-do-governo-central-em-outubro-de-2026/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 38672,
+      "sha256": "0f87bbd1fbc078f1d7429fcf58bed99aa4ea6b1cd5c97198d659ea1dc3425886"
+    },
+    {
+      "id": "ipea_pdf",
+      "file": "raw/ipea_october_primary_2026.pdf",
+      "url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/11/261117_cc_72_nota_2_siafi.pdf",
+      "expected": "pdf",
+      "publication_date": "2026-11-18",
+      "publication_date_basis": "PDF first page states Divulgado em 18 de novembro de 2026",
+      "source_data_extraction_date": null,
+      "source_data_extraction_date_note": "Exact Siafi extraction date not stated in the article or linked PDF reviewed.",
+      "retrieved_at_utc": "2026-11-23T20:25:29.579041+00:00",
+      "timestamp_basis": "UTC immediately before HTTP GET",
+      "http_status": 200,
+      "resolved_url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/11/261117_cc_72_nota_2_siafi.pdf",
+      "content_type": "application/pdf",
+      "bytes": 514100,
+      "sha256": "3e0d78366862a9b099e33035e3ee371c7dcbb48c5e27541aeb6f1dc9fb4bd8e0"
+    },
+    {
+      "id": "conof_pdf",
+      "file": "raw/conof_october_primary_2026.pdf",
+      "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/ST_16694_2026_Previa_Resultado_Primario_Acumulado_outubro2026.pdf",
+      "expected": "pdf",
+      "publication_date": null,
+      "publication_month": "2026-11",
+      "publication_date_basis": "Cover identifies November 2026; exact publication day not identified in the document reviewed.",
+      "source_data_extraction_date": "2026-11-10",
+      "source_data_extraction_date_basis": "Methodological note 1, page 3: preliminary Tesouro Gerencial extraction dated 10/11/2026.",
+      "retrieved_at_utc": "2026-11-23T20:25:29.580031+00:00",
+      "timestamp_basis": "UTC immediately before HTTP GET",
+      "http_status": 200,
+      "resolved_url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/ST_16694_2026_Previa_Resultado_Primario_Acumulado_outubro2026.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1170549,
+      "sha256": "b1e32f24607b52e618317d77fe45b81f47e306daf05bc20f138c86f35a4dd259"
+    }
+  ],
+  "publication_date_discrepancy": {
+    "source": "Ipea",
+    "html": "2026-11-17",
+    "pdf": "2026-11-18",
+    "treatment": "Preserve both displayed dates; no inferred correction or invented Siafi extraction date."
+  },
+  "data_policy": "Original HTTP bytes preserved. No source value inserted into official BCB SGS or RTN history.",
+  "outputs": [
+    {
+      "file": "parsed_previews.json",
+      "bytes": 5896,
+      "sha256": "318b2a6a964b7d4fa9da4ed4d73aca2e79af6d18f92146e3b0c5d79e73246577"
+    },
+    {
+      "file": "README.md",
+      "bytes": 4165,
+      "sha256": "46a3cf824be83499babb5464aca70291d2af3960668edfa2f6ee0f282aba90e1"
+    }
+  ],
+  "validation": {
+    "raw_hashes": "pass",
+    "published_monthly_values_match_original_documents": "pass",
+    "ipea_html_pdf_date_discrepancy_confirmed_in_raw": "pass",
+    "conof_extraction_date_confirmed_in_raw": "pass",
+    "no_official_history_replaced": true
+  }
+}

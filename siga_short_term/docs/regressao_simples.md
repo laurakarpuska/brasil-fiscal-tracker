@@ -6,7 +6,7 @@ Esta página documenta o contrato genérico mais estrito para um agregado mensal
 
 ## 1. Variáveis e perímetro
 
-O alvo principal é **Governo Federal + Banco Central**, que inclui Tesouro e Previdência Social. Não somar novamente INSS a esse agregado. O setor público consolidado foi preservado como alternativa de dados; a execução federal do Siga não abrange a execução própria dos estados e municípios.
+O alvo principal desta especificação original é **Governo Federal + Banco Central**, que inclui Tesouro e Previdência Social. Não somar novamente INSS a esse agregado. A [extensão nominal/dívida](nominal_divida_liquida.md) estima também o setor público consolidado, com perímetros separados; a execução federal do Siga não abrange a execução própria dos estados e municípios.
 
 As séries BCB são resultados abaixo da linha. Os códigos e URLs de cada série estão em [bcb_series.json](../config/bcb_series.json); os períodos efetivamente recebidos estão no [manifesto](../data/bcb/manifest.json).
 

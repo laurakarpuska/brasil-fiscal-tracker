@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-11-23",
-  "status": "direct_siga_exploratory_regression_and_october_nowcast_completed",
+  "status": "october_primary_nominal_and_net_debt_exploratory_forecasts_completed",
   "bcb_acquisition": "complete_14_official_series",
   "siga_acquisition": {
     "direct_ui_capture_acquired": true,
@@ -40,13 +40,47 @@
     "real_time_vintages": false
   },
   "forecast_produced": true,
-  "forecast_scope": "Exploratory October2026 balances accumulated12m/%GDP; separate contemporary Siga nowcasts and lagged information projections. November partial excluded.",
+  "forecast_scope": "October2026: federal primary and nominal balances rolling12m/%GDP; additional nominal and end-month net-debt stock/%GDP separately for federal+BCB and consolidated public sector. November partial excluded.",
   "current_siga_forecast_produced": true,
   "current_siga_forecasts": "../regression_siga_direct/2026-11-23/forecasts.csv",
   "rtn_bridge_results": "../regression_rtn/2026-11-23/summary.json",
   "historical_ipea_results": "../regression_ipea/2026-11-23/summary.json",
   "sensitivity_results": "../regression_ipea/2026-11-23_with_class7/summary.json",
   "bcb_benchmark_results": "../benchmark_bcb/2026-11-23/summary.json",
-  "finding": "No direct-Siga model beats persistence for primary in the recent holdout. AR1+contemporary Siga improves nominal RMSE by6.57%, but lagged Siga does not beat persistence; revised retrospective exercise does not establish real-time advance.",
-  "next_input": "Long direct Siga revenue history, transfer/perimeter reconciliation, explicit unit and closure metadata, and snapshots collected before future BCB releases."
+  "finding": "Direct Siga does not improve the primary holdout benchmark. Contemporary Siga nominal improves RMSE by6.57% federal and1.94% consolidated. Consolidated debt bridge with zero expected adjustment and AR1 have the lowest recent errors; FX adjustment is a material sensitivity with a larger error. Revised histories and previously inspected holdout do not establish independent real-time predictive performance.",
+  "next_input": "Long Siga revenue history, fiscal-perimeter reconciliation, unit/closure metadata, debt stock-flow adjustment/exposure reconciliation and prospective publication snapshots.",
+  "bcb_debt_acquisition": {
+    "series": 6,
+    "manifest": "../bcb_debt/2026-11-23/manifest.json",
+    "ratio_checks": 595,
+    "latest_debt_observation": "2026-09",
+    "latest_fx_observation": "2026-10"
+  },
+  "nominal_debt_forecasts": "../forecast_nominal_debt/2026-11-23/forecasts.csv",
+  "nominal_debt_results": "../forecast_nominal_debt/2026-11-23/summary.json",
+  "nominal_debt_bridge_components": "../forecast_nominal_debt/2026-11-23/debt_bridge_components.csv",
+  "working_reference_consolidated": {
+    "month": "2026-10",
+    "nominal_balance_12m_pct_gdp": -9.489346785738649,
+    "nominal_model": "ar1_siga",
+    "net_debt_stock_pct_gdp": 70.2938530638039,
+    "net_debt_model": "bridge_zero",
+    "net_debt_ar1_reference_pct_gdp": 70.27930825982492,
+    "net_debt_fx_sensitivity_pct_gdp": 69.6215260409814,
+    "selection_note": "Presentation decision based on retrospective comparison; not an independent final model-selection validation or a prediction interval. All candidate models preserved; no automatic selection."
+  },
+  "primary_current_reference": {
+    "month": "2026-10",
+    "reference": "external_current_execution_preview",
+    "rtn_primary_brl_billion": 51.9,
+    "source": "Ipea preliminary Siafi estimate",
+    "corroborating_conof_brl_billion": 52.0,
+    "rtn_to_bcb_bridge": "constant_gap_in_rolling12m_percentage_points",
+    "bcb_primary_12m_pct_gdp": -0.27463958708839076,
+    "bcb_primary_monthly_brl_billion": 51.949160794591215,
+    "previous_persistence_benchmark_brl_billion": 36.41893121,
+    "note": "External preview and conditional measurement bridge; not a realized observation, not a new regression. Full precision in comparison output; headline aboutBRL52bn.",
+    "results": "../primary_preview_comparison/2026-11-23/summary.json"
+  },
+  "primary_sensitivity_note": "Holding implied interest, other sectors, GDP and stock-flow adjustments fixed is an additional assumption; nominal/debt statistical forecasts are not silently re-estimated by the primary preview."
 }

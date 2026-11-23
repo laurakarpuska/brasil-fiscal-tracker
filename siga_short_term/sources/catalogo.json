@@ -1,8 +1,8 @@
 {
-  "versao": "0.4.0",
+  "versao": "0.5.1",
   "consulta_em": "2026-11-23",
   "fuso": "America/Sao_Paulo",
-  "status_geral": "Siga direto:311 meses de despesa capturados, classificação primária desde2010; regressão recente189 meses e exercício out2026 concluídos. Receita2026 adquirida. RTN357 meses e ponte345 meses. BCB14 séries e pilotos anteriores preservados.",
+  "status_geral": "Siga direto: 311 meses capturados, classificação primária desde 2010, regressões em 189 meses e projeções de outubro/2026. Primário federal, nominal e dívida líquida por perímetro federal/consolidado. BCB: 14 séries fiscais/PIB e seis adicionais de dívida/câmbio. RTN e pilotos preservados. Prévia primária corrente próxima deR$52bi identificada emIpea/Conof; ponteRTN–BCB e sensibilidades preservadas em exercício separado.",
   "fontes": [
     {
       "id": "S01",
@@ -216,6 +216,93 @@
       "status": "4_XLSX_oficiais_adquiridos_e_inspecionados;nenhum_fornece_extensao_mensal_total_Siga",
       "manifesto": "../data/reference/ifi_candidates_2026-11-23/manifest.json",
       "utilidade": "RAF96/97, resultado estrutural e filtros2018 preservados como investigação; não concatenados à base atual.",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S22",
+      "titulo": "SGS — DLSP consolidada, estoque e percentual do PIB",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
+      "series_sgs": [
+        4478,
+        4513
+      ],
+      "utilidade": "Estoque no fim do mês e razão oficial; cobertura sem Petrobras/Eletrobras desde dezembro de 2001. Denominador SGS4382 conferido.",
+      "status": "json_oficiais_e_metadata_adquiridos; sem_outubro_fiscal",
+      "dados": "../data/bcb_debt/2026-11-23/manifest.json",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S23",
+      "titulo": "SGS — dívida líquida do Governo Federal e Banco Central",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/4503-divida-liquida-do-setor-publico--pib---total---governo-federal-e-banco-central",
+      "series_sgs": [
+        4468,
+        4503
+      ],
+      "utilidade": "Estoque recebido desde fevereiro de 1991; razão desde janeiro de 2002. Ponte com nominal do mesmo perímetro.",
+      "status": "json_oficiais_e_metadata_adquiridos; início_observado_preservado",
+      "dados": "../data/bcb_debt/2026-11-23/manifest.json",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S24",
+      "titulo": "SGS — dólar compra e venda no fim do período",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3695&method=consultarGraficoPorId",
+      "series_sgs": [
+        3695,
+        3696
+      ],
+      "utilidade": "3695 compra, 3696 venda; ambas fim do período. Compra usada para ajuste da dívida por convenção do manual. 3698 é venda média, apenas metadata auxiliar.",
+      "status": "json_e_metadata_adquiridos; até_outubro_2026",
+      "dados": "../data/bcb_debt/2026-11-23/manifest.json",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S25",
+      "titulo": "Manual de Estatísticas Fiscais — março de 2018",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf",
+      "utilidade": "Compra no fim do período para haveres/obrigações externos (p. 10); PIB corrente de 12 meses como denominador (p. 36); ajustes e conciliação estoque-fluxo (pp. 37–39).",
+      "status": "pdf_oficial_adquirido; metadata_e_hash_preservados",
+      "dados": "../data/bcb_debt/2026-11-23/metadata/manual_estatisticas_fiscais.pdf",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S26",
+      "titulo": "Estatísticas fiscais — nota de 29/10/2026, referência setembro",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202610_Texto_de_estatisticas_fiscais.pdf",
+      "utilidade": "DLSP consolidada de setembro 70,0% do PIB. Nota informa nominal12m 9,51% de déficit; painel SGS congelado contém9,52%. Diferença preservada, sem atribuição causal não verificada.",
+      "status": "pdf_oficial_adquirido; diferença_de_publicação_documentada",
+      "dados": "../data/bcb_debt/2026-11-23/metadata/release_202610.pdf",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S27",
+      "titulo": "Ipea — Estimativa preliminar do primário do Governo Central em outubro de2026",
+      "instituicao": "Instituto de Pesquisa Econômica Aplicada",
+      "url": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/11/estimativa-preliminar-do-resultado-primario-do-governo-central-em-outubro-de-2026/",
+      "documento_url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/11/261117_cc_72_nota_2_siafi.pdf",
+      "utilidade": "Prévia acima da linha deR$51,9bi emoutubro. Só o fluxo deoutubro entra como previsão; acumulados reais não são divididos porPIBnominal.",
+      "data_pagina": "2026-11-17",
+      "data_divulgacao_no_pdf": "2026-11-18",
+      "corte_extracao_siafi": "não identificado",
+      "status": "html_e_pdf_originais_adquiridos; prévia_não_realizado",
+      "dados": "../data/reference/october_primary_previews_2026-11-23/manifest.json",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S28",
+      "titulo": "Conof/Câmara — Prévia do resultado primário do Governo Central: outubro de2026",
+      "instituicao": "Estudo dos consultores da Câmara dos Deputados",
+      "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/ST_16694_2026_Previa_Resultado_Primario_Acumulado_outubro2026.pdf",
+      "utilidade": "Prévia mensal deR$52,0bi, convergente comIpea. Diferenças deperímetro/deflação nosacumulados impedem fusão automática das séries. Documento de responsabilidade dos autores.",
+      "corte_tesouro_gerencial": "2026-11-10",
+      "status": "pdf_original_adquirido; prévia_não_realizado",
+      "dados": "../data/reference/october_primary_previews_2026-11-23/manifest.json",
       "consulta_em": "2026-11-23"
     }
   ]

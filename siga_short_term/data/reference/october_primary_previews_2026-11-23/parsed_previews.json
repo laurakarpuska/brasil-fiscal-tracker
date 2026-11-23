@@ -1,0 +1,78 @@
+{
+  "reference_month": "2026-10",
+  "as_of_date": "2026-11-23",
+  "status": "external_previews_not_official_outcomes",
+  "unit": "BRL_billion",
+  "sign_convention": "positive = primary surplus; negative = primary deficit",
+  "extraction_method": "Manual structured transcription of the identified official publications; original HTTP bytes and provenance are preserved in this bundle.",
+  "previews": [
+    {
+      "id": "ipea_october_2026",
+      "publisher": "Ipea, Carta de Conjuntura",
+      "author": "Sérgio Fonseca Ferreira",
+      "title": "Estimativa preliminar do resultado primário do governo central em outubro de 2026",
+      "source_ids": ["ipea_html", "ipea_pdf"],
+      "source_locator": "Article text; PDF first page and Table 1 on page 3",
+      "publication_date_html": "2026-11-17",
+      "publication_date_pdf": "2026-11-18",
+      "publication_date_note": "Both dates are printed by the source and have been preserved; the difference has not been silently reconciled.",
+      "source_data_extraction_date": null,
+      "source_data_extraction_date_note": "The exact date of the underlying Siafi extraction was not identified in the reviewed publication.",
+      "input_source": "Siafi budget execution; previous official STN data",
+      "scope": "Governo Central",
+      "accounting_concept": "Above-the-line primary balance; preview intended to approximate STN/RTN results",
+      "monthly_primary_surplus_brl_billion": "51.9",
+      "monthly_net_revenue_brl_billion": "252.9",
+      "monthly_primary_expenditure_brl_billion": "201.1",
+      "monthly_price_basis": "October 2026 prices; for October 2026 itself this is the reference month's current-money value",
+      "rounding_note": "Retain the published 51.9 surplus independently of subtraction of the revenue and spending totals rounded to one decimal place.",
+      "accumulations_as_published": {
+        "january_october_2026_primary_balance_brl_billion": "-38.0",
+        "rolling_12m_through_october_2026_primary_balance_brl_billion": "-36.0",
+        "price_basis": "Constant October 2026 prices, as explicitly stated in the text and tables",
+        "use_restriction": "These are not nominal-current-money SGS flow accumulations. Do not divide them directly by current-price SGS4382 to claim the BCB official primary/GDP ratio."
+      },
+      "comparison_to_model": "An October above-the-line preview based on execution information; not an observed BCB below-the-line primary result or consolidated public-sector result."
+    },
+    {
+      "id": "conof_october_2026",
+      "publisher": "Câmara dos Deputados, Consultoria de Orçamento e Fiscalização Financeira (Conof)",
+      "authors": ["Dayson Pereira Bezerra de Almeida", "Paulo Henrique Oliveira"],
+      "title": "Prévia do resultado primário do Governo Central: outubro de 2026",
+      "source_ids": ["conof_pdf"],
+      "source_locator": "Executive summary, Table 1 and methodological notes 1 and 2 on page 3",
+      "publication_month": "2026-11",
+      "publication_date": null,
+      "publication_date_note": "The cover identifies November 2026; the exact publication day was not identified in the reviewed document.",
+      "source_data_extraction_date": "2026-11-10",
+      "input_source": "Tesouro Gerencial for October 2026; RTN for earlier months, as available at extraction",
+      "scope": "Governo Central",
+      "accounting_concept": "Revenue less primary expenditure; preliminary RTN-style above-the-line result",
+      "monthly_primary_surplus_brl_billion": "52.0",
+      "monthly_net_revenue_brl_billion": "253.0",
+      "monthly_primary_expenditure_brl_billion": "201.1",
+      "monthly_price_basis": "Current October 2026 money; the October 2025 comparator is adjusted to 2026 prices",
+      "rounding_note": "Retain the published 52.0 surplus independently of subtraction of the revenue and spending totals rounded to one decimal place.",
+      "accumulations_as_published": {
+        "january_october_2026_primary_balance_brl_billion": "-41.7",
+        "price_basis_note": "Methodological note 2 adjusts each 2025 month to the corresponding 2026 month's prices and sums the months; this differs from expressing all months at constant October 2026 prices in RTN Table 3.1 and the Ipea preview.",
+        "use_restriction": "Preserve as reference only; do not splice this aggregate into the SGS or RTN series."
+      },
+      "scope_warning": {
+        "january_september_difference_vs_published_rtn_brl_billion": "-3.5",
+        "explanation_from_source": "Constitutional funds enter through total transfers of 6.1 billion, partly offset by the absence of Fies (1.6 billion) and notes and coins (1.0 billion).",
+        "revision_warning": "The October preview can differ from the forthcoming RTN owing to updates, adjustments, classification or scope of the query."
+      },
+      "comparison_to_model": "External monthly primary benchmark near 52 billion. Its aggregates and perimeter must not be treated as interchangeable with the BCB SGS target."
+    }
+  ],
+  "interpretation": {
+    "supported_monthly_range_brl_billion": ["51.9", "52.0"],
+    "range_is_confidence_interval": false,
+    "range_description": "Two separately published primary-balance previews for the same reference month; not a statistical interval or a definitive official release.",
+    "not_independent_replications": "Both use federal budget execution information from related administrative systems; their numerical proximity is not evidence of fully independent errors.",
+    "mapping_to_bcb": "The previews concern the Government Central above-the-line primary balance. Any scenario for BCB nominal NFSP or DLSP must explicitly state the assumption used to map this balance to the model's below-the-line target and must keep the public-sector perimeter consistent.",
+    "sgs_history_modified": false,
+    "rtn_history_modified": false
+  }
+}

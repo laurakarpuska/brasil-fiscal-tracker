@@ -1,0 +1,312 @@
+{
+  "analysis": "External October primary previews, descriptive Siga comparison and mechanical nominal/debt sensitivity",
+  "reference_month": "2026-10",
+  "as_of": "2026-11-23",
+  "generated_at_utc": "2026-11-23T20:28:48.757597+00:00",
+  "status": "external_forecasts_and_conditional_scenarios_not_observations",
+  "new_regression_estimated": false,
+  "mean_spread_correction_applied": false,
+  "frozen_forecasts_modified": false,
+  "main_external_scenario": "ipea_october_2026",
+  "source_precision_brl_billion": "0.1",
+  "bridge_model": "Existing RTN bridge_gap_persistence benchmark; previous gap is held in percentage points",
+  "bridge_equation": "y_BCB,t=y_BCB,t-1+S_RTN,t-S_RTN,t-1; S_RTN=100*sum12(nominal-current monthly primary)/GDP4382",
+  "bridge_inputs": {
+    "previous_month": "2026-09",
+    "prior11_months": [
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ],
+    "prior12_months": [
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ],
+    "gdp_current_brl_million": "13462356.1",
+    "gdp_previous_brl_million": "13398451.0",
+    "rtn_prior11_primary_brl_million": "-88198.341454677256",
+    "rtn_prior12_primary_brl_million": "-51582.543524432376",
+    "bcb_prior11_primary_brl_million": "-88922.12",
+    "bcb_prior_primary12m_pct_gdp": "-0.39",
+    "rtn_prior_primary12m_pct_gdp": "-0.3849888582227331801265683623",
+    "previous_bcb_minus_rtn_gap_pp": "-0.0050111417772668198734316377",
+    "bcb_primary_benchmark_monthly_brl_million": "36418.93121",
+    "published_bcb_ratio_rounding_unit_pp": "0.01",
+    "monthly_equivalent_half_rounding_unit_brl_million": "673.117805"
+  },
+  "rtn_bridge_scenarios": [
+    {
+      "month": "2026-10",
+      "input_concept": "RTN_style_above_line_monthly_primary",
+      "mapping": "BCB_RTN_rolling12m_ratio_gap_persistence",
+      "scenario": "rtn_50_sensitivity",
+      "input_status": "illustrative_scenario_not_external_forecast",
+      "source_id": "user_sensitivity",
+      "source_reported_precision_brl_million": null,
+      "source_urls": null,
+      "publication_date_html": null,
+      "publication_date_pdf": null,
+      "publication_month": null,
+      "source_data_extraction_date": null,
+      "rtn_monthly_primary_forecast_brl_million": "50000",
+      "rtn_primary12m_nominal_current_brl_million": "-38198.341454677256",
+      "rtn_primary12m_pct_gdp": "-0.2837418737918933521599536355",
+      "bcb_primary12m_pct_gdp_scenario": "-0.2887530155691601720333852732",
+      "bcb_monthly_primary_brl_million_scenario": "50049.16079459121586149306364",
+      "bcb_primary_improvement_vs_persistence_brl_million": "13630.22958459121586149306364",
+      "bcb_primary_improvement_vs_persistence_pp": "0.1012469844308398279666147268"
+    },
+    {
+      "month": "2026-10",
+      "input_concept": "RTN_style_above_line_monthly_primary",
+      "mapping": "BCB_RTN_rolling12m_ratio_gap_persistence",
+      "scenario": "ipea_october_2026",
+      "input_status": "external_preliminary_forecast_not_observation",
+      "source_id": "ipea_october_2026",
+      "source_reported_precision_brl_million": "100",
+      "source_urls": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/11/estimativa-preliminar-do-resultado-primario-do-governo-central-em-outubro-de-2026/ | https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/11/261117_cc_72_nota_2_siafi.pdf",
+      "publication_date_html": "2026-11-17",
+      "publication_date_pdf": "2026-11-18",
+      "publication_month": null,
+      "source_data_extraction_date": null,
+      "rtn_monthly_primary_forecast_brl_million": "51900.0",
+      "rtn_primary12m_nominal_current_brl_million": "-36298.341454677256",
+      "rtn_primary12m_pct_gdp": "-0.2696284453111239272596570224",
+      "bcb_primary12m_pct_gdp_scenario": "-0.2746395870883907471330886601",
+      "bcb_monthly_primary_brl_million_scenario": "51949.16079459121586149306365",
+      "bcb_primary_improvement_vs_persistence_brl_million": "15530.22958459121586149306365",
+      "bcb_primary_improvement_vs_persistence_pp": "0.1153604129116092528669113399"
+    },
+    {
+      "month": "2026-10",
+      "input_concept": "RTN_style_above_line_monthly_primary",
+      "mapping": "BCB_RTN_rolling12m_ratio_gap_persistence",
+      "scenario": "conof_october_2026",
+      "input_status": "external_preliminary_forecast_not_observation",
+      "source_id": "conof_october_2026",
+      "source_reported_precision_brl_million": "100",
+      "source_urls": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/ST_16694_2026_Previa_Resultado_Primario_Acumulado_outubro2026.pdf",
+      "publication_date_html": null,
+      "publication_date_pdf": null,
+      "publication_month": "2026-11",
+      "source_data_extraction_date": "2026-11-10",
+      "rtn_monthly_primary_forecast_brl_million": "52000.0",
+      "rtn_primary12m_nominal_current_brl_million": "-36198.341454677256",
+      "rtn_primary12m_pct_gdp": "-0.2688856332858202733175361481",
+      "bcb_primary12m_pct_gdp_scenario": "-0.2738967750630870931909677858",
+      "bcb_monthly_primary_brl_million_scenario": "52049.16079459121586149306364",
+      "bcb_primary_improvement_vs_persistence_brl_million": "15630.22958459121586149306364",
+      "bcb_primary_improvement_vs_persistence_pp": "0.1161032249369129068090322142"
+    }
+  ],
+  "siga_spread_historical_metrics_descriptive_only": {
+    "siga_revenue_minus_rtn_gross_brl_million_inferred": {
+      "n": 9,
+      "minimum": "-777.59413545999",
+      "maximum": "1729.84814155998",
+      "mean": "90.20462826221111111111111111"
+    },
+    "siga_expense_minus_rtn_paid_plus_sharing_brl_million_inferred": {
+      "n": 9,
+      "minimum": "-3126.559960190013",
+      "maximum": "-1796.277913119996",
+      "mean": "-2478.916658718891555555555556"
+    },
+    "spread_minus_rtn_above_line_brl_million_inferred": {
+      "n": 9,
+      "minimum": "1797.304538416233",
+      "maximum": "4783.921998291741",
+      "mean": "2674.479811911329222222222222"
+    },
+    "spread_minus_rtn_below_line_brl_million_inferred": {
+      "n": 9,
+      "minimum": "1644.697416180017",
+      "maximum": "4506.232546690021",
+      "mean": "3059.178067544449377777777778"
+    }
+  },
+  "siga_october_raw_spread": {
+    "month": "2026-10",
+    "siga_primary_revenue_brl_million_inferred": "297067.59833855",
+    "siga_primary_expense_broad_brl_million_inferred": "242777.2500755",
+    "siga_raw_spread_brl_million_inferred": "54290.34826305",
+    "siga_unit": "BRL_inferred",
+    "revenue_closing_status": "not_captured",
+    "expense_coverage": "past_calendar_month_status_unavailable",
+    "official_rtn_available": false,
+    "rtn_gross_revenue_brl_million": null,
+    "rtn_effective_expenditure_plus_sharing_brl_million": null,
+    "rtn_paid_expenditure_plus_sharing_brl_million": null,
+    "rtn_primary_above_line_brl_million": null,
+    "rtn_primary_below_line_brl_million": null,
+    "siga_revenue_minus_rtn_gross_brl_million_inferred": null,
+    "siga_expense_minus_rtn_paid_plus_sharing_brl_million_inferred": null,
+    "rtn_effective_minus_paid_expenditure_plus_sharing_brl_million": null,
+    "spread_minus_rtn_above_line_brl_million_inferred": null,
+    "spread_minus_rtn_below_line_brl_million_inferred": null
+  },
+  "sensitivity_identity": "delta nominal monthly=delta primary; delta nominal12m_pct=100*delta primary/GDP; delta debt stock=-delta primary; delta debt_pct=-100*delta primary/GDP",
+  "assumptions": [
+    "The primary baseline is the frozen BCB persistence benchmark; nominal AR1+Siga was estimated independently. The sensitivity combines them under fixed implied interest, not a jointly estimated fiscal model.",
+    "Nominal interest, GDP and each bridge stock-flow adjustment remain fixed. GC primary improvement passes one-for-one to consolidated primary while regional and enterprise balances remain unchanged.",
+    "Direct debt AR1 forecasts remain unchanged; only explicit accounting bridges receive the mechanical primary shock.",
+    "RTN inputs 50, 51.9 and 52 billion are above-line scenarios; the separate direct_BCB_primary_50_sensitivity assumes 50 billion below the line and is a different input concept."
+  ],
+  "limitations": [
+    "External Ipea/Conof amounts are preliminary forecasts, not observed BCB outcomes. Their administrative data overlap; proximity is not independent validation.",
+    "Only the external October monthly number enters the bridge. Earlier flows use the frozen nominal-current RTN series. External accumulated real-price amounts are not used.",
+    "Siga revenue resembles RTN revenue before sharing; broad EOF expenditure already includes transfers. No second subtraction of transfers is made. Remaining scope/payment/classification differences are not harmonized.",
+    "Nine observed 2026 months provide a descriptive check only. No regression or mean-gap correction is estimated from that comparison.",
+    "Siga currency scale remains inferred and monthly closing was not captured. November partial is excluded.",
+    "The external monthly source is rounded to 0.1 billion and official BCB ratios to 0.01 percentage point. Detailed machine precision is arithmetic precision, not forecast accuracy.",
+    "Bridge history and frozen models use revised data, not historical publication vintages. This scenario is not newly backtested or independently validated as a forecasting model.",
+    "Ipea webpage date 17 November and PDF date 18 November are both preserved. Conof extraction is 10 November; its exact publication day and Ipea Siafi extraction date were not established."
+  ],
+  "sources": {
+    "siga_revenue": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/siga_direct/revenue_2026/monthly.csv",
+      "sha256": "d07a976bcafc5c10f32092acd4450bdff1d3cfd4ffb67b8d0529194d0e8db3ae",
+      "bytes": 3215
+    },
+    "siga_expense": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/siga_direct/multiyear_2026-11-23/monthly.csv",
+      "sha256": "a1b47326923f95e1101fbdc765c894ed1796660871755784ccc573e449200fbe",
+      "bytes": 83728
+    },
+    "rtn": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/rtn/2026-09/rtn_monthly.csv",
+      "sha256": "07f0d6bef387fb0251f4d01af33fe802dc4626287512d721fe8a7a4e46dc0fd0",
+      "bytes": 37086
+    },
+    "rtn_paid": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/rtn/2026-09/rtn_value_paid_monthly.csv",
+      "sha256": "abcc3e21b971e89c92c6c2a0b94e7ffd973b5ea4fa5ec02d0c479728765160bd",
+      "bytes": 18196
+    },
+    "rtn_reconciliation": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/rtn/2026-09/reconciliation_monthly.csv",
+      "sha256": "b8bf43e281f1e96f863f3e2e80650f77846c91ab5eac0e896e80052db5ed92ab",
+      "bytes": 49681
+    },
+    "bcb": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb/bcb_monthly.csv",
+      "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304",
+      "bytes": 65109
+    },
+    "primary_forecasts": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/regression_siga_direct/2026-11-23/forecasts.csv",
+      "sha256": "62a287ef73d0c6a610df9a519509e34346fb486ca95909e5ade36e355679cfcd",
+      "bytes": 1935
+    },
+    "nominal_debt_forecasts": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/forecast_nominal_debt/2026-11-23/forecasts.csv",
+      "sha256": "1d0dc06f9b1717d1657478c83288d61ad408f6dce5319404fe797ea86dc95c06",
+      "bytes": 3098
+    },
+    "debt_bridges": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/forecast_nominal_debt/2026-11-23/debt_bridge_components.csv",
+      "sha256": "c9e3e185f10e63c21ede01d98cc666c2b6061361a23cc9f7ba5f09b7d140ac88",
+      "bytes": 35177
+    },
+    "external_previews": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/reference/october_primary_previews_2026-11-23/parsed_previews.json",
+      "sha256": "318b2a6a964b7d4fa9da4ed4d73aca2e79af6d18f92146e3b0c5d79e73246577",
+      "bytes": 5896
+    },
+    "external_manifest": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/reference/october_primary_previews_2026-11-23/manifest.json",
+      "sha256": "bd228cab92dcc4bd487b542d4ccf88e18fea3ea0f9421a365b849392414db8e1",
+      "bytes": 4222
+    }
+  },
+  "external_reference_sources": [
+    {
+      "id": "ipea_html",
+      "file": "raw/ipea_october_primary_2026.html",
+      "url": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/11/estimativa-preliminar-do-resultado-primario-do-governo-central-em-outubro-de-2026/",
+      "expected": "html",
+      "publication_date": "2026-11-17",
+      "publication_date_basis": "Date printed on the article webpage",
+      "source_data_extraction_date": null,
+      "source_data_extraction_date_note": "Exact Siafi extraction date not stated in the article or linked PDF reviewed.",
+      "retrieved_at_utc": "2026-11-23T20:25:29.578381+00:00",
+      "timestamp_basis": "UTC immediately before HTTP GET",
+      "http_status": 200,
+      "resolved_url": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/11/estimativa-preliminar-do-resultado-primario-do-governo-central-em-outubro-de-2026/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 38672,
+      "sha256": "0f87bbd1fbc078f1d7429fcf58bed99aa4ea6b1cd5c97198d659ea1dc3425886"
+    },
+    {
+      "id": "ipea_pdf",
+      "file": "raw/ipea_october_primary_2026.pdf",
+      "url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/11/261117_cc_72_nota_2_siafi.pdf",
+      "expected": "pdf",
+      "publication_date": "2026-11-18",
+      "publication_date_basis": "PDF first page states Divulgado em 18 de novembro de 2026",
+      "source_data_extraction_date": null,
+      "source_data_extraction_date_note": "Exact Siafi extraction date not stated in the article or linked PDF reviewed.",
+      "retrieved_at_utc": "2026-11-23T20:25:29.579041+00:00",
+      "timestamp_basis": "UTC immediately before HTTP GET",
+      "http_status": 200,
+      "resolved_url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/11/261117_cc_72_nota_2_siafi.pdf",
+      "content_type": "application/pdf",
+      "bytes": 514100,
+      "sha256": "3e0d78366862a9b099e33035e3ee371c7dcbb48c5e27541aeb6f1dc9fb4bd8e0"
+    },
+    {
+      "id": "conof_pdf",
+      "file": "raw/conof_october_primary_2026.pdf",
+      "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/ST_16694_2026_Previa_Resultado_Primario_Acumulado_outubro2026.pdf",
+      "expected": "pdf",
+      "publication_date": null,
+      "publication_month": "2026-11",
+      "publication_date_basis": "Cover identifies November 2026; exact publication day not identified in the document reviewed.",
+      "source_data_extraction_date": "2026-11-10",
+      "source_data_extraction_date_basis": "Methodological note 1, page 3: preliminary Tesouro Gerencial extraction dated 10/11/2026.",
+      "retrieved_at_utc": "2026-11-23T20:25:29.580031+00:00",
+      "timestamp_basis": "UTC immediately before HTTP GET",
+      "http_status": 200,
+      "resolved_url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/ST_16694_2026_Previa_Resultado_Primario_Acumulado_outubro2026.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1170549,
+      "sha256": "b1e32f24607b52e618317d77fe45b81f47e306daf05bc20f138c86f35a4dd259"
+    }
+  ],
+  "implementation_sha256": "b148a36123e92a73e53302939db1fd99c12e57d421199e3224f422862f8a7920",
+  "outputs": [
+    {
+      "file": "siga_rtn_spread_comparison.csv",
+      "rows": 10,
+      "sha256": "d8484809dfa1c7ce4078742382fdf72b9095d4f1c7ae7dc87a2c4e222f030e5b"
+    },
+    {
+      "file": "rtn_bcb_primary_bridge.csv",
+      "rows": 3,
+      "sha256": "f638bd3788262d1edacd4f55654f935fd1c639576a1495392e12c65e49dc5b46"
+    },
+    {
+      "file": "nominal_debt_sensitivity.csv",
+      "rows": 8,
+      "sha256": "4c7a7ad8c950e8852761bfde97b420130483d3a948662e43d9f9f6a44f881a4a"
+    }
+  ]
+}

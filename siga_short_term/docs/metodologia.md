@@ -2,7 +2,7 @@
 
 **Prioridade revista em 23/11/2026:** começar pelo maior histórico mensal disponível e por regressões simples Siga × primário/nominal BCB, conforme [regressao_simples.md](regressao_simples.md). Este documento preserva o desenho por componentes/RTN para uma etapa posterior; não limita o histórico a 2023–2026.
 
-**Estado atual:** a [regressão com Siga direto](piloto_siga_direto.md) e a [ponte agregada RTN](ponte_rtn.md) já foram estimadas. O desenho abaixo é a extensão futura por componentes; suas condições de validação não se referem à existência dos pilotos já executados.
+**Estado atual:** a [regressão com Siga direto](piloto_siga_direto.md), a [ponte agregada RTN](ponte_rtn.md) e a [projeção de nominal e dívida líquida](nominal_divida_liquida.md) já foram estimadas. O desenho abaixo é a extensão futura por componentes; suas condições de validação não se referem à existência dos pilotos já executados. A nota nominal/dívida define separadamente os fluxos em 12 meses e o estoque de dívida/PIB, com resultados federais e consolidados.
 
 ## 1. Alvo e identidade do modelo
 

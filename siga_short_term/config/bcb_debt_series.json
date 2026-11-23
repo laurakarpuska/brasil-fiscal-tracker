@@ -1,0 +1,100 @@
+{
+  "source": "Banco Central do Brasil, Sistema Gerenciador de Séries Temporais",
+  "frequency": "monthly",
+  "sign_convention": "Original published stock and ratio; no sign inversion. A positive net debt is net liabilities.",
+  "ratio_tolerance_pp": "0.005",
+  "gdp_denominator": {
+    "code": 4382,
+    "column": "gdp_12m_brl_million",
+    "concept": "GDP accumulated over the last 12 months, current prices, BRL million",
+    "validation": "100 * end-of-month net-debt stock / GDP versus the directly published official ratio"
+  },
+  "series": [
+    {
+      "code": 4468,
+      "column": "gc_net_debt_brl_million",
+      "name": "Dívida líquida do setor público - Saldos em R$ milhões - Total - Governo federal e Banco Central",
+      "scope": "government_federal_and_central_bank",
+      "concept": "net_debt",
+      "aggregation": "end_of_month_stock",
+      "unit": "BRL_million",
+      "metadata_start_month": "1991-01",
+      "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4468-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---governo-federal-e-banco-centr",
+      "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4468-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---governo-federal-e-banco-centr",
+      "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4468/dados?formato=json"
+    },
+    {
+      "code": 4503,
+      "column": "gc_net_debt_pct_gdp",
+      "name": "Dívida líquida do setor público (% PIB) - Total - Governo federal e Banco Central",
+      "scope": "government_federal_and_central_bank",
+      "concept": "net_debt",
+      "aggregation": "end_of_month_stock_over_rolling_12m_gdp",
+      "unit": "percent_gdp",
+      "metadata_start_month": "2001-12",
+      "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4503-divida-liquida-do-setor-publico--pib---total---governo-federal-e-banco-central",
+      "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4503-divida-liquida-do-setor-publico--pib---total---governo-federal-e-banco-central",
+      "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4503/dados?formato=json"
+    },
+    {
+      "code": 4478,
+      "column": "spc_net_debt_brl_million",
+      "name": "Dívida líquida do setor público - Saldos em R$ milhões - Total - Setor público consolidado",
+      "scope": "consolidated_public_sector",
+      "concept": "net_debt",
+      "aggregation": "end_of_month_stock",
+      "unit": "BRL_million",
+      "metadata_start_month": "2001-12",
+      "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4478-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---setor-publico-consolidado",
+      "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4478-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---setor-publico-consolidado",
+      "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4478/dados?formato=json"
+    },
+    {
+      "code": 4513,
+      "column": "spc_net_debt_pct_gdp",
+      "name": "Dívida líquida do setor público (% PIB) - Total - Setor público consolidado",
+      "scope": "consolidated_public_sector",
+      "concept": "net_debt",
+      "aggregation": "end_of_month_stock_over_rolling_12m_gdp",
+      "unit": "percent_gdp",
+      "metadata_start_month": "2001-12",
+      "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
+      "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
+      "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json"
+    },
+    {
+      "code": 3696,
+      "column": "usd_brl_sell_eop",
+      "name": "Taxa de câmbio - Livre - Dólar americano (venda) - Fim de período - mensal",
+      "scope": "exchange_rate",
+      "concept": "usd_sell_exchange_rate",
+      "aggregation": "end_of_month_rate",
+      "unit": "current_currency_units_per_USD",
+      "metadata_start_month": "1953-01",
+      "BRL_units_begin_month": "1994-07",
+      "historical_unit_warning": "The source unit is u.m.c./US$, not constant BRL over the entire history. Use BRL levels or returns only from July 1994 onward; monetary reforms make naive earlier changes misleading.",
+      "metadata_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3696&method=consultarGraficoPorId",
+      "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3696/dados?formato=json"
+    },
+    {
+      "code": 3695,
+      "column": "usd_brl_buy_eop",
+      "name": "Taxa de câmbio - Livre - Dólar americano (compra) - Fim de período - mensal",
+      "scope": "exchange_rate",
+      "concept": "usd_buy_exchange_rate",
+      "aggregation": "end_of_month_rate",
+      "unit": "current_currency_units_per_USD",
+      "metadata_start_month": "1953-01",
+      "BRL_units_begin_month": "1994-07",
+      "historical_unit_warning": "The source unit is u.m.c./US$, not constant BRL over the entire history. Use BRL levels or returns only from July 1994 onward; monetary reforms make naive earlier changes misleading.",
+      "debt_valuation_convention": "The BCB fiscal-statistics manual converts external liabilities and assets to BRL at end-period purchase exchange rates. This is the principal FX driver for the DLSP bridge.",
+      "methodology_url": "https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf",
+      "metadata_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3695&method=consultarGraficoPorId",
+      "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3695/dados?formato=json"
+    }
+  ],
+  "scope_note": "Consolidated DLSP excludes Petrobras and Eletrobras, with the exclusions retroacted to December 2001. Do not splice the earlier consolidated perimeter onto these codes.",
+  "fx_code_validation": "3696 is USD sale end of period; 3695 is USD purchase end of period; 3698 is USD sale period average.",
+  "adjustment_note": "Changes in net debt also reflect exchange-rate and external-currency-parity valuation, debt recognition, privatizations and other stock-flow adjustments. Monthly nominal NFSP alone is not the change in net debt.",
+  "vintage_note": "Current revised SGS history at the actual acquisition timestamp; not historical real-time vintages. A final observation date is not a publication-date filter."
+}

@@ -1,0 +1,1054 @@
+{
+  "analysis": "Forecast nominal em 12 meses/%PIB e DLSP estoque/%PIB, por perímetro",
+  "as_of": "2026-11-23",
+  "generated_at_utc": "2026-11-23T20:23:22.705843+00:00",
+  "forecast_month": "2026-10",
+  "scopes": {
+    "gc": {
+      "label": "Governo Federal + Banco Central",
+      "nominal_ratio_code": 5717,
+      "nominal_flow_code": 4573,
+      "debt_ratio_code": 4503,
+      "debt_stock_code": 4468
+    },
+    "spc": {
+      "label": "Setor público consolidado",
+      "nominal_ratio_code": 5727,
+      "nominal_flow_code": 4583,
+      "debt_ratio_code": 4513,
+      "debt_stock_code": 4478
+    }
+  },
+  "sample": {
+    "first": "2011-01",
+    "last": "2026-09",
+    "n_months": 189,
+    "common_across_scopes_targets_models": true
+  },
+  "holdout": {
+    "first": "2024-10",
+    "last": "2026-09",
+    "months": 24,
+    "train_first_n": 165,
+    "train_last_n": 188,
+    "expanding_strictly_prior": true,
+    "scores": {
+      "gc": {
+        "nominal": {
+          "siga_only": {
+            "n": 24,
+            "rmse_pp": 1.087714584970427,
+            "mae_pp": 1.0747165388175337,
+            "mean_error_actual_minus_predicted_pp": -1.0747165388175337,
+            "rmse_reduction_vs_persistence_pct": -195.10629287286903
+          },
+          "ar1": {
+            "n": 24,
+            "rmse_pp": 0.367669921886847,
+            "mae_pp": 0.25632858904444233,
+            "mean_error_actual_minus_predicted_pp": -0.009084347388157776,
+            "rmse_reduction_vs_persistence_pct": 0.24799782211736288
+          },
+          "ar1_siga": {
+            "n": 24,
+            "rmse_pp": 0.3443535335638522,
+            "mae_pp": 0.25248738866490145,
+            "mean_error_actual_minus_predicted_pp": -0.07800420464581766,
+            "rmse_reduction_vs_persistence_pct": 6.573933886834493
+          },
+          "ar1_siga_lagged": {
+            "n": 24,
+            "rmse_pp": 0.3704009368670066,
+            "mae_pp": 0.25619526484293204,
+            "mean_error_actual_minus_predicted_pp": 0.013511757858017245,
+            "rmse_reduction_vs_persistence_pct": -0.4929499574852114
+          },
+          "persistence": {
+            "n": 24,
+            "rmse_pp": 0.36858400218493864,
+            "mae_pp": 0.2545833333333336,
+            "mean_error_actual_minus_predicted_pp": -0.010416666666666666,
+            "rmse_reduction_vs_persistence_pct": 0.0
+          }
+        },
+        "net_debt": {
+          "persistence": {
+            "n": 24,
+            "rmse_pp": 0.5285554212505377,
+            "mae_pp": 0.44124999999999986,
+            "mean_error_actual_minus_predicted_pp": 0.3604166666666666,
+            "rmse_reduction_vs_persistence_pct": 0.0
+          },
+          "ar1": {
+            "n": 24,
+            "rmse_pp": 0.39440075523962187,
+            "mae_pp": 0.3372053934204227,
+            "mean_error_actual_minus_predicted_pp": 0.11080902571700957,
+            "rmse_reduction_vs_persistence_pct": 25.381381141359228
+          },
+          "drift": {
+            "n": 24,
+            "rmse_pp": 0.42896922450333513,
+            "mae_pp": 0.36611404851045154,
+            "mean_error_actual_minus_predicted_pp": 0.19147593253735273,
+            "rmse_reduction_vs_persistence_pct": 18.841202406284317
+          },
+          "bridge_zero": {
+            "n": 24,
+            "rmse_pp": 0.42867622697900726,
+            "mae_pp": 0.3394398941350764,
+            "mean_error_actual_minus_predicted_pp": 0.08691638080403052,
+            "rmse_reduction_vs_persistence_pct": 18.896636049105474
+          },
+          "bridge_fx": {
+            "n": 24,
+            "rmse_pp": 0.46507803670932324,
+            "mae_pp": 0.37243047826737347,
+            "mean_error_actual_minus_predicted_pp": 0.04623968346534735,
+            "rmse_reduction_vs_persistence_pct": 12.009598613335548
+          }
+        }
+      },
+      "spc": {
+        "nominal": {
+          "siga_only": {
+            "n": 24,
+            "rmse_pp": 1.2859199107350043,
+            "mae_pp": 1.2670354728616506,
+            "mean_error_actual_minus_predicted_pp": -1.2670354728616506,
+            "rmse_reduction_vs_persistence_pct": -245.25227905415255
+          },
+          "ar1": {
+            "n": 24,
+            "rmse_pp": 0.3718300370295228,
+            "mae_pp": 0.2585169232437293,
+            "mean_error_actual_minus_predicted_pp": -0.013647097514992454,
+            "rmse_reduction_vs_persistence_pct": 0.1686134310991516
+          },
+          "ar1_siga": {
+            "n": 24,
+            "rmse_pp": 0.3652421141188061,
+            "mae_pp": 0.2557772310568084,
+            "mean_error_actual_minus_predicted_pp": -0.031462928472824246,
+            "rmse_reduction_vs_persistence_pct": 1.9373825279692336
+          },
+          "ar1_siga_lagged": {
+            "n": 24,
+            "rmse_pp": 0.3743735947052868,
+            "mae_pp": 0.26443519421407047,
+            "mean_error_actual_minus_predicted_pp": 0.018399340901666988,
+            "rmse_reduction_vs_persistence_pct": -0.5142977495522727
+          },
+          "persistence": {
+            "n": 24,
+            "rmse_pp": 0.3724580513292741,
+            "mae_pp": 0.25750000000000034,
+            "mean_error_actual_minus_predicted_pp": -0.013333333333333345,
+            "rmse_reduction_vs_persistence_pct": 0.0
+          }
+        },
+        "net_debt": {
+          "persistence": {
+            "n": 24,
+            "rmse_pp": 0.5349065338916702,
+            "mae_pp": 0.45249999999999907,
+            "mean_error_actual_minus_predicted_pp": 0.3558333333333333,
+            "rmse_reduction_vs_persistence_pct": 0.0
+          },
+          "ar1": {
+            "n": 24,
+            "rmse_pp": 0.42215615012716884,
+            "mae_pp": 0.3527403035017862,
+            "mean_error_actual_minus_predicted_pp": 0.15962549037773086,
+            "rmse_reduction_vs_persistence_pct": 21.078520567732618
+          },
+          "drift": {
+            "n": 24,
+            "rmse_pp": 0.4476978625952745,
+            "mae_pp": 0.3737127111879328,
+            "mean_error_actual_minus_predicted_pp": 0.20783686503064658,
+            "rmse_reduction_vs_persistence_pct": 16.303534500114615
+          },
+          "bridge_zero": {
+            "n": 24,
+            "rmse_pp": 0.41695786049537126,
+            "mae_pp": 0.31671722271285613,
+            "mean_error_actual_minus_predicted_pp": 0.019130293036252983,
+            "rmse_reduction_vs_persistence_pct": 22.05033326816419
+          },
+          "bridge_fx": {
+            "n": 24,
+            "rmse_pp": 0.4751541220511546,
+            "mae_pp": 0.3781437041632332,
+            "mean_error_actual_minus_predicted_pp": 0.002421157594978555,
+            "rmse_reduction_vs_persistence_pct": 11.170626652434335
+          }
+        }
+      }
+    }
+  },
+  "nominal_models": {
+    "siga_only": [
+      "intercept",
+      "siga_x"
+    ],
+    "ar1": [
+      "intercept",
+      "nominal_lag1"
+    ],
+    "ar1_siga": [
+      "intercept",
+      "nominal_lag1",
+      "siga_x"
+    ],
+    "ar1_siga_lagged": [
+      "intercept",
+      "nominal_lag1",
+      "siga_x_lag1"
+    ]
+  },
+  "nominal_benchmark": "persistence",
+  "debt_models": [
+    "persistence",
+    "ar1",
+    "drift",
+    "bridge_zero",
+    "bridge_fx"
+  ],
+  "bridge_nominal_model_fixed_before_debt_model_results": "ar1_siga",
+  "bridge_identity": "D_t=D_(t-1)-nominal_balance_monthly_t+adjustment_t; ratio_t=100D_t/GDP4382_t",
+  "monthly_conversion": "nominal_balance_monthly=forecast_balance12m_pct*GDP4382/100-sum(previous11monthly_balances)",
+  "fx_adjustment_model": "100*(D_t-D_(t-1)+nominal_balance_monthly_t)/GDP4382_t=alpha+beta*log(FX3695_t/FX3695_(t-1))+error",
+  "fx_code": 3695,
+  "fx_column": "usd_brl_buy_eop",
+  "fx_choice_basis": "BCB Manual Estatísticas Fiscais, p. 10: obrigações e haveres externos usam câmbio de compra do fim do período; escolha anterior aos resultados da ponte cambial, sem comparação de desempenho entre compra e venda.",
+  "methodology_url": "https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf",
+  "covariance": "HAC Bartlett, 11 defasagens; correção n/(n-p); valores pontuais sem intervalos de previsão",
+  "automatic_model_selection": false,
+  "stock_rolling_sum_applied": false,
+  "nominal_sign": "surplus_positive",
+  "net_debt_sign": "positive_net_liability_stock",
+  "sources": {
+    "bcb": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb/bcb_monthly.csv",
+      "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304",
+      "rows_received": 441
+    },
+    "debt": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb_debt/2026-11-23/monthly.csv",
+      "sha256": "ba88c72070403577814761cc3f42d3383be13421b1613af3ebf3903bb0ea085f",
+      "rows_received": 885,
+      "manifest_file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb_debt/2026-11-23/manifest.json",
+      "manifest_sha256": "895ab5d2b356c0728995272485a68306e8754b96c8dec53ac7e84e2283956e50",
+      "series": [
+        {
+          "code": 4468,
+          "column": "gc_net_debt_brl_million",
+          "name": "Dívida líquida do setor público - Saldos em R$ milhões - Total - Governo federal e Banco Central",
+          "scope": "government_federal_and_central_bank",
+          "concept": "net_debt",
+          "aggregation": "end_of_month_stock",
+          "unit": "BRL_million",
+          "metadata_start_month": "1991-01",
+          "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4468-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---governo-federal-e-banco-centr",
+          "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4468-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---governo-federal-e-banco-centr",
+          "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4468/dados?formato=json",
+          "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4468/dados?formato=json&dataFinal=23%2F11%2F2026",
+          "retrieved_at_utc": "2026-11-23T20:13:33.449703+00:00",
+          "http_status": 200,
+          "timestamp_basis": "UTC immediately before HTTP request",
+          "method": "urllib.request.urlopen directly from official SGS API",
+          "raw_file": "raw/4468.json",
+          "sha256": "71a56368b284fc716ffea7b4845ba5905c572e6d1a723af76bbc9adcc2b76317",
+          "bytes": 18005,
+          "observation_count": 428,
+          "first_month": "1991-02",
+          "last_month": "2026-09",
+          "latest_value": "8246515.91",
+          "internal_missing_months": [],
+          "metadata_months_before_first_observation": [
+            "1991-01"
+          ],
+          "metadata": {
+            "source_url": "https://dadosabertos.bcb.gov.br/dataset/4468-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---governo-federal-e-banco-centr",
+            "retrieved_at_utc": "2026-11-23T20:14:49.392227+00:00",
+            "http_status": 200,
+            "timestamp_basis": "UTC immediately before HTTP request",
+            "file": "metadata/4468.html",
+            "sha256": "bfc632ca9cd1bc36336118071b5a8d83197834c7b785c6841258ab3c2e20bbeb",
+            "bytes": 35497
+          }
+        },
+        {
+          "code": 4503,
+          "column": "gc_net_debt_pct_gdp",
+          "name": "Dívida líquida do setor público (% PIB) - Total - Governo federal e Banco Central",
+          "scope": "government_federal_and_central_bank",
+          "concept": "net_debt",
+          "aggregation": "end_of_month_stock_over_rolling_12m_gdp",
+          "unit": "percent_gdp",
+          "metadata_start_month": "2001-12",
+          "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4503-divida-liquida-do-setor-publico--pib---total---governo-federal-e-banco-central",
+          "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4503-divida-liquida-do-setor-publico--pib---total---governo-federal-e-banco-central",
+          "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4503/dados?formato=json",
+          "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4503/dados?formato=json&dataFinal=23%2F11%2F2026",
+          "retrieved_at_utc": "2026-11-23T20:13:33.448983+00:00",
+          "http_status": 200,
+          "timestamp_basis": "UTC immediately before HTTP request",
+          "method": "urllib.request.urlopen directly from official SGS API",
+          "raw_file": "raw/4503.json",
+          "sha256": "15725a7be4694adbfee2b37df25b85b1eec5c8fc70adb40666a39229fc16b439",
+          "bytes": 11287,
+          "observation_count": 297,
+          "first_month": "2002-01",
+          "last_month": "2026-09",
+          "latest_value": "61.55",
+          "internal_missing_months": [],
+          "metadata_months_before_first_observation": [
+            "2001-12"
+          ],
+          "metadata": {
+            "source_url": "https://dadosabertos.bcb.gov.br/dataset/4503-divida-liquida-do-setor-publico--pib---total---governo-federal-e-banco-central",
+            "retrieved_at_utc": "2026-11-23T20:14:49.390319+00:00",
+            "http_status": 200,
+            "timestamp_basis": "UTC immediately before HTTP request",
+            "file": "metadata/4503.html",
+            "sha256": "fe5515003ced62109308e5517047d80fb13fda418a75bb63a15bbff6a447a51d",
+            "bytes": 35370
+          }
+        },
+        {
+          "code": 4478,
+          "column": "spc_net_debt_brl_million",
+          "name": "Dívida líquida do setor público - Saldos em R$ milhões - Total - Setor público consolidado",
+          "scope": "consolidated_public_sector",
+          "concept": "net_debt",
+          "aggregation": "end_of_month_stock",
+          "unit": "BRL_million",
+          "metadata_start_month": "2001-12",
+          "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4478-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---setor-publico-consolidado",
+          "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4478-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---setor-publico-consolidado",
+          "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4478/dados?formato=json",
+          "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4478/dados?formato=json&dataFinal=23%2F11%2F2026",
+          "retrieved_at_utc": "2026-11-23T20:13:33.448396+00:00",
+          "http_status": 200,
+          "timestamp_basis": "UTC immediately before HTTP request",
+          "method": "urllib.request.urlopen directly from official SGS API",
+          "raw_file": "raw/4478.json",
+          "sha256": "49c5265d7d6990424d41530e6ddc7a02863b5d04106a5c29a74c339a787d8d19",
+          "bytes": 12772,
+          "observation_count": 298,
+          "first_month": "2001-12",
+          "last_month": "2026-09",
+          "latest_value": "9379279.09",
+          "internal_missing_months": [],
+          "metadata_months_before_first_observation": [],
+          "metadata": {
+            "source_url": "https://dadosabertos.bcb.gov.br/dataset/4478-divida-liquida-do-setor-publico---saldos-em-rs-milhoes---total---setor-publico-consolidado",
+            "retrieved_at_utc": "2026-11-23T20:14:49.387359+00:00",
+            "http_status": 200,
+            "timestamp_basis": "UTC immediately before HTTP request",
+            "file": "metadata/4478.html",
+            "sha256": "acfabdd58b26986528b71499928723a95482eb1d34c60036511f1594a27a137d",
+            "bytes": 35416
+          }
+        },
+        {
+          "code": 4513,
+          "column": "spc_net_debt_pct_gdp",
+          "name": "Dívida líquida do setor público (% PIB) - Total - Setor público consolidado",
+          "scope": "consolidated_public_sector",
+          "concept": "net_debt",
+          "aggregation": "end_of_month_stock_over_rolling_12m_gdp",
+          "unit": "percent_gdp",
+          "metadata_start_month": "2001-12",
+          "catalog_url": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
+          "metadata_url": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
+          "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json",
+          "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataFinal=23%2F11%2F2026",
+          "retrieved_at_utc": "2026-11-23T20:13:33.447412+00:00",
+          "http_status": 200,
+          "timestamp_basis": "UTC immediately before HTTP request",
+          "method": "urllib.request.urlopen directly from official SGS API",
+          "raw_file": "raw/4513.json",
+          "sha256": "cc99d734e70f695c4b70bb62e5970729672372403f3f58c7a328eb05d89d7eaf",
+          "bytes": 11325,
+          "observation_count": 298,
+          "first_month": "2001-12",
+          "last_month": "2026-09",
+          "latest_value": "70.00",
+          "internal_missing_months": [],
+          "metadata_months_before_first_observation": [],
+          "metadata": {
+            "source_url": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
+            "retrieved_at_utc": "2026-11-23T20:14:49.386264+00:00",
+            "http_status": 200,
+            "timestamp_basis": "UTC immediately before HTTP request",
+            "file": "metadata/4513.html",
+            "sha256": "8d6e140e15df26884d36692a1dd8d62e765fa63ac2e806f3482659b3424e0007",
+            "bytes": 35260
+          }
+        },
+        {
+          "code": 3696,
+          "column": "usd_brl_sell_eop",
+          "name": "Taxa de câmbio - Livre - Dólar americano (venda) - Fim de período - mensal",
+          "scope": "exchange_rate",
+          "concept": "usd_sell_exchange_rate",
+          "aggregation": "end_of_month_rate",
+          "unit": "current_currency_units_per_USD",
+          "metadata_start_month": "1953-01",
+          "BRL_units_begin_month": "1994-07",
+          "historical_unit_warning": "The source unit is u.m.c./US$, not constant BRL over the entire history. Use BRL levels or returns only from July 1994 onward; monetary reforms make naive earlier changes misleading.",
+          "metadata_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3696&method=consultarGraficoPorId",
+          "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3696/dados?formato=json",
+          "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3696/dados?formato=json&dataFinal=23%2F11%2F2026",
+          "retrieved_at_utc": "2026-11-23T20:16:41.968471+00:00",
+          "http_status": 200,
+          "timestamp_basis": "UTC immediately before HTTP request",
+          "method": "urllib.request.urlopen directly from official SGS API",
+          "raw_file": "raw/3696.json",
+          "sha256": "3b8835159d2ff6f3664a0db5ee1bba75cfbf6fa30af664bf48ccf37b13e66c27",
+          "bytes": 35204,
+          "observation_count": 885,
+          "first_month": "1953-02",
+          "last_month": "2026-10",
+          "latest_value": "5.4212",
+          "internal_missing_months": [],
+          "metadata_months_before_first_observation": [
+            "1953-01"
+          ],
+          "metadata": {
+            "source_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3696&method=consultarGraficoPorId",
+            "retrieved_at_utc": "2026-11-23T20:16:41.970261+00:00",
+            "http_status": 200,
+            "timestamp_basis": "UTC immediately before HTTP request",
+            "file": "metadata/3696.html",
+            "sha256": "be9931426c53c05345f117fab945e26824a8f129fa166c24ed5555362fc33ecb",
+            "bytes": 16562
+          }
+        },
+        {
+          "code": 3695,
+          "column": "usd_brl_buy_eop",
+          "name": "Taxa de câmbio - Livre - Dólar americano (compra) - Fim de período - mensal",
+          "scope": "exchange_rate",
+          "concept": "usd_buy_exchange_rate",
+          "aggregation": "end_of_month_rate",
+          "unit": "current_currency_units_per_USD",
+          "metadata_start_month": "1953-01",
+          "BRL_units_begin_month": "1994-07",
+          "historical_unit_warning": "The source unit is u.m.c./US$, not constant BRL over the entire history. Use BRL levels or returns only from July 1994 onward; monetary reforms make naive earlier changes misleading.",
+          "debt_valuation_convention": "The BCB fiscal-statistics manual converts external liabilities and assets to BRL at end-period purchase exchange rates. This is the principal FX driver for the DLSP bridge.",
+          "methodology_url": "https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf",
+          "metadata_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3695&method=consultarGraficoPorId",
+          "api_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3695/dados?formato=json",
+          "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3695/dados?formato=json&dataFinal=23%2F11%2F2026",
+          "retrieved_at_utc": "2026-11-23T20:18:04.980901+00:00",
+          "http_status": 200,
+          "timestamp_basis": "UTC immediately before HTTP request",
+          "method": "urllib.request.urlopen directly from official SGS API",
+          "raw_file": "raw/3695.json",
+          "sha256": "c88560568f42dabbb3c14c0aa1ff83286a8bd15431f121d040cc67630fee053f",
+          "bytes": 35204,
+          "observation_count": 885,
+          "first_month": "1953-02",
+          "last_month": "2026-10",
+          "latest_value": "5.4206",
+          "internal_missing_months": [],
+          "metadata_months_before_first_observation": [
+            "1953-01"
+          ],
+          "metadata": {
+            "source_url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?hdOidSeriesSelecionadas=3695&method=consultarGraficoPorId",
+            "retrieved_at_utc": "2026-11-23T20:16:41.971048+00:00",
+            "http_status": 200,
+            "timestamp_basis": "UTC immediately before HTTP request",
+            "file": "metadata/3695.html",
+            "sha256": "041da9d50162b633a72f3a143dafb40eefd31969caf9d0c1d2c6d67ed07ade9c",
+            "bytes": 16566
+          }
+        }
+      ],
+      "ratio_max_abs_gap_pct_gdp": 0.00499449729233703
+    },
+    "siga": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/siga_direct/multiyear_2026-11-23/monthly.csv",
+      "sha256": "a1b47326923f95e1101fbdc765c894ed1796660871755784ccc573e449200fbe",
+      "manifest_file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/siga_direct/multiyear_2026-11-23/manifest.json",
+      "manifest_sha256": "de120cdbf9c66d707033fbfbed00a8ec2a46bf0cb3b12a553a964b1ec73c2e59",
+      "raw_capture_sha256": "41e844a31a13c822af5670c54c5b44cef25326d8bbbe9891ad71ed234eadf6f5",
+      "captured_at_utc": "2026-11-23T19:39:04.603Z",
+      "source_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+      "universe": "LOA - Despesa Execução.unx",
+      "universe_metadata": {
+        "captured_at_utc": "2026-11-23T19:50:15.168Z",
+        "database_update_date": "2026-11-19",
+        "database_update_date_raw": "19/11/2026",
+        "source_system": "SIAFI",
+        "universe_objective_raw": "Despesas executados desde 2002",
+        "update_frequency_raw": "DIÁRIO",
+        "month_close_certified": false,
+        "coverage_discrepancy": "The objective says desde 2002; the captured data include civil months from 2001. Both observations are retained.",
+        "interpretation": "Universe update metadata are separate from observation cutoffs and do not certify month closure or completeness.",
+        "file": "siga_expense_universe_metadata.json",
+        "sha256": "ef82789b738de55136317a4910f801b04a9db5076e022d7dc5859bbf86db207d",
+        "bytes": 871
+      },
+      "native_export_acquired": false,
+      "unit": "BRL_inferred",
+      "source_rows_monthly": 311,
+      "eligible_months": 202,
+      "first": "2010-01",
+      "last": "2026-10",
+      "excluded_months": [
+        {
+          "month": "2001-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2001-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2002-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2003-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2004-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2005-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2006-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2007-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2008-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-01",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-02",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-03",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-04",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-05",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-06",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-07",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-08",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-09",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-10",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-11",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2009-12",
+          "reason": "primary_classification_unavailable"
+        },
+        {
+          "month": "2026-11",
+          "reason": "partial_month"
+        }
+      ],
+      "unknown_amounts_in_eligible_months": [
+        {
+          "month": "2010-01",
+          "cash_brl": "96189.22",
+          "share_abs_pct": 4.5838838e-05
+        },
+        {
+          "month": "2010-04",
+          "cash_brl": "3297.00",
+          "share_abs_pct": 3.205568e-06
+        },
+        {
+          "month": "2010-05",
+          "cash_brl": "3573.76",
+          "share_abs_pct": 4.351367e-06
+        },
+        {
+          "month": "2010-06",
+          "cash_brl": "10375.98",
+          "share_abs_pct": 8.545901e-06
+        },
+        {
+          "month": "2010-07",
+          "cash_brl": "3615.37",
+          "share_abs_pct": 2.153756e-06
+        },
+        {
+          "month": "2010-08",
+          "cash_brl": "402733.59",
+          "share_abs_pct": 0.000304743282
+        },
+        {
+          "month": "2010-09",
+          "cash_brl": "7919.90",
+          "share_abs_pct": 7.479867e-06
+        },
+        {
+          "month": "2012-09",
+          "cash_brl": "46.40",
+          "share_abs_pct": 4.0795e-08
+        },
+        {
+          "month": "2013-01",
+          "cash_brl": "148584.08",
+          "share_abs_pct": 6.2757271e-05
+        },
+        {
+          "month": "2013-02",
+          "cash_brl": "187694.94",
+          "share_abs_pct": 0.000164357918
+        },
+        {
+          "month": "2013-03",
+          "cash_brl": "-95891.26",
+          "share_abs_pct": 6.1225691e-05
+        },
+        {
+          "month": "2013-05",
+          "cash_brl": "-4020.27",
+          "share_abs_pct": 2.263362e-06
+        },
+        {
+          "month": "2013-06",
+          "cash_brl": "-236367.49",
+          "share_abs_pct": 0.000161072016
+        },
+        {
+          "month": "2014-03",
+          "cash_brl": "19025.17",
+          "share_abs_pct": 9.641553e-06
+        },
+        {
+          "month": "2022-12",
+          "cash_brl": "-6110.41",
+          "share_abs_pct": 2.660073e-06
+        }
+      ],
+      "max_unknown_share_abs_pct": 0.000304743282,
+      "explicit_exploratory_authorizations": {
+        "inferred_brl": true,
+        "month_close_status_unavailable": true
+      }
+    }
+  },
+  "excluded_candidate_months": [
+    {
+      "month": "2010-12",
+      "reason": "Indicador Siga ou sua defasagem mensal ausente"
+    },
+    {
+      "month": "2026-10",
+      "reason": "Alvo nominal/dívida ou fluxo nominal observado ausente"
+    }
+  ],
+  "implementation_sha256": {
+    "estimate_nominal_debt.py": "a447392c1670cc63af33ddd5c6e2869b34d82897c57f7c964a87904648eb4eaf",
+    "estimate_siga_direct.py": "cf95591ecaff7556751a890c59b564bcbf58536b3cf7508b72d41c59643f56db",
+    "regress_simple.py": "665683bd1e0c246bea3fff2004edf6156c89f8530c9285ec543f97b0050a3c72"
+  },
+  "limitations": [
+    "DLSP é estoque no fim do mês; apenas o denominador é PIB em 12 meses. Não somar estoques mensais.",
+    "GC e consolidado são perímetros distintos; cada ponte utiliza o próprio nominal e estoque.",
+    "Siga é execução federal; no consolidado funciona como proxy parcial, não cobre governos regionais/estatais integralmente.",
+    "Nominal e DLSP são versões revisadas; holdout não reconstrói vintages de publicação.",
+    "O bloco de 24 meses já foi consultado na comparação nominal anterior; não é validação final independente da escolha do modelo nominal que alimenta a ponte. Cada coeficiente rolling usa somente observações anteriores ao mês avaliado.",
+    "Pontes são condicionais ao Siga e PIB do próprio mês; a ponte FX também condiciona no câmbio observado do mês.",
+    "Ajuste residual reúne efeitos cambiais, patrimoniais, reconhecimentos e outros fatores. A regressão FX não mede exposição cambial causal nem reproduz a carteira pública.",
+    "A ponte zero impõe ajuste residual zero como benchmark; não afirma ausência real de ajustes.",
+    "Razões oficiais arredondadas podem divergir em até 0,005 p.p. da razão estoque/PIB; a decomposição preserva essa diferença.",
+    "Unidade Siga inferida e fechamento não observado permanecem hipóteses explícitas; novembro parcial excluído.",
+    "HAC com 11 defasagens não resolve quebras, revisões, janelas sobrepostas ou a informação limitada de 24 meses. Sem seleção automática por holdout."
+  ]
+}
