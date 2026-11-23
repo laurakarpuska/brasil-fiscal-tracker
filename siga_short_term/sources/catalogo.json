@@ -1,8 +1,8 @@
 {
-  "versao": "0.2.0",
+  "versao": "0.3.0",
   "consulta_em": "2026-11-23",
   "fuso": "America/Sao_Paulo",
-  "status_geral": "14 séries BCB adquiridas com originais e manifesto; agregado mensal Siga pendente. Não há regressão empírica estimada.",
+  "status_geral": "14 séries BCB e96 meses Siga/Ipea adquiridos; piloto histórico estimado; benchmark atual BCB produzido; extração Siga direta atual pendente.",
   "fontes": [
     {
       "id": "S01",
@@ -140,7 +140,26 @@
       "instituicao": "Ipea",
       "url": "https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/TDs/td_1485.pdf",
       "utilidade": "Anexo1 documenta Siga desde2001, ausência de RAP pago2001 no acesso dos pesquisadores e base mensal jan2002–dez2009; conferir revisões atuais.",
-      "status": "trecho_do_documento_consultado_por_busca; cobertura_atual_nao_confirmada",
+      "status": "PDF_adquirido_em_repositorio_EconStor; 96_meses_e1536_celulas_extraidos_e_conferidos",
+      "consulta_em": "2026-11-23",
+      "manifesto": "../data/siga_ipea_2002_2009/source_manifest.json"
+    },
+    {
+      "id": "S16",
+      "titulo": "TD1485 — cópia integral depositada no EconStor",
+      "instituicao": "Ipea / EconStor (ZBW)",
+      "url": "https://www.econstor.eu/bitstream/10419/90943/1/626613914.pdf",
+      "status": "PDF_adquirido_HTTP200; hash_e_extracao_no_manifesto",
+      "utilidade": "Anexo2:96 meses nominais de16 componentes,jan2002–dez2009. Fonte do piloto secundário, com tratamentos dos autores.",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S17",
+      "titulo": "IFI/Siga — observações mensais preservadas em RAFs de2022",
+      "instituicao": "IFI / Senado Federal",
+      "url": "https://www12.senado.leg.br/noticias/arquivos/2022/09/15/raf68_set2022.pdf",
+      "status": "6_observacoes_transcritas_de_publicacoes; corte_original_desconhecido; fora_da_amostra_do_piloto",
+      "manifesto": "../data/reference/ifi_siga_vintages_2022/provenance.json",
       "consulta_em": "2026-11-23"
     }
   ]

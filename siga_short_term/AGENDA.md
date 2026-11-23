@@ -1,36 +1,40 @@
 # Agenda: histórico longo e regressão simples
 
-Atualizada em 23/11/2026 por orientação da usuária. A primeira entrega empírica passa a ser a relação entre Siga e resultados primário/nominal do BCB. A antiga janela 2023–2026 e o piloto por ações não limitam a amostra.
+Atualizada em 23/11/2026 após a primeira estimação. Os resultados completos estão no [piloto Ipea](docs/piloto_ipea.md).
 
 ## Concluído
 
-- 14 séries oficiais BCB baixadas, incluindo primário, nominal, juros e PIB; maior histórico disponível nos códigos selecionados preservado.
-- Governo Central mensal: fev/1991–set/2026, 428 observações. Consolidado no perímetro atual: dez/2001–set/2026, 298 observações.
-- JSON originais, painel CSV, hashes, sinais, faltantes e verificações contábeis registrados.
-- Regressões simples implementadas para dois alvos e para saldo ou despesa Siga; ausência de dados não gera coeficientes.
-- Cobertura histórica do Siga investigada: 2001 documentado, início em jan/2002 candidato para caixa incluindo RAP. Extração atual não validada.
+- 14 séries BCB adquiridas, com histórico fiscal mensal GC desde fev/1991 e 12 meses/%PIB desde dez/1991.
+- 96 meses Siga/Siafi tratados pelo Ipea, jan/2002–dez/2009, extraídos do TD1485; 1.536 células verificadas por dois leitores e inspeção visual.
+- Três modelos estimados para cada alvo: indicador isolado, AR(1) e AR(1) + indicador; 85 observações comuns.
+- Comparação com persistência nos 24 meses de jan/2008–dez/2009. Persistência apresentou menor RMSE nos dois alvos.
+- Sensibilidade com inclusão da classe residual 7: conclusão preservada.
+- Benchmark BCB atual estimado; referência de um passo para out/2026 produzida, identificada como exclusivamente BCB.
+- Seis observações IFI/Siga de 2022 documentadas como publicações históricas com corte original desconhecido, fora da amostra de estimação.
 
-## O que falta para a primeira estimação
+## Próximas entregas
 
-| Ordem | Entrega | Critério de conclusão |
+| Prioridade | Entrega | Condição de conclusão |
 | --- | --- | --- |
-| 1 | Export bruto mensal Siga, maior período disponível | Ano/mês da execução, classificação primária, pago e RAP pago; todos os órgãos fiscal/seguridade, filtros e unidade documentados; 2001 conferido separadamente |
-| 2 | Série agregada de despesa primária | Fluxos mensais, RAP incluído uma única vez, sem receitas/despesas financeiras ou duplicidades; faltantes mantidos como faltantes |
-| 3 | Primeira regressão com despesa | Dois alvos GC, período comum efetivamente observado, coeficientes e avaliação cronológica produzidos pelo script |
-| 4 | Receita primária e transferências de repartição | Maior histórico mensal; deduções e cobertura reconciliadas; transferências não deduzidas duas vezes |
-| 5 | Regressão com saldo primário Siga | Receita líquida menos despesa, mesma unidade e sinal, comparação com primeira especificação |
-| 6 | Capacidade de antecipação | Registrar cortes e datas de divulgação para distinguir dado contemporâneo revisado de indicador disponível em tempo real |
+| 1 | Estender o histórico Siga depois de 2009 | Arquivos mensais efetivos, origem, filtros, unidade e compatibilidade de conceitos documentados |
+| 2 | Conferir 2001 e possíveis anos anteriores à amostra | Disponibilidade de RAP e qualidade verificadas; nenhuma inclusão por pressuposição |
+| 3 | Receita primária e repartição | História mensal comparável para calcular saldo sem dupla dedução de transferências |
+| 4 | Conciliar indicador de despesa com classificação fiscal | Separar FCDF de repartição e identificar exclusões; não tratar classes Ipea como RP/RTN exato |
+| 5 | Medir informação antecipada | Datas de divulgação, cortes intramensais e snapshots que mostrem o que era conhecido antes do BCB |
+| 6 | Reestimar em período recente | Mesma amostra para todos os modelos, persistência como referência e avaliação cronológica |
 
-A execução pode começar pela despesa. Não é necessário aguardar a abertura completa por componentes, uma planilha RTN ou a solução da receita para estimar esse primeiro modelo.
+A despesa isolada foi suficiente para executar o primeiro teste; seu desempenho indica que a extensão com receita e melhor alinhamento de conceitos é relevante. Um R² alto em modelos com resultado defasado não estabelece ganho do Siga.
 
-## Conferências que determinam a amostra
+## Critérios de continuidade
 
-Usar a interseção efetivamente observada entre Siga e BCB. Não encadear universos incompatíveis só para aumentar o número de anos; não tratar os primeiros onze meses de uma janela móvel como dados completos; não transformar ausência em zero. Conferir quebras históricas e critérios de pagamento, sobretudo quando diferem da data de registro orçamentário.
+Preservar o maior histórico recebido de cada fonte, mas estimar somente sobre observações compatíveis. Manter a base Ipea tratada separada da futura extração bruta e das coletas IFI de 2022. Não concatenar os recortes sem uma ponte de conceito, unidade e calendário.
 
-No consolidado, a cobertura atual foi recalculada pelo BCB desde dezembro/2001 para excluir Petrobras/Eletrobras. O Siga da União não cobre estados e municípios: o Governo Central é o alvo principal, e o consolidado seria um exercício separado com interpretação própria.
+Os tratamentos publicados pelo Ipea, incluindo a reatribuição de INSS de jan/2010 para dez/2009, impedem interpretar a base como um painel de informação disponível em tempo real. A amostra antiga não serve para projetar diretamente o presente.
 
-## Depois da regressão inicial
+O Governo Central é o alvo principal. O consolidado BCB também está armazenado, mas envolve governos e entidades fora da execução federal do Siga.
 
-Investigar calendário de pagamentos, eventos extraordinários e rubricas; testar atualização com execução parcial; ampliar a conciliação com RTN. O [desenho por componentes](docs/metodologia.md) e o [piloto](docs/piloto_combustiveis.md) seguem como pesquisa complementar.
+## Caminhos de aquisição investigados
 
-**Estado atual:** BCB adquirido; Siga agregado pendente; regressão empírica não estimada. Ver [manifesto](data/bcb/manifest.json) e [situação da estimação](data/regression/status.json).
+O painel e o acesso público aos relatórios não entregaram os dados nesta sessão. Novas rotas de planilhas IFI/Tesouro e do catálogo Senado também tiveram erros de acesso; esses resultados não comprovam indisponibilidade geral. O avanço efetivo veio da série mensal completa publicada no Anexo 2 do TD1485.
+
+A [investigação histórica](docs/historico_siga.md) conserva os caminhos e a exportação mínima necessária. A [situação da estimação](data/regression/status.json) distingue piloto concluído, benchmark atual e pendência da base Siga corrente.

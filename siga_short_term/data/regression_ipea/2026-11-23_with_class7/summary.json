@@ -1,0 +1,193 @@
+{
+  "analysis": "Piloto retrospectivo Ipea/Siga 2002–2009",
+  "as_of": "2026-11-23",
+  "generated_at_utc": "2026-11-23T19:01:10.666015+00:00",
+  "source_label": "Siga Brasil/Siafi tratado e publicado pelo Ipea; não é exportação bruta do Siga",
+  "regressor": {
+    "column": "nonfinancial_classes_1_5_plus_7_brl_mn",
+    "label": "Indicador de gasto não financeiro Ipea, classes 1–5 e residual classe 7",
+    "include_class7": true,
+    "financial_class6_included": false,
+    "formula": "100 * soma dos 12 fluxos mensais / PIB nominal acumulado em 12 meses (SGS4382)",
+    "sign": "positive_outlays",
+    "is_exact_primary_expenditure": false
+  },
+  "targets": {
+    "primary": {
+      "column": "gc_primary_balance_12m_pct_gdp",
+      "sgs_code": 5783
+    },
+    "nominal": {
+      "column": "gc_nominal_balance_12m_pct_gdp",
+      "sgs_code": 5717
+    }
+  },
+  "scope": "Alvos: Governo Federal e Banco Central, incluindo Previdência; BCB abaixo da linha",
+  "unit": "percent_gdp_accumulated_12m",
+  "balance_sign": "surplus_positive",
+  "models_specification": {
+    "siga_only": "y_t = alpha + beta*x_t",
+    "ar1": "y_t = alpha + rho*y_(t-1)",
+    "ar1_siga": "y_t = alpha + rho*y_(t-1) + beta*x_t",
+    "persistence": "yhat_t = y_(t-1); benchmark no holdout"
+  },
+  "covariance": "HAC Bartlett, 11 defasagens mensais; correção n/(n-p)",
+  "sample": {
+    "n": 85,
+    "first": "2002-12",
+    "last": "2009-12",
+    "same_observations_for_all_models": true,
+    "columns": [
+      "month",
+      "x_12m_pct_gdp",
+      "gdp_12m_brl_mn",
+      "primary_balance_12m_pct_gdp",
+      "nominal_balance_12m_pct_gdp",
+      "primary_lag1_12m_pct_gdp",
+      "nominal_lag1_12m_pct_gdp"
+    ]
+  },
+  "inputs": {
+    "ipea_aggregates": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/siga_ipea_2002_2009/aggregates_monthly.csv",
+      "sha256": "deb10d4b678d6bcc1f077177873e3faf8aadcca01cb6b0c575d8308354a4ce52",
+      "source_rows": 96,
+      "used_monthly_rows": 96,
+      "first": "2002-01",
+      "last": "2009-12",
+      "missing_months": []
+    },
+    "bcb": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb/bcb_monthly.csv",
+      "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304"
+    }
+  },
+  "implementation_sha256": {
+    "estimate_ipea_pilot.py": "188da9235aaad4a128425bb8115d69f120182600e5b94fc4071e9555d449a63f",
+    "regress_simple.py": "665683bd1e0c246bea3fff2004edf6156c89f8530c9285ec543f97b0050a3c72"
+  },
+  "models": {
+    "primary": {
+      "siga_only": {
+        "n": 85,
+        "mae": 0.34603508009062467,
+        "rmse": 0.44948480042525174,
+        "r_squared_descriptive": 0.36174142771172946
+      },
+      "ar1": {
+        "n": 85,
+        "mae": 0.1226675677245382,
+        "rmse": 0.1666043590044369,
+        "r_squared_descriptive": 0.9123121633680199
+      },
+      "ar1_siga": {
+        "n": 85,
+        "mae": 0.12062414307190127,
+        "rmse": 0.1613152469023783,
+        "r_squared_descriptive": 0.9177913587970769
+      }
+    },
+    "nominal": {
+      "siga_only": {
+        "n": 85,
+        "mae": 0.8405826075052294,
+        "rmse": 1.007112588778177,
+        "r_squared_descriptive": 0.01999754405226617
+      },
+      "ar1": {
+        "n": 85,
+        "mae": 0.2540413663481814,
+        "rmse": 0.3251088511001997,
+        "r_squared_descriptive": 0.89787579199922
+      },
+      "ar1_siga": {
+        "n": 85,
+        "mae": 0.25128903777340084,
+        "rmse": 0.3236695966484151,
+        "r_squared_descriptive": 0.8987779967518782
+      }
+    }
+  },
+  "holdout": {
+    "first": "2008-01",
+    "last": "2009-12",
+    "months": 24,
+    "targets": {
+      "primary": {
+        "siga_only": {
+          "n": 24,
+          "mae": 0.6510009012711726,
+          "rmse": 0.8091954605265812,
+          "r_squared_descriptive": 0.15630683860265326,
+          "skill_relative_to_persistence": -9.14534218210705
+        },
+        "ar1": {
+          "n": 24,
+          "mae": 0.2138878042081992,
+          "rmse": 0.27520288406574045,
+          "r_squared_descriptive": 0.9024148767056558,
+          "skill_relative_to_persistence": -0.1734532327659346
+        },
+        "ar1_siga": {
+          "n": 24,
+          "mae": 0.21278975696217686,
+          "rmse": 0.2675357088273934,
+          "r_squared_descriptive": 0.9077765919734885,
+          "skill_relative_to_persistence": -0.10897903934578412
+        },
+        "persistence": {
+          "n": 24,
+          "mae": 0.1991666666666667,
+          "rmse": 0.25405051991024674,
+          "r_squared_descriptive": 0.9168393587664952,
+          "skill_relative_to_persistence": 0.0
+        }
+      },
+      "nominal": {
+        "siga_only": {
+          "n": 24,
+          "mae": 1.2134574098156776,
+          "rmse": 1.3646185103823645,
+          "r_squared_descriptive": -0.32010225273179893,
+          "skill_relative_to_persistence": -12.349385672533945
+        },
+        "ar1": {
+          "n": 24,
+          "mae": 0.3297585822022397,
+          "rmse": 0.3810055809581754,
+          "r_squared_descriptive": 0.8970923334205239,
+          "skill_relative_to_persistence": -0.04064221312185001
+        },
+        "ar1_siga": {
+          "n": 24,
+          "mae": 0.32811106734094253,
+          "rmse": 0.38224016677003025,
+          "r_squared_descriptive": 0.8964243422358007,
+          "skill_relative_to_persistence": -0.04739719890592076
+        },
+        "persistence": {
+          "n": 24,
+          "mae": 0.3129166666666667,
+          "rmse": 0.373491409986004,
+          "r_squared_descriptive": 0.9011113855637658,
+          "skill_relative_to_persistence": 0.0
+        }
+      }
+    }
+  },
+  "validation_type": "retrospectiva/pseudo fora da amostra, treino crescente; x contemporâneo revisado",
+  "r_squared_definition": "1-SSE/SST contra a média dos alvos da respectiva amostra; descritivo",
+  "skill_definition": "1-SSE_modelo/SSE_persistência nos mesmos 24 meses; maior que zero favorece o modelo",
+  "current_forecasts_produced": false,
+  "limitations": [
+    "Classes 1–5 são classificação macroeconômica própria do Ipea, sem equivalência demonstrada ao RP primário ou à despesa líquida do RTN.",
+    "Inclui transferências intergovernamentais de repartição e FCDF; classe 6 excluída; classe 7 somente na sensibilidade indicada.",
+    "Intraorçamentárias e contribuição patronal virtual já foram excluídas pelos autores; nenhuma segunda dedução aplicada.",
+    "Ajustes de calendário publicados pelo Ipea preservados, inclusive R$11.940,45 milhões de janeiro/2010 atribuídos a dezembro/2009.",
+    "x contemporâneo e revisado, publicação histórica e BCB revisado: não há vintages, prova de disponibilidade mensal nem validação de nowcast em tempo real.",
+    "As três regressões usam exatamente os mesmos meses; somente y anteriores entram no treino de cada origem; x_t é usado retrospectivamente.",
+    "Janelas sobrepostas e denominador PIB comum: coeficientes representam associações, não efeitos causais; HAC11 não elimina esses limites.",
+    "O alvo BCB já é acumulado de 12 meses/%PIB e não foi somado novamente.",
+    "A amostra termina em 2009; nenhuma previsão atual, intervalo ou probabilidade foi produzido."
+  ]
+}

@@ -1,6 +1,6 @@
 # Regressão simples: Siga Brasil e resultados do BCB
 
-Decisão de 23/11/2026: obter o maior histórico mensal comparável e começar por regressões simples. O BCB já foi adquirido; a execução empírica aguarda o arquivo agregado do Siga. Não há coeficientes, R² nem previsão numérica nesta versão.
+Decisão de 23/11/2026: obter o maior histórico mensal comparável e começar por regressões simples. Esta página descreve a especificação para o agregado primário Siga normalizado, cuja extração atual ainda falta. **Já foi estimado um [piloto histórico](piloto_ipea.md) com 96 meses Siga tratados pelo Ipea**, usando indicador de gasto não financeiro e esquema próprio. Esse indicador não é uma exportação direta do primário Siga. Há também um benchmark atual exclusivamente BCB.
 
 ## 1. Variáveis e perímetro
 

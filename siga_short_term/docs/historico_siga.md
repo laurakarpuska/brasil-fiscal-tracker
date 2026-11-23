@@ -1,6 +1,6 @@
 # Histórico do Siga Brasil: cobertura e aquisição
 
-**Data da investigação: 2026-11-23.** Não foi adquirida nesta sessão uma série mensal longa do Siga com receita ou despesa agregada da União. A cobertura abaixo é evidência documental, ainda sujeita à conferência dos arquivos exportados.
+**Atualização: 23/11/2026.** Foi adquirida a série mensal Siga/Siafi tratada por Gobetti e Orair (Ipea, TD1485): 96 meses de jan/2002 a dez/2009, 16 componentes e 1.536 valores conferidos. Os [dados e a procedência](../data/siga_ipea_2002_2009/source_manifest.json) sustentam o [primeiro piloto estimado](piloto_ipea.md). A extração direta atual do Siga e a extensão após 2009 permanecem pendentes. A investigação inicial abaixo documenta como chegamos a essa fonte e quais limites continuam abertos.
 
 ## Cobertura histórica documentada
 
@@ -8,7 +8,7 @@
 - Outro [estudo do Ipea sobre execução orçamentária da saúde em 2002–2017](https://repositorio.ipea.gov.br/server/api/core/bitstreams/979c356d-a0b5-4a07-9ab3-70b9c25696a5/content) registra que os dados começam em 2001, mas exclui esse primeiro ano por qualidade insuficiente.
 - O [tutorial oficial do Painel Especialista](https://www12.senado.leg.br/orcamento/documentos/precisa-de-ajuda/tutorial-painel-especialista/@@download/file/SIGA-BRASIL_Tutorial_PAINEL-ESPECIALISTA_out2023.pdf) documenta seleção temporal, medidas de execução e exportação para Excel. Sua existência não confirma continuidade mensal, ausência de revisões ou completude de todos os componentes.
 
-**Ainda não confirmados:** primeiro mês utilizável das receitas, completude de RAP em 2001, continuidade posterior e último mês fechado disponível. Nenhuma janela deve ser declarada adquirida antes da inspeção dos arquivos.
+**Ainda não confirmados na extração direta atual:** primeiro mês utilizável das receitas, completude de RAP em 2001, continuidade após 2009 e último mês fechado disponível. A janela publicada pelo Ipea de 2002–2009 foi adquirida e inspecionada; isso não confirma cobertura posterior.
 
 O anexo do TD 1485 também documenta exclusões de operações intraorçamentárias e contribuição patronal virtual, além de ajustes pontuais em transferências de 2007–2008 e INSS de 2008–2010. Cobertura longa não garante comparabilidade: conferir quebras e revisões atuais, sem reproduzir automaticamente esses ajustes antigos.
 
@@ -32,3 +32,9 @@ Solicitar **arquivos brutos XLSX ou CSV, com cabeçalhos originais**, no maior i
 Em ambos, guardar período solicitado, filtros, unidade monetária, data/hora da extração, data de corte e indicação de valores mensais ou acumulados. Separar mês parcial de meses fechados e evitar totais duplicados.
 
 **Apenas a despesa primária mensal já permite testar o primeiro regressor contra as séries do BCB.** A receita pode entrar depois. Antes da estimação, conferir cobertura institucional, sinal, unidades e frequência; não tratar o saldo orçamentário do Siga como equivalente automático ao primário ou nominal do BCB.
+
+## Aquisição efetiva e referências posteriores
+
+O PDF do TD1485 foi obtido no [EconStor](https://www.econstor.eu/bitstream/10419/90943/1/626613914.pdf). O Anexo 2 contém a série inteira em R$ milhões nominais. Foram extraídas as páginas físicas 39–40 e comparadas todas as células com dois leitores independentes; os componentes, o indicador, o script de extração e os hashes estão versionados. Esse conjunto é secundário, já ajustado pelos autores, e o indicador usado no piloto inclui transferências intergovernamentais.
+
+Também foram preservados [seis pontos publicados pela IFI](../data/reference/ifi_siga_vintages_2022/provenance.json), expressamente atribuídos à coleta Siga, em abril, maio, junho, agosto, setembro e novembro de 2022. O corte original não foi localizado: os valores servem como referências e não foram concatenados à amostra Ipea. Não houve preenchimento de julho, outubro ou dezembro.

@@ -1,0 +1,107 @@
+{
+  "consulta_em": "2026-11-23",
+  "arquivo": "monthly_observations.csv",
+  "status": "transcricao_verificada_de_publicacoes_oficiais",
+  "numero_de_meses": 6,
+  "origem_institucional": "Senado Federal, Instituição Fiscal Independente (IFI), Relatórios de Acompanhamento Fiscal (RAF)",
+  "origem_dos_valores": "Valores expressamente atribuídos pela IFI a sua coleta no Siga Brasil; não foi realizada extração nativa atual do Siga.",
+  "arquivo_fonte_binario_baixado": false,
+  "metodo": "Transcrição manual de tabela/texto oficial recuperado pela busca web e conferência dos rótulos, meses e unidades. O CSV é um novo arquivo de dados derivados, não um arquivo original do Senado.",
+  "unidade": "Bilhões de reais correntes, conforme a publicação. Valores nominais sem dessazonalização ou atualização monetária.",
+  "resultado_primario_sinal": "Positivo representa superávit e negativo representa déficit. Não equivale à convenção de sinal das necessidades de financiamento do BCB.",
+  "vintage": "publicacao_em identifica a edição que preserva o número, não a data da consulta original da IFI ao Siga. O RAF 67 republica coletas anteriores para compará-las ao RTN.",
+  "data_corte_siga": null,
+  "motivo_corte_nulo": "A data e a hora exatas de extração no Siga não foram localizadas nos trechos usados. Não se presume que o corte coincide com a data da publicação ou com o fim do mês.",
+  "mes_fechado_validado": false,
+  "inclusao_automatica_no_contrato_export_normalizado": false,
+  "limites": [
+    "Seis meses esparsos de 2022 não constituem história mensal contínua e não são suficientes para uma regressão independente confiável.",
+    "As publicações preservam antecipações/posições de coleta e arredondamentos. Não se presume revisão final ou comparabilidade exata com o dado atualmente exibido no Siga.",
+    "Não há separação entre Pago e RAP Pago nestes números agregados. Não é possível preencher as quatro medidas do contrato de exportação normalizada com esta fonte.",
+    "Campos de receita e resultado em branco significam não transcritos, nunca zero.",
+    "Valores em abril, maio e junho têm precisão publicada de 0,01 bilhão. Agosto, setembro e novembro têm precisão de 0,1 bilhão.",
+    "Não foram calculados fluxos mensais por diferenças entre acumulados de publicações distintas.",
+    "Não foi atribuída ao Siga toda a história RTN/STN que aparece em gráficos e tabelas das mesmas publicações.",
+    "Não concatenar automaticamente com a amostra histórica Ipea/Siga 2002–2009: verificar conceito, ajuste, vintage e cobertura antes de integrar."
+  ],
+  "fontes": [
+    {
+      "id": "ifi_raf67",
+      "titulo": "Relatório de Acompanhamento Fiscal nº 67, agosto de 2022 — apresentação",
+      "publicacao_em": "2022-08-17",
+      "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/599701/RAF67_AGO2022_Apresentacao.pdf",
+      "catalogo_url": "https://www2.senado.leg.br/jspui/handle/id/599701?mode=simple",
+      "localizador": "Conjuntura Fiscal: quadro comparativo dos valores mensais RTN versus consultas ao Siga, colunas Coleta IFI [B], abril/maio/junho de 2022.",
+      "evidencia_parafraseada": "O título da tabela identifica os valores como consultas ao Siga Brasil; a coluna B identifica a coleta IFI. Transcritos somente B, sem substituir pelo Observado RTN [A].",
+      "meses": [
+        "2022-04",
+        "2022-05",
+        "2022-06"
+      ],
+      "despesas_publicadas_brl_bilhoes": [
+        136.74,
+        161.23,
+        176.1
+      ],
+      "modo_de_verificacao": "Tabela integral recuperada como texto estruturado pela busca web. Data de publicação conferida no catálogo oficial.",
+      "corte_original": null
+    },
+    {
+      "id": "ifi_raf68",
+      "titulo": "Relatório de Acompanhamento Fiscal nº 68, setembro de 2022",
+      "publicacao_em": "2022-09-14",
+      "url": "https://www12.senado.leg.br/noticias/arquivos/2022/09/15/raf68_set2022.pdf",
+      "localizador": "Página impressa 20, seção Despesas primárias, parágrafo sobre a despesa de agosto; data da edição na capa.",
+      "evidencia_parafraseada": "A seção atribui diretamente ao Siga Brasil a despesa primária do governo central de 190,4 bilhões em agosto. A redação também apresenta o número como antecipação.",
+      "meses": [
+        "2022-08"
+      ],
+      "despesas_publicadas_brl_bilhoes": [
+        190.4
+      ],
+      "modo_de_verificacao": "PDF oficial aberto como texto pela busca web, com número, mês, fonte e página visíveis.",
+      "corte_original": null
+    },
+    {
+      "id": "ifi_raf69",
+      "titulo": "Relatório de Acompanhamento Fiscal nº 69, outubro de 2022 — Conjuntura fiscal",
+      "publicacao_em": "2022-10-19",
+      "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/601316/RAF69_OUT2022_2_Conjuntura_fiscal.pdf",
+      "catalogo_url": "https://www2.senado.leg.br/jspui/handle/id/601316",
+      "localizador": "Seção Despesas primárias, parágrafo iniciado pelo comentário sobre queda da despesa em setembro.",
+      "evidencia_parafraseada": "Texto indexado oficial atribui diretamente ao Siga Brasil despesa primária do governo central de 135,2 bilhões em setembro. Data da edição confirmada no catálogo oficial.",
+      "meses": [
+        "2022-09"
+      ],
+      "despesas_publicadas_brl_bilhoes": [
+        135.2
+      ],
+      "modo_de_verificacao": "Texto indexado na busca oficial. A abertura direta do PDF nesta sessão retornou página de verificação de conexão, não os bytes do documento.",
+      "corte_original": null
+    },
+    {
+      "id": "ifi_raf71",
+      "titulo": "Relatório de Acompanhamento Fiscal nº 71, dezembro de 2022",
+      "publicacao_em": "2022-12-14",
+      "url": "https://www12.senado.leg.br/ifi/pdf/raf-relatorio-de-acompanhamento-fiscal-dez-2022",
+      "localizador": "Página impressa 15, seção Despesas primárias, parágrafo sobre novembro; data da edição na capa.",
+      "evidencia_parafraseada": "A seção atribui diretamente ao Siga Brasil a despesa primária do governo central de 140,5 bilhões em novembro.",
+      "meses": [
+        "2022-11"
+      ],
+      "despesas_publicadas_brl_bilhoes": [
+        140.5
+      ],
+      "modo_de_verificacao": "PDF oficial aberto como texto pela busca web, com número, mês, fonte e página visíveis.",
+      "corte_original": null
+    }
+  ],
+  "acesso_nesta_sessao": {
+    "downloads_diretos": "Tentativas de baixar planilhas RAF 67, 72 e 113 retornaram HTTP 503 com mensagem de timeout do upstream/envoy. A tentativa do PDF de apresentação RAF 67 também retornou 503.",
+    "registro": "access_attempts.json",
+    "busca_web": "Permitiu recuperar texto de PDFs e resultados indexados oficiais. Alguns opens no domínio www2 retornaram página de verificação de conexão.",
+    "interpretacao": "Erros observados neste ambiente e nesta sessão; não demonstram indisponibilidade geral do Senado. Não foram empregados desvios de autenticação ou de verificação."
+  },
+  "csv_sha256": "af5444144244878dcc371d3ee716c15d572bbd4f39e82d5575068e02742db7c3",
+  "csv_bytes": 979
+}

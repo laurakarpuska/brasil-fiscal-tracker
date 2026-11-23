@@ -1,0 +1,98 @@
+{
+  "status": "passed",
+  "pdf_sha256": "2860095aa3e79db73c0f9dee32f357ed396946da29cd8c7291cf713d061552a4",
+  "rows": 96,
+  "numeric_source_cells": 1536,
+  "first": "2002-01",
+  "last": "2009-12",
+  "original_table_pdf_pages": [
+    39,
+    40
+  ],
+  "printed_table_pages": [
+    36,
+    37
+  ],
+  "independent_extractors": [
+    "Poppler pdftotext -layout",
+    "pdfplumber pdfminer layout"
+  ],
+  "extractors_match_all_cells": true,
+  "months_unique_contiguous": true,
+  "numbers_missing": 0,
+  "table_values_precision_brl_mn": "0.01",
+  "negative_cells_preserved": [
+    {
+      "month": "2006-04",
+      "component": "dcapout",
+      "value": "-3.47"
+    }
+  ],
+  "aggregate_identity": "classes_1_5 + class_7 + class_6 = sum(all_16_components), exact Decimal arithmetic",
+  "annual_nominal_sums_derived_not_independent_controls": [
+    {
+      "year": 2002,
+      "nonfinancial_classes_1_5_brl_mn": "290225.84",
+      "residual_class_7_brl_mn": "1007.45",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "291233.29",
+      "financial_class_6_brl_mn": "380416.14",
+      "total_reported_brl_mn": "671649.43"
+    },
+    {
+      "year": 2003,
+      "nonfinancial_classes_1_5_brl_mn": "314071.57",
+      "residual_class_7_brl_mn": "928.38",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "314999.95",
+      "financial_class_6_brl_mn": "537928.92",
+      "total_reported_brl_mn": "852928.87"
+    },
+    {
+      "year": 2004,
+      "nonfinancial_classes_1_5_brl_mn": "366750.91",
+      "residual_class_7_brl_mn": "1171.14",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "367922.05",
+      "financial_class_6_brl_mn": "528159.99",
+      "total_reported_brl_mn": "896082.04"
+    },
+    {
+      "year": 2005,
+      "nonfinancial_classes_1_5_brl_mn": "428165.86",
+      "residual_class_7_brl_mn": "1594.59",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "429760.45",
+      "financial_class_6_brl_mn": "655014.26",
+      "total_reported_brl_mn": "1084774.71"
+    },
+    {
+      "year": 2006,
+      "nonfinancial_classes_1_5_brl_mn": "487103.46",
+      "residual_class_7_brl_mn": "1472.42",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "488575.88",
+      "financial_class_6_brl_mn": "668267.23",
+      "total_reported_brl_mn": "1156843.11"
+    },
+    {
+      "year": 2007,
+      "nonfinancial_classes_1_5_brl_mn": "546451.23",
+      "residual_class_7_brl_mn": "1958.07",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "548409.30",
+      "financial_class_6_brl_mn": "638314.20",
+      "total_reported_brl_mn": "1186723.50"
+    },
+    {
+      "year": 2008,
+      "nonfinancial_classes_1_5_brl_mn": "625324.66",
+      "residual_class_7_brl_mn": "1707.42",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "627032.08",
+      "financial_class_6_brl_mn": "597366.25",
+      "total_reported_brl_mn": "1224398.33"
+    },
+    {
+      "year": 2009,
+      "nonfinancial_classes_1_5_brl_mn": "696833.66",
+      "residual_class_7_brl_mn": "1115.79",
+      "nonfinancial_classes_1_5_plus_7_brl_mn": "697949.45",
+      "financial_class_6_brl_mn": "668064.42",
+      "total_reported_brl_mn": "1366013.87"
+    }
+  ]
+}

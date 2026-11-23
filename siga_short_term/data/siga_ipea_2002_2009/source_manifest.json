@@ -1,0 +1,233 @@
+{
+  "title": "Ipea TD1485: despesa federal mensal derivada do Siga Brasil/Siafi",
+  "authors": [
+    "Sérgio Wulff Gobetti",
+    "Rodrigo Octávio Orair"
+  ],
+  "publication": "Texto para Discussão 1485, Ipea, abril de 2010",
+  "source_type": "secondary_published_research_derived_from_siga_brasil_siafi",
+  "source_label": "Siga Brasil/Siafi tratado pelo Ipea (Gobetti e Orair, 2010)",
+  "source_provenance": {
+    "url": "https://www.econstor.eu/bitstream/10419/90943/1/626613914.pdf",
+    "retrieved_at_utc": "2026-11-23T18:52:05.497871+00:00",
+    "status": 200,
+    "bytes": 545838,
+    "sha256": "2860095aa3e79db73c0f9dee32f357ed396946da29cd8c7291cf713d061552a4"
+  },
+  "methodology_printed_pages": [
+    28,
+    29,
+    30,
+    34,
+    35
+  ],
+  "table_printed_pages": [
+    36,
+    37
+  ],
+  "table_pdf_pages_1_based": [
+    39,
+    40
+  ],
+  "first_month": "2002-01",
+  "last_month": "2009-12",
+  "observations": 96,
+  "unit": "BRL million, nominal current prices",
+  "published_precision_brl_mn": "0.01",
+  "recording_basis": "Pagamentos do exercício + restos a pagar pagos, com os ajustes de calendário publicados pelos autores",
+  "primary_pilot_regressor": {
+    "column": "nonfinancial_classes_1_5_brl_mn",
+    "label": "Indicador de gasto não financeiro classificado pelo Ipea, classes 1–5, incluindo transferências intergovernamentais",
+    "components": [
+      "consal",
+      "consint",
+      "consout",
+      "dfbcf",
+      "dcapout",
+      "trfamserv",
+      "trfamout",
+      "trprivsub",
+      "trprivsfl",
+      "trgovleg",
+      "trgovvol",
+      "trgovprog"
+    ],
+    "excluded_components": [
+      "fininv",
+      "finjur",
+      "finamor",
+      "demais"
+    ],
+    "sign": "positive_outlays",
+    "is_exact_rtn_primary_expenditure": false,
+    "is_exact_siga_rp_primary_expenditure": false,
+    "is_primary_balance": false,
+    "rationale": "Preserva a classificação publicada sem tentar separar FCDF da repartição embutida em trgovleg; classe7 fica em sensibilidade."
+  },
+  "sensitivity_column": "nonfinancial_classes_1_5_plus_7_brl_mn",
+  "components": [
+    {
+      "code": "consal",
+      "classification": "1.1",
+      "label": "Salários",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "consint",
+      "classification": "1.2",
+      "label": "Consumo intermediário ou custeio",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "consout",
+      "classification": "1.3",
+      "label": "Outros consumos",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "dfbcf",
+      "classification": "2.1",
+      "label": "Formação bruta de capital fixo",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "dcapout",
+      "classification": "2.2",
+      "label": "Outras despesas de capital fixo",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trfamserv",
+      "classification": "3.1",
+      "label": "Benefícios dos servidores inativos e pensionistas",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trfamout",
+      "classification": "3.2",
+      "label": "Outros benefícios sociais",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trprivsub",
+      "classification": "4.1",
+      "label": "Subsídios",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trprivsfl",
+      "classification": "4.2",
+      "label": "Transferências a instituições privadas sem fins lucrativos",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trgovleg",
+      "classification": "5.1",
+      "label": "Transferências legais e constitucionais, incluindo FCDF",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trgovvol",
+      "classification": "5.2",
+      "label": "Transferências voluntárias",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "trgovprog",
+      "classification": "5.3",
+      "label": "Transferências a programas de saúde e educação",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "fininv",
+      "classification": "6.1",
+      "label": "Inversões financeiras",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "finjur",
+      "classification": "6.2",
+      "label": "Juros e encargos da dívida",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "finamor",
+      "classification": "6.3",
+      "label": "Amortizações da dívida",
+      "unit": "BRL million nominal"
+    },
+    {
+      "code": "demais",
+      "classification": "7",
+      "label": "Demais despesas",
+      "unit": "BRL million nominal"
+    }
+  ],
+  "already_applied_source_adjustments": [
+    {
+      "description": "Exclusão das operações intraorçamentárias e dedução da contribuição patronal virtual",
+      "printed_page": 28
+    },
+    {
+      "description": "Recomposição temporal de FPE/FPM/Fundef entre janeiro2007 e fevereiro2008 com informações STN; os autores afirmam preservar o montante total do intervalo",
+      "printed_page": 28
+    },
+    {
+      "description": "Acréscimo de aposentadorias e pensões INSS em dezembro2008",
+      "month": "2008-12",
+      "amount_brl_mn": 16579.38,
+      "printed_page": 28
+    },
+    {
+      "description": "Dedução em fevereiro2009 dos RAP pagos que se referiam ao ajuste de dezembro2008",
+      "month": "2009-02",
+      "amount_brl_mn": -11713.86,
+      "printed_page": 28
+    },
+    {
+      "description": "Aposentadorias/pensões INSS contabilizadas em janeiro2010 reatribuídas a dezembro2009 para manter comparabilidade com o critério contábil anterior",
+      "from_month": "2010-01",
+      "to_month": "2009-12",
+      "amount_brl_mn": 11940.45,
+      "printed_page": 28
+    },
+    {
+      "description": "FCDF reclassificado para transferências legais/constitucionais; complemento federal ao Fundef/Fundeb alocado em transferências a programas",
+      "printed_page": 29
+    }
+  ],
+  "limitations": [
+    "Não é exportação contemporânea bruta do Siga nem classificação RP auditada por exercício.",
+    "trgovleg agrega repartição e FCDF; subtraí-la integralmente não produz despesa primária exata do RTN.",
+    "demais é residual, principalmente transferências ao exterior; não há identificação fina suficiente para garantir equivalência fiscal.",
+    "O ajuste janeiro2010/dezembro2009 afeta o calendário da última observação; a série é caixa tratado pelos autores.",
+    "Os valores mensais do anexo são nominais; não utilizar os totais reais de junho2009 da tabela2 como controle nominal.",
+    "Amostra publicada em2010 e BCB atual revisado só sustentam piloto retrospectivo; não são vintages mensais históricos.",
+    "Não permite projeção contemporânea de2026 sem extensão; 96 meses dão85 janelas completas de12 meses de2002-12 a2009-12."
+  ],
+  "files": {
+    "components_monthly.csv": {
+      "bytes": 12728,
+      "sha256": "2e7a4114ce504de9c0587bf4e825973a5f54db901befb6fef37bb3dd873d339a"
+    },
+    "aggregates_monthly.csv": {
+      "bytes": 5106,
+      "sha256": "deb10d4b678d6bcc1f077177873e3faf8aadcca01cb6b0c575d8308354a4ce52"
+    },
+    "extraction_checks.json": {
+      "bytes": 3101,
+      "sha256": "cc9c295d0089f81c68549fde18378363b1d6ccd8e83496103badb9d2c67ed4f9"
+    },
+    "source_rows_pt.txt": {
+      "bytes": 18748,
+      "sha256": "2fdb0b75d5ca38664b181c2b94adf94e36c190528f2a7a6779b4e8ef87c5fc32"
+    }
+  },
+  "extraction_script": {
+    "path": "../../scripts/extract_ipea_td1485.py",
+    "sha256": "216f87f442b1d92d64974c8f7df62ad153142617a21ec56d783bb79329822c62",
+    "dependencies": "Poppler pdftotext and pdfplumber; see requirements-pdf.txt"
+  },
+  "source_pdf_storage": "Original PDF preserved during research; not republished in the repository. Obtain the cited PDF and verify its SHA-256 to reproduce extraction.",
+  "source_credit": "SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen), extraído e tratado por Gobetti e Orair (Ipea, 2010)."
+}

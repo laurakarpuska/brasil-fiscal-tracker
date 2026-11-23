@@ -4,7 +4,7 @@ Diário de interpretações e discussões econômicas, separado do [histórico l
 
 ## Entradas
 
-- [23/11/2026 — Siga Brasil: histórico longo, coleta BCB e regressão simples; conciliação RTN como etapa posterior](2026-11-23.md)
+- [23/11/2026 — Siga Brasil: base histórica Ipea adquirida, primeira regressão estimada e benchmark BCB atual](2026-11-23.md)
 
 - [16/11/2026 — PLP 299: headline, histórico de bloqueios, compensações, subsídios, limite de 2% e riscos de execução](2026-11-16.md)
 

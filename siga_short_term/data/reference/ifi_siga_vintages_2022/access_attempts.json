@@ -1,0 +1,29 @@
+[
+  {
+    "arquivo": "RAF67_AGO2022_graficos.xlsx",
+    "url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2022/agosto/graficos-do-raf-67",
+    "consultado_em": "2026-11-23T18:51:59.297418+00:00",
+    "fonte": "IFI / Senado Federal",
+    "conteudo_validado": false,
+    "baixado": false,
+    "erro": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "arquivo": "RAF72_JAN2023_graficos.xlsx",
+    "url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2023/janeiro/graficos-e-tabelas-do-raf-72",
+    "consultado_em": "2026-11-23T18:51:59.298242+00:00",
+    "fonte": "IFI / Senado Federal",
+    "conteudo_validado": false,
+    "baixado": false,
+    "erro": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "arquivo": "RAF113_JUN2026_graficos.xlsx",
+    "url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/junho/graficos-e-tabelas-do-raf-113",
+    "consultado_em": "2026-11-23T18:51:59.298812+00:00",
+    "fonte": "IFI / Senado Federal",
+    "conteudo_validado": false,
+    "baixado": false,
+    "erro": "HTTP Error 503: Service Unavailable"
+  }
+]

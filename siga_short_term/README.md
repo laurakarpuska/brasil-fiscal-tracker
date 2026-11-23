@@ -1,81 +1,88 @@
 # Siga Brasil × BCB: regressão fiscal de curto prazo
 
-**Atualização: 23/11/2026.** A primeira etapa é uma regressão simples entre a execução mensal do Siga Brasil e os resultados **primário e nominal do BCB**, usando o maior histórico comparável disponível. O recorte principal é Governo Federal + Banco Central, chamado de `gc` nos arquivos. O setor público consolidado foi baixado como alternativa, com cobertura diferente.
+**Atualização: 23/11/2026.** Já há uma primeira estimação histórica: recuperamos **96 meses de dados do Siga tratados pelo Ipea, de janeiro/2002 a dezembro/2009**, e rodamos regressões para primário e nominal do Governo Federal + Banco Central. O histórico direto e atualizado do Siga ainda precisa ser adquirido.
 
-**Dados efetivamente adquiridos:** 14 séries oficiais do BCB, seus JSON originais, um painel mensal e um manifesto com cobertura, hashes e verificações. **Pendente:** a série mensal agregada do Siga. O código da regressão está implementado, mas não há coeficientes empíricos, R² ou previsão produzidos enquanto faltar essa entrada.
+**Resultado principal:** na amostra histórica, o indicador de gasto isolado explica parte da variação do primário, mas apresenta erros retrospectivos maiores que a persistência. Acrescentá-lo ao AR(1) melhora um pouco o primário; a persistência continua com menor RMSE. Para o nominal, o indicador acrescenta pouco. Essa conclusão se refere ao indicador e ao período testados, sem medir o valor de um painel Siga atual com receita e despesa.
 
-## Histórico disponível
+## 1. Primeira regressão histórica
 
-Os intervalos abaixo foram medidos nas observações baixadas em 23/11/2026, e não inferidos dos nomes dos arquivos ou do início anunciado nos catálogos.
+O indicador `x` é a soma móvel de 12 meses das classes não financeiras 1–5 publicadas por Gobetti e Orair no TD1485 do Ipea, dividida pelo PIB nominal de 12 meses. Ele inclui transferências intergovernamentais e FCDF; **não equivale à despesa primária líquida do RTN nem a um saldo primário**. Os ajustes históricos dos autores foram preservados.
 
-| Base e unidade | Primário / nominal / juros: códigos SGS | Cobertura efetiva | Meses |
+Modelos: `y = α + βx`, `y = α + ρy(-1)` e `y = α + ρy(-1) + βx`, estimados separadamente para primário e nominal. Saldos usam superávit positivo. A amostra comum tem **85 observações, dez/2002–dez/2009**; os 24 meses finais são avaliados com reestimação apenas sobre meses anteriores.
+
+| Modelo | RMSE primário | RMSE nominal |
+| --- | ---: | ---: |
+| Indicador Siga/Ipea isolado | 0,8042 | 1,3633 |
+| AR(1) | 0,2752 | 0,3810 |
+| AR(1) + indicador Siga/Ipea | 0,2673 | 0,3822 |
+| **Persistência: repetir o último resultado** | **0,2541** | **0,3735** |
+
+RMSE em pontos percentuais do PIB, no período jan/2008–dez/2009. Trata-se de avaliação retrospectiva com dados revisados e indicador contemporâneo conhecido depois dos fatos; não comprova previsão em tempo real. A sensibilidade que inclui a classe residual 7 preserva a conclusão.
+
+Na regressão simples, o coeficiente do indicador é −0,4285 para o primário (R² 0,3692) e −0,1810 para o nominal (R² 0,0201). Com resultado defasado, os coeficientes caem em magnitude para −0,0641 e −0,0390. São associações, sem interpretação causal.
+
+Ver [nota completa do piloto](docs/piloto_ipea.md), [amostra utilizada](data/regression_ipea/2026-11-23/sample.csv), [coeficientes](data/regression_ipea/2026-11-23/coefficients.csv) e [avaliação mês a mês](data/regression_ipea/2026-11-23/holdout.csv).
+
+## 2. Histórico efetivamente adquirido
+
+| Base e unidade | Códigos SGS, quando aplicável | Cobertura efetiva | Meses |
 | --- | --- | --- | ---: |
-| Governo Federal + BCB, R$ milhões mensais | 4639 / 4573 / 4606 | fev/1991–set/2026 | 428 |
-| Governo Federal + BCB, 12 meses em % do PIB | 5783 / 5717 / 5750 | dez/1991–set/2026 | 418 |
-| Setor público consolidado, R$ milhões mensais | 4649 / 4583 / 4616 | dez/2001–set/2026 | 298 |
-| Setor público consolidado, 12 meses em % do PIB | 5793 / 5727 / 5760 | nov/2002–set/2026 | 287 |
-| PIB nominal mensal e acumulado em 12 meses, R$ milhões | 4380 / 4382 | fev/1990–out/2026 | 441 |
-| Siga Brasil, fluxo mensal agregado | Extração pendente | 2001 documentado; jan/2002 é candidato para caixa com RAP | — |
+| Governo Federal + BCB: primário / nominal / juros, R$ milhões mensais | 4639 / 4573 / 4606 | fev/1991–set/2026 | 428 |
+| Governo Federal + BCB: primário / nominal / juros, 12 meses/% PIB | 5783 / 5717 / 5750 | dez/1991–set/2026 | 418 |
+| Consolidado: primário / nominal / juros, R$ milhões mensais | 4649 / 4583 / 4616 | dez/2001–set/2026 | 298 |
+| Consolidado: primário / nominal / juros, 12 meses/% PIB | 5793 / 5727 / 5760 | nov/2002–set/2026 | 287 |
+| PIB mensal e em 12 meses, R$ milhões | 4380 / 4382 | fev/1990–out/2026 | 441 |
+| **Siga/Siafi tratado pelo Ipea, 16 componentes mensais** | TD1485, Anexo 2 | **jan/2002–dez/2009** | **96** |
+| Coletas Siga publicadas pela IFI | RAF67/68/69/71 | seis meses esparsos de 2022 | 6 |
 
-O catálogo do BCB anuncia janeiro/1991 para as séries fiscais do Governo Central, mas a resposta recebida começa em fevereiro. Uma consulta adicional do limite inicial confirmou essa ausência. O painel preserva todo o histórico recebido. Outubro/2026 contém PIB e mantém vazios os resultados fiscais ainda ausentes. Não há lacunas internas nas 14 séries individuais.
+Os 14 JSON originais BCB, o [painel](data/bcb/bcb_monthly.csv), a [configuração](config/bcb_series.json) e o [manifesto](data/bcb/manifest.json) foram preservados. O catálogo anuncia jan/1991, mas a API entregou as séries mensais fiscais desde fevereiro; não houve preenchimento. Outubro/2026 contém PIB e mantém os resultados fiscais vazios.
 
-No Siga, a evidência do Ipea sustenta a existência de dados desde 2001 e o uso de uma base mensal de janeiro/2002 a dezembro/2009; naquele estudo, RAP pago de 2001 não estava disponível. Isso **não confirma** a completude de uma extração atual de 2002–2026. A investigação e as fontes estão em [Histórico do Siga](docs/historico_siga.md).
+As [1.536 células Ipea](data/siga_ipea_2002_2009/components_monthly.csv) foram extraídas do PDF por dois leitores independentes, com concordância integral. [Procedência, dicionário e ajustes](data/siga_ipea_2002_2009/source_manifest.json) acompanham os dados.
 
-## Regressão inicial
+Os [seis pontos IFI/Siga](data/reference/ifi_siga_vintages_2022/monthly_observations.csv) têm proveniência e data da publicação, mas corte original desconhecido. Permanecem como referências para extensão, sem concatenação automática à série Ipea e sem imputação dos meses ausentes.
 
-Estimar separadamente `primário BCB = α + β × indicador Siga + erro` e `nominal BCB = α + β × indicador Siga + erro`.
+## 3. Benchmark atual exclusivamente BCB
 
-- **Indicador padrão:** receita primária líquida de repartição menos despesa primária de caixa do Siga. A despesa inclui pago do exercício e RAP pago; exclui transferências de repartição já deduzidas da receita e duplicidades intraorçamentárias.
-- **Primeiro teste com menos insumos:** usar apenas a despesa primária de caixa como regressor, com `--regressor primary_expenditure`. Esse modo não exige uma receita ainda ausente e não denomina despesa como saldo fiscal.
-- **Especificação padrão:** somas móveis de 12 meses do Siga divididas pelo PIB nominal de 12 meses, comparadas às séries BCB já divulgadas em 12 meses/% do PIB. Nunca acumular novamente o alvo do BCB.
-- **Alternativa mensal:** valores em R$ milhões e controles de mês do ano. Evitar interpretar ajuste em níveis nominais como evidência suficiente de capacidade preditiva.
+O AR(1) estimado em jan/1992–set/2026, com 417 pares, produz para **outubro/2026, saldo em 12 meses/% PIB**:
 
-Saldos usam **superávit positivo**; as séries NFSP originais, com déficit positivo, também permanecem no painel. O resultado nominal incorpora juros por competência e não coincide com um saldo orçamentário de caixa. Os juros foram baixados para conferência; não entram como regressor contemporâneo na regressão simples.
+| Alvo | AR(1) | Persistência |
+| --- | ---: | ---: |
+| Primário | −0,3825 | −0,3900 |
+| Nominal | −8,6198 | −8,6600 |
 
-O código calcula erros-padrão HAC, ajuste em toda a amostra e avaliação cronológica dos últimos 24 meses quando há histórico suficiente. A avaliação é retrospectiva com dados revisados; não comprova a informação disponível antes da divulgação do BCB. Ver [especificação, limites e comandos](docs/regressao_simples.md).
+No holdout out/2024–set/2026, RMSE AR(1)/persistência é 0,3329/0,3373 no primário e 0,3693/0,3686 no nominal. É uma referência estatística próxima da persistência; não incorpora execução Siga nem constitui projeção validada com dados em tempo real. [Resultados e limitações](data/benchmark_bcb/2026-11-23/summary.json).
 
-## Arquivos principais
+## 4. Reproduzir
 
-| Arquivo | Conteúdo |
-| --- | --- |
-| [Painel BCB](data/bcb/bcb_monthly.csv) | 441 linhas mensais; séries originais e saldos com sinais explícitos |
-| [Manifesto BCB](data/bcb/manifest.json) | Origem, datas de coleta, cobertura, ausências, hashes e identidades |
-| [Configuração BCB](config/bcb_series.json) | Códigos, unidades, conceitos e URLs oficiais das 14 séries |
-| [Coleta BCB](scripts/download_bcb.py) | Download integral reproduzível e preservação dos JSON originais |
-| [Regressão](scripts/regress_simple.py) | Dois alvos, duas frequências e escolha entre saldo e despesa |
-| [Contrato mensal Siga](config/siga_monthly_contract.json) | Entrada agregada normalizada; não é um parser de exportações nativas |
-| [Histórico Siga](docs/historico_siga.md) | Evidência documental e exportação mínima que falta |
-| [Situação da estimação](data/regression/status.json) | Impedimento atual, sem resultados simulados |
-| [Agenda](AGENDA.md) | Passos necessários para estimar e avaliar |
-
-### Conferências do BCB
-
-A aquisição está completa. A identidade `NFSP nominal = NFSP primária + juros` apresenta diferenças na fonte em 1992/início de 1993, além de resíduos de até R$ 0,04 milhão em nove meses antigos do consolidado. Os valores originais foram preservados e o manifesto registra `identity_status=source_discrepancies_present`. **No Governo Central de janeiro/2001 a setembro/2026, as identidades mensal e de 12 meses passam na tolerância definida de 0,02** nas respectivas unidades. Esse é o intervalo relevante para cruzar com o Siga.
-
-## Executar
-
-Da raiz do repositório, Python 3.10+; aquisição usa biblioteca padrão e regressão usa NumPy.
+Da raiz do repositório, Python 3.10+ e NumPy; cada execução exige diretório novo.
 
 ```bash
 python -m pip install -r siga_short_term/requirements.txt
 python -m unittest discover -s siga_short_term/tests -v
 
-# Novo snapshot: usar diretório ainda inexistente.
+# Reestimar o piloto usando os CSVs versionados.
+python siga_short_term/scripts/estimate_ipea_pilot.py --out siga_short_term/data/processed/piloto_ipea_novo
+
+# Sensibilidade: incluir o residual classe 7.
+python siga_short_term/scripts/estimate_ipea_pilot.py --include-class7 --out siga_short_term/data/processed/piloto_ipea_classe7_novo
+
+# Benchmark atual.
+python siga_short_term/scripts/benchmark_bcb.py --out siga_short_term/data/processed/benchmark_bcb_novo
+
+# Nova coleta BCB, com preservação dos originais.
 python siga_short_term/scripts/download_bcb.py --out siga_short_term/data/raw/bcb_nova_coleta
-
-# Após obter o arquivo Siga real e normalizá-lo conforme o contrato:
-python siga_short_term/scripts/regress_simple.py --siga caminho/siga_mensal.csv --out siga_short_term/data/processed/regressao_saldo
-
-# Primeira regressão possível com apenas a despesa primária:
-python siga_short_term/scripts/regress_simple.py --siga caminho/siga_despesa_mensal.csv --regressor primary_expenditure --out siga_short_term/data/processed/regressao_despesa
 ```
 
-O downloader pode retornar código 1 quando todas as séries foram baixadas, mas alguma identidade falhou. Conferir `acquisition_status` e `identity_checks` no manifesto; não alterar os dados para obter aprovação automática. Os diretórios de saída da coleta e da regressão devem ser novos para preservar versões.
+Para reproduzir a extração do PDF: instalar Poppler e `requirements-pdf.txt`, obter a edição indicada no manifesto e executar `extract_ipea_td1485.py --pdf caminho/td1485.pdf --out caminho/extração_nova`. O script exige o hash da edição validada e compara todos os valores obtidos por Poppler e pdfplumber.
 
-## Pesquisa complementar preservada
+A [regressão para o futuro agregado primário Siga](scripts/regress_simple.py) continua disponível, conforme o [contrato mensal](config/siga_monthly_contract.json). O piloto Ipea tem esquema próprio para preservar sua classificação distinta.
 
-O desenho por componentes e a ponte Siga → Tesouro → RTN ficam para uma segunda etapa: [metodologia anterior](docs/metodologia.md), [roteiro detalhado de extração](docs/extracao.md), [piloto de combustíveis](docs/piloto_combustiveis.md), [referência IFI](data/reference/ifi_raf118_combustiveis_2026-11-17.json) e [catálogo de fontes](sources/catalogo.json). A referência da IFI é uma transcrição publicada, não uma extração própria do Siga nem uma série para a regressão agregada.
+## 5. Próxima etapa e controles
 
-O [registro da discussão](../research_log/2026-11-23.md) documenta a mudança de prioridade para histórico longo e regressão BCB. Nenhum cenário anterior foi recalibrado e não há coleta agendada.
+A [agenda](AGENDA.md) prioriza estender a série após 2009, obter receita e repartição e testar se a informação Siga disponível antes do BCB melhora a referência de persistência. A primeira série documentada do Siga começa em 2001; a completude atual do RAP daquele ano continua por verificar. Ver [investigação histórica](docs/historico_siga.md).
 
-**Crédito dos dados:** Banco Central do Brasil — SGS; SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen), quando a extração estiver disponível.
+As diferenças antigas de identidade BCB foram mantidas e marcadas; no Governo Central desde jan/2001, nominal = primário + juros passa na tolerância de 0,02 das respectivas unidades. O primário BCB é caixa e os juros são por competência. O nominal não é um saldo orçamentário de juros pagos.
+
+Pesquisa complementar: [ponte RTN por componentes](docs/metodologia.md), [extração direta](docs/extracao.md), [piloto de combustíveis](docs/piloto_combustiveis.md), [catálogo](sources/catalogo.json) e [registro da discussão](../research_log/2026-11-23.md).
+
+**Crédito:** Banco Central do Brasil — SGS; SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen); Gobetti e Orair (Ipea, 2010), responsáveis pela extração, classificação e tratamento da série histórica; IFI/Senado nas referências de 2022.

@@ -1,0 +1,116 @@
+{
+  "benchmark": "BCB AR(1), sem Siga",
+  "as_of": "2026-11-23",
+  "generated_at_utc": "2026-11-23T18:56:05.208558+00:00",
+  "model": "y_t = alpha + rho * y_(t-1)",
+  "siga_used": false,
+  "scope": "Governo Federal e Banco Central, incluindo Previdência; BCB abaixo da linha",
+  "unit": "percent_gdp_accumulated_12m",
+  "balance_sign": "surplus_positive",
+  "covariance": "HAC Bartlett, 11 defasagens mensais; correção n/(n-p)",
+  "validation": "retrospectiva/pseudo fora da amostra; expanding window; 24 meses finais; mínimo 60 pares de treino",
+  "r_squared_definition": "1-SSE/SST, sendo SST calculado contra a média dos alvos da respectiva amostra; descritivo",
+  "skill_definition": "1-SSE_AR1/SSE_persistência nos mesmos 24 meses; maior que zero favorece AR1",
+  "inputs": {
+    "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb/bcb_monthly.csv",
+    "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304",
+    "csv_rows": 441,
+    "months_excluded_after_cutoff": []
+  },
+  "implementation_sha256": {
+    "benchmark_bcb.py": "7fdb342ce93c55ffeab1a09385f7d9d493048a91ddb5c5d12246efd7143a23b2",
+    "regress_simple.py": "665683bd1e0c246bea3fff2004edf6156c89f8530c9285ec543f97b0050a3c72"
+  },
+  "models": {
+    "primary": {
+      "column": "gc_primary_balance_12m_pct_gdp",
+      "sgs_code": 5783,
+      "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5783/dados?formato=json",
+      "observed": {
+        "n": 418,
+        "first": "1991-12",
+        "last": "2026-09",
+        "missing_months": []
+      },
+      "estimation": {
+        "n": 417,
+        "first": "1992-01",
+        "last": "2026-09",
+        "observations_without_calendar_lag": 1
+      },
+      "in_sample": {
+        "n": 417,
+        "mae": 0.2224015065532638,
+        "rmse": 0.3602047630678464,
+        "r_squared_descriptive": 0.975206840999854
+      },
+      "holdout": {
+        "first": "2024-10",
+        "last": "2026-09",
+        "ar1": {
+          "n": 24,
+          "mae": 0.18454727247383365,
+          "rmse": 0.332866958598501,
+          "r_squared_descriptive": 0.5688067831432615
+        },
+        "persistence": {
+          "n": 24,
+          "mae": 0.18708333333333335,
+          "rmse": 0.33724990733875676,
+          "r_squared_descriptive": 0.5573767501315787
+        },
+        "ar1_skill_relative_to_persistence": 0.025823390468260987
+      }
+    },
+    "nominal": {
+      "column": "gc_nominal_balance_12m_pct_gdp",
+      "sgs_code": 5717,
+      "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5717/dados?formato=json",
+      "observed": {
+        "n": 418,
+        "first": "1991-12",
+        "last": "2026-09",
+        "missing_months": []
+      },
+      "estimation": {
+        "n": 417,
+        "first": "1992-01",
+        "last": "2026-09",
+        "observations_without_calendar_lag": 1
+      },
+      "in_sample": {
+        "n": 417,
+        "mae": 0.39394248917931673,
+        "rmse": 0.7138753886736852,
+        "r_squared_descriptive": 0.9732167614800122
+      },
+      "holdout": {
+        "first": "2024-10",
+        "last": "2026-09",
+        "ar1": {
+          "n": 24,
+          "mae": 0.26373506831666155,
+          "rmse": 0.36934453998077493,
+          "r_squared_descriptive": 0.7427438484243682
+        },
+        "persistence": {
+          "n": 24,
+          "mae": 0.2545833333333336,
+          "rmse": 0.36858400218493864,
+          "r_squared_descriptive": 0.7438022184032719
+        },
+        "ar1_skill_relative_to_persistence": -0.004131066132998518
+      }
+    }
+  },
+  "forecast_month": "2026-10",
+  "limitations": [
+    "Benchmark exclusivamente BCB; não incorpora dados nem sinais do Siga Brasil.",
+    "Dados revisados; sem vintages históricos, calibração real-time ou prova de disponibilidade na data de cada origem.",
+    "Holdout de um passo atualiza a defasagem com o valor anterior realizado/revisado; não é previsão fixa de 24 passos.",
+    "O alvo é saldo acumulado em 12 meses como % do PIB, não saldo mensal nem R$.",
+    "Janelas sobrepostas e só 24 meses de validação reduzem a informação independente; HAC11 não resolve revisões ou quebras estruturais.",
+    "A amostra integral inclui mudanças de regime e metodologia desde 1991; não há estabilidade imposta a rho.",
+    "Sem intervalos de previsão ou probabilidades; resultados pontuais não constituem calibração prospectiva."
+  ]
+}

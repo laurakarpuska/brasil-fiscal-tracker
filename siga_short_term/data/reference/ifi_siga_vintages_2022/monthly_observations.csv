@@ -1,0 +1,7 @@
+mes,despesa_primaria_brl_bilhoes,receita_primaria_brl_bilhoes,transferencias_brl_bilhoes,receita_liquida_brl_bilhoes,resultado_primario_brl_bilhoes,unidade,periodicidade,fonte_id,publicacao_em,data_corte_siga,mes_fechado_validado,export_nativo_siga,consulta_em
+2022-04,136.74,197.44,32.74,164.70,27.96,BRL_bilhoes_correntes,mensal_fluxo_reportado,ifi_raf67,2022-08-17,,false,false,2026-11-23
+2022-05,161.23,172.60,50.80,121.80,-39.43,BRL_bilhoes_correntes,mensal_fluxo_reportado,ifi_raf67,2022-08-17,,false,false,2026-11-23
+2022-06,176.10,224.04,33.25,190.79,14.69,BRL_bilhoes_correntes,mensal_fluxo_reportado,ifi_raf67,2022-08-17,,false,false,2026-11-23
+2022-08,190.4,,,,,BRL_bilhoes_correntes,mensal_fluxo_reportado,ifi_raf68,2022-09-14,,false,false,2026-11-23
+2022-09,135.2,,,,,BRL_bilhoes_correntes,mensal_fluxo_reportado,ifi_raf69,2022-10-19,,false,false,2026-11-23
+2022-11,140.5,,,,,BRL_bilhoes_correntes,mensal_fluxo_reportado,ifi_raf71,2022-12-14,,false,false,2026-11-23

@@ -20,7 +20,7 @@
       "http_status": 503
     }
   ],
-  "forecast_produced": false,
+  "forecast_produced": true,
   "regression_update": {
     "date": "2026-11-23",
     "bcb": "complete; see ../data/bcb/manifest.json",
@@ -29,5 +29,34 @@
     "siga_reports_browser": "net::ERR_HTTP2_PROTOCOL_ERROR",
     "siga_monthly_data_acquired": false,
     "note": "Falhas observadas nesta sessão; não demonstram indisponibilidade geral. Nenhum horário exato adicional foi inferido."
+  },
+  "forecast_scope": "BCB_only_AR1_benchmark",
+  "current_siga_forecast_produced": false,
+  "historical_update": {
+    "date": "2026-11-23",
+    "siga_ipea_months_acquired": 96,
+    "siga_ipea_manifest": "../data/siga_ipea_2002_2009/source_manifest.json",
+    "historical_regression_estimated": true,
+    "direct_current_siga_export_acquired": false,
+    "additional_tesouro_attempts": [
+      {
+        "file": "rtn_official.xlsx",
+        "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricajul26.xlsx",
+        "retrieved_at": "2026-11-23T18:50:49.471659+00:00",
+        "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      },
+      {
+        "file": "tesouro_paid_2008.xlsx",
+        "url": "https://www.tesourotransparente.gov.br/ckan/dataset/8675a0a4-31c5-4593-a24d-fb8e17376eca/resource/bb0004d4-0d15-4916-96a3-6fa4b30307d5/download/base-despesas-2008.xlsx",
+        "retrieved_at": "2026-11-23T18:50:49.472519+00:00",
+        "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      },
+      {
+        "file": "tesouro_series_docs.html",
+        "url": "https://apiapex.tesouro.gov.br/aria/v1/series-temporais/docs",
+        "retrieved_at": "2026-11-23T18:50:49.473092+00:00",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      }
+    ]
   }
 }

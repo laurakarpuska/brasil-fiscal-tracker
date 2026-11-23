@@ -1,0 +1,5 @@
+target,sgs_code,model,as_of,origin_month,month,horizon_months,predicted_balance_12m_pct_gdp,balance_sign,siga_used
+primary,5783,ar1,2026-11-23,2026-09,2026-10,1,-0.3825185318516229,surplus_positive,False
+primary,5783,persistence,2026-11-23,2026-09,2026-10,1,-0.39,surplus_positive,False
+nominal,5717,ar1,2026-11-23,2026-09,2026-10,1,-8.619795588440777,surplus_positive,False
+nominal,5717,persistence,2026-11-23,2026-09,2026-10,1,-8.66,surplus_positive,False

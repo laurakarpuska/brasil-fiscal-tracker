@@ -1,23 +1,25 @@
 {
   "as_of_date": "2026-11-23",
-  "status": "blocked_missing_siga_monthly_data",
+  "status": "historical_siga_ipea_pilot_estimated_current_siga_pending",
   "bcb_acquisition": "complete_14_official_series",
-  "bcb_manifest": "../bcb/manifest.json",
-  "siga_acquisition": "not_acquired",
-  "empirical_regression_estimated": false,
-  "forecast_produced": false,
-  "code_implemented": true,
-  "targets": [
-    "gc_primary_balance",
-    "gc_nominal_balance"
-  ],
-  "default_mode": "rolling12_pct_gdp",
-  "regressors_supported": [
-    "primary_balance",
-    "primary_expenditure"
-  ],
-  "required_next_input": "Export bruto Siga mensal agregado de despesa primária paga incluindo RAP, maior histórico disponível, filtros e unidade documentados. Receita primária e repartição são adicionais para calcular saldo.",
-  "earliest_siga_candidate": "2002-01",
-  "earliest_siga_candidate_is_verified_download": false,
-  "candidate_note": "2001 documentado; RAP pago daquele ano ausente no acesso descrito no TD1485. Conferir disponibilidade atual antes de excluir ou incluir."
+  "siga_acquisition": {
+    "historical_secondary": "Siga/Siafi tratado pelo Ipea, jan2002–dez2009,96 meses",
+    "historical_manifest": "../siga_ipea_2002_2009/source_manifest.json",
+    "direct_current_export_acquired": false,
+    "sparse_ifi_2022_reference_months": 6
+  },
+  "empirical_regression_estimated": true,
+  "regression_results": "../regression_ipea/2026-11-23/summary.json",
+  "sensitivity_results": "../regression_ipea/2026-11-23_with_class7/summary.json",
+  "regression_sample": {
+    "n": 85,
+    "first": "2002-12",
+    "last": "2009-12"
+  },
+  "forecast_produced": true,
+  "forecast_scope": "Somente benchmark BCB AR1/persistência de um passo, out2026, em12 meses/%PIB",
+  "bcb_benchmark_results": "../benchmark_bcb/2026-11-23/summary.json",
+  "current_siga_forecast_produced": false,
+  "finding": "Persistência teve menor RMSE do que os três modelos no holdout histórico. AR1+indicador melhora modestamente o primário contra AR1, mas não supera persistência.",
+  "next_input": "Extensão Siga após2009 e receita/repartição com cobertura, classificação e cortes verificáveis; não concatenar automaticamente fontes secundárias distintas."
 }
