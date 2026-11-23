@@ -1,5 +1,7 @@
 # Projeção fiscal de curto prazo com o Siga Brasil
 
+**Prioridade revista em 23/11/2026:** começar pelo maior histórico mensal disponível e por regressões simples Siga × primário/nominal BCB, conforme [regressao_simples.md](regressao_simples.md). Este documento preserva o desenho por componentes/RTN para uma etapa posterior; não limita o histórico a 2023–2026.
+
 ## 1. Alvo e identidade do modelo
 
 O alvo é o **resultado primário mensal do Governo Central, acima da linha, no conceito do Resultado do Tesouro Nacional (RTN)**. A projeção será construída em reais nominais, com apresentação em R$ bilhões e superávit positivo. Os horizontes são o mês corrente `m`, os dois meses seguintes e o fechamento do ano. Nesta etapa, o projeto investiga fontes e prepara a conciliação; ainda não existe uma projeção numérica validada.

@@ -1,12 +1,14 @@
 # Extração do Siga Brasil para o acompanhamento de curto prazo
 
+**Prioridade revista em 23/11/2026:** a primeira coleta agora deve cobrir o maior histórico mensal agregado, sem restringir a 2023–2026 nem exigir o piloto por ações antes da regressão. Ver [histórico e exportação mínima](historico_siga.md) e o [contrato mensal agregado](../config/siga_monthly_contract.json). As consultas abaixo ficam como roteiro complementar por componentes.
+
 **Investigação em 23/11/2026.** Este roteiro está pronto para a primeira coleta; nenhuma tabela de execução foi baixada diretamente do Siga nesta etapa. Os identificadores S01–S12 remetem a [sources/catalogo.json](../sources/catalogo.json).
 
 ## Acesso e limite observado
 
 Entrar pelo [portal Siga](https://www12.senado.leg.br/orcamento/sigabrasil) e escolher o Painel Especialista ou, em Relatórios, o acesso livre. Segundo o Senado, público e especialista consultam a mesma base; o segundo permite salvar consultas para reabrir. Não há indicação de que credenciais sejam necessárias para consultar e exportar pelo acesso livre [S01].
 
-O [link do Painel Especialista](https://www9.senado.leg.br/QvAJAXZfc/opendoc.htm?anonymous=true&document=Senado/SigaBrasilPainelEspecialista.qvw&host=QVS@www9a) foi seguido a partir da página oficial Fiscalize [S02–S03]. A documentação confirma exportação Excel no painel e CSV/Excel nos Relatórios [S04–S05]. Não foi confirmada uma API pública de extração. O endereço direto atual do acesso livre BusinessObjects continua por verificar; usar o botão do portal, sem construir endpoints.
+O [link do Painel Especialista](https://www9.senado.leg.br/QvAJAXZfc/opendoc.htm?anonymous=true&document=Senado/SigaBrasilPainelEspecialista.qvw&host=QVS@www9a) foi seguido a partir da página oficial Fiscalize [S02–S03]. A documentação confirma exportação Excel no painel e CSV/Excel nos Relatórios [S04–S05]. Não foi confirmada uma API pública de extração. O endereço atual do [acesso livre BusinessObjects](https://www8.senado.leg.br/dwweb/autoLogon.html) foi confirmado pelo link do portal em 23/11/2026. A tentativa de abri-lo nesta sessão também encontrou erro HTTP/2 no navegador e HTTP 503 no runtime, sem obter a tabela.
 
 **Limite desta sessão:** a tentativa HTTP no runtime recebeu 503; o navegador encontrou `net::ERR_HTTP2_PROTOCOL_ERROR` ao abrir o QlikView. São resultados deste ambiente e não demonstram indisponibilidade geral do serviço. A leitura documental funcionou. Também não foi confirmada a data de atualização da base ao vivo.
 

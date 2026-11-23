@@ -1,70 +1,81 @@
-# Siga Brasil: projeção fiscal de curto prazo
+# Siga Brasil × BCB: regressão fiscal de curto prazo
 
-**Início: 23/11/2026.** Alvo: resultado primário mensal do Governo Central, acima da linha, na definição do Resultado do Tesouro Nacional (RTN). Horizonte inicial: mês corrente, dois meses seguintes e fechamento do ano. Proposta de pesquisa para incorporar execução orçamentária parcial à projeção por componentes.
+**Atualização: 23/11/2026.** A primeira etapa é uma regressão simples entre a execução mensal do Siga Brasil e os resultados **primário e nominal do BCB**, usando o maior histórico comparável disponível. O recorte principal é Governo Federal + Banco Central, chamado de `gc` nos arquivos. O setor público consolidado foi baixado como alternativa, com cobertura diferente.
 
-**Estado atual:** fontes e consultas mapeadas, metodologia documentada, referência quantitativa da IFI transcrita e ferramentas iniciais de ingestão implementadas. **Ainda não temos extração tabular própria do Siga, histórico conciliado nem previsão numérica validada.** O acesso direto ao painel falhou neste ambiente e os downloads do Tesouro retornaram HTTP 503. Isso descreve o acesso desta sessão; não demonstra indisponibilidade geral dos serviços.
+**Dados efetivamente adquiridos:** 14 séries oficiais do BCB, seus JSON originais, um painel mensal e um manifesto com cobertura, hashes e verificações. **Pendente:** a série mensal agregada do Siga. O código da regressão está implementado, mas não há coeficientes empíricos, R² ou previsão produzidos enquanto faltar essa entrada.
 
-## Modelo de partida
+## Histórico disponível
 
-`Primário = receita primária bruta − transferências por repartição − despesa primária`.
+Os intervalos abaixo foram medidos nas observações baixadas em 23/11/2026, e não inferidos dos nomes dos arquivos ou do início anunciado nos catálogos.
 
-O Siga entra como indicador de execução por componente. A ponte proposta é **Siga → Tesouro no critério valor pago → RTN no critério pagamento efetivo**. A documentação do Tesouro distingue emissão da ordem bancária de saída da Conta Única. Por isso, `pago do exercício + RAP pago` é o ponto de partida da despesa observada, sujeito a classificação e conciliação.
+| Base e unidade | Primário / nominal / juros: códigos SGS | Cobertura efetiva | Meses |
+| --- | --- | --- | ---: |
+| Governo Federal + BCB, R$ milhões mensais | 4639 / 4573 / 4606 | fev/1991–set/2026 | 428 |
+| Governo Federal + BCB, 12 meses em % do PIB | 5783 / 5717 / 5750 | dez/1991–set/2026 | 418 |
+| Setor público consolidado, R$ milhões mensais | 4649 / 4583 / 4616 | dez/2001–set/2026 | 298 |
+| Setor público consolidado, 12 meses em % do PIB | 5793 / 5727 / 5760 | nov/2002–set/2026 | 287 |
+| PIB nominal mensal e acumulado em 12 meses, R$ milhões | 4380 / 4382 | fev/1990–out/2026 | 441 |
+| Siga Brasil, fluxo mensal agregado | Extração pendente | 2001 documentado; jan/2002 é candidato para caixa com RAP | — |
 
-Começaremos com um benchmark sazonal simples por rubrica e verificaremos se a execução do Siga melhora as previsões fora da amostra. A [metodologia](docs/metodologia.md) define o alvo, a ponte, os cortes de informação e os critérios de validação.
+O catálogo do BCB anuncia janeiro/1991 para as séries fiscais do Governo Central, mas a resposta recebida começa em fevereiro. Uma consulta adicional do limite inicial confirmou essa ausência. O painel preserva todo o histórico recebido. Outubro/2026 contém PIB e mantém vazios os resultados fiscais ainda ausentes. Não há lacunas internas nas 14 séries individuais.
 
-## O que já está disponível
+No Siga, a evidência do Ipea sustenta a existência de dados desde 2001 e o uso de uma base mensal de janeiro/2002 a dezembro/2009; naquele estudo, RAP pago de 2001 não estava disponível. Isso **não confirma** a completude de uma extração atual de 2002–2026. A investigação e as fontes estão em [Histórico do Siga](docs/historico_siga.md).
 
-| Arquivo | Uso |
+## Regressão inicial
+
+Estimar separadamente `primário BCB = α + β × indicador Siga + erro` e `nominal BCB = α + β × indicador Siga + erro`.
+
+- **Indicador padrão:** receita primária líquida de repartição menos despesa primária de caixa do Siga. A despesa inclui pago do exercício e RAP pago; exclui transferências de repartição já deduzidas da receita e duplicidades intraorçamentárias.
+- **Primeiro teste com menos insumos:** usar apenas a despesa primária de caixa como regressor, com `--regressor primary_expenditure`. Esse modo não exige uma receita ainda ausente e não denomina despesa como saldo fiscal.
+- **Especificação padrão:** somas móveis de 12 meses do Siga divididas pelo PIB nominal de 12 meses, comparadas às séries BCB já divulgadas em 12 meses/% do PIB. Nunca acumular novamente o alvo do BCB.
+- **Alternativa mensal:** valores em R$ milhões e controles de mês do ano. Evitar interpretar ajuste em níveis nominais como evidência suficiente de capacidade preditiva.
+
+Saldos usam **superávit positivo**; as séries NFSP originais, com déficit positivo, também permanecem no painel. O resultado nominal incorpora juros por competência e não coincide com um saldo orçamentário de caixa. Os juros foram baixados para conferência; não entram como regressor contemporâneo na regressão simples.
+
+O código calcula erros-padrão HAC, ajuste em toda a amostra e avaliação cronológica dos últimos 24 meses quando há histórico suficiente. A avaliação é retrospectiva com dados revisados; não comprova a informação disponível antes da divulgação do BCB. Ver [especificação, limites e comandos](docs/regressao_simples.md).
+
+## Arquivos principais
+
+| Arquivo | Conteúdo |
 | --- | --- |
-| [Metodologia](docs/metodologia.md) | Modelo, componentes, conciliação, validação e diagnóstico de postergação |
-| [Roteiro de extração](docs/extracao.md) | Consultas iniciais, universo, métricas e preservação das versões |
-| [Piloto de combustíveis](docs/piloto_combustiveis.md) | Caso concreto, valores de referência e interpretação |
-| [Agenda](AGENDA.md) | Próximos passos e condições para primeira projeção |
-| [Catálogo de fontes](sources/catalogo.json) | Links oficiais e estado de verificação |
-| [Contrato do CSV normalizado](config/export_contract.json) | Esquema interno de entrada, ainda sujeito à exportação real |
-| [Registro de acesso](sources/access_status_2026-11-23.json) | Resultado efetivo da tentativa de coleta dos catálogos |
+| [Painel BCB](data/bcb/bcb_monthly.csv) | 441 linhas mensais; séries originais e saldos com sinais explícitos |
+| [Manifesto BCB](data/bcb/manifest.json) | Origem, datas de coleta, cobertura, ausências, hashes e identidades |
+| [Configuração BCB](config/bcb_series.json) | Códigos, unidades, conceitos e URLs oficiais das 14 séries |
+| [Coleta BCB](scripts/download_bcb.py) | Download integral reproduzível e preservação dos JSON originais |
+| [Regressão](scripts/regress_simple.py) | Dois alvos, duas frequências e escolha entre saldo e despesa |
+| [Contrato mensal Siga](config/siga_monthly_contract.json) | Entrada agregada normalizada; não é um parser de exportações nativas |
+| [Histórico Siga](docs/historico_siga.md) | Evidência documental e exportação mínima que falta |
+| [Situação da estimação](data/regression/status.json) | Impedimento atual, sem resultados simulados |
+| [Agenda](AGENDA.md) | Passos necessários para estimar e avaliar |
 
-A referência do piloto está em [JSON](data/reference/ifi_raf118_combustiveis_2026-11-17.json), com origem, página, data de extração reportada pela IFI e identificação de mês parcial. A [conferência reproduzível](data/reference/ifi_reference_checks.json) verifica somas e agrupa as ações. Esses arquivos não são microdados extraídos diretamente do Siga.
+### Conferências do BCB
 
-## Primeira janela de trabalho
+A aquisição está completa. A identidade `NFSP nominal = NFSP primária + juros` apresenta diferenças na fonte em 1992/início de 1993, além de resíduos de até R$ 0,04 milhão em nove meses antigos do consolidado. Os valores originais foram preservados e o manifesto registra `identity_status=source_discrepancies_present`. **No Governo Central de janeiro/2001 a setembro/2026, as identidades mensal e de 12 meses passam na tolerância definida de 0,02** nas respectivas unidades. Esse é o intervalo relevante para cruzar com o Siga.
 
-- **2023–2025:** histórico para sazonalidade, calendários e comparação da execução.
-- **2026:** meses fechados e posição mais recente disponível, cada um com seu corte efetivo.
-- **Primeiro piloto:** ações `00QU`, `00Y4`, `00Y3`, `00YN` e `00YO`, relativas a subvenções a combustíveis.
-- **Primeira expansão:** pessoal, RGPS, BPC, benefícios/transferências de renda, demais obrigatórias e discricionárias. Precatórios e emendas são marcações que devem preservar uma partição sem dupla contagem.
+## Executar
 
-Os fluxos mensais serão agregados para acumulado no ano e 12 meses. A apresentação em % do PIB depende da série nominal adequada. O objeto mensal deste projeto é distinto do modelo de juros em 12 meses de `modelos_fiscais/`.
-
-## Como executar a parte implementada
-
-Executar da raiz do repositório, com Python 3.9+ e base de fusos horários do sistema. Os scripts usam apenas a biblioteca padrão.
+Da raiz do repositório, Python 3.10+; aquisição usa biblioteca padrão e regressão usa NumPy.
 
 ```bash
-# Conferir a referência numérica transcrita da IFI.
-python siga_short_term/scripts/check_reference.py
-
-# Executar os testes da ingestão.
+python -m pip install -r siga_short_term/requirements.txt
 python -m unittest discover -s siga_short_term/tests -v
 
-# Descobrir recursos atuais dos dois catálogos oficiais.
-# Usar uma pasta nova a cada execução para preservar versões.
-python siga_short_term/scripts/discover_tesouro.py --out siga_short_term/data/raw/tesouro_2026-11-23
+# Novo snapshot: usar diretório ainda inexistente.
+python siga_short_term/scripts/download_bcb.py --out siga_short_term/data/raw/bcb_nova_coleta
 
-# Depois de obter e normalizar explicitamente uma exportação real do Siga:
-python siga_short_term/scripts/validate_siga_export.py caminho/export_normalizado.csv --out siga_short_term/data/processed/primeira_validacao
+# Após obter o arquivo Siga real e normalizá-lo conforme o contrato:
+python siga_short_term/scripts/regress_simple.py --siga caminho/siga_mensal.csv --out siga_short_term/data/processed/regressao_saldo
+
+# Primeira regressão possível com apenas a despesa primária:
+python siga_short_term/scripts/regress_simple.py --siga caminho/siga_despesa_mensal.csv --regressor primary_expenditure --out siga_short_term/data/processed/regressao_despesa
 ```
 
-O primeiro script faz apenas a conferência da transcrição. O segundo script de coleta descobre **metadados do Tesouro**, não uma API do Siga. O validador recebe um **CSV já normalizado**: não interpreta universalmente arquivos XLSX/CSV nativos do portal e não produz primário ou previsão. Só calcula pago + RAP por linha, preservando a periodicidade.
+O downloader pode retornar código 1 quando todas as séries foram baixadas, mas alguma identidade falhou. Conferir `acquisition_status` e `identity_checks` no manifesto; não alterar os dados para obter aprovação automática. Os diretórios de saída da coleta e da regressão devem ser novos para preservar versões.
 
-O contrato v0 exige quatro medidas numéricas na mesma periodicidade. Se a exportação de pagamentos não trouxer empenhado ou liquidado, não preencher com zero: preservar o original e adaptar o contrato com indicadores explícitos de disponibilidade. A origem dos RAP e classificações mais finas devem permanecer na extração bruta; o esquema agregado v0 não basta para a conciliação detalhada.
+## Pesquisa complementar preservada
 
-## Integração com o repositório
+O desenho por componentes e a ponte Siga → Tesouro → RTN ficam para uma segunda etapa: [metodologia anterior](docs/metodologia.md), [roteiro detalhado de extração](docs/extracao.md), [piloto de combustíveis](docs/piloto_combustiveis.md), [referência IFI](data/reference/ifi_raf118_combustiveis_2026-11-17.json) e [catálogo de fontes](sources/catalogo.json). A referência da IFI é uma transcrição publicada, não uma extração própria do Siga nem uma série para a regressão agregada.
 
-- [Governo Central](../governo_central/README.md): histórico RTN e comparações orçamentárias. O script existente ainda precisa ser validado contra a planilha corrente.
-- [Tracker fiscal](../tracker/index.md): incorporar os eventos com efeito de caixa, sem transformar propostas em execução.
-- [Primário e dívida](../primario_e_divida/README.md): integração futura após compatibilizar Governo Central/acima da linha com o conceito utilizado na dívida.
-- [Registro da discussão](../research_log/2026-11-23.md).
+O [registro da discussão](../research_log/2026-11-23.md) documenta a mudança de prioridade para histórico longo e regressão BCB. Nenhum cenário anterior foi recalibrado e não há coleta agendada.
 
-As premissas anuais existentes permanecem como cenários separados até haver conciliação documentada. Nenhuma previsão foi substituída por este módulo. Não há atualização agendada.
-
-**Crédito de origem dos dados Siga:** SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen).
+**Crédito dos dados:** Banco Central do Brasil — SGS; SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen), quando a extração estiver disponível.

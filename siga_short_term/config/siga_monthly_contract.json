@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "status": "contract_only_no_monthly_siga_dataset_yet",
+  "format": "CSV UTF-8, vírgula delimitadora, ponto decimal; uma observação por mês",
+  "scope": "Orçamentos Fiscal e da Seguridade Social da União, com mapeamento primário documentado por exercício e conciliação de caixa",
+  "required_columns": [
+    "month", "revenue_primary_net_transfers_brl_mn", "expenditure_primary_cash_brl_mn",
+    "coverage", "data_through", "source_url", "retrieved_at"
+  ],
+  "fields": {
+    "month": "YYYY-MM; mês civil, único; competência do fluxo de caixa agregado",
+    "revenue_primary_net_transfers_brl_mn": "R$ milhões, receita primária arrecadada líquida de transferências por repartição de receita; não subtrair transferências duas vezes",
+    "expenditure_primary_cash_brl_mn": "R$ milhões, despesa primária paga do exercício mais restos a pagar pagos, no mesmo perímetro, excluídas intraorçamentárias e transferências de repartição já deduzidas da receita líquida; sem duplicar RAP ou tratar empenhado/liquidado como pago. Mesmo conceito na opção primary_expenditure.",
+    "coverage": "Literal closed; cada mês deve estar completo. O exercício corrente pode ter somente seus meses já fechados; dados intramês não atendem ao contrato",
+    "data_through": "YYYY-MM-DD; data efetivamente coberta pela fonte, igual ou posterior ao último dia do mês; não posterior à extração",
+    "source_url": "URL HTTP(S) real da consulta/exportação usada; preenchimento obrigatório; validação sintática não autentica a fonte",
+    "retrieved_at": "Data/hora ISO 8601 com timezone; corte diário aferido em America/Sao_Paulo"
+  },
+  "regressors": {
+    "primary_balance": "Padrão: receita líquida menos despesa paga; superávit positivo; exige todas as colunas",
+    "primary_expenditure": "Opcional: somente despesa primária paga, desembolso positivo; coluna de receita pode ser omitida ou ficar vazia; demais exigências preservadas"
+  },
+  "transformations": {
+    "rolling12_pct_gdp": "100 vezes soma de 12 fluxos mensais completos e consecutivos do regressor, dividida pelo PIB de 12 meses BCB SGS 4382. Os dois alvos BCB já são 12 meses/%PIB, com superávit positivo; não somá-los novamente.",
+    "monthly_brl_mn": "Fluxos mensais em R$ milhões, intercepto e 11 dummies mensais; janeiro é referência. Níveis nominais podem apresentar tendência."
+  },
+  "validation": [
+    "Sem preenchimento por zero, interpolação, rateio por dias ou compressão de lacunas de calendário.",
+    "Campos numéricos utilizados devem ser finitos; cabeçalhos extras e meses duplicados são rejeitados.",
+    "Separar primário econômico, regras fiscais, exclusões de meta e classificações RP anuais antes de agregar. O script recebe agregado preparado; não classifica automaticamente Pago + RP Pago.",
+    "Guardar exportações originais, filtros, unidades, classificação anual e conciliação fora deste CSV; coverage é declaração auditável.",
+    "Não incluir BCB juros contemporâneos como regressor dos alvos; identidade contábil não é previsão.",
+    "Sem Siga completo real não produzir coeficientes empíricos; testes sintéticos são exclusivamente testes.",
+    "Holdout usa os 24 meses finais contínuos se houver ao menos 84 observações e treino mínimo de 60; é retrospectivo, não real-time sem vintages."
+  ]
+}

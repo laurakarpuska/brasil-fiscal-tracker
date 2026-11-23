@@ -20,5 +20,14 @@
       "http_status": 503
     }
   ],
-  "forecast_produced": false
+  "forecast_produced": false,
+  "regression_update": {
+    "date": "2026-11-23",
+    "bcb": "complete; see ../data/bcb/manifest.json",
+    "siga_reports_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+    "siga_reports_runtime": "HTTP 503",
+    "siga_reports_browser": "net::ERR_HTTP2_PROTOCOL_ERROR",
+    "siga_monthly_data_acquired": false,
+    "note": "Falhas observadas nesta sessão; não demonstram indisponibilidade geral. Nenhum horário exato adicional foi inferido."
+  }
 }

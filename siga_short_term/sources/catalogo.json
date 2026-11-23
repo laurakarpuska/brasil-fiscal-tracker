@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.0",
+  "versao": "0.2.0",
   "consulta_em": "2026-11-23",
   "fuso": "America/Sao_Paulo",
-  "status_geral": "Investigação documental. Nenhuma tabela de execução foi baixada diretamente do Siga nesta etapa.",
+  "status_geral": "14 séries BCB adquiridas com originais e manifesto; agregado mensal Siga pendente. Não há regressão empírica estimada.",
   "fontes": [
     {
       "id": "S01",
@@ -114,6 +114,33 @@
       "url": "https://www12.senado.leg.br/dados-abertos/conjuntos?grupo=orcamento-do-senado&portal=Administrativo",
       "utilidade": "Controle negativo de escopo: CSV e web services deste catálogo cobrem o próprio Senado, não a União consolidada.",
       "status": "metadados_consultados_por_busca; excluida_como_base_nacional; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S13",
+      "titulo": "Siga Brasil Relatórios — acesso livre",
+      "instituicao": "Senado Federal",
+      "url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+      "utilidade": "Destino verificado do acesso livre no portal Siga.",
+      "status": "link_confirmado; navegador_ERR_HTTP2_PROTOCOL_ERROR; runtime_HTTP_503; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S14",
+      "titulo": "SGS — primário e nominal, Governo Federal e Banco Central",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://dadosabertos.bcb.gov.br/dataset/4639-nfsp-sem-desvalorizacao-cambial---fluxo-mensal-corrente---resultado-primario---total---governo",
+      "utilidade": "Conceitos e acesso oficial; inventário dos 14 códigos em config/bcb_series.json e dados efetivos em data/bcb/manifest.json.",
+      "status": "14_series_baixadas_por_API_publica; JSON_originais_preservados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S15",
+      "titulo": "TD 1485 — Classificação e análise das despesas públicas federais pela ótica macroeconômica (2002–2009)",
+      "instituicao": "Ipea",
+      "url": "https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/TDs/td_1485.pdf",
+      "utilidade": "Anexo1 documenta Siga desde2001, ausência de RAP pago2001 no acesso dos pesquisadores e base mensal jan2002–dez2009; conferir revisões atuais.",
+      "status": "trecho_do_documento_consultado_por_busca; cobertura_atual_nao_confirmada",
       "consulta_em": "2026-11-23"
     }
   ]

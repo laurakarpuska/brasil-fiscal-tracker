@@ -1,0 +1,23 @@
+{
+  "as_of_date": "2026-11-23",
+  "status": "blocked_missing_siga_monthly_data",
+  "bcb_acquisition": "complete_14_official_series",
+  "bcb_manifest": "../bcb/manifest.json",
+  "siga_acquisition": "not_acquired",
+  "empirical_regression_estimated": false,
+  "forecast_produced": false,
+  "code_implemented": true,
+  "targets": [
+    "gc_primary_balance",
+    "gc_nominal_balance"
+  ],
+  "default_mode": "rolling12_pct_gdp",
+  "regressors_supported": [
+    "primary_balance",
+    "primary_expenditure"
+  ],
+  "required_next_input": "Export bruto Siga mensal agregado de despesa primária paga incluindo RAP, maior histórico disponível, filtros e unidade documentados. Receita primária e repartição são adicionais para calcular saldo.",
+  "earliest_siga_candidate": "2002-01",
+  "earliest_siga_candidate_is_verified_download": false,
+  "candidate_note": "2001 documentado; RAP pago daquele ano ausente no acesso descrito no TD1485. Conferir disponibilidade atual antes de excluir ou incluir."
+}
