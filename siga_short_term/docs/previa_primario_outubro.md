@@ -1,8 +1,8 @@
-# Primário de outubro de 2026: referência corrente próxima de R$ 52 bilhões
+# Prévias externas do primário de outubro de 2026 — comparação
 
-**Atualização: 23/11/2026, após a comparação sugerida pela usuária.** A referência corrente passa a ser **superávit primário do Governo Central próximo de R$ 52 bilhões em outubro**, apoiada em prévias que incorporam a execução do mês. Os R$ 36,4 bilhões apresentados anteriormente eram a conversão de um benchmark de persistência do BCB e não incorporavam essas estimativas de receita e despesa.
+**Status corrigido em 23/11/2026:** esta nota registra previsões de terceiros e cenários condicionais. Elas não constituem uma projeção própria bottom-up do Siga e não podem determinar seu resultado. A apresentação anterior que promoveu R$ 52 bilhões a nossa referência corrente foi retirada.
 
-O ponto do **Ipea é R$ 51,9 bilhões**, no conceito acima da linha do Tesouro. A ponte já utilizada neste projeto, mantendo constante a diferença entre BCB e RTN em pontos percentuais do PIB, traduz essa prévia para aproximadamente **R$ 51,95 bilhões no conceito BCB**, ou **−0,2746% do PIB no primário acumulado em 12 meses**. São previsões condicionais à prévia, ainda não resultados publicados.
+O Ipea estimou R$ 51,9 bilhões e o estudo Conof R$ 52,0 bilhões no conceito do Tesouro. A ponte abaixo traduz esses valores para o BCB apenas como exercício de comparação. Os R$ 36,4 bilhões eram a conversão de uma persistência estatística. O objetivo principal continua sendo obter e conciliar execução detalhada por receita, transferência e despesa.
 
 ## 1. Evidência encontrada
 
@@ -29,13 +29,13 @@ PB_{out}^{persistência}=(-0{,}39/100)\,PIB_{12m,out}-\sum_{nov/25}^{set/26}PB_m
 
 Como os onze meses somam **−R$ 88,922120 bilhões**, o resultado mensal implícito era **+R$ 36,418931 bilhões**. Essa conta reproduz a razão de 12 meses, mas não estima separadamente a arrecadação ou o gasto de outubro. O bom desempenho relativo da persistência contra uma regressão apenas com despesa não a torna suficiente quando uma prévia completa do mês já está disponível.
 
-A referência de R$ 52 bilhões tem informação adicional da execução. Ela passa a ocupar a posição de **prévia corrente**, enquanto R$ 36,4 bilhões permanece identificado como benchmark estatístico. As regressões originais ficam preservadas para avaliação posterior.
+A referência externa de R$ 52 bilhões usa informação da execução, mas foi produzida por outra instituição. Ela permanece como comparação externa. R$ 36,4 bilhões permanece identificado como benchmark estatístico. Ambos ficam separados da construção bottom-up própria.
 
 ## 3. O que a captura Siga mostra
 
 A receita primária líquida capturada na interface é cerca de **R$ 297,068 bilhões** e a despesa ampla, **R$ 242,777 bilhões**, gerando diferença bruta de **R$ 54,290 bilhões**. A receita da interface se aproxima da receita total do RTN antes da repartição; a despesa ampla inclui transferências. Não se deve deduzir novamente toda a repartição sem antes conciliar seu tratamento na despesa.
 
-Nos nove meses de janeiro a setembro, essa diferença bruta excede o primário RTN acima da linha em aproximadamente **R$ 1,8–4,8 bilhões**, com média de R$ 2,7 bilhões. Isso situa R$ 50–52 bilhões na ordem de grandeza da captura, mas nove meses de diferenças contábeis não validam uma correção econométrica estável. A média não foi promovida a coeficiente de previsão. A referência de R$ 51,9 bilhões vem da prévia identificada do Ipea.
+Nos nove meses de janeiro a setembro, essa diferença bruta excede o primário RTN acima da linha em aproximadamente **R$ 1,8–4,8 bilhões**, com média de R$ 2,7 bilhões. Isso situa R$ 50–52 bilhões na ordem de grandeza da captura, mas nove meses de diferenças contábeis não validam uma correção econométrica estável. A média não foi promovida a coeficiente de previsão. O número de R$ 51,9 bilhões vem da prévia identificada do Ipea, não de nosso modelo.
 
 Os detalhes e as diferenças mensais são reproduzidos em [primary_preview_comparison](../data/primary_preview_comparison/2026-11-23/summary.json). Unidade inferida, fechamento Siga não observado e necessidade de conciliar caixa, repartição e perímetro continuam explícitos.
 
@@ -79,7 +79,7 @@ No perímetro federal, o mesmo cenário produz nominal de **−8,4541%**, dívid
 
 Esses são **cenários condicionais**, sem nova estimação ou teste de desempenho. A identificação do nominal exige uma projeção de juros compatível com o novo primário, e a DLSP também depende dos ajustes de estoque. As previsões originais e suas métricas permanecem em [forecast_nominal_debt](../data/forecast_nominal_debt/2026-11-23/summary.json); a sensibilidade fica em arquivo separado.
 
-**Decisão de acompanhamento:** usar cerca de **R$ 52 bilhões** como prévia corrente do primário de outubro; acompanhar sua tradução aproximada de **−0,275% do PIB em 12 meses** no conceito BCB; manter nominal e dívida com identificação explícita de modelo e de cenário condicional.
+**Uso correto:** conservar as prévias Ipea/Conof como comparação externa e os cenários como exercícios condicionais. Nenhum deles é entrada, meta ou substituto para a projeção própria construída a partir das rubricas do Siga.
 
 ## 6. Reprodução
 

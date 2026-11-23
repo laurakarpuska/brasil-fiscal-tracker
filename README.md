@@ -4,7 +4,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
-- [**Siga Brasil × BCB — projeções de primário, nominal e dívida líquida**](siga_short_term/README.md): histórico direto de despesas capturado em 2001–2026, classificação primária utilizável desde 2010, regressões e projeções de outubro/2026 em % do PIB; nominal em 12 meses, dívida como estoque, perímetros federal e consolidado separados. Ponte RTN desde 1997 e benchmarks preservados.
+- [**Siga Brasil — projeção fiscal bottom-up**](siga_short_term/README.md): construção do primário pela execução detalhada de receitas, transferências e despesas; passagem posterior para nominal e dívida. Históricos Siga/RTN/BCB e benchmarks agregados preservados, com seu papel de comparação explícito.
 
 - [**Receitas e despesas do governo central — histórico desde 1997 e PLOA × IFI 2027**](governo_central/README.md): comparação por rubrica, fontes oficiais e plano de harmonização da série longa.
 

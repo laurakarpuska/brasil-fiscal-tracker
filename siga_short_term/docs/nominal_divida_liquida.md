@@ -1,10 +1,10 @@
-# Outubro de 2026: nominal e dívida líquida em % do PIB
+# Benchmarks de nominal e dívida líquida — outubro de 2026
 
-**Corte: 23/11/2026. Horizonte: outubro de 2026.** A referência de trabalho para o setor público consolidado é **saldo nominal de −9,4893% do PIB, acumulado em 12 meses**, e **DLSP de 70,2939% do PIB, estoque no fim de outubro**. A dívida usa uma ponte com o nominal previsto e ajuste patrimonial esperado igual a zero. A especificação que estima esse ajuste pelo câmbio observado produz **69,6215% do PIB**.
+**Status corrigido em 23/11/2026:** esta nota documenta regressões agregadas e pontes de estoque. Elas não derivam de uma projeção própria bottom-up do primário e não encerram a tarefa solicitada. A construção principal passa pela execução detalhada do Siga, conforme o [README](../README.md).
 
-Adotamos **70,3%** como primeira referência estatística: a ponte sem ajuste e o AR(1) chegam a valores próximos e tiveram os menores erros de dívida consolidada no teste recente. **69,6%** fica como sensibilidade explícita ao modelo de ajustes. Esta decisão de apresentação usa a comparação retrospectiva; não constitui validação independente de uma seleção de modelo. O script preserva todas as especificações e não seleciona automaticamente uma vencedora.
+No exercício agregado, o nominal consolidado é −9,4893% do PIB em 12 meses e a dívida é 70,2939% na ponte sem ajuste, ou 69,6215% com ajuste estimado pelo câmbio. São benchmarks preservados para comparação, não uma cadeia completa receita–despesa–primário–juros–dívida.
 
-**Informação adicional de primário:** a [prévia corrente de cerca de R$ 52 bilhões](previa_primario_outubro.md) substitui a persistência como leitura da execução primária de outubro. Mantendo juros, demais setores e ajustes constantes, a ponte com a prévia Ipea levaria o nominal consolidado a −9,3740% e a dívida sem ajuste a 70,1785%. Essa sensibilidade fica separada dos modelos estimados nesta nota, porque o nominal AR(1) + Siga não contém primário como componente explícito.
+Os [cenários com prévias externas](previa_primario_outubro.md) também ficam separados. Nenhuma previsão de terceiros substitui o primário próprio ou determina sua calibração. As métricas retrospectivas abaixo permanecem válidas apenas para os modelos efetivamente estimados.
 
 ## 1. Projeções e perímetros
 

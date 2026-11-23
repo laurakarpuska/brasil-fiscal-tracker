@@ -1,8 +1,8 @@
-# Projeção fiscal de curto prazo com o Siga Brasil
+# Projeção fiscal bottom-up com o Siga Brasil
 
-**Prioridade revista em 23/11/2026:** começar pelo maior histórico mensal disponível e por regressões simples Siga × primário/nominal BCB, conforme [regressao_simples.md](regressao_simples.md). Este documento preserva o desenho por componentes/RTN para uma etapa posterior; não limita o histórico a 2023–2026.
+**Objetivo principal reafirmado em 23/11/2026:** construir o resultado mensal a partir da execução detalhada das receitas, transferências e despesas, com pontes contábeis verificáveis. Histórico longo e regressões simples servem a essa construção e à avaliação de seus ajustes.
 
-**Estado atual:** a [regressão com Siga direto](piloto_siga_direto.md), a [ponte agregada RTN](ponte_rtn.md) e a [projeção de nominal e dívida líquida](nominal_divida_liquida.md) já foram estimadas. O desenho abaixo é a extensão futura por componentes; suas condições de validação não se referem à existência dos pilotos já executados. A nota nominal/dívida define separadamente os fluxos em 12 meses e o estoque de dívida/PIB, com resultados federais e consolidados.
+**Correção de escopo:** os exercícios agregados já estimados — [Siga direto](piloto_siga_direto.md), [ponte RTN](ponte_rtn.md) e [nominal/dívida](nominal_divida_liquida.md) — são benchmarks auxiliares. As [prévias Ipea/Conof](previa_primario_outubro.md) são comparação externa. A projeção própria bottom-up ainda depende de completar classificação e conciliação da nova extração detalhada.
 
 ## 1. Alvo e identidade do modelo
 
@@ -99,7 +99,7 @@ Menor pagamento acompanhado de execução anterior elevada pode justificar inves
 
 ## 9. Etapa atual e critério para a primeira projeção
 
-O trabalho atual é a investigação das fontes. Antes do primeiro número, será necessário obter uma extração corrente do Siga, verificar seus campos e cobertura, carregar a série RTN e reconciliar componentes históricos. Pelo menos 24 meses serão examinados; uma janela maior, preferencialmente de 36 a 60 meses comparáveis, ajudará a avaliar sazonalidade e mudanças de calendário.
+Já existem totais correntes Siga e a série RTN. A etapa em execução é obter a granularidade faltante, verificar a cobertura, mapear as rubricas e reconciliar componentes históricos antes de apresentar um total como previsão própria. Pelo menos 24 meses serão examinados; uma janela maior, preferencialmente de 36 a 60 meses comparáveis, ajudará a avaliar sazonalidade e mudanças de calendário.
 
 A primeira projeção deverá apresentar data de corte, realizado disponível, previsão por componente, ponte de conciliação, eventos incorporados e limitações observadas. As decisões anuais já existentes no projeto serão referências de comparação, sem impor artificialmente ao nowcast um fechamento predeterminado.
 

@@ -1,6 +1,6 @@
-# Regressão simples: Siga Brasil e resultados do BCB
+# Regressão simples — contrato e benchmarks agregados
 
-Decisão de 23/11/2026: obter o maior histórico mensal comparável e começar por regressões simples. **A coleta direta e a estimação já foram concluídas:** a [nota do Siga direto](piloto_siga_direto.md) usa 189 meses comuns e esquema próprio para preservar unidade inferida e fechamento não observado. Há também [ponte RTN](ponte_rtn.md), [piloto Ipea](piloto_ipea.md) e benchmark exclusivamente BCB.
+**Papel corrigido em 23/11/2026:** esta especificação documenta regressões agregadas auxiliares. O objetivo principal é a [projeção bottom-up](metodologia.md), montada pela execução detalhada e por pontes contábeis. A coleta agregada e sua estimação não concluem esse objetivo.
 
 Esta página documenta o contrato genérico mais estrito para um agregado mensal com unidade e fechamento confirmados. O script `regress_simple.py` não foi relaxado; o piloto direto usa `estimate_siga_direct.py` e identifica explicitamente as limitações da captura.
 

@@ -1,8 +1,8 @@
 {
-  "versao": "0.5.1",
+  "versao": "0.6.0",
   "consulta_em": "2026-11-23",
   "fuso": "America/Sao_Paulo",
-  "status_geral": "Siga direto: 311 meses capturados, classificação primária desde 2010, regressões em 189 meses e projeções de outubro/2026. Primário federal, nominal e dívida líquida por perímetro federal/consolidado. BCB: 14 séries fiscais/PIB e seis adicionais de dívida/câmbio. RTN e pilotos preservados. Prévia primária corrente próxima deR$52bi identificada emIpea/Conof; ponteRTN–BCB e sensibilidades preservadas em exercício separado.",
+  "status_geral": "Objetivo principal: projeção bottom-up própria pela execução detalhada do Siga, em construção. Totais Siga, RTN e BCB adquiridos; modelos agregados e prévias externas preservados como benchmarks/comparações, sem status de previsão própria concluída.",
   "fontes": [
     {
       "id": "S01",
