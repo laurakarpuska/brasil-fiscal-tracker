@@ -1,40 +1,37 @@
 # Agenda: histórico longo e regressão simples
 
-Atualizada em 23/11/2026 após a primeira estimação. Os resultados completos estão no [piloto Ipea](docs/piloto_ipea.md).
+Atualizada em **23/11/2026** após a aquisição direta do Siga e a extensão RTN. A [página principal](README.md) reúne os modelos e resultados.
 
 ## Concluído
 
-- 14 séries BCB adquiridas, com histórico fiscal mensal GC desde fev/1991 e 12 meses/%PIB desde dez/1991.
-- 96 meses Siga/Siafi tratados pelo Ipea, jan/2002–dez/2009, extraídos do TD1485; 1.536 células verificadas por dois leitores e inspeção visual.
-- Três modelos estimados para cada alvo: indicador isolado, AR(1) e AR(1) + indicador; 85 observações comuns.
-- Comparação com persistência nos 24 meses de jan/2008–dez/2009. Persistência apresentou menor RMSE nos dois alvos.
-- Sensibilidade com inclusão da classe residual 7: conclusão preservada.
-- Benchmark BCB atual estimado; referência de um passo para out/2026 produzida, identificada como exclusivamente BCB.
-- Seis observações IFI/Siga de 2022 documentadas como publicações históricas com corte original desconhecido, fora da amostra de estimação.
+- **BCB:** 14 séries oficiais, originais e hashes; fiscal mensal do Governo Federal + BCB desde fev/1991, resultados em 12 meses/% do PIB desde dez/1991.
+- **Siga direto, despesa:** captura de todas as 3.234 linhas do universo `LOA - Despesa Execução.unx`; 311 meses civis, jan/2001–nov/2026. A classificação EOF de 2001–2009 é não informada e não foi imputada.
+- **Despesa classificável:** jan/2010–out/2026, 202 meses anteriores ao mês corrente; novembro parcial. Fechamento formal não observado e unidade `BRL_inferred` permanecem explícitos.
+- **Metadados da despesa:** SIAFI, frequência diária, atualização em 19/11/2026. O objetivo do universo menciona início em 2002, embora a consulta devolva 2001; ambas as observações foram preservadas.
+- **Verificação de 2010:** consulta anual independente com 116 linhas; totais mensais coincidem com o genérico. Reclassificação de R$ 110.138,96 inferidos entre primário e não informado documentada.
+- **Receita direta de 2026:** 49 linhas, janeiro–novembro, bruta, dedução assinada, líquida, esfera e classificação primária/financeira. Novembro parcial; atualização em 19/11/2026.
+- **Regressões Siga direto:** quatro especificações e persistência, 189 meses comuns, jan/2011–set/2026; avaliação cronológica dos últimos 24 meses e exercício para outubro.
+- **RTN:** 357 meses oficiais, jan/1997–set/2026, receita, despesa, primário e reconciliação; ponte estimada em 345 meses. Valor Pago desde 2008 também preservado.
+- **Referências anteriores:** piloto Ipea de 96 meses, sensibilidade classe 7, benchmark BCB de 417 pares e seis pontos IFI de 2022 mantidos separados. Planilhas IFI adicionais não forneceram nova série mensal total comparável.
 
 ## Próximas entregas
 
 | Prioridade | Entrega | Condição de conclusão |
 | --- | --- | --- |
-| 1 | Estender o histórico Siga depois de 2009 | Arquivos mensais efetivos, origem, filtros, unidade e compatibilidade de conceitos documentados |
-| 2 | Conferir 2001 e possíveis anos anteriores à amostra | Disponibilidade de RAP e qualidade verificadas; nenhuma inclusão por pressuposição |
-| 3 | Receita primária e repartição | História mensal comparável para calcular saldo sem dupla dedução de transferências |
-| 4 | Conciliar indicador de despesa com classificação fiscal | Separar FCDF de repartição e identificar exclusões; não tratar classes Ipea como RP/RTN exato |
-| 5 | Medir informação antecipada | Datas de divulgação, cortes intramensais e snapshots que mostrem o que era conhecido antes do BCB |
-| 6 | Reestimar em período recente | Mesma amostra para todos os modelos, persistência como referência e avaliação cronológica |
+| 1 | História de receita direta | Consultar universos anuais de execução observados desde 2004; verificar calendário, unidade e identidade bruta + dedução = líquida |
+| 2 | Ponte para saldo primário | Conciliar repartição, deduções, operações intraorçamentárias, caixa e perímetro com RTN |
+| 3 | Metadados e exportação | Confirmar unidade no dicionário, obter export nativo e evidência de fechamento; preservar a captura atual |
+| 4 | Classificação de 2001–2009 | Consultas anuais ou outras dimensões com mapeamento fiscal justificado; verificar RAP de 2001 |
+| 5 | Teste de antecipação | Preservar novas fotografias e calendário de divulgação; avaliar versões existentes antes do BCB |
+| 6 | Componente nominal | Investigar juros e informação financeira antecipada, comparando sempre com persistência |
+| 7 | Estabilidade | Examinar erros mensais, subperíodos e concentração de pagamentos em janelas comuns |
 
-A despesa isolada foi suficiente para executar o primeiro teste; seu desempenho indica que a extensão com receita e melhor alinhamento de conceitos é relevante. Um R² alto em modelos com resultado defasado não estabelece ganho do Siga.
+## Decisões metodológicas
 
-## Critérios de continuidade
+O alvo principal é Governo Federal + Banco Central; o consolidado BCB inclui entidades fora da execução federal. A convenção é **saldo, superávit positivo**, e o modo principal usa **12 meses/% do PIB**.
 
-Preservar o maior histórico recebido de cada fonte, mas estimar somente sobre observações compatíveis. Manter a base Ipea tratada separada da futura extração bruta e das coletas IFI de 2022. Não concatenar os recortes sem uma ponte de conceito, unidade e calendário.
+Despesa primária ampla Siga inclui transferências ainda não conciliadas: é indicador explicativo, não despesa líquida RTN ou resultado primário. A receita líquida Siga também não é automaticamente líquida de repartição: em 2026 ela se aproxima da receita total RTN.
 
-Os tratamentos publicados pelo Ipea, incluindo a reatribuição de INSS de jan/2010 para dez/2009, impedem interpretar a base como um painel de informação disponível em tempo real. A amostra antiga não serve para projetar diretamente o presente.
+Manter bases e versões separadas. Não concatenar Ipea tratado com Siga direto nem preencher classificações ausentes com RTN. Histórico revisado permite avaliação retrospectiva, mas não reconstrói a informação disponível no passado.
 
-O Governo Central é o alvo principal. O consolidado BCB também está armazenado, mas envolve governos e entidades fora da execução federal do Siga.
-
-## Caminhos de aquisição investigados
-
-O painel e o acesso público aos relatórios não entregaram os dados nesta sessão. Novas rotas de planilhas IFI/Tesouro e do catálogo Senado também tiveram erros de acesso; esses resultados não comprovam indisponibilidade geral. O avanço efetivo veio da série mensal completa publicada no Anexo 2 do TD1485.
-
-A [investigação histórica](docs/historico_siga.md) conserva os caminhos e a exportação mínima necessária. A [situação da estimação](data/regression/status.json) distingue piloto concluído, benchmark atual e pendência da base Siga corrente.
+Nenhuma atualização automática foi agendada. Os cenários anuais dos demais módulos permanecem independentes deste exercício.

@@ -1,0 +1,34 @@
+{
+  "row_count": 49,
+  "unique_month_sphere_id_combinations": 49,
+  "monthly_rows": 11,
+  "first_month": "2026-01",
+  "last_month": "2026-11",
+  "source_rows_by_group": {
+    "financial": 22,
+    "primary": 22,
+    "unclassified": 5
+  },
+  "identity_checked_rows": 49,
+  "identity_max_abs_gap_brl_inferred": "0.00",
+  "missing_monetary_cells": 0,
+  "zero_monetary_cells": 15,
+  "negative_monetary_cells": 39,
+  "positive_deduction_rows": [
+    26,
+    28,
+    36,
+    46,
+    47
+  ],
+  "rtn_matched_months": 9,
+  "rtn_unavailable_months": [
+    "2026-10",
+    "2026-11"
+  ],
+  "comparison_vs_rtn_gross": {
+    "min_difference_brl_mn_inferred": "-777.59413545999",
+    "max_difference_brl_mn_inferred": "1729.84814155998"
+  },
+  "status": "passed"
+}

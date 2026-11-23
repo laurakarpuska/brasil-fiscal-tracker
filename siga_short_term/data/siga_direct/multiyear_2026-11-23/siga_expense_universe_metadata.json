@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-11-23T19:50:15.168Z",
+  "source_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+  "universe": "LOA - Despesa Execução.unx",
+  "query": "Consulta 3",
+  "extraction_method": "Complete single-row query preview read through browser accessibility tree; strings preserved",
+  "query_filters": [],
+  "columns": [
+    "source_row",
+    "Nome Universo",
+    "Data Atualização Dados",
+    "Fonte Dados",
+    "Objetivo",
+    "Periodicidade Atualização"
+  ],
+  "rows": [
+    [
+      1,
+      "LOA - Despesa Execução",
+      "19/11/2026",
+      "SIAFI",
+      "Despesas executados desde 2002",
+      "DIÁRIO"
+    ]
+  ],
+  "note": "The visible universe objective says desde 2002, while the separately captured actual query returns civil months from 2001. Preserve both observations; metadata date is not a month-closure certification."
+}

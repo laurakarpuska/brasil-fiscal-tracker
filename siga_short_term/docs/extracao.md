@@ -1,55 +1,60 @@
-# Extração do Siga Brasil para o acompanhamento de curto prazo
+# Extração direta do Siga Brasil
 
-**Prioridade revista em 23/11/2026:** a primeira coleta agora deve cobrir o maior histórico mensal agregado, sem restringir a 2023–2026 nem exigir o piloto por ações antes da regressão. Ver [histórico e exportação mínima](historico_siga.md) e o [contrato mensal agregado](../config/siga_monthly_contract.json). As consultas abaixo ficam como roteiro complementar por componentes.
+**Consulta realizada em 23/11/2026.** A rota que entregou dados foi o [acesso livre aos Relatórios](https://www8.senado.leg.br/dwweb/autoLogon.html), com consultas novas Web Intelligence em universos **UNX**. Foram adquiridas despesa plurianual, consulta anual de 2010, receita de 2026 e identidade do universo de despesa. O [manifesto](../data/siga_direct/multiyear_2026-11-23/manifest.json) registra campos, filtros e hashes.
 
-**Investigação em 23/11/2026.** Este roteiro está pronto para a primeira coleta; nenhuma tabela de execução foi baixada diretamente do Siga nesta etapa. Os identificadores S01–S12 remetem a [sources/catalogo.json](../sources/catalogo.json).
+## 1. Despesa plurianual
 
-## Acesso e limite observado
+No documento novo, escolher `Universos/Universos_Gabinetes` → **`LOA - Despesa Execução.unx`**, revisão 11 observada. Inserir, sem filtros:
 
-Entrar pelo [portal Siga](https://www12.senado.leg.br/orcamento/sigabrasil) e escolher o Painel Especialista ou, em Relatórios, o acesso livre. Segundo o Senado, público e especialista consultam a mesma base; o segundo permite salvar consultas para reabrir. Não há indicação de que credenciais sejam necessárias para consultar e exportar pelo acesso livre [S01].
+| Objeto nativo | Papel |
+| --- | --- |
+| `Ano/Mês (2009/12)` | Mês da execução |
+| `Esfera (Cod/Desc)` | Fiscal, seguridade e registros não aplicáveis |
+| `Resultado EOF (Cod/Desc)` | Classificação de resultado primário atual |
+| `Pago` | Pagamento do orçamento corrente |
+| `RP Pago` | Pagamento de restos a pagar |
 
-O [link do Painel Especialista](https://www9.senado.leg.br/QvAJAXZfc/opendoc.htm?anonymous=true&document=Senado/SigaBrasilPainelEspecialista.qvw&host=QVS@www9a) foi seguido a partir da página oficial Fiscalize [S02–S03]. A documentação confirma exportação Excel no painel e CSV/Excel nos Relatórios [S04–S05]. Não foi confirmada uma API pública de extração. O endereço atual do [acesso livre BusinessObjects](https://www8.senado.leg.br/dwweb/autoLogon.html) foi confirmado pelo link do portal em 23/11/2026. A tentativa de abri-lo nesta sessão também encontrou erro HTTP/2 no navegador e HTTP 503 no runtime, sem obter a tabela.
+Executar e abrir **Dados**, com o resultado integral. Foram observadas **3.234 linhas e cinco colunas**, além do índice visual; 311 meses civis, jan/2001–nov/2026. Não houve filtro por órgão, poder, ação ou resultado.
 
-**Limite desta sessão:** a tentativa HTTP no runtime recebeu 503; o navegador encontrou `net::ERR_HTTP2_PROTOCOL_ERROR` ao abrir o QlikView. São resultados deste ambiente e não demonstram indisponibilidade geral do serviço. A leitura documental funcionou. Também não foi confirmada a data de atualização da base ao vivo.
+Em consulta separada no mesmo universo, escolher `Nome Universo`, `Data Atualização Dados`, `Fonte Dados`, `Objetivo` e `Periodicidade Atualização`. Resultado: LOA - Despesa Execução; 19/11/2026; SIAFI; “Despesas executados desde 2002”; DIÁRIO. Preservar a diferença entre objetivo e cobertura efetiva desde 2001.
 
-Os manuais são anteriores à atualização BusinessObjects de 27/07/2026 e à migração UNV–UNX de novembro de 2024 [S06–S07]. Os campos abaixo são **nomes conceituais**: o cabeçalho e a fórmula nativos precisam ser registrados na primeira exportação. O tutorial documenta ano/mês de execução e ano do empenho como dimensões diferentes [S04].
+**Revisar o mapeamento ao trocar a origem.** O assistente chegou a sugerir status de fechamento → subelemento e RP SIAFI → ID de uso, associações incorretas que foram removidas/corrigidas antes da consulta utilizada.
 
-## Consulta 1: piloto estreito em 2026
+## 2. Captura e normalização
 
-1. Limpar seleções; entrar no universo de despesas Fiscal/Seguridade. Fixar ano de execução **2026** e valores nominais em reais. Guardar a data de atualização exibida para esse universo.
-2. Selecionar as ações **00QU, 00Y4, 00Y3, 00YN e 00YO**, preservando seus códigos e descrições. São as ações de subvenções identificadas na tabela 5 do RAF/IFI de novembro [S09].
-3. Construir tabela por **ano e mês de execução**, ação, órgão/UO, identificador primário, GND, fonte, esfera e identificador de uso. Não substituir mês de pagamento por mês/ano do empenho original.
-4. Exportar separadamente pagamento do orçamento corrente e pagamento de restos a pagar. Solicitar também a soma do painel para conferência, sem somá-la novamente às parcelas. Separar empenho e liquidação, quando disponíveis na mesma granularidade.
-5. Verificar a semântica temporal: comparar um mês isolado, janeiro até esse mês e o total do ano. Somente denominar o arquivo mensal quando os valores forem fluxos daquele mês; posições acumuladas precisam de tratamento separado.
-6. Conferir o piloto com a referência da IFI: **R$ 20,50 bilhões pagos até 17/11/2026**, autorizado líquido de **R$ 31,96 bilhões**. A referência é transcrição oficial de extração feita pela IFI, não coleta própria. Uma exportação posterior pode incorporar novos pagamentos e revisões; não forçar igualdade sem alinhar corte e perímetro [S09].
+As tentativas CSV/Excel não entregaram arquivo ao fluxo de download. O original preservado é a **captura integral das células visíveis**, com strings intactas e índice de linha. Não é denominado export nativo.
 
-Como verificação adicional, a IFI usa arquivos diários da CGU, UG 323031, elemento 45, apenas ordens bancárias e desconto de cancelamentos por rejeição bancária [S09–S10]. Favorecidos e empenhos podem apresentar diferenças; a documentação informa agregação de folha/INSS [S08].
+A grade é virtualizada. Percorrê-la com sobreposição e conferir que os índices exibidos cobrem exatamente 1–3.234; rolagem de página inteira pode pular linhas. A captura final ficou sem lacunas. Preservar somente conteúdo público, sem URLs ou identificadores de sessão.
 
-## Consulta 2: painel mensal de 2023–2026
+O [`process_siga_multiyear_ui.py`](../scripts/process_siga_multiyear_ui.py) valida cobertura, chaves, rótulos, períodos e números com Decimal. Produz dados por linha, agregados mensais, cobertura anual, períodos especiais e comparações. Comandos e esquema no [README da base](../data/siga_direct/multiyear_2026-11-23/README.md).
 
-Após validar o piloto, remover o filtro de ações e coletar **2023, 2024, 2025 e 2026**, um ano por arquivo; separar o mês aberto. Conservar inicialmente todos os identificadores primários para inspecionar sua classificação vigente. Não definir despesa primária apenas por GND e não presumir códigos invariantes entre anos.
+- Conservar negativos e precisão exibida; não substituir revisões por valores absolutos.
+- Separar períodos `00`/`13`; não convertê-los em meses civis. As 236 linhas especiais desta captura são zero.
+- Primário amplo inclui somente rótulos EOF aprovados em F/S. Em 2001–2009, o agregado primário fica vazio por classificação ausente.
+- `RP Pago` é RAP, não identificador primário. Não somar RAP total às parcelas.
+- Novembro/2026 é parcial. Meses passados não recebem automaticamente status formal de fechamento.
+- Manter `BRL_inferred` até confirmação explícita da unidade. O exercício econométrico reconhece essa hipótese.
 
-| Componente a identificar | Campos conceituais necessários | Uso inicial |
-|---|---|---|
-| Previdência e BPC | UO, ação, natureza, mês de execução | Calendário e massa de benefícios |
-| Pessoal | GND, órgão/UO, natureza, mês | Folha e décimo terceiro |
-| Transferências de renda | Ação, UO, natureza | Calendário de pagamento |
-| Discricionárias e emendas | Identificador primário, ação, GND | Ritmo de execução e RAP |
-| Precatórios e outras sentenças | Ação, natureza, órgão/UO | Pagamentos concentrados |
-| Subsídios e subvenções | Ação, natureza, UG quando disponível | Eventos de caixa |
-| Receita | Natureza, classificação primária, deduções, mês | Ponte para receita líquida |
-| Transferências constitucionais | Natureza/ação e destinatário institucional | Evitar dupla contagem |
+## 3. Consulta independente de 2010
 
-Essa matriz orienta a investigação; **não é um de–para Siga–RTN validado**. Não preencher códigos de rubricas por aproximação textual. Na receita, separar receitas financeiras, intraorçamentárias, restituições e deduções. Os totais da LOA incluem fluxos fora do primário [S11]. O catálogo “Orçamento do Senado” cobre a própria instituição, não toda a União [S12].
+`LOA2010 - Despesa Execução.unx` foi consultado com mês, status de fechamento, esfera, RP SIAFI, Pago e RP Pago: 116 linhas preservadas. O status de dezembro veio `null`, não foi convertido em fechado.
 
-## Consulta 3: posição e versões da base
+Caixa total e financeiro coincidem mensalmente com o universo genérico. Há reclassificação primário/não informado de R$ 110.138,96 inferidos. Ver [conferência de 2010](../data/siga_direct/2010/README.md). Esse cruzamento não prova equivalência perfeita dos campos.
 
-Extrair autorizado, empenhado/liquidado acumulados e saldo de RAP como **fotografia na data de corte**. Guardar fluxos e posições em arquivos distintos; autorizado menos pago não equivale a obrigação vencida. Não somar fotografias mensais nem versões diferentes da mesma observação.
+## 4. Receita de 2026
 
-Registrar em cada coleta: horário da extração com fuso, atualização do universo, corte coberto, filtros, granularidade, unidade, condição parcial/fechada, nome da consulta, cabeçalhos originais e hash do arquivo. Preservar o arquivo bruto. Downloads históricos atuais não recriam a informação disponível em datas passadas; as versões devem começar a ser arquivadas agora.
+Escolher **`LOA2026 - Receita Execução.unx`**, revisão 3, sem filtros. Objetos: `Data Atualização Dados`, `Esfera (Cod/Desc)`, `ID Primário (Cod/Desc)`, `Receita Arrecadada Bruta`, `Receita Arrecadada Dedução`, `Receita Arrecadada Líquida`, `Mês/Ano (12/2020)`.
 
-## Normalização e controle
+Foram adquiridas 49 linhas, janeiro–novembro/2026, atualização 19/11/2026. Validar **bruta + dedução assinada = líquida**; conservar deduções positivas e compensações, inclusive a grande dedução de setembro.
 
-O [contrato v0](../config/export_contract.json) recebe **CSV previamente normalizado de despesas**, com quatro medidas: pago do exercício, RAP pago, empenhado e liquidado. `periodicidade` distingue mensal de acumulado no ano. O [validador](../scripts/validate_siga_export.py) não lê automaticamente o layout nativo do Siga, não classifica primário e não produz projeção. Receita e autorizado/saldo de RAP precisam de contratos próprios antes de ingestão.
+Separar primária, financeira e resíduos. Comparar com receita total e receita líquida de repartição do RTN. A líquida Siga aproxima-se da receita total RTN; não descontar repartição duas vezes. Ver [dados e comparação](../data/siga_direct/revenue_2026/README.md).
 
-Preservar o identificador de resultado primário como `rp_codigo`; usar `rap` para restos a pagar. Evitar totais/subtotais duplicados, somas de RAP total com suas parcelas e zeros imputados a campos ausentes. A soma pago corrente + RAP é um indicador de caixa orçamentário; a ponte para o RTN ainda exige conciliação por componente.
+O catálogo apresenta universos anuais de Receita Execução de 2004 a 2026. Cada ano ainda deve ser consultado e conferido antes de alegar cobertura histórica. `Receita Elaboração` não substitui arrecadação.
+
+## 5. Próximas consultas e versões
+
+Detalhar ação, órgão/UO, GND, natureza, fonte e identificador de uso para investigar previdência, pessoal, transferências, emendas, precatórios e subsídios. Esses campos orientam uma ponte RTN, mas ainda não constituem um de–para validado. O [piloto de combustíveis](piloto_combustiveis.md) conserva a referência IFI e seu corte de 17/11/2026.
+
+Guardar fluxos mensais separados de autorizado, empenhado/liquidado acumulado e saldo RAP, que são fotografias. Não somar fotografias ou versões do mesmo mês. Em cada coleta registrar horário, atualização, filtros, granularidade, unidade, parcialidade, origem e hash.
+
+O [validador genérico](../scripts/validate_siga_export.py) e o [contrato mensal](../config/siga_monthly_contract.json) continuam disponíveis para entrada normalizada com fechamento confirmado. Os parsers desta captura têm esquema próprio e não inventam metadados para satisfazer o contrato. A [regressão direta](../scripts/estimate_siga_direct.py) explicita as hipóteses da coleta exploratória.

@@ -1,25 +1,52 @@
 {
   "as_of_date": "2026-11-23",
-  "status": "historical_siga_ipea_pilot_estimated_current_siga_pending",
+  "status": "direct_siga_exploratory_regression_and_october_nowcast_completed",
   "bcb_acquisition": "complete_14_official_series",
   "siga_acquisition": {
-    "historical_secondary": "Siga/Siafi tratado pelo Ipea, jan2002–dez2009,96 meses",
+    "direct_ui_capture_acquired": true,
+    "native_export_acquired": false,
+    "expense_calendar_months": 311,
+    "expense_span": [
+      "2001-01",
+      "2026-11"
+    ],
+    "primary_classified_span": [
+      "2010-01",
+      "2026-11"
+    ],
+    "eligible_past_months": 202,
+    "primary_missing_not_zero_before": "2010-01",
+    "unit": "BRL_inferred",
+    "month_close_status": "unavailable",
+    "universe_update_date": "2026-11-19",
+    "manifest": "../siga_direct/multiyear_2026-11-23/manifest.json",
+    "revenue_months_2026": 11,
+    "revenue_manifest": "../siga_direct/revenue_2026/manifest.json",
+    "historical_secondary_months": 96,
     "historical_manifest": "../siga_ipea_2002_2009/source_manifest.json",
-    "direct_current_export_acquired": false,
     "sparse_ifi_2022_reference_months": 6
   },
   "empirical_regression_estimated": true,
-  "regression_results": "../regression_ipea/2026-11-23/summary.json",
-  "sensitivity_results": "../regression_ipea/2026-11-23_with_class7/summary.json",
+  "regression_results": "../regression_siga_direct/2026-11-23/summary.json",
   "regression_sample": {
-    "n": 85,
-    "first": "2002-12",
-    "last": "2009-12"
+    "n": 189,
+    "first": "2011-01",
+    "last": "2026-09"
+  },
+  "holdout": {
+    "first": "2024-10",
+    "last": "2026-09",
+    "months": 24,
+    "real_time_vintages": false
   },
   "forecast_produced": true,
-  "forecast_scope": "Somente benchmark BCB AR1/persistência de um passo, out2026, em12 meses/%PIB",
+  "forecast_scope": "Exploratory October2026 balances accumulated12m/%GDP; separate contemporary Siga nowcasts and lagged information projections. November partial excluded.",
+  "current_siga_forecast_produced": true,
+  "current_siga_forecasts": "../regression_siga_direct/2026-11-23/forecasts.csv",
+  "rtn_bridge_results": "../regression_rtn/2026-11-23/summary.json",
+  "historical_ipea_results": "../regression_ipea/2026-11-23/summary.json",
+  "sensitivity_results": "../regression_ipea/2026-11-23_with_class7/summary.json",
   "bcb_benchmark_results": "../benchmark_bcb/2026-11-23/summary.json",
-  "current_siga_forecast_produced": false,
-  "finding": "Persistência teve menor RMSE do que os três modelos no holdout histórico. AR1+indicador melhora modestamente o primário contra AR1, mas não supera persistência.",
-  "next_input": "Extensão Siga após2009 e receita/repartição com cobertura, classificação e cortes verificáveis; não concatenar automaticamente fontes secundárias distintas."
+  "finding": "No direct-Siga model beats persistence for primary in the recent holdout. AR1+contemporary Siga improves nominal RMSE by6.57%, but lagged Siga does not beat persistence; revised retrospective exercise does not establish real-time advance.",
+  "next_input": "Long direct Siga revenue history, transfer/perimeter reconciliation, explicit unit and closure metadata, and snapshots collected before future BCB releases."
 }

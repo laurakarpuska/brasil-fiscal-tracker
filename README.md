@@ -4,7 +4,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
-- [**Siga Brasil × BCB — regressão fiscal de curto prazo**](siga_short_term/README.md): primeira estimação com 96 meses Siga/Ipea (2002–2009), comparação com persistência e benchmark BCB atual; extensão do Siga após 2009 permanece pendente.
+- [**Siga Brasil × BCB — regressão fiscal de curto prazo**](siga_short_term/README.md): histórico direto de despesas capturado em 2001–2026, classificação primária utilizável desde 2010, regressões recentes e exercício para outubro/2026; ponte RTN desde 1997 e benchmarks preservados.
 
 - [**Receitas e despesas do governo central — histórico desde 1997 e PLOA × IFI 2027**](governo_central/README.md): comparação por rubrica, fontes oficiais e plano de harmonização da série longa.
 

@@ -1,8 +1,8 @@
 {
-  "versao": "0.3.0",
+  "versao": "0.4.0",
   "consulta_em": "2026-11-23",
   "fuso": "America/Sao_Paulo",
-  "status_geral": "14 séries BCB e96 meses Siga/Ipea adquiridos; piloto histórico estimado; benchmark atual BCB produzido; extração Siga direta atual pendente.",
+  "status_geral": "Siga direto:311 meses de despesa capturados, classificação primária desde2010; regressão recente189 meses e exercício out2026 concluídos. Receita2026 adquirida. RTN357 meses e ponte345 meses. BCB14 séries e pilotos anteriores preservados.",
   "fontes": [
     {
       "id": "S01",
@@ -10,7 +10,7 @@
       "instituicao": "Senado Federal",
       "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
       "utilidade": "Entrada oficial de Painéis e Relatórios; confirma equivalência da base pública e especialista e forma de atribuição da fonte.",
-      "status": "documentacao_consultada_por_busca; acesso_http_runtime_503; dados_nao_baixados",
+      "status": "documentacao_consultada; acesso_livre_BusinessObjects_funcionou; captura_direta_documentada_em_S13",
       "consulta_em": "2026-11-23"
     },
     {
@@ -121,9 +121,23 @@
       "titulo": "Siga Brasil Relatórios — acesso livre",
       "instituicao": "Senado Federal",
       "url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
-      "utilidade": "Destino verificado do acesso livre no portal Siga.",
-      "status": "link_confirmado; navegador_ERR_HTTP2_PROTOCOL_ERROR; runtime_HTTP_503; dados_nao_baixados",
-      "consulta_em": "2026-11-23"
+      "utilidade": "Fonte direta das consultas atuais; despesa311 meses civis, EOF primário classificável desde2010; receita11 meses2026.",
+      "status": "consultas_UNX_publicas_executadas; captura_integral_despesa_plurianual_3234_linhas_e_receita2026_49_linhas; export_nativo_nao_obtido",
+      "consulta_em": "2026-11-23",
+      "manifestos": [
+        "../data/siga_direct/multiyear_2026-11-23/manifest.json",
+        "../data/siga_direct/2010/capture_manifest.json",
+        "../data/siga_direct/revenue_2026/manifest.json"
+      ],
+      "data_atualizacao_universos_observada": "2026-11-19",
+      "limites": [
+        "BRL_inferred",
+        "fechamento_mensal_nao_certificado",
+        "novembro2026_parcial",
+        "captura_UI_nao_export_nativo",
+        "classificacao_EOF_2001_2009_nao_informada"
+      ],
+      "tentativas_anteriores": "Runtime HTTP503 e navegador erroHTTP2 antes do acesso posterior bem-sucedido; histórico em access_status_2026-11-23.json."
     },
     {
       "id": "S14",
@@ -160,6 +174,48 @@
       "url": "https://www12.senado.leg.br/noticias/arquivos/2022/09/15/raf68_set2022.pdf",
       "status": "6_observacoes_transcritas_de_publicacoes; corte_original_desconhecido; fora_da_amostra_do_piloto",
       "manifesto": "../data/reference/ifi_siga_vintages_2022/provenance.json",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S18",
+      "titulo": "Resultado do Tesouro Nacional — setembro2026 e série histórica",
+      "instituicao": "Secretaria do Tesouro Nacional",
+      "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/9",
+      "download_url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+      "status": "XLSX_oficial_adquirido_hash_verificado;357_meses_extraidos;reconciliacoes_validadas",
+      "manifesto": "../data/rtn/2026-09/source_manifest.json",
+      "utilidade": "Fluxos mensais1997–2026, ponte acima/abaixo da linha e Valor Pago desde2008; fonte distinta do Siga.",
+      "data_publicacao": "2026-10-29",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S19",
+      "titulo": "SIOP — RP de lei, RP atual e Resultado EOF",
+      "instituicao": "Secretaria de Orçamento Federal",
+      "url": "https://www1.siop.planejamento.gov.br/siopdoc/doku.php/faq:alteracoes-orcamentarias",
+      "status": "documentacao_oficial_consultada",
+      "utilidade": "Distingue RP original da lei de RP atual/EOF; não prova equivalência exata de campos de universos Siga distintos.",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S20",
+      "titulo": "Calendário de divulgação de notas econômico-financeiras",
+      "instituicao": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/estatisticas/notas_calendario?modalAberto=Acesso_antecipado_estatisticas",
+      "status": "calendario_oficial_consultado_em23nov2026",
+      "utilidade": "Estatísticas fiscais de outubro2026 agendadas para30/11/2026 às11h30; situa exercício antes da divulgação agendada, sem reconstruir vintages.",
+      "data_divulgacao_fiscal_outubro2026_agendada": "2026-11-30",
+      "horario_local_agendado": "11:30",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S21",
+      "titulo": "IFI — quatro planilhas candidatas à extensão histórica",
+      "instituicao": "Instituição Fiscal Independente / Senado Federal",
+      "url": "https://www12.senado.leg.br/ifi/dados/",
+      "status": "4_XLSX_oficiais_adquiridos_e_inspecionados;nenhum_fornece_extensao_mensal_total_Siga",
+      "manifesto": "../data/reference/ifi_candidates_2026-11-23/manifest.json",
+      "utilidade": "RAF96/97, resultado estrutural e filtros2018 preservados como investigação; não concatenados à base atual.",
       "consulta_em": "2026-11-23"
     }
   ]

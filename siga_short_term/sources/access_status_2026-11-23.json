@@ -1,5 +1,5 @@
 {
-  "status": "incomplete",
+  "status": "direct_siga_captures_and_rtn_acquired_with_documented_limits",
   "datasets": [
     {
       "dataset": "resultado-do-tesouro-nacional",
@@ -21,17 +21,8 @@
     }
   ],
   "forecast_produced": true,
-  "regression_update": {
-    "date": "2026-11-23",
-    "bcb": "complete; see ../data/bcb/manifest.json",
-    "siga_reports_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
-    "siga_reports_runtime": "HTTP 503",
-    "siga_reports_browser": "net::ERR_HTTP2_PROTOCOL_ERROR",
-    "siga_monthly_data_acquired": false,
-    "note": "Falhas observadas nesta sessão; não demonstram indisponibilidade geral. Nenhum horário exato adicional foi inferido."
-  },
-  "forecast_scope": "BCB_only_AR1_benchmark",
-  "current_siga_forecast_produced": false,
+  "forecast_scope": "exploratory_direct_Siga_oct2026_plus_RTN_and_BCB_benchmarks",
+  "current_siga_forecast_produced": true,
   "historical_update": {
     "date": "2026-11-23",
     "siga_ipea_months_acquired": 96,
@@ -57,6 +48,58 @@
         "retrieved_at": "2026-11-23T18:50:49.473092+00:00",
         "error": "HTTPError: HTTP Error 403: Forbidden"
       }
-    ]
+    ],
+    "stage": "earlier_Ipea_milestone_before_direct_Siga_acquisition"
+  },
+  "initial_regression_update": {
+    "date": "2026-11-23",
+    "bcb": "complete; see ../data/bcb/manifest.json",
+    "siga_reports_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+    "siga_reports_runtime": "HTTP 503",
+    "siga_reports_browser": "net::ERR_HTTP2_PROTOCOL_ERROR",
+    "siga_monthly_data_acquired": false,
+    "note": "Falhas observadas nesta sessão; não demonstram indisponibilidade geral. Nenhum horário exato adicional foi inferido.",
+    "stage": "earlier_attempt_before_successful_public_UNX_queries"
+  },
+  "current_update": {
+    "date": "2026-11-23",
+    "siga_public_UNX_access": "successful",
+    "native_export_acquired": false,
+    "direct_ui_capture_acquired": true,
+    "expense_raw_rows": 3234,
+    "expense_calendar_months": 311,
+    "expense_span": [
+      "2001-01",
+      "2026-11"
+    ],
+    "expense_primary_classifiable_from": "2010-01",
+    "expense_past_months_classifiable": 202,
+    "revenue_raw_rows": 49,
+    "revenue_span": [
+      "2026-01",
+      "2026-11"
+    ],
+    "universe_update_date": "2026-11-19",
+    "unit": "BRL_inferred",
+    "month_close_status": "unavailable",
+    "partial_month_excluded_from_models": "2026-11",
+    "direct_regression_sample": {
+      "n": 189,
+      "first": "2011-01",
+      "last": "2026-09"
+    },
+    "rtn_months": 357,
+    "rtn_span": [
+      "1997-01",
+      "2026-09"
+    ],
+    "rtn_download": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+    "rtn_bridge_sample_months": 345,
+    "manifest_files": [
+      "../data/siga_direct/multiyear_2026-11-23/manifest.json",
+      "../data/siga_direct/revenue_2026/manifest.json",
+      "../data/rtn/2026-09/source_manifest.json"
+    ],
+    "note": "Earlier failures remain historical attempts. Complete UI capture preserves displayed strings and row indices; it is not a native exported file. Updated source date is not certified month closure."
   }
 }

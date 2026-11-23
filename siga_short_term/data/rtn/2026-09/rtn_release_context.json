@@ -1,0 +1,15 @@
+{
+  "reference_month": "2026-09",
+  "rtn_publication_date": "2026-10-29",
+  "rtn_source_page_url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/9",
+  "rtn_source_page_date_label": "Publicado em 29/10/2026",
+  "bcb_fiscal_statistics_publication_date": "2026-10-29",
+  "bcb_source_page_url": "https://www.bcb.gov.br/estatisticas/estatisticasfiscais?lead=false-WECONT",
+  "bcb_source_date_label": "Nota para a imprensa – 29/10/2026",
+  "bcb_release_pdf_url": "https://www.bcb.gov.br/content/statistics/fiscalstatistics_prev/202610_Fiscal_statistics_text.pdf",
+  "bcb_announcement_page_url": "https://www.bcb.gov.br/noticias?area=2",
+  "interpretation": "Para setembro de 2026, RTN e BCB foram publicados no mesmo dia civil. A regressão contemporânea com o RTN completo é uma conciliação/associação, e não demonstra antecipação do resultado BCB.",
+  "intraday_release_order_verified": false,
+  "historical_monthly_release_vintages_reconstructed": false,
+  "main_manifest_frozen": "rtn_metadata.json; não alterado após a entrega ao agente de estimação"
+}

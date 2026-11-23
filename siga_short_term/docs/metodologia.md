@@ -2,9 +2,11 @@
 
 **Prioridade revista em 23/11/2026:** começar pelo maior histórico mensal disponível e por regressões simples Siga × primário/nominal BCB, conforme [regressao_simples.md](regressao_simples.md). Este documento preserva o desenho por componentes/RTN para uma etapa posterior; não limita o histórico a 2023–2026.
 
+**Estado atual:** a [regressão com Siga direto](piloto_siga_direto.md) e a [ponte agregada RTN](ponte_rtn.md) já foram estimadas. O desenho abaixo é a extensão futura por componentes; suas condições de validação não se referem à existência dos pilotos já executados.
+
 ## 1. Alvo e identidade do modelo
 
-O alvo é o **resultado primário mensal do Governo Central, acima da linha, no conceito do Resultado do Tesouro Nacional (RTN)**. A projeção será construída em reais nominais, com apresentação em R$ bilhões e superávit positivo. Os horizontes são o mês corrente `m`, os dois meses seguintes e o fechamento do ano. Nesta etapa, o projeto investiga fontes e prepara a conciliação; ainda não existe uma projeção numérica validada.
+O alvo é o **resultado primário mensal do Governo Central, acima da linha, no conceito do Resultado do Tesouro Nacional (RTN)**. A projeção será construída em reais nominais, com apresentação em R$ bilhões e superávit positivo. Os horizontes são o mês corrente `m`, os dois meses seguintes e o fechamento do ano. Para esta especificação por componentes, a conciliação ainda está em construção; não existe uma projeção operacional validada por rubrica.
 
 O modelo parte da identidade:
 

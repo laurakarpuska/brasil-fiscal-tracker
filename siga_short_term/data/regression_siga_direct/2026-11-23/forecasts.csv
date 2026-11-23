@@ -1,0 +1,11 @@
+month,target,model,availability,as_of,last_observed_bcb_month,predicted_balance_12m_pct_gdp,target_lag1_used,siga_x_used,siga_predictor_month,prediction_unit,source_siga_unit,month_close_status,real_time_backtest_validated
+2026-10,primary,siga_only,contemporaneous_revised_nowcast,2026-11-23,2026-09,-2.2890369643902253,,23.554101015841724,2026-10,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,primary,ar1,lagged_revised_forecast,2026-11-23,2026-09,-0.4138553516433052,-0.39,,,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,primary,ar1_siga,contemporaneous_revised_nowcast,2026-11-23,2026-09,-0.8273484921711964,-0.39,23.554101015841724,2026-10,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,primary,ar1_siga_lagged,lagged_revised_forecast,2026-11-23,2026-09,-0.42513658116605124,-0.39,23.564730819526453,2026-09,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,primary,persistence,lagged_revised_forecast,2026-11-23,2026-09,-0.39,-0.39,,,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,nominal,siga_only,contemporaneous_revised_nowcast,2026-11-23,2026-09,-7.30649671494739,,23.554101015841724,2026-10,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,nominal,ar1,lagged_revised_forecast,2026-11-23,2026-09,-8.651076270262138,-8.66,,,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,nominal,ar1_siga,contemporaneous_revised_nowcast,2026-11-23,2026-09,-8.569457957971137,-8.66,23.554101015841724,2026-10,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,nominal,ar1_siga_lagged,lagged_revised_forecast,2026-11-23,2026-09,-8.67968346305976,-8.66,23.564730819526453,2026-09,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False
+2026-10,nominal,persistence,lagged_revised_forecast,2026-11-23,2026-09,-8.66,-8.66,,,percent_gdp_accumulated_12m,BRL_inferred,unavailable,False

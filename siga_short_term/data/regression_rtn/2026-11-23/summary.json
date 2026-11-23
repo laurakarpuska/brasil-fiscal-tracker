@@ -1,0 +1,359 @@
+{
+  "analysis": "Ponte RTN acima da linha / BCB abaixo da linha; dados revisados; sem Siga",
+  "as_of": "2026-11-23",
+  "generated_at_utc": "2026-11-23T19:19:05.587337+00:00",
+  "siga_used": false,
+  "scope": "Governo Central: Tesouro Nacional, Previdência e Banco Central",
+  "balance_sign": "surplus_positive",
+  "unit": "percent_gdp_accumulated_12m",
+  "rtn_transform": "100 * soma dos 12 fluxos mensais / PIB4382 do respectivo mês",
+  "target_sgs": {
+    "primary": 5783,
+    "nominal": 5717
+  },
+  "gdp_sgs": 4382,
+  "availability": {
+    "rtn_balance_only": "contemporaneous_revised_bridge",
+    "ar1": "lagged_revised_forecast",
+    "ar1_rtn_balance": "contemporaneous_revised_bridge",
+    "ar1_rtn_components": "contemporaneous_revised_bridge",
+    "ar1_rtn_balance_lagged": "lagged_revised_forecast",
+    "persistence": "lagged_revised_forecast",
+    "bridge_gap_persistence": "contemporaneous_revised_bridge"
+  },
+  "model_terms": {
+    "rtn_balance_only": [
+      "intercept",
+      "rtn_balance"
+    ],
+    "ar1": [
+      "intercept",
+      "target_lag1"
+    ],
+    "ar1_rtn_balance": [
+      "intercept",
+      "target_lag1",
+      "rtn_balance"
+    ],
+    "ar1_rtn_components": [
+      "intercept",
+      "target_lag1",
+      "rtn_net_revenue",
+      "rtn_primary_expenditure"
+    ],
+    "ar1_rtn_balance_lagged": [
+      "intercept",
+      "target_lag1",
+      "rtn_balance_lag1"
+    ]
+  },
+  "benchmark_formula": {
+    "persistence": "yhat_t = y_(t-1)",
+    "bridge_gap_persistence": "yhat_t = y_(t-1) + S_t - S_(t-1)"
+  },
+  "covariance": "HAC Bartlett, 11 defasagens mensais; correção n/(n-p)",
+  "sample": {
+    "n": 345,
+    "first": "1998-01",
+    "last": "2026-09",
+    "same_observations_for_all_models": true,
+    "columns": [
+      "month",
+      "rtn_net_revenue_12m_pct_gdp",
+      "rtn_primary_expenditure_12m_pct_gdp",
+      "rtn_balance_12m_pct_gdp",
+      "rtn_balance_lag1_12m_pct_gdp",
+      "gdp_12m_brl_mn",
+      "gdp_lag1_12m_brl_mn",
+      "primary_balance_12m_pct_gdp",
+      "nominal_balance_12m_pct_gdp",
+      "primary_lag1_12m_pct_gdp",
+      "nominal_lag1_12m_pct_gdp"
+    ]
+  },
+  "inputs": {
+    "rtn": {
+      "csv_file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/rtn/2026-09/rtn_monthly.csv",
+      "sha256": "07f0d6bef387fb0251f4d01af33fe802dc4626287512d721fe8a7a4e46dc0fd0",
+      "manifest_file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/rtn/2026-09/source_manifest.json",
+      "manifest_sha256": "5c0464ea109973039e0b090ba014187c5a54e8c1c633a61a81b77e1dc16d9637",
+      "source_url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+      "source_sha256": "8eb4abf01278d083b17d3bd4d381173416bd11965394d22afdd63294207aaab4",
+      "source_sheet": "1.1",
+      "retrieved_at_utc": "2026-11-23T19:11:26.990020+00:00",
+      "csv_rows": 357,
+      "used_monthly_rows": 357,
+      "first": "1997-01",
+      "last": "2026-09",
+      "identity_max_abs_residuals_brl_mn": [
+        "4.864E-9",
+        "9E-12"
+      ],
+      "identity_tolerance_brl_mn": "0.000001"
+    },
+    "bcb": {
+      "file": "/workspace/scratch/b2b1748dba08/brasil-fiscal-tracker/siga_short_term/data/bcb/bcb_monthly.csv",
+      "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304"
+    }
+  },
+  "implementation_sha256": {
+    "estimate_rtn_bridge.py": "1f151bb086caed7f023375ef38bf187a6f5d0253d42809bc144d7a02405dad1c",
+    "regress_simple.py": "665683bd1e0c246bea3fff2004edf6156c89f8530c9285ec543f97b0050a3c72"
+  },
+  "models": {
+    "primary": {
+      "rtn_balance_only": {
+        "n": 345,
+        "mae": 0.07419570910511827,
+        "rmse": 0.1124586170006807,
+        "r_squared_descriptive": 0.9978569857979976,
+        "availability": "contemporaneous_revised_bridge"
+      },
+      "ar1": {
+        "n": 345,
+        "mae": 0.20301798794127573,
+        "rmse": 0.3497599855074875,
+        "r_squared_descriptive": 0.9792709300490577,
+        "availability": "lagged_revised_forecast"
+      },
+      "ar1_rtn_balance": {
+        "n": 345,
+        "mae": 0.07135369545328128,
+        "rmse": 0.10533709993897636,
+        "r_squared_descriptive": 0.9981198076229231,
+        "availability": "contemporaneous_revised_bridge"
+      },
+      "ar1_rtn_components": {
+        "n": 345,
+        "mae": 0.07071678578310872,
+        "rmse": 0.10032413233889033,
+        "r_squared_descriptive": 0.9982945052089316,
+        "availability": "contemporaneous_revised_bridge"
+      },
+      "ar1_rtn_balance_lagged": {
+        "n": 345,
+        "mae": 0.20009731784735818,
+        "rmse": 0.34837741872319106,
+        "r_squared_descriptive": 0.9794344860933543,
+        "availability": "lagged_revised_forecast"
+      },
+      "persistence": {
+        "n": 345,
+        "mae": 0.20243478260869566,
+        "rmse": 0.3506672728269407,
+        "r_squared_descriptive": 0.9791632469730924,
+        "availability": "lagged_revised_forecast"
+      },
+      "bridge_gap_persistence": {
+        "n": 345,
+        "mae": 0.03282076053167676,
+        "rmse": 0.05315257712022716,
+        "r_squared_descriptive": 0.9995212726661096,
+        "availability": "contemporaneous_revised_bridge"
+      }
+    },
+    "nominal": {
+      "rtn_balance_only": {
+        "n": 345,
+        "mae": 0.9838799439395665,
+        "rmse": 1.196454242462869,
+        "r_squared_descriptive": 0.8261200730864645,
+        "availability": "contemporaneous_revised_bridge"
+      },
+      "ar1": {
+        "n": 345,
+        "mae": 0.28778631399801613,
+        "rmse": 0.4170619116319703,
+        "r_squared_descriptive": 0.978872003316063,
+        "availability": "lagged_revised_forecast"
+      },
+      "ar1_rtn_balance": {
+        "n": 345,
+        "mae": 0.28328524448072206,
+        "rmse": 0.4056154055677332,
+        "r_squared_descriptive": 0.9800158286910174,
+        "availability": "contemporaneous_revised_bridge"
+      },
+      "ar1_rtn_components": {
+        "n": 345,
+        "mae": 0.28358262934396844,
+        "rmse": 0.40559093598262463,
+        "r_squared_descriptive": 0.9800182397909109,
+        "availability": "contemporaneous_revised_bridge"
+      },
+      "ar1_rtn_balance_lagged": {
+        "n": 345,
+        "mae": 0.2882779860866049,
+        "rmse": 0.41685193387218034,
+        "r_squared_descriptive": 0.9788932725448822,
+        "availability": "lagged_revised_forecast"
+      },
+      "persistence": {
+        "n": 345,
+        "mae": 0.2883478260869565,
+        "rmse": 0.41810892416183626,
+        "r_squared_descriptive": 0.9787657886567663,
+        "availability": "lagged_revised_forecast"
+      },
+      "bridge_gap_persistence": {
+        "n": 345,
+        "mae": 0.19310470934349375,
+        "rmse": 0.2617143607803127,
+        "r_squared_descriptive": 0.9916802099161337,
+        "availability": "contemporaneous_revised_bridge"
+      }
+    }
+  },
+  "holdout": {
+    "first": "2024-10",
+    "last": "2026-09",
+    "months": 24,
+    "targets": {
+      "primary": {
+        "rtn_balance_only": {
+          "n": 24,
+          "mae": 0.03688531962996603,
+          "rmse": 0.05324996090175768,
+          "r_squared_descriptive": 0.9889650814736657,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": -1.975918068905925
+        },
+        "ar1": {
+          "n": 24,
+          "mae": 0.18518775253557682,
+          "rmse": 0.3338384919068657,
+          "r_squared_descriptive": 0.5662860768547686,
+          "availability": "lagged_revised_forecast",
+          "comparison_benchmark": "persistence",
+          "skill_relative_to_comparison_benchmark": 0.020128465293764886
+        },
+        "ar1_rtn_balance": {
+          "n": 24,
+          "mae": 0.03372972345782083,
+          "rmse": 0.046425141021822144,
+          "r_squared_descriptive": 0.9916124135814592,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": -1.261980450320273
+        },
+        "ar1_rtn_components": {
+          "n": 24,
+          "mae": 0.043101456293182995,
+          "rmse": 0.05407675434928881,
+          "r_squared_descriptive": 0.9886197505990522,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": -2.0690475638868806
+        },
+        "ar1_rtn_balance_lagged": {
+          "n": 24,
+          "mae": 0.17915322240701056,
+          "rmse": 0.3264063930041754,
+          "r_squared_descriptive": 0.5853822819429337,
+          "availability": "lagged_revised_forecast",
+          "comparison_benchmark": "persistence",
+          "skill_relative_to_comparison_benchmark": 0.06327171430710021
+        },
+        "persistence": {
+          "n": 24,
+          "mae": 0.18708333333333335,
+          "rmse": 0.33724990733875676,
+          "r_squared_descriptive": 0.5573767501315787,
+          "availability": "lagged_revised_forecast",
+          "comparison_benchmark": "persistence",
+          "skill_relative_to_comparison_benchmark": 0.0
+        },
+        "bridge_gap_persistence": {
+          "n": 24,
+          "mae": 0.021377999549479287,
+          "rmse": 0.030868022495478816,
+          "r_squared_descriptive": 0.9962919279795928,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": 0.0
+        }
+      },
+      "nominal": {
+        "rtn_balance_only": {
+          "n": 24,
+          "mae": 2.6552752199382526,
+          "rmse": 2.6825803259810117,
+          "r_squared_descriptive": -12.57087569036929,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": -164.4817033561973
+        },
+        "ar1": {
+          "n": 24,
+          "mae": 0.25796972875533797,
+          "rmse": 0.36939947739461365,
+          "r_squared_descriptive": 0.7426673126306951,
+          "availability": "lagged_revised_forecast",
+          "comparison_benchmark": "persistence",
+          "skill_relative_to_comparison_benchmark": -0.004429803277388178
+        },
+        "ar1_rtn_balance": {
+          "n": 24,
+          "mae": 0.3456653009905241,
+          "rmse": 0.41301251808006567,
+          "r_squared_descriptive": 0.6783164654439053,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": -2.9225721651670464
+        },
+        "ar1_rtn_components": {
+          "n": 24,
+          "mae": 0.34641581669321025,
+          "rmse": 0.41353793645444686,
+          "r_squared_descriptive": 0.6774974784073737,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": -2.9325587992593523
+        },
+        "ar1_rtn_balance_lagged": {
+          "n": 24,
+          "mae": 0.2540644367613205,
+          "rmse": 0.3719086055149398,
+          "r_squared_descriptive": 0.7391596002529675,
+          "availability": "lagged_revised_forecast",
+          "comparison_benchmark": "persistence",
+          "skill_relative_to_comparison_benchmark": -0.018121226973043303
+        },
+        "persistence": {
+          "n": 24,
+          "mae": 0.2545833333333336,
+          "rmse": 0.36858400218493864,
+          "r_squared_descriptive": 0.7438022184032719,
+          "availability": "lagged_revised_forecast",
+          "comparison_benchmark": "persistence",
+          "skill_relative_to_comparison_benchmark": 0.0
+        },
+        "bridge_gap_persistence": {
+          "n": 24,
+          "mae": 0.17038455510745434,
+          "rmse": 0.20853441780498444,
+          "r_squared_descriptive": 0.9179916847897187,
+          "availability": "contemporaneous_revised_bridge",
+          "comparison_benchmark": "bridge_gap_persistence",
+          "skill_relative_to_comparison_benchmark": 0.0
+        }
+      }
+    }
+  },
+  "forecast_month": "2026-10",
+  "r_squared_definition": "1-SSE/SST contra a média dos alvos da respectiva amostra; descritivo",
+  "limitations": [
+    "RTN é fonte STN oficial acima da linha; não é extração nem sinal antecedente do Siga Brasil.",
+    "Receita líquida menos despesa é o saldo RTN por identidade; a proximidade com o primário BCB não demonstra antecipação.",
+    "Modelos contemporâneos usam receitas/despesas/saldo realizados e revisados do próprio mês; são pontes retrospectivas pós-divulgação.",
+    "O benchmark contemporâneo conserva a diferença anterior BCB−RTN; no nominal essa diferença também inclui juros e ajustes.",
+    "Modelos defasados usam somente y e RTN anteriores ao alvo; avaliação em dados revisados não comprova desempenho com vintages em tempo real.",
+    "As datas históricas de publicação não estão reconstruídas; a origem operacional deve esperar a disponibilidade de todos os dados do mês anterior.",
+    "O saldo RTN defasado usa o PIB do mês defasado, inclusive na projeção seguinte; não requer PIB ou receita/despesa do mês previsto.",
+    "Alvos BCB já são acumulados em12meses/%PIB e não foram somados novamente; denominador comum e sobreposição limitam interpretação causal.",
+    "Resultados acima e abaixo da linha podem divergir por ajustes e discrepâncias estatísticas; o script não impõe igualdade entre eles.",
+    "A comparação principal usa persistência para modelos defasados e conservação da diferença BCB−RTN para pontes contemporâneas.",
+    "Somente AR1, AR1+saldo RTN defasado e persistência produzem projeção de um passo; sem intervalos, probabilidades ou alteração de premissas anuais."
+  ]
+}

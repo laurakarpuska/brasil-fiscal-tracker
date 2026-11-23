@@ -1,0 +1,30 @@
+{
+  "url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+  "source_page": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/9",
+  "retrieved_at_utc": "2026-11-23T19:11:26.990020+00:00",
+  "http_status": 200,
+  "resolved_url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56116_1789206/anexos/29566_977289/serie_historica_set26.xlsx",
+  "headers": {
+    "date": "Mon, 23 Nov 2026 19:11:38 GMT",
+    "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "content-length": "4329384",
+    "cache-control": "no-cache",
+    "last-modified": "Thu, 29 Oct 2026 18:31:33 GMT",
+    "etag": "\"0x8DF35EADBBB1EF9\"",
+    "content-disposition": "inline",
+    "x-ms-request-id": "50fb2d02-501e-006f-617e-7ba592000000",
+    "x-ms-version": "2018-03-28",
+    "access-control-allow-origin": "*",
+    "x-azure-ref": "20261123T191137Z-r19fbf8965b7qwv9hC1CH1k4r80000000qt00000000082ye",
+    "x-fd-int-roxy-purgeid": "0",
+    "x-cache": "TCP_MISS",
+    "accept-ranges": "bytes",
+    "x-envoy-upstream-service-time": "1130",
+    "server": "envoy",
+    "connection": "close"
+  },
+  "bytes": 4329384,
+  "sha256": "8eb4abf01278d083b17d3bd4d381173416bd11965394d22afdd63294207aaab4",
+  "magic": "b'PK\\x03\\x04\\x14\\x00\\x06\\x00'",
+  "path": "/workspace/scratch/b2b1748dba08/siga_extension_candidates/rtn_serie_historica_set26.xlsx"
+}

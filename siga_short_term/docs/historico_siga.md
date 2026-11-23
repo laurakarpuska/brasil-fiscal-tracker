@@ -1,40 +1,51 @@
 # Histórico do Siga Brasil: cobertura e aquisição
 
-**Atualização: 23/11/2026.** Foi adquirida a série mensal Siga/Siafi tratada por Gobetti e Orair (Ipea, TD1485): 96 meses de jan/2002 a dez/2009, 16 componentes e 1.536 valores conferidos. Os [dados e a procedência](../data/siga_ipea_2002_2009/source_manifest.json) sustentam o [primeiro piloto estimado](piloto_ipea.md). A extração direta atual do Siga e a extensão após 2009 permanecem pendentes. A investigação inicial abaixo documenta como chegamos a essa fonte e quais limites continuam abertos.
+**Atualização: 23/11/2026.** A extração direta funcionou pelo [acesso livre aos Relatórios](https://www8.senado.leg.br/dwweb/autoLogon.html). Foram capturadas todas as **3.234 linhas** da consulta plurianual de despesa: **311 meses civis, jan/2001–nov/2026**, além de períodos especiais. A classificação primária é utilizável desde **2010**. Os dados de 2001–2009 foram preservados sem atribuir uma classificação ausente.
 
-## Cobertura histórica documentada
+Ver [consulta plurianual](../data/siga_direct/multiyear_2026-11-23/README.md), [verificação de 2010](../data/siga_direct/2010/README.md), [receita de 2026](../data/siga_direct/revenue_2026/README.md) e [reprodução da consulta](extracao.md).
 
-- O [Texto para Discussão 1485 do Ipea — Classificação e análise das despesas públicas federais pela ótica macroeconômica (2002–2009)](https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/TDs/td_1485.pdf) informa que o Siga armazenava dados desde **2001**, mas não disponibilizava aos pesquisadores os pagamentos de restos a pagar daquele ano. O trabalho construiu uma base **mensal de janeiro de 2002 a dezembro de 2009**. Isso torna janeiro de 2002 um candidato conservador para investigar a série de caixa, composta por pagamento do exercício mais RAP pago. A informação descreve o acesso na época do estudo; não demonstra que a lacuna de 2001 persista atualmente.
-- Outro [estudo do Ipea sobre execução orçamentária da saúde em 2002–2017](https://repositorio.ipea.gov.br/server/api/core/bitstreams/979c356d-a0b5-4a07-9ab3-70b9c25696a5/content) registra que os dados começam em 2001, mas exclui esse primeiro ano por qualidade insuficiente.
-- O [tutorial oficial do Painel Especialista](https://www12.senado.leg.br/orcamento/documentos/precisa-de-ajuda/tutorial-painel-especialista/@@download/file/SIGA-BRASIL_Tutorial_PAINEL-ESPECIALISTA_out2023.pdf) documenta seleção temporal, medidas de execução e exportação para Excel. Sua existência não confirma continuidade mensal, ausência de revisões ou completude de todos os componentes.
+## Histórico efetivamente adquirido
 
-**Ainda não confirmados na extração direta atual:** primeiro mês utilizável das receitas, completude de RAP em 2001, continuidade após 2009 e último mês fechado disponível. A janela publicada pelo Ipea de 2002–2009 foi adquirida e inspecionada; isso não confirma cobertura posterior.
+| Camada | Cobertura | Uso |
+| --- | --- | --- |
+| Despesa bruta plurianual | jan/2001–nov/2026, 311 meses | Preserva Pago, RAP, EOF e esfera |
+| Despesa com classificação primária | jan/2010–nov/2026, 203 meses | Indicador amplo; novembro parcial |
+| Meses passados classificáveis | jan/2010–out/2026, 202 meses | Candidatos exploratórios, sem fechamento formal observado |
+| Amostra comum da regressão | jan/2011–set/2026, 189 meses | Soma de 12 meses, defasagens e alvo BCB disponível |
+| Receita direta | jan/2026–nov/2026, 11 meses | Início da ponte contábil; não fornece regressão longa |
+| Siga/Siafi tratado pelo Ipea | jan/2002–dez/2009, 96 meses | Piloto independente, sem concatenação |
+| RTN oficial | jan/1997–set/2026, 357 meses | Ponte adicional; fonte distinta do Siga |
 
-O anexo do TD 1485 também documenta exclusões de operações intraorçamentárias e contribuição patronal virtual, além de ajustes pontuais em transferências de 2007–2008 e INSS de 2008–2010. Cobertura longa não garante comparabilidade: conferir quebras e revisões atuais, sem reproduzir automaticamente esses ajustes antigos.
+O universo `LOA - Despesa Execução.unx`, revisão 11, foi consultado sem filtro de ano, com mês, esfera, Resultado EOF, Pago e RP Pago. A identidade do universo informa **SIAFI**, atualização em **19/11/2026** e frequência **DIÁRIO**. O objetivo diz literalmente “Despesas executados desde 2002”, embora os registros comecem em 2001. A discrepância foi preservada.
 
-## Acessos investigados e limites observados
+Todos os índices 1–3.234 foram conferidos. O original é uma captura integral das strings visíveis da grade; não é export nativo CSV/XLSX. Os eventos de download não entregaram arquivo nesta sessão. O parser Decimal conserva negativos, valida chaves e separa 236 registros especiais `00`/`13`, todos com medidas zero nessa captura.
 
-O [portal oficial do Siga](https://www12.senado.leg.br/orcamento/sigabrasil) foi consultado documentalmente. O destino atual do acesso livre ao Siga Relatórios foi confirmado pelo link do portal: <https://www8.senado.leg.br/dwweb/autoLogon.html>. A primeira consulta pública não pressupõe credenciais de especialista. Não foi localizada uma API pública documentada para a extração pretendida.
+## Classificação e comparabilidade
 
-Nesta sessão, requisições diretas do runtime a recursos do Senado retornaram **HTTP 503**. A tentativa de abrir o Painel Especialista no navegador apresentou **`net::ERR_HTTP2_PROTOCOL_ERROR`**, sem chegar à tabela de dados. São resultados destes acessos; não comprovam indisponibilidade geral do serviço.
+O indicador soma `Pago + RP Pago` nas esferas fiscal e seguridade, códigos EOF primários observados 1, 2, 3, 6, 7, 8 e 9. Código 0 fica financeiro; não informado/não aplicável fica separado. **RP Pago é restos a pagar**, enquanto Resultado EOF é classificação de resultado.
 
-As pastas oficiais de execução da LOA 2002, [Despesa Fiscal e Seguridade](https://www12.senado.leg.br/orcamento/documentos/loa/2002/execucao/despesa-fiscal-e-seguridade) e [Receita](https://www12.senado.leg.br/orcamento/documentos/loa/2002/execucao/receita), apresentaram a mensagem de que não havia itens. A IFI disponibiliza [Gráficos e Tabelas do RAF 96](https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2025/janeiro/graficos-e-tabelas-do-raf-96) em XLSX; o download direto também retornou 503. Não inspecionamos suas abas nem sua cobertura.
+Em 2001–2009, existem valores, mas a classificação é não informada. As colunas primárias normalizadas ficam vazias. Desde 2010 a fração não classificada é muito pequena e continua medida por valores absolutos, para não esconder compensações entre sinais.
 
-A busca complementar encontrou exportações preservadas por terceiros, mas apenas recortes setoriais, como MMA em 2010–2021 e saúde em 2018–2022. O [repositório do Tesouro de reprodução de relatórios fiscais](https://github.com/tesouro/relatorios-fiscais-lrf) contém dados do Siga de 2025 agregados sem mês. Esses materiais não fornecem a série mensal total necessária e não foram usados como se fossem nossa coleta atual.
+A consulta anual independente de 2010 gerou 116 linhas. Caixa total e financeiro coincidem exatamente com o universo genérico em cada mês. O primário EOF é R$ 110.138,96 inferidos menor, com igual aumento de não informado em três meses. Logo, `RP SIAFI` anual e `Resultado EOF` plurianual não foram declarados campos perfeitamente equivalentes. A [FAQ do SIOP](https://www1.siop.planejamento.gov.br/siopdoc/doku.php/faq:alteracoes-orcamentarias) distingue RP da lei original e RP atual/Resultado EOF.
 
-## Exportação mínima para iniciar a regressão
+A unidade permanece **BRL_inferred**: escala e comparações são consistentes com reais correntes, mas o metadado explícito dos objetos desta consulta ainda não foi observado. Atualização da base não equivale a certificação de fechamento mensal.
 
-Solicitar **arquivos brutos XLSX ou CSV, com cabeçalhos originais**, no maior intervalo efetivamente disponível. As dimensões abaixo são requisitos conceituais; os nomes da interface devem ser conferidos na exportação.
+## Receita
 
-1. **Despesa:** ano e mês da execução, classificação de resultado primário, valor pago do exercício e RAP pago. Abranger todos os órgãos dos orçamentos fiscal e da seguridade social. Identificar os filtros de despesa primária e preservar categorias desconhecidas para conferência. Trazer 2001 separadamente, se disponível, para validar RAP. Usar o mês do pagamento, não o mês do empenho.
-2. **Receita:** ano e mês, natureza da receita, fonte, arrecadação e classificação primária quando disponível; registrar os filtros empregados. Não presumir que toda arrecadação orçamentária é receita primária.
+O catálogo mostrou universos anuais de **Receita Execução** de 2004 a 2026. Não foi encontrado genérico equivalente ao da despesa; `Receita Elaboração` é orçamento, não execução. A existência desses universos não confirma todos os meses ou sua qualidade.
 
-Em ambos, guardar período solicitado, filtros, unidade monetária, data/hora da extração, data de corte e indicação de valores mensais ou acumulados. Separar mês parcial de meses fechados e evitar totais duplicados.
+A consulta de 2026 retornou 49 linhas, 11 meses e atualização de 19/11/2026. A identidade é **bruta + dedução assinada = líquida**; há deduções positivas. A líquida primária Siga aproxima-se da receita total RTN, anterior à repartição. Ela não pode ser tratada automaticamente como receita líquida fiscal para calcular saldo.
 
-**Apenas a despesa primária mensal já permite testar o primeiro regressor contra as séries do BCB.** A receita pode entrar depois. Antes da estimação, conferir cobertura institucional, sinal, unidades e frequência; não tratar o saldo orçamentário do Siga como equivalente automático ao primário ou nominal do BCB.
+## Fontes históricas separadas
 
-## Aquisição efetiva e referências posteriores
+O [TD1485 de Gobetti e Orair](https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/TDs/td_1485.pdf) registra Siga desde 2001, mas sem RAP pago daquele ano no acesso dos autores. Seu Anexo 2, adquirido integralmente, tem 96 meses de 2002–2009. Essa observação histórica não prova que a restrição persista; os números atuais de 2001 também não certificam completude.
 
-O PDF do TD1485 foi obtido no [EconStor](https://www.econstor.eu/bitstream/10419/90943/1/626613914.pdf). O Anexo 2 contém a série inteira em R$ milhões nominais. Foram extraídas as páginas físicas 39–40 e comparadas todas as células com dois leitores independentes; os componentes, o indicador, o script de extração e os hashes estão versionados. Esse conjunto é secundário, já ajustado pelos autores, e o indicador usado no piloto inclui transferências intergovernamentais.
+Os autores trataram operações intraorçamentárias e ajustaram transferências/INSS, incluindo realocação de jan/2010 para dez/2009. O [piloto Ipea](piloto_ipea.md) tem esquema próprio. Seis pontos IFI/Siga de 2022 também ficam separados, com corte original desconhecido.
 
-Também foram preservados [seis pontos publicados pela IFI](../data/reference/ifi_siga_vintages_2022/provenance.json), expressamente atribuídos à coleta Siga, em abril, maio, junho, agosto, setembro e novembro de 2022. O corte original não foi localizado: os valores servem como referências e não foram concatenados à amostra Ipea. Não houve preenchimento de julho, outubro ou dezembro.
+Planilhas IFI RAF96, RAF97, série estrutural e filtros de 2018 foram obtidas e inspecionadas. A série estrutural contém agregados de 12 meses, não fluxos mensais intercambiáveis. Os filtros corroboram Pago + RP Pago, mas não fornecem nova série mensal total. Ver [inspeção e hashes](../data/reference/ifi_candidates_2026-11-23/README.md).
+
+## Tentativas anteriores
+
+HTTP 503 e erro HTTP/2 foram observados nas primeiras rotas. São tentativas anteriores, não diagnóstico corrente de indisponibilidade. O BusinessObjects público funcionou posteriormente com consultas novas em UNX; um relatório antigo em UNV falhou por universo não encontrado.
+
+O [registro de acesso](../sources/access_status_2026-11-23.json) preserva os erros e os sucessos posteriores. A [agenda](../AGENDA.md) prioriza receita histórica, conciliação do saldo, unidade/fechamento e versões futuras.

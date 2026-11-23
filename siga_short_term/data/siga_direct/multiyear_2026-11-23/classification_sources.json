@@ -1,0 +1,96 @@
+{
+  "consulted_on": "2026-11-23",
+  "purpose": "Interpret the generic Siga Resultado EOF capture and document the adopted broad primary classification.",
+  "sources": [
+    {
+      "title": "FAQ - Alterações Orçamentárias, Manuais do SIOP",
+      "url": "https://www1.siop.planejamento.gov.br/siopdoc/doku.php/faq:alteracoes-orcamentarias",
+      "section": "Question 3: RP de Lei versus RP Atual",
+      "supports": "RP de Lei generates PTRES and does not change. RP Atual in SIAFI is identified as Resultado EOF.",
+      "limits": "Does not identify which underlying SIAFI property the old Siga RP SIAFI object maps to. Does not prove equivalence of the two Siga query objects."
+    },
+    {
+      "title": "Tutorial para apuração das despesas passíveis de contingenciamento",
+      "publisher": "Ministério da Fazenda / Prisma Fiscal",
+      "publication_date": "2018-12",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/relatorios-do-prisma-fiscal/tutoriais/tutorial-despesas-contigenciaveis.pdf",
+      "section": "Page 14: Parâmetros a escolher; Page 5: classification changes",
+      "supports": "Explicitly describes Siga Resultado EOF (Cod/Desc). Lists code 2 discretionary primary, code 3 PAC, code 4 investment budget without fiscal impact, code 6 individual amendments and code 7 bench amendments. Notes that Siga classifications may change following legal changes.",
+      "limits": "The tutorial concerns a specific 2018 discretionary-spending query. Its inclusion of non-informed categories in that query is not a universal rule to classify unknown values as primary."
+    },
+    {
+      "title": "Manual Técnico do Orçamento 2021, chapter 4",
+      "publisher": "Secretaria de Orçamento Federal",
+      "url": "https://www1.siop.planejamento.gov.br/mto/doku.php/mto2021%3Acap4%3Fdo%3Dexport_pdf",
+      "supports": "The LDO 2021 RP table identifies 0 as financial, 1/2 as primary, 4 as investment-budget expenditure excluded from primary-target calculation, and 6/7/8/9 as primary amendment categories.",
+      "limits": "Describes RP categories in that budget year, not a retrospective completeness guarantee for a generic Siga EOF object."
+    },
+    {
+      "title": "Manual Técnico do Orçamento 2026, second version",
+      "publisher": "Secretaria de Orçamento Federal",
+      "url": "https://www1.siop.planejamento.gov.br/mto/lib/exe/fetch.php/mto2026%3Amto_2026_-_2a_versao.pdf",
+      "section": "4.6.2.4 Classification by primary-result identifier",
+      "supports": "Current primary budget categories include 1/2/3 and amendment categories 6/7/8. Codes 4/5 concern the investment budget and are not considered in primary-target calculation.",
+      "limits": "A current RP table must not erase historical categories such as 9 or override the observed EOF descriptions."
+    },
+    {
+      "title": "Metadados: Despesa Sujeita ao Teto da EC 95 - Mensal - OFSS",
+      "publisher": "Secretaria do Tesouro Nacional",
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/8675a0a4-31c5-4593-a24d-fb8e17376eca/resource/7f4f368c-646a-4155-856d-5e8b8c6ba42a/download/metadados-despesa-valor-pago---ec-95.pdf",
+      "section": "Pages 1-2, conceptual dimension and calculation procedure",
+      "supports": "Defines Valor Pago as paid expenditure plus paid processed/non-processed arrears, at issuance of bank orders. Describes the OFSS extraction, adjustments beyond SIAFI, financial-coded operations with primary impact, and specific filters for transfers. The documented dataset is in current reais.",
+      "limits": "This metadata describes the Treasury ceiling dataset, not the unit/scale metadata of the actual Siga UI capture. Its filtering recipe is historical and must not be transplanted as a complete RTN recipe for every year."
+    },
+    {
+      "title": "Nota Conjunta SEI nº 10/2023/MF/MPO",
+      "publisher": "Secretaria do Tesouro Nacional / Secretaria de Orçamento Federal",
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/8675a0a4-31c5-4593-a24d-fb8e17376eca/resource/7bb722db-8170-47d9-b8aa-cfbf6cc895d3/download/SEI39372626NotaConjunta10.pdf",
+      "supports": "Updated primary-spending computation uses detailed budget/accounting filters and operations affecting primary results. Financial EOF items may be included for specific operations.",
+      "limits": "A budget classifier alone is not exact fiscal-account reconciliation. The note is tied to the 2023 spending-limit framework."
+    },
+    {
+      "title": "Lista de Verificação do Quantitativo PLOA-2026",
+      "publisher": "Secretaria de Orçamento Federal",
+      "url": "https://www1.siop.planejamento.gov.br/siopdoc/lib/exe/fetch.php/ploa%3Aquantitativo%3Alista_de_verificacao_do_quantitativo_ploa-2026.pdf",
+      "section": "Item 26",
+      "supports": "Uses spheres 10/20 and RP 1/2/3/6/7/8/9 for primary-budget verification.",
+      "limits": "The PLOA checklist supports the category set; it does not certify completeness or exact fiscal equivalence of historical Siga EOF observations."
+    },
+    {
+      "title": "MTO2022 chapter 5: historical evolution of budget classifications",
+      "publisher": "Secretaria de Orçamento Federal",
+      "url": "https://www1.siop.planejamento.gov.br/mto/doku.php/mto2022:cap5_pldo",
+      "supports": "Documents historical changes in the primary-result identifier, including P/F in early budgets and numeric classifications in subsequent years.",
+      "limits": "Historical definitions do not supply missing EOF classifications in the captured rows."
+    }
+  ],
+  "observed_classification": {
+    "primary_codes": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "financial_code": "0",
+    "primary_spheres": [
+      "F",
+      "S"
+    ],
+    "codes_4_and_5_observed": false,
+    "unknown_years": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009
+    ],
+    "unit": "BRL_inferred"
+  }
+}

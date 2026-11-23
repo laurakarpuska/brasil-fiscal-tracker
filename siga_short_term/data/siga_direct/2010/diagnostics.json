@@ -1,0 +1,92 @@
+{
+  "source_file": "siga_2010_ui_capture.json",
+  "source_sha256": "4244f6dbd0617f23ac2035bde713dea10c4c6dcd923600fe737543c1be73b84e",
+  "source_method": "UI accessibility-grid transcription, no native exported file",
+  "source_query_rows": 116,
+  "captured_rows": 116,
+  "unique_dimension_keys": 116,
+  "monetary_parse": "English-locale displayed strings, comma thousands and point decimal, exactly two decimals; Decimal arithmetic",
+  "unit": "BRL_inferred",
+  "unit_status": "Scale is consistent with RTN; explicit currency/scale metadata was not captured in the six objects.",
+  "period_00": {
+    "rows": 10,
+    "all_zero": true,
+    "preserved_in_rows_csv": true,
+    "included_in_monthly_flows": false
+  },
+  "monthly_row_count": 12,
+  "monthly_source_rows": 106,
+  "all_months_have_f_s_times_rp_0_1_2_3": true,
+  "month_status_counts": {
+    "MÊS FECHADO": 97,
+    "NÃO APLICÁVEL": 10,
+    "null": 9
+  },
+  "literal_null_status_months": [
+    "2010-12"
+  ],
+  "negative_amount_cells": 0,
+  "broad_primary_definition": "Pago + RP Pago for spheres F/S and RP SIAFI 1, 2, 3; no transfer or intrabudget exclusion.",
+  "rp_paid_definition": "RP Pago is paid restos a pagar, distinct from the RP SIAFI classification.",
+  "annual_sums": {
+    "primary_broad_paid_brl_inferred": "738449991774.73",
+    "primary_broad_rap_paid_brl_inferred": "58707053291.16",
+    "primary_broad_cash_brl_inferred": "797157045065.89",
+    "financial_paid_brl_inferred": "676039612040.83",
+    "financial_rap_paid_brl_inferred": "3235148923.18",
+    "financial_cash_brl_inferred": "679274760964.01",
+    "unclassified_paid_brl_inferred": "0.00",
+    "unclassified_rap_paid_brl_inferred": "417565.86",
+    "unclassified_cash_brl_inferred": "417565.86",
+    "total_paid_brl_inferred": "1414489603815.56",
+    "total_rap_paid_brl_inferred": "61942619780.20",
+    "total_cash_brl_inferred": "1476432223595.76"
+  },
+  "rtn_reference": {
+    "file": "rtn_value_paid_monthly.csv",
+    "sha256": "abcc3e21b971e89c92c6c2a0b94e7ffd973b5ea4fa5ec02d0c479728765160bd",
+    "source_sheet": "1.5",
+    "basis": "Valor Pago",
+    "unit": "BRL_million"
+  },
+  "annual_rtn_comparison": {
+    "siga_primary_broad_brl_mn_inferred": "797157.04506589",
+    "rtn_primary_expenditure_paid_brl_mn": "670798.016475709956",
+    "rtn_revenue_sharing_paid_brl_mn": "133280.7963388100026",
+    "rtn_expenditure_plus_sharing_paid_brl_mn": "804078.8128145199586",
+    "gap_vs_rtn_expenditure_brl_mn_inferred": "126359.028590180044",
+    "gap_vs_rtn_expenditure_plus_sharing_brl_mn_inferred": "-6921.7677486299586",
+    "ratio_siga_to_rtn_expenditure_plus_sharing": "0.991391679972"
+  },
+  "monthly_ratio_to_rtn_expenditure_plus_sharing": {
+    "min": "0.986264848060",
+    "max": "0.998301785539"
+  },
+  "interpretation": "RTN expenditure and revenue-sharing totals are separate top-level items. Their sum is a broader comparator, not a certification of conceptual equivalence to Siga RP-filtered spending.",
+  "limitations": [
+    "Completeness matches the 116-row UI query and its categorical structure; no native-export cross-check exists.",
+    "Amounts retain the two decimals displayed by the UI, not any additional underlying precision available only through a native export.",
+    "The literal null status for December is preserved; December is not certified as closed or discarded.",
+    "Non-informed RP and non-applicable spheres remain unclassified, separate from primary and financial totals.",
+    "BRL is an inferred unit; source display numbers and their strings are preserved.",
+    "No Ipea concatenation, RTN replacement, fiscal-balance derivation or regression update is performed.",
+    "No same-universe annual total was captured for an independent annual reconciliation."
+  ],
+  "outputs": [
+    {
+      "file": "siga_rows.csv",
+      "rows": 116,
+      "sha256": "8c53bebee571b15b5cee7054e225caba096d029b1e356c66b002fd9e5b795811"
+    },
+    {
+      "file": "siga_monthly.csv",
+      "rows": 12,
+      "sha256": "edabe78709cd2d183b421440f92fdbf504cff9bdd9abcf76899c926ef0cb4454"
+    },
+    {
+      "file": "siga_rtn_comparison.csv",
+      "rows": 12,
+      "sha256": "ed72fac572e861b068a3547b4f2709e8c6a3b7894739d634fbe16cae71df74e6"
+    }
+  ]
+}

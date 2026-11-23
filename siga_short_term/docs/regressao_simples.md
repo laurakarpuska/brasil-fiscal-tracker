@@ -1,6 +1,8 @@
 # Regressão simples: Siga Brasil e resultados do BCB
 
-Decisão de 23/11/2026: obter o maior histórico mensal comparável e começar por regressões simples. Esta página descreve a especificação para o agregado primário Siga normalizado, cuja extração atual ainda falta. **Já foi estimado um [piloto histórico](piloto_ipea.md) com 96 meses Siga tratados pelo Ipea**, usando indicador de gasto não financeiro e esquema próprio. Esse indicador não é uma exportação direta do primário Siga. Há também um benchmark atual exclusivamente BCB.
+Decisão de 23/11/2026: obter o maior histórico mensal comparável e começar por regressões simples. **A coleta direta e a estimação já foram concluídas:** a [nota do Siga direto](piloto_siga_direto.md) usa 189 meses comuns e esquema próprio para preservar unidade inferida e fechamento não observado. Há também [ponte RTN](ponte_rtn.md), [piloto Ipea](piloto_ipea.md) e benchmark exclusivamente BCB.
+
+Esta página documenta o contrato genérico mais estrito para um agregado mensal com unidade e fechamento confirmados. O script `regress_simple.py` não foi relaxado; o piloto direto usa `estimate_siga_direct.py` e identifica explicitamente as limitações da captura.
 
 ## 1. Variáveis e perímetro
 
@@ -36,7 +38,7 @@ Para cada alvo `k ∈ {primário, nominal}`:
 
 O padrão `rolling12_pct_gdp` constrói `x_Siga,t = 100 × soma dos últimos 12 fluxos mensais / PIB nominal de 12 meses`. Usa o denominador SGS 4382, em R$ milhões. Exige doze meses consecutivos observados. Os alvos são as séries BCB já expressas em 12 meses/% do PIB; não são acumulados novamente.
 
-Se o Siga começar efetivamente em janeiro/2002, o primeiro indicador completo de 12 meses será dezembro/2002. Esse início é uma consequência do cálculo, não uma afirmação de que a base já foi extraída.
+Na captura direta, a classificação utilizável começa em janeiro/2010: o primeiro indicador de 12 meses é dezembro/2010 e a amostra comum com indicador defasado começa em janeiro/2011. A cobertura bruta desde 2001 não amplia automaticamente a amostra classificada.
 
 O modo `monthly_brl_mn` usa fluxos mensais em R$ milhões e inclui intercepto mais onze indicadores de mês do ano. Ele preserva variações mensais que a soma de 12 meses suaviza, mas níveis nominais ao longo de décadas podem refletir inflação, crescimento e quebras. Avaliar estabilidade e comportamento dos resíduos antes de dar interpretação econômica aos coeficientes.
 
@@ -73,4 +75,4 @@ Não reutilizar diretório de saída. O arquivo BCB padrão é o painel versiona
 
 A coleta BCB preserva 14 respostas originais e seus hashes; não interpola, não preenche zeros e não corrige diferenças de identidade da fonte. Foram encontrados desvios antigos, mas as identidades do Governo Central passam na tolerância adotada em todo o intervalo de janeiro/2001 a setembro/2026.
 
-Falta um export mensal Siga abrangendo todos os órgãos dos orçamentos fiscal e da seguridade social, no maior intervalo disponível. A [investigação histórica](historico_siga.md) detalha o pedido mínimo e os limites de 2001. Receber primeiro a despesa já permite rodar a opção correspondente; receita e transferências permitem depois a especificação de saldo.
+A captura direta cobre despesa agregada sem filtro por órgão, com EOF e esfera, e receita de 2026. A [investigação histórica](historico_siga.md) distingue cobertura bruta, classificação desde 2010 e limites de 2001. Faltam confirmação formal de unidade/fechamento, receita histórica e conciliação de transferências para construir a especificação de saldo.

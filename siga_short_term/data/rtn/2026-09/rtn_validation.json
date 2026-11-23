@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "identities": [
+    {
+      "name": "gross_revenue - revenue_sharing = net_revenue",
+      "status": "passed",
+      "checked_months": 357,
+      "max_abs_gap_brl_mn": "4.864E-9"
+    },
+    {
+      "name": "net_revenue - primary_expenditure = primary_balance_above_line",
+      "status": "passed",
+      "checked_months": 357,
+      "max_abs_gap_brl_mn": "9E-12"
+    },
+    {
+      "name": "above + methodological_adjustments + discrepancy = below",
+      "status": "passed",
+      "checked_months": 357,
+      "max_abs_gap_brl_mn": "6.79E-12"
+    },
+    {
+      "name": "below + signed_interest = nominal",
+      "status": "passed",
+      "checked_months": 357,
+      "max_abs_gap_brl_mn": "1.3E-11"
+    },
+    {
+      "name": "methodological_components = methodological_total",
+      "status": "passed",
+      "checked_months": 357,
+      "max_abs_gap_brl_mn": "8.49E-13"
+    }
+  ],
+  "monthly_rows": 357,
+  "headline_cells_compared_to_sheet_1_2": 1785,
+  "headline_tables_match_exactly": true,
+  "months_unique_contiguous": true,
+  "headline_missing_values": 0,
+  "bcb_comparison": {
+    "source_file": "bcb_monthly.csv",
+    "sha256": "22585ae346b6b2d7951258baa9df772a74e9d0f3b2a20c76b60536c7aa76c304",
+    "tolerance_brl_mn": "0.02",
+    "series": {
+      "primary_balance_below_line_brl_mn": {
+        "bcb_column": "gc_primary_balance_brl_million",
+        "bcb_sign_multiplier": 1,
+        "matched_months": 357,
+        "max_abs_gap_brl_mn": "0.4700000000014",
+        "flagged": [
+          {
+            "month": "1997-01",
+            "gap_brl_mn": "-0.4199999999973"
+          },
+          {
+            "month": "1997-03",
+            "gap_brl_mn": "-0.1100000000027"
+          },
+          {
+            "month": "1997-04",
+            "gap_brl_mn": "-0.28000000000091"
+          },
+          {
+            "month": "1997-05",
+            "gap_brl_mn": "-0.05000000000136"
+          },
+          {
+            "month": "1997-06",
+            "gap_brl_mn": "0.31000000000136"
+          },
+          {
+            "month": "1997-07",
+            "gap_brl_mn": "-0.40"
+          },
+          {
+            "month": "1997-08",
+            "gap_brl_mn": "0.4700000000014"
+          },
+          {
+            "month": "1997-09",
+            "gap_brl_mn": "-0.4600000000023"
+          }
+        ]
+      },
+      "nominal_balance_brl_mn": {
+        "bcb_column": "gc_nominal_balance_brl_million",
+        "bcb_sign_multiplier": 1,
+        "matched_months": 357,
+        "max_abs_gap_brl_mn": "0.47000000000136",
+        "flagged": [
+          {
+            "month": "1997-01",
+            "gap_brl_mn": "-0.4199999999973"
+          },
+          {
+            "month": "1997-03",
+            "gap_brl_mn": "-0.10000000000277"
+          },
+          {
+            "month": "1997-04",
+            "gap_brl_mn": "-0.280000000001"
+          },
+          {
+            "month": "1997-05",
+            "gap_brl_mn": "-0.05000000000137"
+          },
+          {
+            "month": "1997-06",
+            "gap_brl_mn": "0.3100000000013"
+          },
+          {
+            "month": "1997-07",
+            "gap_brl_mn": "-0.4000000000003"
+          },
+          {
+            "month": "1997-08",
+            "gap_brl_mn": "0.47000000000136"
+          },
+          {
+            "month": "1997-09",
+            "gap_brl_mn": "-0.4600000000022"
+          }
+        ]
+      },
+      "nominal_interest_signed_brl_mn": {
+        "bcb_column": "gc_interest_brl_million",
+        "bcb_sign_multiplier": -1,
+        "matched_months": 357,
+        "max_abs_gap_brl_mn": "0.014105630004",
+        "flagged": []
+      }
+    },
+    "policy": "Differences are reported, never overwritten or forced to zero."
+  },
+  "value_paid_table": {
+    "row_count": 225,
+    "first": "2008-01",
+    "last": "2026-09"
+  }
+}

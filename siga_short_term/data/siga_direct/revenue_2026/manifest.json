@@ -1,0 +1,110 @@
+{
+  "source_type": "direct_siga_public_ui_capture",
+  "source_citation": "SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen)",
+  "source_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+  "universe": "LOA2026 - Receita Execução.unx",
+  "universe_folder": "Universos/Universos_Gabinetes",
+  "universe_revision": 3,
+  "query_filters": [],
+  "query_columns": [
+    "Data Atualização Dados",
+    "Esfera (Cod/Desc)",
+    "ID Primário (Cod/Desc)",
+    "Receita Arrecadada Bruta",
+    "Receita Arrecadada Dedução",
+    "Receita Arrecadada Líquida",
+    "Mês/Ano (12/2020)"
+  ],
+  "capture_columns": [
+    "source_row",
+    "Data Atualização Dados",
+    "Esfera (Cod/Desc)",
+    "ID Primário (Cod/Desc)",
+    "Receita Arrecadada Bruta",
+    "Receita Arrecadada Dedução",
+    "Receita Arrecadada Líquida",
+    "Mês/Ano (12/2020)"
+  ],
+  "capture_row_index": "source_row is the capture row number, not an eighth queried Siga object.",
+  "query_executed_at_displayed": "11/23/2026 4:43:08 PM",
+  "query_executed_timezone": "America/Sao_Paulo",
+  "query_executed_at_utc": "2026-11-23T19:43:08+00:00",
+  "captured_at_utc": "2026-11-23T19:44:32.667Z",
+  "data_update_date": "2026-11-19",
+  "extraction_method": "All rows read from rendered accessibility data grid; visible cell strings preserved.",
+  "raw_file": "siga_revenue_2026_ui_capture.json",
+  "raw_sha256": "9d6fa8ccf2cee74bf9fe36b81dfca237c6dd7dd636b2d96cb1e0d896761048de",
+  "query_reported_rows": 49,
+  "captured_rows": 49,
+  "all_reported_rows_captured": true,
+  "unit": "BRL_inferred",
+  "unit_confirmed_by_object_metadata": false,
+  "price_basis": "nominal_inferred",
+  "frequency": "monthly",
+  "observation_start": "2026-01",
+  "observation_end": "2026-11",
+  "monthly_rows": 11,
+  "primary_filter": {
+    "sphere_codes": [
+      "F",
+      "S"
+    ],
+    "primary_id_code": "P"
+  },
+  "financial_filter": {
+    "sphere_codes": [
+      "F",
+      "S"
+    ],
+    "primary_id_code": "F"
+  },
+  "unclassified_policy": "All remaining rows retained; numeric ID 2 is not reinterpreted as P.",
+  "aggregation": "Sum captured rows by month/group with Decimal; no rows or any missing operand yields a blank, not zero.",
+  "deduction_convention": "Signed source value; gross + deduction = net. Positive deductions are preserved.",
+  "identity_tolerance_brl_inferred": "0",
+  "closing_status_captured": false,
+  "partial_months": [
+    "2026-11"
+  ],
+  "revenue_sharing_identified": false,
+  "intra_budget_exclusions_applied": false,
+  "ready_for_strict_primary_balance_contract": false,
+  "rtn_comparison_source": {
+    "csv_file": "rtn_monthly.csv",
+    "sha256": "07f0d6bef387fb0251f4d01af33fe802dc4626287512d721fe8a7a4e46dc0fd0",
+    "manifest_file": "source_manifest.json",
+    "manifest_sha256": "5c0464ea109973039e0b090ba014187c5a54e8c1c633a61a81b77e1dc16d9637",
+    "source_url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+    "source_sheet": "1.1",
+    "unit": "BRL_million",
+    "scope": "central_government"
+  },
+  "limitations": [
+    "Visible UI strings, not an original downloaded CSV/XLSX; raw capture is preserved byte for byte.",
+    "Currency/scale and nominal price basis remain inferred; no explicit metadata for the monetary objects was captured.",
+    "Data update date is not certification of final accounting closure; November is partial and is not extrapolated.",
+    "This is one retrieval snapshot of the available history, not historical monthly publication vintages.",
+    "Net Siga collection is net of its signed deductions; it is not identified as net of RTN revenue sharing.",
+    "Large gross/deduction offsets and positive deductions are retained without an unsupported explanation.",
+    "The RTN comparison conditionally divides inferred BRL by 1,000,000; it is a perimeter diagnostic, not an accounting reconciliation.",
+    "No exact fiscal balance, forecast, splice, or combination with Siga expenditure or RTN expenditure is produced."
+  ],
+  "implementation_sha256": "9c8ed098aa72b6d42eada00bd397c2a5d818e856906a5a6f257998a971c43108",
+  "files": {
+    "siga_revenue_2026_ui_capture.json": {
+      "sha256": "9d6fa8ccf2cee74bf9fe36b81dfca237c6dd7dd636b2d96cb1e0d896761048de"
+    },
+    "rows.csv": {
+      "sha256": "f43a17504ebfa4cb9a2dfef323c3143b10951079825b5a2596d398b643978ce0"
+    },
+    "monthly.csv": {
+      "sha256": "d07a976bcafc5c10f32092acd4450bdff1d3cfd4ffb67b8d0529194d0e8db3ae"
+    },
+    "rtn_comparison.csv": {
+      "sha256": "6292709568a33bb57a5d8d3004283807d6e858af1581c24767258c049f005bf6"
+    },
+    "diagnostics.json": {
+      "sha256": "fe285849ecdb540957e5597a2757e28e7dc3a185614ded9122b242ff601f5707"
+    }
+  }
+}

@@ -1,5 +1,8 @@
 # Primeira estimação: indicador Siga/Ipea e resultados BCB
 
+**Piloto histórico preservado.** A rodada posterior com captura direta e período recente está em [piloto_siga_direto.md](piloto_siga_direto.md); a [página principal](../README.md) compara as etapas. Os resultados e limites abaixo se referem à série tratada pelos autores em 2002–2009.
+
+
 **Data: 23/11/2026.** O piloto foi estimado com dados reais publicados no Anexo 2 do TD1485 do Ipea. O resultado central é que o indicador de gasto não financeiro, isoladamente, apresenta desempenho retrospectivo inferior à persistência nos dois alvos. Sua inclusão no AR(1) melhora modestamente o primário, mas ainda não supera a referência de repetir o resultado anterior.
 
 ## Dados e variável explicativa

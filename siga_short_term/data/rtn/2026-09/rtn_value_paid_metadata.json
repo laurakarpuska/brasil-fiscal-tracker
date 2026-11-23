@@ -1,0 +1,1698 @@
+{
+  "source_type": "official_treasury_value_paid",
+  "scope": "central_government",
+  "frequency": "monthly",
+  "unit": "BRL_million",
+  "price_basis": "current",
+  "accounting_basis": "value_paid",
+  "source_sheet": "1.5",
+  "row_count": 225,
+  "observation_start": "2008-01",
+  "observation_end": "2026-09",
+  "monetary_accounts": 117,
+  "source_url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+  "source_page_url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/9",
+  "source_sha256": "8eb4abf01278d083b17d3bd4d381173416bd11965394d22afdd63294207aaab4",
+  "retrieved_at_utc": "2026-11-23T19:11:26.990020+00:00",
+  "data_file": "rtn_value_paid_components.csv",
+  "data_sha256": "99bd52a24f18231164aa3baba07d0c9c0245f6b6b6be23e70f0c19a094ecb59e",
+  "columns": [
+    "month",
+    "account_1",
+    "account_1_1",
+    "account_1_2",
+    "account_1_2_1",
+    "account_1_2_2",
+    "account_1_3",
+    "account_1_4",
+    "account_1_5",
+    "account_1_6",
+    "account_1_6_1",
+    "account_1_6_2",
+    "account_1_6_3",
+    "account_1_6_4",
+    "account_1_6_5",
+    "account_1_6_6",
+    "account_2",
+    "account_2_1",
+    "account_2_1_1",
+    "account_2_1_2",
+    "account_2_1_3",
+    "account_2_2",
+    "account_2_2_1",
+    "account_2_2_2",
+    "account_2_2_3",
+    "account_2_2_4",
+    "account_2_2_5",
+    "account_2_2_6",
+    "account_2_3",
+    "account_2_3_1",
+    "account_2_3_1_1",
+    "account_2_3_1_2",
+    "account_2_3_2",
+    "account_2_3_3",
+    "account_2_3_4",
+    "account_2_3_5",
+    "account_2_3_5_1",
+    "account_2_3_5_2",
+    "account_2_3_6",
+    "account_2_3_7",
+    "account_2_3_8",
+    "account_2_3_9",
+    "account_2_3_10",
+    "account_2_3_11",
+    "account_2_3_12",
+    "account_2_3_13",
+    "account_2_3_14",
+    "account_2_3_15",
+    "account_2_3_15_1",
+    "account_2_3_15_2",
+    "account_2_3_15_3",
+    "account_2_3_15_4",
+    "account_2_3_15_5",
+    "account_2_3_15_6",
+    "account_2_3_15_7",
+    "account_2_3_15_8",
+    "account_2_3_15_9",
+    "account_2_3_15_10",
+    "account_2_3_15_11",
+    "account_2_3_15_12",
+    "account_2_3_15_13",
+    "account_2_3_15_14",
+    "account_2_3_15_15",
+    "account_2_3_15_16",
+    "account_2_3_15_17",
+    "account_2_3_15_18",
+    "account_2_3_15_19",
+    "account_2_3_15_20",
+    "account_2_3_15_21",
+    "account_2_3_15_22",
+    "account_2_3_15_23",
+    "account_2_3_15_24",
+    "account_2_3_15_25",
+    "account_2_3_15_26",
+    "account_2_3_15_27",
+    "account_2_3_16",
+    "account_2_3_17",
+    "account_2_3_18",
+    "account_2_3_19",
+    "account_2_3_20",
+    "account_2_3_20_1",
+    "account_2_3_20_2",
+    "account_2_3_20_3",
+    "account_2_3_20_4",
+    "account_2_4",
+    "account_2_4_1",
+    "account_2_4_1_1",
+    "account_2_4_1_2",
+    "account_2_4_1_3",
+    "account_2_4_1_4",
+    "account_2_4_1_5",
+    "account_2_4_2",
+    "account_2_4_2_1",
+    "account_2_4_2_2",
+    "account_2_4_2_3",
+    "account_2_4_2_4",
+    "account_2_4_2_5",
+    "account_2_4_2_6",
+    "account_2_4_2_7",
+    "account_2_4_2_8",
+    "account_2_4_2_9",
+    "account_m",
+    "account_m_1",
+    "account_m_1_1",
+    "account_m_1_2",
+    "account_m_1_3",
+    "account_m_1_4",
+    "account_m_1_5",
+    "account_m_2",
+    "account_m_2_1",
+    "account_m_2_2",
+    "account_m_2_3",
+    "account_m_2_4",
+    "account_m_2_5",
+    "account_m_2_6",
+    "account_m_2_7",
+    "account_m_2_8",
+    "account_m_2_9"
+  ],
+  "missing_cells_preserved": 507,
+  "classification": {
+    "account_1": {
+      "source_account_code": "1",
+      "source_label": "1. TRANSF. POR REPARTIÇÃO DE RECEITA",
+      "source_label_cell": "A6",
+      "parent_account_code": null,
+      "section": "revenue_sharing"
+    },
+    "account_1_1": {
+      "source_account_code": "1.1",
+      "source_label": "1.1  FPM / FPE / IPI-EE",
+      "source_label_cell": "A7",
+      "parent_account_code": "1",
+      "section": "revenue_sharing"
+    },
+    "account_1_2": {
+      "source_account_code": "1.2",
+      "source_label": "1.2  Fundos Constitucionais",
+      "source_label_cell": "A8",
+      "parent_account_code": "1",
+      "section": "revenue_sharing"
+    },
+    "account_1_2_1": {
+      "source_account_code": "1.2.1",
+      "source_label": "1.2.1  Repasse Total",
+      "source_label_cell": "A9",
+      "parent_account_code": "1.2",
+      "section": "revenue_sharing"
+    },
+    "account_1_2_2": {
+      "source_account_code": "1.2.2",
+      "source_label": "1.2.2  Superávit dos Fundos",
+      "source_label_cell": "A10",
+      "parent_account_code": "1.2",
+      "section": "revenue_sharing"
+    },
+    "account_1_3": {
+      "source_account_code": "1.3",
+      "source_label": "1.3  Contribuição do Salário Educação",
+      "source_label_cell": "A11",
+      "parent_account_code": "1",
+      "section": "revenue_sharing"
+    },
+    "account_1_4": {
+      "source_account_code": "1.4",
+      "source_label": "1.4  Transferências de Exploração de Recursos Naturais (Compensações Financeiras)",
+      "source_label_cell": "A12",
+      "parent_account_code": "1",
+      "section": "revenue_sharing"
+    },
+    "account_1_5": {
+      "source_account_code": "1.5",
+      "source_label": "1.5  CIDE - Combustíveis",
+      "source_label_cell": "A13",
+      "parent_account_code": "1",
+      "section": "revenue_sharing"
+    },
+    "account_1_6": {
+      "source_account_code": "1.6",
+      "source_label": "1.6  Demais ",
+      "source_label_cell": "A14",
+      "parent_account_code": "1",
+      "section": "revenue_sharing"
+    },
+    "account_1_6_1": {
+      "source_account_code": "1.6.1",
+      "source_label": "1.6.1 Concessão de Recursos Florestais",
+      "source_label_cell": "A15",
+      "parent_account_code": "1.6",
+      "section": "revenue_sharing"
+    },
+    "account_1_6_2": {
+      "source_account_code": "1.6.2",
+      "source_label": "1.6.2 Concurso de Prognóstico",
+      "source_label_cell": "A16",
+      "parent_account_code": "1.6",
+      "section": "revenue_sharing"
+    },
+    "account_1_6_3": {
+      "source_account_code": "1.6.3",
+      "source_label": "1.6.3 IOF Ouro",
+      "source_label_cell": "A17",
+      "parent_account_code": "1.6",
+      "section": "revenue_sharing"
+    },
+    "account_1_6_4": {
+      "source_account_code": "1.6.4",
+      "source_label": "1.6.4 ITR",
+      "source_label_cell": "A18",
+      "parent_account_code": "1.6",
+      "section": "revenue_sharing"
+    },
+    "account_1_6_5": {
+      "source_account_code": "1.6.5",
+      "source_label": "1.6.5 Taxa de ocupação, foro e laudêmio",
+      "source_label_cell": "A19",
+      "parent_account_code": "1.6",
+      "section": "revenue_sharing"
+    },
+    "account_1_6_6": {
+      "source_account_code": "1.6.6",
+      "source_label": "1.6.6 Outras 2/",
+      "source_label_cell": "A20",
+      "parent_account_code": "1.6",
+      "section": "revenue_sharing"
+    },
+    "account_2": {
+      "source_account_code": "2",
+      "source_label": "2. DESPESA TOTAL",
+      "source_label_cell": "A21",
+      "parent_account_code": null,
+      "section": "primary_expenditure"
+    },
+    "account_2_1": {
+      "source_account_code": "2.1",
+      "source_label": "2.1  Benefícios Previdenciários ",
+      "source_label_cell": "A22",
+      "parent_account_code": "2",
+      "section": "primary_expenditure"
+    },
+    "account_2_1_1": {
+      "source_account_code": "2.1.1",
+      "source_label": "2.1.1 Benefícios Previdenciários - Urbano",
+      "source_label_cell": "A23",
+      "parent_account_code": "2.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_1_2": {
+      "source_account_code": "2.1.2",
+      "source_label": "2.1.2 Benefícios Previdenciários - Rural",
+      "source_label_cell": "A24",
+      "parent_account_code": "2.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_1_3": {
+      "source_account_code": "2.1.3",
+      "source_label": "2.1.3 Benefícios Previdenciários - Sentenças e precatórios",
+      "source_label_cell": "A25",
+      "parent_account_code": "2.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_2": {
+      "source_account_code": "2.2",
+      "source_label": "2.2  Pessoal e Encargos Sociais",
+      "source_label_cell": "A26",
+      "parent_account_code": "2",
+      "section": "primary_expenditure"
+    },
+    "account_2_2_1": {
+      "source_account_code": "2.2.1",
+      "source_label": "2.2.1 Ativo Civil",
+      "source_label_cell": "A27",
+      "parent_account_code": "2.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_2_2": {
+      "source_account_code": "2.2.2",
+      "source_label": "2.2.2 Ativo Militar",
+      "source_label_cell": "A28",
+      "parent_account_code": "2.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_2_3": {
+      "source_account_code": "2.2.3",
+      "source_label": "2.2.3 Aposentadorias e pensões civis",
+      "source_label_cell": "A29",
+      "parent_account_code": "2.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_2_4": {
+      "source_account_code": "2.2.4",
+      "source_label": "2.2.4 Reformas e pensões militares",
+      "source_label_cell": "A30",
+      "parent_account_code": "2.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_2_5": {
+      "source_account_code": "2.2.5",
+      "source_label": "2.2.5 Sentenças e Precatórios",
+      "source_label_cell": "A31",
+      "parent_account_code": "2.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_2_6": {
+      "source_account_code": "2.2.6",
+      "source_label": "2.2.6 Outros",
+      "source_label_cell": "A32",
+      "parent_account_code": "2.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_3": {
+      "source_account_code": "2.3",
+      "source_label": "2.3  Outras Despesas Obrigatórias",
+      "source_label_cell": "A33",
+      "parent_account_code": "2",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_1": {
+      "source_account_code": "2.3.1",
+      "source_label": "2.3.1  Abono e seguro desemprego",
+      "source_label_cell": "A34",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_1_1": {
+      "source_account_code": "2.3.1.1",
+      "source_label": "2.3.1.1 - Abono e Seguro Desemprego - Benefícios",
+      "source_label_cell": "A35",
+      "parent_account_code": "2.3.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_1_2": {
+      "source_account_code": "2.3.1.2",
+      "source_label": "2.3.1.2 - Abono e Seguro Desemprego - Sentenças e Precatórios",
+      "source_label_cell": "A36",
+      "parent_account_code": "2.3.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_2": {
+      "source_account_code": "2.3.2",
+      "source_label": "2.3.2  Anistiados",
+      "source_label_cell": "A37",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_3": {
+      "source_account_code": "2.3.3",
+      "source_label": "2.3.3  Apoio Fin. Municípios / Estados",
+      "source_label_cell": "A38",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_4": {
+      "source_account_code": "2.3.4",
+      "source_label": "2.3.4  Benefícios de Legislação Especial e Indenizações",
+      "source_label_cell": "A39",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_5": {
+      "source_account_code": "2.3.5",
+      "source_label": "2.3.5  Benefícios de Prestação Continuada da LOAS/RMV",
+      "source_label_cell": "A40",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_5_1": {
+      "source_account_code": "2.3.5.1",
+      "source_label": "2.3.5.1  Benefícios de Prestação Continuada da LOAS/RMV - Benefícios",
+      "source_label_cell": "A41",
+      "parent_account_code": "2.3.5",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_5_2": {
+      "source_account_code": "2.3.5.2",
+      "source_label": "2.3.5.2  Benefícios de Prestação Continuada da LOAS/RMV - Sentenças e Precatórios",
+      "source_label_cell": "A42",
+      "parent_account_code": "2.3.5",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_6": {
+      "source_account_code": "2.3.6",
+      "source_label": "2.3.6  Complemento do FGTS (LC nº 110/01)",
+      "source_label_cell": "A43",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_7": {
+      "source_account_code": "2.3.7",
+      "source_label": "2.3.7  Créditos Extraordinários 3/",
+      "source_label_cell": "A44",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_8": {
+      "source_account_code": "2.3.8",
+      "source_label": "2.3.8  Compensação ao RGPS pelas Desonerações da Folha",
+      "source_label_cell": "A45",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_9": {
+      "source_account_code": "2.3.9",
+      "source_label": "2.3.9  Fabricação de Cédulas e Moedas",
+      "source_label_cell": "A46",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_10": {
+      "source_account_code": "2.3.10",
+      "source_label": "2.3.10  FUNDEB (Complem. União)",
+      "source_label_cell": "A47",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_11": {
+      "source_account_code": "2.3.11",
+      "source_label": "2.3.11  Fundo Constitucional DF",
+      "source_label_cell": "A48",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_12": {
+      "source_account_code": "2.3.12",
+      "source_label": "2.3.12 Legislativo, Judiciário, MPU e DPU",
+      "source_label_cell": "A49",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_13": {
+      "source_account_code": "2.3.13",
+      "source_label": "2.3.13  Lei Kandir (LC nº 87/96 e 102/00) e LC nº 176 de 2020",
+      "source_label_cell": "A50",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_14": {
+      "source_account_code": "2.3.14",
+      "source_label": "2.3.14  Sentenças Judiciais e Precatórios - OCC",
+      "source_label_cell": "A51",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15": {
+      "source_account_code": "2.3.15",
+      "source_label": "2.3.15  Subsídios, Subvenções e Proagro",
+      "source_label_cell": "A52",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_1": {
+      "source_account_code": "2.3.15.1",
+      "source_label": "2.3.15.1 Equalização de custeio agropecuário",
+      "source_label_cell": "A53",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_2": {
+      "source_account_code": "2.3.15.2",
+      "source_label": "2.3.15.2 Equalização de invest. rural e agroindustrial",
+      "source_label_cell": "A54",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_3": {
+      "source_account_code": "2.3.15.3",
+      "source_label": "2.3.15.3 Equalização Empréstimo do Governo Federal",
+      "source_label_cell": "A55",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_4": {
+      "source_account_code": "2.3.15.4",
+      "source_label": "2.3.15.4 Equalização Aquisições do Governo Federal",
+      "source_label_cell": "A56",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_5": {
+      "source_account_code": "2.3.15.5",
+      "source_label": "2.3.15.5 Garantia à Sustentação de Preços",
+      "source_label_cell": "A57",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_6": {
+      "source_account_code": "2.3.15.6",
+      "source_label": "2.3.15.6 Pronaf",
+      "source_label_cell": "A58",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_7": {
+      "source_account_code": "2.3.15.7",
+      "source_label": "2.3.15.7 Proex",
+      "source_label_cell": "A59",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_8": {
+      "source_account_code": "2.3.15.8",
+      "source_label": "2.3.15.8 Programa especial de saneamento de ativos (PESA)",
+      "source_label_cell": "A60",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_9": {
+      "source_account_code": "2.3.15.9",
+      "source_label": "2.3.15.9 Álcool",
+      "source_label_cell": "A61",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_10": {
+      "source_account_code": "2.3.15.10",
+      "source_label": "2.3.15.10 Fundo da terra/ INCRA",
+      "source_label_cell": "A62",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_11": {
+      "source_account_code": "2.3.15.11",
+      "source_label": "2.3.15.11 Funcafé",
+      "source_label_cell": "A63",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_12": {
+      "source_account_code": "2.3.15.12",
+      "source_label": "2.3.15.12 Revitaliza ",
+      "source_label_cell": "A64",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_13": {
+      "source_account_code": "2.3.15.13",
+      "source_label": "2.3.15.13 Programa de Sustentação ao Investimento - PSI",
+      "source_label_cell": "A65",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_14": {
+      "source_account_code": "2.3.15.14",
+      "source_label": "2.3.15.14 Operações de crédito destinadas a Pessoas com deficiência (EQPCD)",
+      "source_label_cell": "A66",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_15": {
+      "source_account_code": "2.3.15.15",
+      "source_label": "2.3.15.15 Fundo Setorial Audiovisual (FSA)",
+      "source_label_cell": "A67",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_16": {
+      "source_account_code": "2.3.15.16",
+      "source_label": "2.3.15.16 Subv. Parcial à Remuneração por Cessão de Energia Elétrica de Itaipu",
+      "source_label_cell": "A68",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_17": {
+      "source_account_code": "2.3.15.17",
+      "source_label": "2.3.15.17 Equalização dos Fundos FDA/FDNE/FDCO",
+      "source_label_cell": "A69",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_18": {
+      "source_account_code": "2.3.15.18",
+      "source_label": "2.3.15.18 Receitas de Recuperação de Subvenções",
+      "source_label_cell": "A70",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_19": {
+      "source_account_code": "2.3.15.19",
+      "source_label": "2.3.15.19 Proagro",
+      "source_label_cell": "A71",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_20": {
+      "source_account_code": "2.3.15.20",
+      "source_label": "2.3.15.20 PNAFE",
+      "source_label_cell": "A72",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_21": {
+      "source_account_code": "2.3.15.21",
+      "source_label": "2.3.15.21 - Fundo Nacional do Desenvolvimento",
+      "source_label_cell": "A73",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_22": {
+      "source_account_code": "2.3.15.22",
+      "source_label": "2.3.15.22 - Sudene (Microcrédito Produtivo Orientado)",
+      "source_label_cell": "A74",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_23": {
+      "source_account_code": "2.3.15.23",
+      "source_label": "2.3.15.23 - Subvenções Econômicas",
+      "source_label_cell": "A75",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_24": {
+      "source_account_code": "2.3.15.24",
+      "source_label": "2.3.15.24 - Securitização da dívida agrícola (Lei 9.318/1595)",
+      "source_label_cell": "A76",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_25": {
+      "source_account_code": "2.3.15.25",
+      "source_label": "2.3.15.25 - Capitalização à Emgea",
+      "source_label_cell": "A77",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_26": {
+      "source_account_code": "2.3.15.26",
+      "source_label": "2.3.15.26 - Cacau",
+      "source_label_cell": "A78",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_15_27": {
+      "source_account_code": "2.3.15.27",
+      "source_label": "2.3.15.27 Demais Subsídios e Subvenções",
+      "source_label_cell": "A79",
+      "parent_account_code": "2.3.15",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_16": {
+      "source_account_code": "2.3.16",
+      "source_label": "2.3.16  Transferências ANA",
+      "source_label_cell": "A80",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_17": {
+      "source_account_code": "2.3.17",
+      "source_label": "2.3.17  Transferências Multas ANEEL",
+      "source_label_cell": "A81",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_18": {
+      "source_account_code": "2.3.18",
+      "source_label": "2.3.18  Impacto Primário do FIES",
+      "source_label_cell": "A82",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_19": {
+      "source_account_code": "2.3.19",
+      "source_label": "2.3.19  Financiamento de Campanha Eleitoral",
+      "source_label_cell": "A83",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_20": {
+      "source_account_code": "2.3.20",
+      "source_label": "2.3.20 Demais",
+      "source_label_cell": "A84",
+      "parent_account_code": "2.3",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_20_1": {
+      "source_account_code": "2.3.20.1",
+      "source_label": "2.3.20.1 Auxílio CDE",
+      "source_label_cell": "A85",
+      "parent_account_code": "2.3.20",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_20_2": {
+      "source_account_code": "2.3.20.2",
+      "source_label": "2.3.20.2 Fundos de Desenvolvimento Regional",
+      "source_label_cell": "A86",
+      "parent_account_code": "2.3.20",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_20_3": {
+      "source_account_code": "2.3.20.3",
+      "source_label": "2.3.20.3 Reserva de Contingência",
+      "source_label_cell": "A87",
+      "parent_account_code": "2.3.20",
+      "section": "primary_expenditure"
+    },
+    "account_2_3_20_4": {
+      "source_account_code": "2.3.20.4",
+      "source_label": "2.3.20.4 Ressarc. Est/Mun. Comb. Fósseis",
+      "source_label_cell": "A88",
+      "parent_account_code": "2.3.20",
+      "section": "primary_expenditure"
+    },
+    "account_2_4": {
+      "source_account_code": "2.4",
+      "source_label": "2.4 Despesas do Poder Executivo Sujeitas à Programação Financeira ",
+      "source_label_cell": "A89",
+      "parent_account_code": "2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_1": {
+      "source_account_code": "2.4.1",
+      "source_label": "2.4.1 Obrigatórias com Controle de Fluxo",
+      "source_label_cell": "A90",
+      "parent_account_code": "2.4",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_1_1": {
+      "source_account_code": "2.4.1.1",
+      "source_label": "2.4.1.1 Benefícios a servidores públicos",
+      "source_label_cell": "A91",
+      "parent_account_code": "2.4.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_1_2": {
+      "source_account_code": "2.4.1.2",
+      "source_label": "2.4.1.2 Bolsa Família e Auxílio Brasil",
+      "source_label_cell": "A92",
+      "parent_account_code": "2.4.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_1_3": {
+      "source_account_code": "2.4.1.3",
+      "source_label": "2.4.1.3 Saúde",
+      "source_label_cell": "A93",
+      "parent_account_code": "2.4.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_1_4": {
+      "source_account_code": "2.4.1.4",
+      "source_label": "2.4.1.4 Educação",
+      "source_label_cell": "A94",
+      "parent_account_code": "2.4.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_1_5": {
+      "source_account_code": "2.4.1.5",
+      "source_label": "2.4.1.5 Demais",
+      "source_label_cell": "A95",
+      "parent_account_code": "2.4.1",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2": {
+      "source_account_code": "2.4.2",
+      "source_label": "2.4.2 Discricionárias",
+      "source_label_cell": "A96",
+      "parent_account_code": "2.4",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_1": {
+      "source_account_code": "2.4.2.1",
+      "source_label": "2.4.2.1 Saúde",
+      "source_label_cell": "A97",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_2": {
+      "source_account_code": "2.4.2.2",
+      "source_label": "2.4.2.2 Educação",
+      "source_label_cell": "A98",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_3": {
+      "source_account_code": "2.4.2.3",
+      "source_label": "2.4.2.3 Defesa",
+      "source_label_cell": "A99",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_4": {
+      "source_account_code": "2.4.2.4",
+      "source_label": "2.4.2.4 Transporte",
+      "source_label_cell": "A100",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_5": {
+      "source_account_code": "2.4.2.5",
+      "source_label": "2.4.2.5 Administração",
+      "source_label_cell": "A101",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_6": {
+      "source_account_code": "2.4.2.6",
+      "source_label": "2.4.2.6 Ciência e Tecnologia",
+      "source_label_cell": "A102",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_7": {
+      "source_account_code": "2.4.2.7",
+      "source_label": "2.4.2.7 Segurança Pública",
+      "source_label_cell": "A103",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_8": {
+      "source_account_code": "2.4.2.8",
+      "source_label": "2.4.2.8 Assistência Social",
+      "source_label_cell": "A104",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_2_4_2_9": {
+      "source_account_code": "2.4.2.9",
+      "source_label": "2.4.2.9 Demais",
+      "source_label_cell": "A105",
+      "parent_account_code": "2.4.2",
+      "section": "primary_expenditure"
+    },
+    "account_m": {
+      "source_account_code": "m",
+      "source_label": "m. Créditos Extraordinários",
+      "source_label_cell": "A108",
+      "parent_account_code": null,
+      "section": "memorandum"
+    },
+    "account_m_1": {
+      "source_account_code": "m.1",
+      "source_label": "m.1 Obrigatórias com Controle de Fluxo (Créditos Extraordinários)",
+      "source_label_cell": "A109",
+      "parent_account_code": "m",
+      "section": "memorandum"
+    },
+    "account_m_1_1": {
+      "source_account_code": "m.1.1",
+      "source_label": "m.1.1 - Obrigatórias com Controle de Fluxo - Benefícios a servidores públicos (Créditos Extraordinários)",
+      "source_label_cell": "A110",
+      "parent_account_code": "m.1",
+      "section": "memorandum"
+    },
+    "account_m_1_2": {
+      "source_account_code": "m.1.2",
+      "source_label": "m.1.2 - Obrigatórias com Controle de Fluxo - Bolsa Família e Auxílio Brasil (Créditos Extraordinários)",
+      "source_label_cell": "A111",
+      "parent_account_code": "m.1",
+      "section": "memorandum"
+    },
+    "account_m_1_3": {
+      "source_account_code": "m.1.3",
+      "source_label": "m.1.3 - Obrigatórias com Controle de Fluxo - Saúde (Créditos Extraordinários)",
+      "source_label_cell": "A112",
+      "parent_account_code": "m.1",
+      "section": "memorandum"
+    },
+    "account_m_1_4": {
+      "source_account_code": "m.1.4",
+      "source_label": "m.1.4 - Obrigatórias com Controle de Fluxo - Educação (Créditos Extraordinários)",
+      "source_label_cell": "A113",
+      "parent_account_code": "m.1",
+      "section": "memorandum"
+    },
+    "account_m_1_5": {
+      "source_account_code": "m.1.5",
+      "source_label": "m.1.5 - Obrigatórias com Controle de Fluxo - Demais (Créditos Extraordinários)",
+      "source_label_cell": "A114",
+      "parent_account_code": "m.1",
+      "section": "memorandum"
+    },
+    "account_m_2": {
+      "source_account_code": "m.2",
+      "source_label": "m.2 - Discricionárias (Créditos Extraordinários)",
+      "source_label_cell": "A115",
+      "parent_account_code": "m",
+      "section": "memorandum"
+    },
+    "account_m_2_1": {
+      "source_account_code": "m.2.1",
+      "source_label": "m.2.1 - Discricionárias - Saúde (Créditos Extraordinários)",
+      "source_label_cell": "A116",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_2": {
+      "source_account_code": "m.2.2",
+      "source_label": "m.2.2 - Discricionárias - Educação (Créditos Extraordinários)",
+      "source_label_cell": "A117",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_3": {
+      "source_account_code": "m.2.3",
+      "source_label": "m.2.3 - Discricionárias - Defesa (Créditos Extraordinários)",
+      "source_label_cell": "A118",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_4": {
+      "source_account_code": "m.2.4",
+      "source_label": "m.2.4 - Discricionárias - Transporte (Créditos Extraordinários)",
+      "source_label_cell": "A119",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_5": {
+      "source_account_code": "m.2.5",
+      "source_label": "m.2.5 - Discricionárias - Administração (Créditos Extraordinários)",
+      "source_label_cell": "A120",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_6": {
+      "source_account_code": "m.2.6",
+      "source_label": "m.2.6 - Discricionárias - Ciência e Tecnologia (Créditos Extraordinários)",
+      "source_label_cell": "A121",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_7": {
+      "source_account_code": "m.2.7",
+      "source_label": "m.2.7 - Discricionárias - Segurança Pública (Créditos Extraordinários)",
+      "source_label_cell": "A122",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_8": {
+      "source_account_code": "m.2.8",
+      "source_label": "m.2.8 - Discricionárias - Assistência Social (Créditos Extraordinários)",
+      "source_label_cell": "A123",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    },
+    "account_m_2_9": {
+      "source_account_code": "m.2.9",
+      "source_label": "m.2.9 - Discricionárias - Demais (Créditos Extraordinários)",
+      "source_label_cell": "A124",
+      "parent_account_code": "m.2",
+      "section": "memorandum"
+    }
+  },
+  "source_cells": {
+    "sheet": "1.5",
+    "title": "Tabela 1.5. Transferências e despesas primárias do Governo Central apuradas pelo critério de \"valor pago\" 1/ - Brasil - Mensal",
+    "unit_cell": "A3",
+    "unit_text": "R$ Milhões - Valores Correntes ",
+    "date_range": "B5:HR5",
+    "fields": {
+      "account_1": {
+        "sheet": "1.5",
+        "label_cell": "A6",
+        "label": "1. TRANSF. POR REPARTIÇÃO DE RECEITA",
+        "value_range": "B6:HR6"
+      },
+      "account_1_1": {
+        "sheet": "1.5",
+        "label_cell": "A7",
+        "label": "1.1  FPM / FPE / IPI-EE",
+        "value_range": "B7:HR7"
+      },
+      "account_1_2": {
+        "sheet": "1.5",
+        "label_cell": "A8",
+        "label": "1.2  Fundos Constitucionais",
+        "value_range": "B8:HR8"
+      },
+      "account_1_2_1": {
+        "sheet": "1.5",
+        "label_cell": "A9",
+        "label": "1.2.1  Repasse Total",
+        "value_range": "B9:HR9"
+      },
+      "account_1_2_2": {
+        "sheet": "1.5",
+        "label_cell": "A10",
+        "label": "1.2.2  Superávit dos Fundos",
+        "value_range": "B10:HR10"
+      },
+      "account_1_3": {
+        "sheet": "1.5",
+        "label_cell": "A11",
+        "label": "1.3  Contribuição do Salário Educação",
+        "value_range": "B11:HR11"
+      },
+      "account_1_4": {
+        "sheet": "1.5",
+        "label_cell": "A12",
+        "label": "1.4  Transferências de Exploração de Recursos Naturais (Compensações Financeiras)",
+        "value_range": "B12:HR12"
+      },
+      "account_1_5": {
+        "sheet": "1.5",
+        "label_cell": "A13",
+        "label": "1.5  CIDE - Combustíveis",
+        "value_range": "B13:HR13"
+      },
+      "account_1_6": {
+        "sheet": "1.5",
+        "label_cell": "A14",
+        "label": "1.6  Demais ",
+        "value_range": "B14:HR14"
+      },
+      "account_1_6_1": {
+        "sheet": "1.5",
+        "label_cell": "A15",
+        "label": "1.6.1 Concessão de Recursos Florestais",
+        "value_range": "B15:HR15"
+      },
+      "account_1_6_2": {
+        "sheet": "1.5",
+        "label_cell": "A16",
+        "label": "1.6.2 Concurso de Prognóstico",
+        "value_range": "B16:HR16"
+      },
+      "account_1_6_3": {
+        "sheet": "1.5",
+        "label_cell": "A17",
+        "label": "1.6.3 IOF Ouro",
+        "value_range": "B17:HR17"
+      },
+      "account_1_6_4": {
+        "sheet": "1.5",
+        "label_cell": "A18",
+        "label": "1.6.4 ITR",
+        "value_range": "B18:HR18"
+      },
+      "account_1_6_5": {
+        "sheet": "1.5",
+        "label_cell": "A19",
+        "label": "1.6.5 Taxa de ocupação, foro e laudêmio",
+        "value_range": "B19:HR19"
+      },
+      "account_1_6_6": {
+        "sheet": "1.5",
+        "label_cell": "A20",
+        "label": "1.6.6 Outras 2/",
+        "value_range": "B20:HR20"
+      },
+      "account_2": {
+        "sheet": "1.5",
+        "label_cell": "A21",
+        "label": "2. DESPESA TOTAL",
+        "value_range": "B21:HR21"
+      },
+      "account_2_1": {
+        "sheet": "1.5",
+        "label_cell": "A22",
+        "label": "2.1  Benefícios Previdenciários ",
+        "value_range": "B22:HR22"
+      },
+      "account_2_1_1": {
+        "sheet": "1.5",
+        "label_cell": "A23",
+        "label": "2.1.1 Benefícios Previdenciários - Urbano",
+        "value_range": "B23:HR23"
+      },
+      "account_2_1_2": {
+        "sheet": "1.5",
+        "label_cell": "A24",
+        "label": "2.1.2 Benefícios Previdenciários - Rural",
+        "value_range": "B24:HR24"
+      },
+      "account_2_1_3": {
+        "sheet": "1.5",
+        "label_cell": "A25",
+        "label": "2.1.3 Benefícios Previdenciários - Sentenças e precatórios",
+        "value_range": "B25:HR25"
+      },
+      "account_2_2": {
+        "sheet": "1.5",
+        "label_cell": "A26",
+        "label": "2.2  Pessoal e Encargos Sociais",
+        "value_range": "B26:HR26"
+      },
+      "account_2_2_1": {
+        "sheet": "1.5",
+        "label_cell": "A27",
+        "label": "2.2.1 Ativo Civil",
+        "value_range": "B27:HR27"
+      },
+      "account_2_2_2": {
+        "sheet": "1.5",
+        "label_cell": "A28",
+        "label": "2.2.2 Ativo Militar",
+        "value_range": "B28:HR28"
+      },
+      "account_2_2_3": {
+        "sheet": "1.5",
+        "label_cell": "A29",
+        "label": "2.2.3 Aposentadorias e pensões civis",
+        "value_range": "B29:HR29"
+      },
+      "account_2_2_4": {
+        "sheet": "1.5",
+        "label_cell": "A30",
+        "label": "2.2.4 Reformas e pensões militares",
+        "value_range": "B30:HR30"
+      },
+      "account_2_2_5": {
+        "sheet": "1.5",
+        "label_cell": "A31",
+        "label": "2.2.5 Sentenças e Precatórios",
+        "value_range": "B31:HR31"
+      },
+      "account_2_2_6": {
+        "sheet": "1.5",
+        "label_cell": "A32",
+        "label": "2.2.6 Outros",
+        "value_range": "B32:HR32"
+      },
+      "account_2_3": {
+        "sheet": "1.5",
+        "label_cell": "A33",
+        "label": "2.3  Outras Despesas Obrigatórias",
+        "value_range": "B33:HR33"
+      },
+      "account_2_3_1": {
+        "sheet": "1.5",
+        "label_cell": "A34",
+        "label": "2.3.1  Abono e seguro desemprego",
+        "value_range": "B34:HR34"
+      },
+      "account_2_3_1_1": {
+        "sheet": "1.5",
+        "label_cell": "A35",
+        "label": "2.3.1.1 - Abono e Seguro Desemprego - Benefícios",
+        "value_range": "B35:HR35"
+      },
+      "account_2_3_1_2": {
+        "sheet": "1.5",
+        "label_cell": "A36",
+        "label": "2.3.1.2 - Abono e Seguro Desemprego - Sentenças e Precatórios",
+        "value_range": "B36:HR36"
+      },
+      "account_2_3_2": {
+        "sheet": "1.5",
+        "label_cell": "A37",
+        "label": "2.3.2  Anistiados",
+        "value_range": "B37:HR37"
+      },
+      "account_2_3_3": {
+        "sheet": "1.5",
+        "label_cell": "A38",
+        "label": "2.3.3  Apoio Fin. Municípios / Estados",
+        "value_range": "B38:HR38"
+      },
+      "account_2_3_4": {
+        "sheet": "1.5",
+        "label_cell": "A39",
+        "label": "2.3.4  Benefícios de Legislação Especial e Indenizações",
+        "value_range": "B39:HR39"
+      },
+      "account_2_3_5": {
+        "sheet": "1.5",
+        "label_cell": "A40",
+        "label": "2.3.5  Benefícios de Prestação Continuada da LOAS/RMV",
+        "value_range": "B40:HR40"
+      },
+      "account_2_3_5_1": {
+        "sheet": "1.5",
+        "label_cell": "A41",
+        "label": "2.3.5.1  Benefícios de Prestação Continuada da LOAS/RMV - Benefícios",
+        "value_range": "B41:HR41"
+      },
+      "account_2_3_5_2": {
+        "sheet": "1.5",
+        "label_cell": "A42",
+        "label": "2.3.5.2  Benefícios de Prestação Continuada da LOAS/RMV - Sentenças e Precatórios",
+        "value_range": "B42:HR42"
+      },
+      "account_2_3_6": {
+        "sheet": "1.5",
+        "label_cell": "A43",
+        "label": "2.3.6  Complemento do FGTS (LC nº 110/01)",
+        "value_range": "B43:HR43"
+      },
+      "account_2_3_7": {
+        "sheet": "1.5",
+        "label_cell": "A44",
+        "label": "2.3.7  Créditos Extraordinários 3/",
+        "value_range": "B44:HR44"
+      },
+      "account_2_3_8": {
+        "sheet": "1.5",
+        "label_cell": "A45",
+        "label": "2.3.8  Compensação ao RGPS pelas Desonerações da Folha",
+        "value_range": "B45:HR45"
+      },
+      "account_2_3_9": {
+        "sheet": "1.5",
+        "label_cell": "A46",
+        "label": "2.3.9  Fabricação de Cédulas e Moedas",
+        "value_range": "B46:HR46"
+      },
+      "account_2_3_10": {
+        "sheet": "1.5",
+        "label_cell": "A47",
+        "label": "2.3.10  FUNDEB (Complem. União)",
+        "value_range": "B47:HR47"
+      },
+      "account_2_3_11": {
+        "sheet": "1.5",
+        "label_cell": "A48",
+        "label": "2.3.11  Fundo Constitucional DF",
+        "value_range": "B48:HR48"
+      },
+      "account_2_3_12": {
+        "sheet": "1.5",
+        "label_cell": "A49",
+        "label": "2.3.12 Legislativo, Judiciário, MPU e DPU",
+        "value_range": "B49:HR49"
+      },
+      "account_2_3_13": {
+        "sheet": "1.5",
+        "label_cell": "A50",
+        "label": "2.3.13  Lei Kandir (LC nº 87/96 e 102/00) e LC nº 176 de 2020",
+        "value_range": "B50:HR50"
+      },
+      "account_2_3_14": {
+        "sheet": "1.5",
+        "label_cell": "A51",
+        "label": "2.3.14  Sentenças Judiciais e Precatórios - OCC",
+        "value_range": "B51:HR51"
+      },
+      "account_2_3_15": {
+        "sheet": "1.5",
+        "label_cell": "A52",
+        "label": "2.3.15  Subsídios, Subvenções e Proagro",
+        "value_range": "B52:HR52"
+      },
+      "account_2_3_15_1": {
+        "sheet": "1.5",
+        "label_cell": "A53",
+        "label": "2.3.15.1 Equalização de custeio agropecuário",
+        "value_range": "B53:HR53"
+      },
+      "account_2_3_15_2": {
+        "sheet": "1.5",
+        "label_cell": "A54",
+        "label": "2.3.15.2 Equalização de invest. rural e agroindustrial",
+        "value_range": "B54:HR54"
+      },
+      "account_2_3_15_3": {
+        "sheet": "1.5",
+        "label_cell": "A55",
+        "label": "2.3.15.3 Equalização Empréstimo do Governo Federal",
+        "value_range": "B55:HR55"
+      },
+      "account_2_3_15_4": {
+        "sheet": "1.5",
+        "label_cell": "A56",
+        "label": "2.3.15.4 Equalização Aquisições do Governo Federal",
+        "value_range": "B56:HR56"
+      },
+      "account_2_3_15_5": {
+        "sheet": "1.5",
+        "label_cell": "A57",
+        "label": "2.3.15.5 Garantia à Sustentação de Preços",
+        "value_range": "B57:HR57"
+      },
+      "account_2_3_15_6": {
+        "sheet": "1.5",
+        "label_cell": "A58",
+        "label": "2.3.15.6 Pronaf",
+        "value_range": "B58:HR58"
+      },
+      "account_2_3_15_7": {
+        "sheet": "1.5",
+        "label_cell": "A59",
+        "label": "2.3.15.7 Proex",
+        "value_range": "B59:HR59"
+      },
+      "account_2_3_15_8": {
+        "sheet": "1.5",
+        "label_cell": "A60",
+        "label": "2.3.15.8 Programa especial de saneamento de ativos (PESA)",
+        "value_range": "B60:HR60"
+      },
+      "account_2_3_15_9": {
+        "sheet": "1.5",
+        "label_cell": "A61",
+        "label": "2.3.15.9 Álcool",
+        "value_range": "B61:HR61"
+      },
+      "account_2_3_15_10": {
+        "sheet": "1.5",
+        "label_cell": "A62",
+        "label": "2.3.15.10 Fundo da terra/ INCRA",
+        "value_range": "B62:HR62"
+      },
+      "account_2_3_15_11": {
+        "sheet": "1.5",
+        "label_cell": "A63",
+        "label": "2.3.15.11 Funcafé",
+        "value_range": "B63:HR63"
+      },
+      "account_2_3_15_12": {
+        "sheet": "1.5",
+        "label_cell": "A64",
+        "label": "2.3.15.12 Revitaliza ",
+        "value_range": "B64:HR64"
+      },
+      "account_2_3_15_13": {
+        "sheet": "1.5",
+        "label_cell": "A65",
+        "label": "2.3.15.13 Programa de Sustentação ao Investimento - PSI",
+        "value_range": "B65:HR65"
+      },
+      "account_2_3_15_14": {
+        "sheet": "1.5",
+        "label_cell": "A66",
+        "label": "2.3.15.14 Operações de crédito destinadas a Pessoas com deficiência (EQPCD)",
+        "value_range": "B66:HR66"
+      },
+      "account_2_3_15_15": {
+        "sheet": "1.5",
+        "label_cell": "A67",
+        "label": "2.3.15.15 Fundo Setorial Audiovisual (FSA)",
+        "value_range": "B67:HR67"
+      },
+      "account_2_3_15_16": {
+        "sheet": "1.5",
+        "label_cell": "A68",
+        "label": "2.3.15.16 Subv. Parcial à Remuneração por Cessão de Energia Elétrica de Itaipu",
+        "value_range": "B68:HR68"
+      },
+      "account_2_3_15_17": {
+        "sheet": "1.5",
+        "label_cell": "A69",
+        "label": "2.3.15.17 Equalização dos Fundos FDA/FDNE/FDCO",
+        "value_range": "B69:HR69"
+      },
+      "account_2_3_15_18": {
+        "sheet": "1.5",
+        "label_cell": "A70",
+        "label": "2.3.15.18 Receitas de Recuperação de Subvenções",
+        "value_range": "B70:HR70"
+      },
+      "account_2_3_15_19": {
+        "sheet": "1.5",
+        "label_cell": "A71",
+        "label": "2.3.15.19 Proagro",
+        "value_range": "B71:HR71"
+      },
+      "account_2_3_15_20": {
+        "sheet": "1.5",
+        "label_cell": "A72",
+        "label": "2.3.15.20 PNAFE",
+        "value_range": "B72:HR72"
+      },
+      "account_2_3_15_21": {
+        "sheet": "1.5",
+        "label_cell": "A73",
+        "label": "2.3.15.21 - Fundo Nacional do Desenvolvimento",
+        "value_range": "B73:HR73"
+      },
+      "account_2_3_15_22": {
+        "sheet": "1.5",
+        "label_cell": "A74",
+        "label": "2.3.15.22 - Sudene (Microcrédito Produtivo Orientado)",
+        "value_range": "B74:HR74"
+      },
+      "account_2_3_15_23": {
+        "sheet": "1.5",
+        "label_cell": "A75",
+        "label": "2.3.15.23 - Subvenções Econômicas",
+        "value_range": "B75:HR75"
+      },
+      "account_2_3_15_24": {
+        "sheet": "1.5",
+        "label_cell": "A76",
+        "label": "2.3.15.24 - Securitização da dívida agrícola (Lei 9.318/1595)",
+        "value_range": "B76:HR76"
+      },
+      "account_2_3_15_25": {
+        "sheet": "1.5",
+        "label_cell": "A77",
+        "label": "2.3.15.25 - Capitalização à Emgea",
+        "value_range": "B77:HR77"
+      },
+      "account_2_3_15_26": {
+        "sheet": "1.5",
+        "label_cell": "A78",
+        "label": "2.3.15.26 - Cacau",
+        "value_range": "B78:HR78"
+      },
+      "account_2_3_15_27": {
+        "sheet": "1.5",
+        "label_cell": "A79",
+        "label": "2.3.15.27 Demais Subsídios e Subvenções",
+        "value_range": "B79:HR79"
+      },
+      "account_2_3_16": {
+        "sheet": "1.5",
+        "label_cell": "A80",
+        "label": "2.3.16  Transferências ANA",
+        "value_range": "B80:HR80"
+      },
+      "account_2_3_17": {
+        "sheet": "1.5",
+        "label_cell": "A81",
+        "label": "2.3.17  Transferências Multas ANEEL",
+        "value_range": "B81:HR81"
+      },
+      "account_2_3_18": {
+        "sheet": "1.5",
+        "label_cell": "A82",
+        "label": "2.3.18  Impacto Primário do FIES",
+        "value_range": "B82:HR82"
+      },
+      "account_2_3_19": {
+        "sheet": "1.5",
+        "label_cell": "A83",
+        "label": "2.3.19  Financiamento de Campanha Eleitoral",
+        "value_range": "B83:HR83"
+      },
+      "account_2_3_20": {
+        "sheet": "1.5",
+        "label_cell": "A84",
+        "label": "2.3.20 Demais",
+        "value_range": "B84:HR84"
+      },
+      "account_2_3_20_1": {
+        "sheet": "1.5",
+        "label_cell": "A85",
+        "label": "2.3.20.1 Auxílio CDE",
+        "value_range": "B85:HR85"
+      },
+      "account_2_3_20_2": {
+        "sheet": "1.5",
+        "label_cell": "A86",
+        "label": "2.3.20.2 Fundos de Desenvolvimento Regional",
+        "value_range": "B86:HR86"
+      },
+      "account_2_3_20_3": {
+        "sheet": "1.5",
+        "label_cell": "A87",
+        "label": "2.3.20.3 Reserva de Contingência",
+        "value_range": "B87:HR87"
+      },
+      "account_2_3_20_4": {
+        "sheet": "1.5",
+        "label_cell": "A88",
+        "label": "2.3.20.4 Ressarc. Est/Mun. Comb. Fósseis",
+        "value_range": "B88:HR88"
+      },
+      "account_2_4": {
+        "sheet": "1.5",
+        "label_cell": "A89",
+        "label": "2.4 Despesas do Poder Executivo Sujeitas à Programação Financeira ",
+        "value_range": "B89:HR89"
+      },
+      "account_2_4_1": {
+        "sheet": "1.5",
+        "label_cell": "A90",
+        "label": "2.4.1 Obrigatórias com Controle de Fluxo",
+        "value_range": "B90:HR90"
+      },
+      "account_2_4_1_1": {
+        "sheet": "1.5",
+        "label_cell": "A91",
+        "label": "2.4.1.1 Benefícios a servidores públicos",
+        "value_range": "B91:HR91"
+      },
+      "account_2_4_1_2": {
+        "sheet": "1.5",
+        "label_cell": "A92",
+        "label": "2.4.1.2 Bolsa Família e Auxílio Brasil",
+        "value_range": "B92:HR92"
+      },
+      "account_2_4_1_3": {
+        "sheet": "1.5",
+        "label_cell": "A93",
+        "label": "2.4.1.3 Saúde",
+        "value_range": "B93:HR93"
+      },
+      "account_2_4_1_4": {
+        "sheet": "1.5",
+        "label_cell": "A94",
+        "label": "2.4.1.4 Educação",
+        "value_range": "B94:HR94"
+      },
+      "account_2_4_1_5": {
+        "sheet": "1.5",
+        "label_cell": "A95",
+        "label": "2.4.1.5 Demais",
+        "value_range": "B95:HR95"
+      },
+      "account_2_4_2": {
+        "sheet": "1.5",
+        "label_cell": "A96",
+        "label": "2.4.2 Discricionárias",
+        "value_range": "B96:HR96"
+      },
+      "account_2_4_2_1": {
+        "sheet": "1.5",
+        "label_cell": "A97",
+        "label": "2.4.2.1 Saúde",
+        "value_range": "B97:HR97"
+      },
+      "account_2_4_2_2": {
+        "sheet": "1.5",
+        "label_cell": "A98",
+        "label": "2.4.2.2 Educação",
+        "value_range": "B98:HR98"
+      },
+      "account_2_4_2_3": {
+        "sheet": "1.5",
+        "label_cell": "A99",
+        "label": "2.4.2.3 Defesa",
+        "value_range": "B99:HR99"
+      },
+      "account_2_4_2_4": {
+        "sheet": "1.5",
+        "label_cell": "A100",
+        "label": "2.4.2.4 Transporte",
+        "value_range": "B100:HR100"
+      },
+      "account_2_4_2_5": {
+        "sheet": "1.5",
+        "label_cell": "A101",
+        "label": "2.4.2.5 Administração",
+        "value_range": "B101:HR101"
+      },
+      "account_2_4_2_6": {
+        "sheet": "1.5",
+        "label_cell": "A102",
+        "label": "2.4.2.6 Ciência e Tecnologia",
+        "value_range": "B102:HR102"
+      },
+      "account_2_4_2_7": {
+        "sheet": "1.5",
+        "label_cell": "A103",
+        "label": "2.4.2.7 Segurança Pública",
+        "value_range": "B103:HR103"
+      },
+      "account_2_4_2_8": {
+        "sheet": "1.5",
+        "label_cell": "A104",
+        "label": "2.4.2.8 Assistência Social",
+        "value_range": "B104:HR104"
+      },
+      "account_2_4_2_9": {
+        "sheet": "1.5",
+        "label_cell": "A105",
+        "label": "2.4.2.9 Demais",
+        "value_range": "B105:HR105"
+      },
+      "account_m": {
+        "sheet": "1.5",
+        "label_cell": "A108",
+        "label": "m. Créditos Extraordinários",
+        "value_range": "B108:HR108"
+      },
+      "account_m_1": {
+        "sheet": "1.5",
+        "label_cell": "A109",
+        "label": "m.1 Obrigatórias com Controle de Fluxo (Créditos Extraordinários)",
+        "value_range": "B109:HR109"
+      },
+      "account_m_1_1": {
+        "sheet": "1.5",
+        "label_cell": "A110",
+        "label": "m.1.1 - Obrigatórias com Controle de Fluxo - Benefícios a servidores públicos (Créditos Extraordinários)",
+        "value_range": "B110:HR110"
+      },
+      "account_m_1_2": {
+        "sheet": "1.5",
+        "label_cell": "A111",
+        "label": "m.1.2 - Obrigatórias com Controle de Fluxo - Bolsa Família e Auxílio Brasil (Créditos Extraordinários)",
+        "value_range": "B111:HR111"
+      },
+      "account_m_1_3": {
+        "sheet": "1.5",
+        "label_cell": "A112",
+        "label": "m.1.3 - Obrigatórias com Controle de Fluxo - Saúde (Créditos Extraordinários)",
+        "value_range": "B112:HR112"
+      },
+      "account_m_1_4": {
+        "sheet": "1.5",
+        "label_cell": "A113",
+        "label": "m.1.4 - Obrigatórias com Controle de Fluxo - Educação (Créditos Extraordinários)",
+        "value_range": "B113:HR113"
+      },
+      "account_m_1_5": {
+        "sheet": "1.5",
+        "label_cell": "A114",
+        "label": "m.1.5 - Obrigatórias com Controle de Fluxo - Demais (Créditos Extraordinários)",
+        "value_range": "B114:HR114"
+      },
+      "account_m_2": {
+        "sheet": "1.5",
+        "label_cell": "A115",
+        "label": "m.2 - Discricionárias (Créditos Extraordinários)",
+        "value_range": "B115:HR115"
+      },
+      "account_m_2_1": {
+        "sheet": "1.5",
+        "label_cell": "A116",
+        "label": "m.2.1 - Discricionárias - Saúde (Créditos Extraordinários)",
+        "value_range": "B116:HR116"
+      },
+      "account_m_2_2": {
+        "sheet": "1.5",
+        "label_cell": "A117",
+        "label": "m.2.2 - Discricionárias - Educação (Créditos Extraordinários)",
+        "value_range": "B117:HR117"
+      },
+      "account_m_2_3": {
+        "sheet": "1.5",
+        "label_cell": "A118",
+        "label": "m.2.3 - Discricionárias - Defesa (Créditos Extraordinários)",
+        "value_range": "B118:HR118"
+      },
+      "account_m_2_4": {
+        "sheet": "1.5",
+        "label_cell": "A119",
+        "label": "m.2.4 - Discricionárias - Transporte (Créditos Extraordinários)",
+        "value_range": "B119:HR119"
+      },
+      "account_m_2_5": {
+        "sheet": "1.5",
+        "label_cell": "A120",
+        "label": "m.2.5 - Discricionárias - Administração (Créditos Extraordinários)",
+        "value_range": "B120:HR120"
+      },
+      "account_m_2_6": {
+        "sheet": "1.5",
+        "label_cell": "A121",
+        "label": "m.2.6 - Discricionárias - Ciência e Tecnologia (Créditos Extraordinários)",
+        "value_range": "B121:HR121"
+      },
+      "account_m_2_7": {
+        "sheet": "1.5",
+        "label_cell": "A122",
+        "label": "m.2.7 - Discricionárias - Segurança Pública (Créditos Extraordinários)",
+        "value_range": "B122:HR122"
+      },
+      "account_m_2_8": {
+        "sheet": "1.5",
+        "label_cell": "A123",
+        "label": "m.2.8 - Discricionárias - Assistência Social (Créditos Extraordinários)",
+        "value_range": "B123:HR123"
+      },
+      "account_m_2_9": {
+        "sheet": "1.5",
+        "label_cell": "A124",
+        "label": "m.2.9 - Discricionárias - Demais (Créditos Extraordinários)",
+        "value_range": "B124:HR124"
+      }
+    },
+    "source_notes": [
+      {
+        "cell": "A126",
+        "text": "Obs.: Dados sujeitos à alteração."
+      },
+      {
+        "cell": "A127",
+        "text": "1/ Para mais informações, acesse https://www.tesourotransparente.gov.br/ckan/dataset/despesas-e-transferencias-totais"
+      },
+      {
+        "cell": "A128",
+        "text": "2/ Refere-se à transferência a Estados, Distrito Federal e Municípios de parte dos valores arrecadados com os leilões dos volumes excedentes da cessão onerosa."
+      },
+      {
+        "cell": "A129",
+        "text": "3/ Os valores desta linha até o mês de dezembro/2019 não incluem os créditos extraordinários referentes ao Programa de Aceleração do Crescimento (PAC)."
+      }
+    ],
+    "formula_cells_in_sheet": 0
+  },
+  "limitations": [
+    "Source is Treasury table 1.5, not a direct Siga export.",
+    "Value paid is distinct from effective payment in RTN tables 1.1/1.2.",
+    "The matrix includes totals, children and memorandum items; summing every column would double-count.",
+    "All source zeros, negative values and blanks are preserved; no interpolation or zero-filling.",
+    "No concatenation with Ipea or RTN effective-payment series was performed."
+  ]
+}

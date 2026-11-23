@@ -1,0 +1,161 @@
+{
+  "source_type": "direct_siga_public_ui_capture",
+  "source_attribution": "SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen)",
+  "source_url": "https://www8.senado.leg.br/dwweb/autoLogon.html",
+  "universe": "LOA - Despesa Execução.unx",
+  "universe_folder": "Universos/Universos_Gabinetes",
+  "universe_revision": 11,
+  "query_objects": [
+    "Ano/Mês (2009/12)",
+    "Esfera (Cod/Desc)",
+    "Resultado EOF (Cod/Desc)",
+    "Pago",
+    "RP Pago"
+  ],
+  "query_filters": [],
+  "query_reported_rows": 3234,
+  "captured_at_utc": "2026-11-23T19:39:04.603Z",
+  "extraction_method": "Read every row of the rendered data grid through accessibility, preserving visible cell strings; CSV and Excel download events were not received. This JSON is a capture, not an exported original.",
+  "native_export_acquired": false,
+  "raw_capture_file": "siga_all_ui_capture.json",
+  "raw_capture_sha256": "41e844a31a13c822af5670c54c5b44cef25326d8bbbe9891ad71ed234eadf6f5",
+  "raw_capture_bytes": 537173,
+  "data_file": "monthly.csv",
+  "data_sha256": "a1b47326923f95e1101fbdc765c894ed1796660871755784ccc573e449200fbe",
+  "unit": "BRL_inferred",
+  "unit_status": "Displayed scale is consistent with the independent 2010 Siga capture and RTN; explicit object-unit metadata remains unconfirmed.",
+  "numeric_precision": "Two displayed decimals preserved; Decimal arithmetic; no float conversion.",
+  "frequency": "monthly",
+  "price_basis": "nominal_current_inferred",
+  "primary_eof_codes": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "primary_spheres": [
+    "F",
+    "S"
+  ],
+  "approved_eof_labels": {
+    "0": [
+      "0 - DESP. FINANCEIRA"
+    ],
+    "1": [
+      "1 - DESP. PRIM. OBRIGATÓRIA"
+    ],
+    "2": [
+      "2 - DESP. PRIM. DISCRICIONÁRIA"
+    ],
+    "3": [
+      "3 - DESP. PRIM. DISC. (PAC)"
+    ],
+    "6": [
+      "6 - DESP. PRIM. DISC. (EMENDAS INDIVIDUAIS)"
+    ],
+    "7": [
+      "7 - DESP. DISCRIC. DECOR. EMENDA DE BANCADA",
+      "7 - DESPESA DISCRICIONARIA DECORRENTE DE EMENDA DE BANCADA"
+    ],
+    "8": [
+      "8 - DESP.DISC.DECORRENTE DE EMENDA SF,CD E COMISSAO MISTA CN"
+    ],
+    "9": [
+      "9 - DESP.DISC.DECORRENTE DE EMENDA DIR.GERAL PLOA,EXC.ORDEM TEC"
+    ]
+  },
+  "primary_definition": "Pago + RP Pago, spheres F/S, approved primary EOF categories. Broad budget spending including unadjusted fiscal-account perimeter.",
+  "rp_paid_definition": "RP Pago is paid restos a pagar, distinct from Resultado EOF or the old RP SIAFI identifier.",
+  "unknown_definition": "Unavailable or unrecognized EOF labels and non-F/S sphere records remain separate. No allocation to primary or financial spending.",
+  "missing_primary_policy": "Primary monetary columns are blank when the query has no approved primary classification for that month, even if large unknown cash flows are present.",
+  "coverage": {
+    "month_close_status_object_present": false,
+    "past_month_label": "past_calendar_month_status_unavailable",
+    "partial_months": [
+      "2026-11"
+    ],
+    "data_through": null
+  },
+  "universe_metadata": {
+    "captured_at_utc": "2026-11-23T19:50:15.168Z",
+    "database_update_date": "2026-11-19",
+    "database_update_date_raw": "19/11/2026",
+    "source_system": "SIAFI",
+    "universe_objective_raw": "Despesas executados desde 2002",
+    "update_frequency_raw": "DIÁRIO",
+    "month_close_certified": false,
+    "coverage_discrepancy": "The objective says desde 2002; the captured data include civil months from 2001. Both observations are retained.",
+    "interpretation": "Universe update metadata are separate from observation cutoffs and do not certify month closure or completeness.",
+    "file": "siga_expense_universe_metadata.json",
+    "sha256": "ef82789b738de55136317a4910f801b04a9db5076e022d7dc5859bbf86db207d",
+    "bytes": 871
+  },
+  "estimation_candidate_span": {
+    "first": "2010-01",
+    "last": "2026-10",
+    "rows": 202,
+    "missing_months": []
+  },
+  "estimation_status": "Exploratory retrospective candidate only; inferred currency and unconfirmed month close must remain explicit. Exclude partial current month and classification-unavailable history.",
+  "classification_sources_file": "classification_sources.json",
+  "comparison_2010_source": {
+    "file": "data/siga_direct/2010/siga_monthly.csv",
+    "sha256": "edabe78709cd2d183b421440f92fdbf504cff9bdd9abcf76899c926ef0cb4454"
+  },
+  "rtn_source": {
+    "file": "data/rtn/2026-09/rtn_value_paid_monthly.csv",
+    "sha256": "abcc3e21b971e89c92c6c2a0b94e7ffd973b5ea4fa5ec02d0c479728765160bd",
+    "source_sheet": "1.5",
+    "basis": "Valor Pago",
+    "url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566"
+  },
+  "limitations": [
+    "EOF is a different query object from RP SIAFI; an exact source-field equivalence is not assumed.",
+    "All 2001–2009 primary classifications are unavailable in this capture; those cash flows are not zero and are not imputed.",
+    "Unknown values can offset across rows; coverage uses sums of absolute Paid and RP Paid amounts.",
+    "Primary budget classifications do not reproduce exact RTN fiscal spending; transfers and accounting adjustments remain unreconciled.",
+    "The data query lacks month-closing status; separately captured universe update metadata do not certify completeness or month closure. Elapsed calendar months are not relabeled closed.",
+    "A complete UI row capture is not an original native export or a real-time vintage history.",
+    "No Ipea or RTN splice is made. Earlier years could be re-queried with GND and additional classifications, with a separately justified fiscal mapping."
+  ],
+  "outputs": [
+    {
+      "file": "rows.csv",
+      "rows": 3234,
+      "sha256": "ed3a223b01f2bcaa49aa2607b4f3201cc519df85a5b21ebcb869f27c2d2874a2"
+    },
+    {
+      "file": "special_periods.csv",
+      "rows": 236,
+      "sha256": "3c395e55d866a90c9e12e0f9f3d1270bf96a370b5e51778d3568cf136609948a"
+    },
+    {
+      "file": "monthly.csv",
+      "rows": 311,
+      "sha256": "a1b47326923f95e1101fbdc765c894ed1796660871755784ccc573e449200fbe"
+    },
+    {
+      "file": "yearly_coverage.csv",
+      "rows": 26,
+      "sha256": "b14787ef110099660e380475df66798ce6d0e3a2a699ae0c98cfeb797db4a7ef"
+    },
+    {
+      "file": "yearly_perimeter.csv",
+      "rows": 78,
+      "sha256": "e75a3467e14ffce14ab2b055181c7cff59ccc0aaf02d0075a2b94bfe6dda2629"
+    },
+    {
+      "file": "comparison_2010.csv",
+      "rows": 12,
+      "sha256": "71e9615dc16f2dbe9df7bda1af1d7376efe578ace2d246090c449c4036903ad4"
+    },
+    {
+      "file": "rtn_comparison.csv",
+      "rows": 201,
+      "sha256": "a8deb826c959688e768743259383c7167c8dc3b6067432988dcf036e87e693a3"
+    }
+  ]
+}

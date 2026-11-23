@@ -1,0 +1,7 @@
+target,model,availability,as_of,origin_observation_month,month,horizon_months,predicted_balance_12m_pct_gdp,target_lag1_used,rtn_balance_lag1_used,balance_sign,real_time_validated
+primary,ar1,lagged_revised_forecast,2026-11-23,2026-09,2026-10,1,-0.38317226827296375,-0.39,,surplus_positive,False
+primary,ar1_rtn_balance_lagged,lagged_revised_forecast,2026-11-23,2026-09,2026-10,1,-0.37893867653151275,-0.39,-0.3849888582227332,surplus_positive,False
+primary,persistence,lagged_revised_forecast,2026-11-23,2026-09,2026-10,1,-0.39,-0.39,,surplus_positive,False
+nominal,ar1,lagged_revised_forecast,2026-11-23,2026-09,2026-10,1,-8.643492336890295,-8.66,,surplus_positive,False
+nominal,ar1_rtn_balance_lagged,lagged_revised_forecast,2026-11-23,2026-09,2026-10,1,-8.678945286799317,-8.66,-0.3849888582227332,surplus_positive,False
+nominal,persistence,lagged_revised_forecast,2026-11-23,2026-09,2026-10,1,-8.66,-8.66,,surplus_positive,False

@@ -1,0 +1,219 @@
+{
+  "consulted_on": "2026-11-23",
+  "purpose": "Find an official recoverable monthly Siga expenditure/revenue history from 2010 onward.",
+  "result": "Four real official IFI workbooks acquired and inspected. None supplies the requested long monthly Siga cash-flow extension.",
+  "assets": [
+    {
+      "file": "raf96_graficos_tabelas.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2025/janeiro/graficos-e-tabelas-do-raf-96",
+      "retrieved_at_utc": "2026-11-23T19:15:19.859665+00:00",
+      "downloaded": true,
+      "xlsx_validated": true,
+      "siga_only_history_verified": false,
+      "status": 200,
+      "final_url": "https://www12.senado.leg.br/ifi/excel-graficos-e-tabelas/raf96_jan2025_graficos_tabelas.xlsx",
+      "bytes": 195238,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "sha256": "b8ed2c0888c4d17d5094b58cd0c1ec43565ad9bc16195e62077c076a997222be",
+      "sheets": [
+        "Índice",
+        "Fig 01",
+        "Fig 02",
+        "Fig 03",
+        "Fig 04",
+        "Tab 01",
+        "Tab 02",
+        "Tab 03",
+        "Tab 04",
+        "Tab 05",
+        "Tab 06",
+        "Tab 07",
+        "Tab 08",
+        "Projeções da IFI (curto prazo)"
+      ],
+      "eligible_for_siga_monthly_cash_extension": false,
+      "finding": "Fiscal revenue, expenditure and primary-result tables cover annual January–December totals for 2022, 2023 and 2024. Their sources combine STN, BCB and Siga Brasil. Long monthly primary/nominal series in the charts are BCB rolling-12-month indicators, not Siga monthly cash flows.",
+      "retained_in_repository": false
+    },
+    {
+      "file": "raf97_graficos_tabelas.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/excel-graficos-e-tabelas/raf97_fev2025_graficos_tabelas.xlsx",
+      "retrieved_at_utc": "2026-11-23T19:16:39.194383+00:00",
+      "downloaded": true,
+      "xlsx_validated": true,
+      "siga_only_history_verified": false,
+      "status": 200,
+      "final_url": "https://www12.senado.leg.br/ifi/excel-graficos-e-tabelas/raf97_fev2025_graficos_tabelas.xlsx",
+      "bytes": 231628,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "sha256": "622764aba9ab47e4d55cabe8746b9dbdebeec2e7c034601fedacafe409d409fa",
+      "sheets": [
+        "Índice",
+        "Fig 01",
+        "Fig 02",
+        "Fig 03",
+        "Fig 04",
+        "Fig 05",
+        "Fig 06",
+        "Fig 07",
+        "Fig 09",
+        "Fig 08",
+        "Tab 01",
+        "Tab 02",
+        "Tab 03",
+        "Tab 04",
+        "Tab 05",
+        "Projeções"
+      ],
+      "eligible_for_siga_monthly_cash_extension": false,
+      "finding": "No long monthly Siga expenditure/revenue series found. The workbook contains macroeconomic charts, forecasts and debt information.",
+      "retained_in_repository": false
+    },
+    {
+      "file": "ifi_resultado_fiscal_estrutural.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/dados/arquivos/resultado-fiscal-estrutural/@@download/file/resultado_fiscal_estrutural.xlsx",
+      "retrieved_at_utc": "2026-11-23T19:17:02.374393+00:00",
+      "downloaded": true,
+      "xlsx_validated": true,
+      "siga_only_history_verified": false,
+      "status": 200,
+      "final_url": "https://www12.senado.leg.br/ifi/dados/arquivos/resultado-fiscal-estrutural/@@download/file/resultado_fiscal_estrutural.xlsx",
+      "bytes": 40683,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "sha256": "db3d76a12f00e0241b97a9845c6394518d81fea22d7aa3599ba58ae1c8286ede",
+      "sheets": [
+        "Dados mensais",
+        "Dados trimestrais",
+        "Dados anuais"
+      ],
+      "eligible_for_siga_monthly_cash_extension": false,
+      "publication_update_date_on_official_data_page": "2026-08-20",
+      "definition_url": "https://www12.senado.leg.br/ifi/dados/",
+      "finding": "The monthly tab contains conventional and recurring fiscal results, without separate expenditure, revenue, paid or paid arrears fields. It is not an export of monthly Siga cash flows. Related IFI reports describe these indicators as rolling-12-month results relative to GDP; the workbook itself does not state units or its component sources.",
+      "unit_label_present_in_workbook": false,
+      "related_methodology_urls": [
+        "https://www2.senado.leg.br/bdsf/bitstream/handle/id/594656/EE17_Resultado_Estrutural.pdf",
+        "https://www2.senado.leg.br/bdsf/bitstream/handle/id/644940/CI_20_ResultadoFiscalEstrutural.pdf"
+      ],
+      "related_indicator_description_url": "https://www12.senado.leg.br/ifi/pdf/raf90_jul2024.pdf/@@download/file/RAF90_JUL2024.pdf",
+      "coverage": [
+        {
+          "sheet": "Dados mensais",
+          "count": 343,
+          "first_period": "1997-12-01",
+          "last_period": "2026-06-01",
+          "columns": [
+            null,
+            "Resultado Convencional",
+            "Resultado Recorrente",
+            null,
+            null
+          ]
+        },
+        {
+          "sheet": "Dados trimestrais",
+          "count": 115,
+          "first_period": "1997-12-01",
+          "last_period": "2026-06-01",
+          "columns": [
+            null,
+            "Resultado Convencional",
+            "Componente Ciclico",
+            "Componente Não Recorrente",
+            "Resultado Estrutural"
+          ]
+        },
+        {
+          "sheet": "Dados anuais",
+          "count": 29,
+          "first_period": 1997,
+          "last_period": 2025,
+          "columns": [
+            null,
+            "Resultado Convencional",
+            "Componente Ciclico",
+            "Componente Não Recorrente",
+            "Resultado Estrutural"
+          ]
+        }
+      ],
+      "retained_in_repository": false
+    },
+    {
+      "file": "ifi_filtros_orcamentarios.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/dados/arquivos/filtros-orcamentarios/@@download/file/Filtros%20or%C3%A7ament%C3%A1rios.xlsx",
+      "retrieved_at_utc": "2026-11-23T19:17:02.375384+00:00",
+      "downloaded": true,
+      "xlsx_validated": true,
+      "siga_only_history_verified": false,
+      "status": 200,
+      "final_url": "https://www12.senado.leg.br/ifi/dados/arquivos/filtros-orcamentarios/@@download/file/Filtros%20or%C3%A7ament%C3%A1rios.xlsx",
+      "bytes": 18093,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "sha256": "76bbf798ab853b7694f01dc0fc74f23db36e5e001cedd14347c178326e4a87c6",
+      "sheets": [
+        "Filtros"
+      ],
+      "eligible_for_siga_monthly_cash_extension": false,
+      "source_version_date": "2018-12-04",
+      "finding": "Methodological budget mapping, not a numerical historical dataset. Note 2 confirms revenue collected net and expenditure as paid plus paid arrears. Note 1 states that IFI constructed these filters and they do not necessarily match Executive criteria. Note 3 says that missing or unidentified Siga items are estimated from other information. The 2018 mappings must not be applied unchanged to later classifications.",
+      "source_cells": {
+        "version": "Filtros!A1",
+        "filters_caveat": "Filtros!A129",
+        "measure_definitions": "Filtros!A130",
+        "unavailable_items": "Filtros!A131"
+      },
+      "historical_measure_names": {
+        "revenue": "receita arrecadada líquida",
+        "expenditure_current_budget": "valores pagos - pago",
+        "expenditure_arrears": "restos a pagar - RP pago"
+      },
+      "retained_in_repository": false
+    }
+  ],
+  "failed_static_download_attempts": [
+    {
+      "file": "raf67_graficos_tabelas.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2022/agosto/graficos-do-raf-67",
+      "retrieved_at_utc": "2026-11-23T19:15:19.858804+00:00",
+      "downloaded": false,
+      "xlsx_validated": false,
+      "siga_only_history_verified": false,
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "file": "raf113_graficos_tabelas.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/junho/graficos-e-tabelas-do-raf-113",
+      "retrieved_at_utc": "2026-11-23T19:15:19.860357+00:00",
+      "downloaded": false,
+      "xlsx_validated": false,
+      "siga_only_history_verified": false,
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "file": "ifi_resultado_fiscal_estrutural.xlsx",
+      "source_url": "https://www12.senado.leg.br/ifi/excel-graficos-e-tabelas/resultado_fiscal_estrutural.xlsx",
+      "retrieved_at_utc": "2026-11-23T19:16:39.193663+00:00",
+      "downloaded": false,
+      "xlsx_validated": false,
+      "siga_only_history_verified": false,
+      "status": 503,
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "additional_access_observations": [
+    {
+      "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/644940/CI_20_ResultadoFiscalEstrutural.pdf",
+      "observation": "Web retrieval returned the Senate security-verification page rather than the PDF; no workaround attempted."
+    },
+    {
+      "url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/agosto/resultado-primario-estrutural-estimativas-para-o-segundo-trimestre-de-2026",
+      "observation": "Published link redirected to BDSF and returned a security-verification page in web retrieval; no workaround attempted."
+    }
+  ],
+  "schema_version": 1,
+  "binary_files_in_repository": false,
+  "access_observations_scope": "Errors describe these retrieval attempts on 2026-11-23, not general website availability."
+}
