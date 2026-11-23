@@ -1,0 +1,120 @@
+{
+  "versao": "0.1.0",
+  "consulta_em": "2026-11-23",
+  "fuso": "America/Sao_Paulo",
+  "status_geral": "Investigação documental. Nenhuma tabela de execução foi baixada diretamente do Siga nesta etapa.",
+  "fontes": [
+    {
+      "id": "S01",
+      "titulo": "Siga Brasil — Portal do Orçamento",
+      "instituicao": "Senado Federal",
+      "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
+      "utilidade": "Entrada oficial de Painéis e Relatórios; confirma equivalência da base pública e especialista e forma de atribuição da fonte.",
+      "status": "documentacao_consultada_por_busca; acesso_http_runtime_503; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S02",
+      "titulo": "Fiscalize o Orçamento",
+      "instituicao": "Senado Federal",
+      "url": "https://www25.senado.leg.br/web/orcamento/fiscalize",
+      "utilidade": "Página oficial de origem do link para o Painel Especialista; link seguido e destino verificado.",
+      "status": "pagina_consultada; link_seguido; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S03",
+      "titulo": "Siga Brasil — Painel Especialista QlikView",
+      "instituicao": "Senado Federal",
+      "url": "https://www9.senado.leg.br/QvAJAXZfc/opendoc.htm?anonymous=true&document=Senado/SigaBrasilPainelEspecialista.qvw&host=QVS@www9a",
+      "utilidade": "Interface para consultas customizadas plurianuais. Data de atualização e tabelas ao vivo ainda precisam ser verificadas.",
+      "status": "shell_identificado_via_web; navegador_ERR_HTTP2_PROTOCOL_ERROR; dados_nao_baixados",
+      "nota": "Falha observada neste ambiente; não é diagnóstico de indisponibilidade geral do portal.",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S04",
+      "titulo": "Tutorial do Painel Especialista — outubro de 2023",
+      "instituicao": "Senado Federal / Conorf / Prodasen",
+      "url": "https://www12.senado.leg.br/orcamento/documentos/precisa-de-ajuda/tutorial-painel-especialista/@@download/file/SIGA-BRASIL_Tutorial_PAINEL-ESPECIALISTA_out2023.pdf",
+      "utilidade": "Documenta consulta customizada, tempo de execução distinto do empenho, métricas de pagamento, atualização e exportação Excel.",
+      "status": "documentacao_pdf_consultada_via_web; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S05",
+      "titulo": "Manual Siga Brasil Relatórios — maio de 2020",
+      "instituicao": "Senado Federal / Conorf / Prodasen",
+      "url": "https://www12.senado.leg.br/orcamento/documentos/outros/siga-brasil/apostila-completa-siga-brasil/@@download/file/Manual%20SIGA%20Brasil_maio_2020.pdf",
+      "utilidade": "Documentação histórica de universos/classificações e exportação CSV, Excel, PDF e texto; validar menus após atualizações.",
+      "status": "trechos_indexados_consultados; pdf_integral_excedeu_limite_web; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S06",
+      "titulo": "Precisa de ajuda — migração de universos UNV para UNX",
+      "instituicao": "Senado Federal",
+      "url": "https://www12.senado.leg.br/orcamento/documentos/precisa-de-ajuda",
+      "utilidade": "Registra mudança dos universos antigos a partir de novembro de 2024; evita automatizar consulta obsoleta.",
+      "status": "documentacao_consultada; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S07",
+      "titulo": "Aviso de atualização do Siga Brasil Relatórios",
+      "instituicao": "Senado Federal",
+      "url": "https://www12.senado.leg.br/orcamento/documentos/aviso/aviso",
+      "utilidade": "Registra adoção do SAP BusinessObjects BI 2025 em 27/07/2026; documentação antiga não garante interface atual.",
+      "status": "aviso_consultado_por_busca; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S08",
+      "titulo": "Informativo sobre o Painel Favorecido Pagamento",
+      "instituicao": "Senado Federal / Conorf / Prodasen",
+      "url": "https://www12.senado.leg.br/orcamento/documentos/outros/siga-paineis/informativo-painel-favorecido-do-pagamento.pdf",
+      "utilidade": "Explica conciliação de favorecido, empenho e programação, possíveis diferenças de valores e agregação de folha/INSS.",
+      "status": "documentacao_pdf_consultada_via_web; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S09",
+      "titulo": "Relatório de Acompanhamento Fiscal nº 118 — novembro de 2026",
+      "instituicao": "Instituição Fiscal Independente / Senado Federal",
+      "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/",
+      "utilidade": "Referência de validação: cinco ações de subvenções e caixa em 17/11/2026, cruzamento CGU/RTN e imposto de exportação até outubro.",
+      "status": "documento_oficial_consultado_via_web; valores_publicados_pela_IFI; sem_extracao_propria_do_Siga",
+      "data_publicacao": "2026-11-19",
+      "data_extracao_siga_reportada_pela_ifi": "2026-11-17",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S10",
+      "titulo": "Portal da Transparência — download de dados de despesas",
+      "instituicao": "Controladoria-Geral da União",
+      "url": "https://portaldatransparencia.gov.br/download-de-dados/despesas",
+      "utilidade": "Fonte de arquivos diários identificada na nota 47 do RAF118 para cruzar pagamentos da ANP; UG 323031, elemento 45, ordens bancárias líquidas de cancelamentos.",
+      "status": "url_identificada_em_documento_oficial_S09; arquivos_nao_baixados",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S11",
+      "titulo": "Orçamento da União 2026",
+      "instituicao": "Senado Federal",
+      "url": "https://www25.senado.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2026",
+      "utilidade": "Página anual da LOA e controle de escopo; totais orçamentários não devem ser tratados como resultado primário.",
+      "status": "pagina_consultada_por_busca; tabelas_granulares_nao_baixadas",
+      "atualizacao_exibida_na_pagina": "2026-11-19",
+      "consulta_em": "2026-11-23"
+    },
+    {
+      "id": "S12",
+      "titulo": "Dados Abertos — Orçamento do Senado (Administrativo)",
+      "instituicao": "Senado Federal",
+      "url": "https://www12.senado.leg.br/dados-abertos/conjuntos?grupo=orcamento-do-senado&portal=Administrativo",
+      "utilidade": "Controle negativo de escopo: CSV e web services deste catálogo cobrem o próprio Senado, não a União consolidada.",
+      "status": "metadados_consultados_por_busca; excluida_como_base_nacional; dados_nao_baixados",
+      "consulta_em": "2026-11-23"
+    }
+  ]
+}

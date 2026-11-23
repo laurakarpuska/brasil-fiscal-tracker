@@ -4,6 +4,8 @@ Diário de interpretações e discussões econômicas, separado do [histórico l
 
 ## Entradas
 
+- [23/11/2026 — Siga Brasil: projeção mensal, conciliação RTN e diagnóstico de caixa](2026-11-23.md)
+
 - [16/11/2026 — PLP 299: headline, histórico de bloqueios, compensações, subsídios, limite de 2% e riscos de execução](2026-11-16.md)
 
 ## Procedimento de atualização

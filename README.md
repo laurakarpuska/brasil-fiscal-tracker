@@ -4,6 +4,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [**Siga Brasil — projeção fiscal de curto prazo**](siga_short_term/README.md): investigação, roteiro de extração, ponte para o RTN e piloto de combustíveis; primeira coleta própria e previsão ainda pendentes.
+
 - [**Receitas e despesas do governo central — histórico desde 1997 e PLOA × IFI 2027**](governo_central/README.md): comparação por rubrica, fontes oficiais e plano de harmonização da série longa.
 
 - [**Modelos fiscais — versões recomendadas e critérios de validação**](modelos_fiscais/README.md): distingue exercícios arquivados, sensibilidades reproduzíveis e tracker mensal ainda não validado.

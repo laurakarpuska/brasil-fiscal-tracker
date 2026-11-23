@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "purpose": "Contrato de CSV previamente normalizado. Não é o layout nativo do Siga Brasil e não faz classificação fiscal ou projeção.",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "decimal": "Ponto decimal com no máximo duas casas (centavos), sem separador de milhares, sem notação científica. Valores líquidos negativos são permitidos. Precisão maior exige normalização explícita antes da ingestão, para não confundir 1.234 com mil duzentos e trinta e quatro reais.",
+  "missing_values": "Todos os campos são obrigatórios e não podem ficar em branco. Zero exige observação explícita da fonte.",
+  "reference_timezone": "America/Sao_Paulo",
+  "fields": [
+    "mes_calendario", "exercicio", "rp_codigo", "orgao_codigo", "uo_codigo",
+    "acao_codigo", "gnd_codigo", "fonte_codigo", "esfera_codigo", "identificador_uso_codigo",
+    "valor_pago_exercicio_brl", "valor_rap_pago_brl", "valor_empenhado_brl", "valor_liquidado_brl",
+    "data_corte", "extraido_em", "unidade", "periodicidade", "cobertura"
+  ],
+  "dimension_fields": [
+    "exercicio", "rp_codigo", "orgao_codigo", "uo_codigo", "acao_codigo", "gnd_codigo",
+    "fonte_codigo", "esfera_codigo", "identificador_uso_codigo"
+  ],
+  "numeric_fields": [
+    "valor_pago_exercicio_brl", "valor_rap_pago_brl", "valor_empenhado_brl", "valor_liquidado_brl"
+  ],
+  "periodicidade": ["mensal", "acumulado_ano"],
+  "unidade": "BRL",
+  "cobertura": ["parcial", "fechado"],
+  "exercicio_definition": "Ano da execução/pagamento, igual ao ano de mes_calendario. Não é o ano de inscrição original do RAP.",
+  "uniqueness": [
+    "mes_calendario", "exercicio", "rp_codigo", "orgao_codigo", "uo_codigo", "acao_codigo",
+    "gnd_codigo", "fonte_codigo", "esfera_codigo", "identificador_uso_codigo", "data_corte", "extraido_em"
+  ],
+  "vintages": "Diferentes datas de corte ou extração são versões separadas. Nunca somá-las.",
+  "coverage_rule": "Mês anterior ao corte exige fechado. Mês do corte antes do último dia exige parcial. Data de extração, convertida para São Paulo, não pode preceder o corte.",
+  "aggregation_rule": "Não misturar mensal e acumulado_ano no mesmo arquivo. Não incluir linhas de subtotal/total. O validador apenas calcula pago do exercício + RAP pago em cada linha, preservando periodicidade e RP; essa soma não equivale ao RTN.",
+  "limitations": [
+    "As dimensões devem corresponder à mesma granularidade no arquivo inteiro.",
+    "RAP pago deve ser uma única medida total ou a soma previamente conciliada de processados e não processados, sem duplicação.",
+    "Rp_codigo é preservado sem inferência de primário. O filtro e a ponte para RTN continuam pendentes.",
+    "O arquivo não deve reunir receitas e despesas. Trata-se apenas de execução de despesas."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "transcription_arithmetic_verified",
+  "source_file": "ifi_raf118_combustiveis_2026-11-17.json",
+  "source_sha256": "ef2ecae4589cf5bb557fc562f59e431c46e3ea45c36411914182700908154269",
+  "reference_date": "2026-11-17",
+  "unit": "BRL_billion",
+  "detail_rows": 13,
+  "source_row_identities_match": true,
+  "source_detail_matches_published_totals": true,
+  "reported_payment_periods_match_total": true,
+  "totals": {
+    "autorizado": "31.96",
+    "pago": "20.50",
+    "disponivel": "11.46"
+  },
+  "by_action": {
+    "00QU": {
+      "autorizado": "7.00",
+      "pago": "6.68",
+      "disponivel": "0.32"
+    },
+    "00Y3": {
+      "autorizado": "0.55",
+      "pago": "0.35",
+      "disponivel": "0.20"
+    },
+    "00Y4": {
+      "autorizado": "0.33",
+      "pago": "0.06",
+      "disponivel": "0.27"
+    },
+    "00YN": {
+      "autorizado": "5.42",
+      "pago": "3.55",
+      "disponivel": "1.87"
+    },
+    "00YO": {
+      "autorizado": "18.66",
+      "pago": "9.86",
+      "disponivel": "8.80"
+    }
+  },
+  "ob_minus_rtn_jan_sep_2026": "0.10",
+  "siga_extraction_reproduced": false,
+  "forecast_produced": false,
+  "notes": [
+    "Published rounded amounts were preserved. Totals are not more precise than the source.",
+    "OB versus RTN difference is a reconciliation item, not a fitted correction.",
+    "Authorized but unpaid is not total accrued or overdue liabilities.",
+    "November reference is partial through 2026-11-17."
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "title": "Subvenções a combustíveis — referência publicada para validar primeira extração",
+  "provenance": {
+    "publisher": "Instituição Fiscal Independente (Senado Federal)",
+    "publication": "Relatório de Acompanhamento Fiscal 118, novembro de 2026",
+    "publication_date": "2026-11-19",
+    "source_url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/",
+    "source_locator": "Tabela 5, página impressa 28; referências adicionais nas páginas 13, 30 e 31",
+    "source_attribution": "SIGA Brasil (Senado Federal | Consultoria de Orçamentos | Prodasen); elaboração e extração da IFI",
+    "reported_siga_extraction_date": "2026-11-17",
+    "data_through": "2026-11-17",
+    "transcribed_on": "2026-11-23",
+    "data_kind": "official_report_transcription",
+    "directly_extracted_from_siga": false,
+    "current_month_is_partial": true,
+    "unit": "BRL_billion",
+    "amounts_are_rounded": true,
+    "table_scope": "Créditos extraordinários por MP de crédito e ação; autorizado líquido de cancelamentos",
+    "cautions": [
+      "Saldo autorizado não pago não mede obrigação vencida nem passivo total.",
+      "Não usar estas linhas como painel mensal do Siga ou como projeção.",
+      "O corte é 17/11/2026, não a data desta pesquisa."
+    ]
+  },
+  "table5_rows": [
+    {
+      "mp_credito": "1344",
+      "data_mp": "2026-03-19",
+      "acao": "00QU",
+      "autorizado": "7.00",
+      "pago": "6.68",
+      "disponivel": "0.32"
+    },
+    {
+      "mp_credito": "1351",
+      "data_mp": "2026-04-27",
+      "acao": "00Y4",
+      "autorizado": "0.33",
+      "pago": "0.06",
+      "disponivel": "0.27"
+    },
+    {
+      "mp_credito": "1372",
+      "data_mp": "2026-06-26",
+      "acao": "00Y3",
+      "autorizado": "0.55",
+      "pago": "0.35",
+      "disponivel": "0.20"
+    },
+    {
+      "mp_credito": "1380",
+      "data_mp": "2026-07-23",
+      "acao": "00YN",
+      "autorizado": "1.23",
+      "pago": "1.21",
+      "disponivel": "0.02"
+    },
+    {
+      "mp_credito": "1380",
+      "data_mp": "2026-07-23",
+      "acao": "00YO",
+      "autorizado": "2.10",
+      "pago": "2.02",
+      "disponivel": "0.08"
+    },
+    {
+      "mp_credito": "1381",
+      "data_mp": "2026-07-30",
+      "acao": "00YN",
+      "autorizado": "1.24",
+      "pago": "1.18",
+      "disponivel": "0.06"
+    },
+    {
+      "mp_credito": "1381",
+      "data_mp": "2026-07-30",
+      "acao": "00YO",
+      "autorizado": "2.23",
+      "pago": "2.23",
+      "disponivel": "0.00"
+    },
+    {
+      "mp_credito": "1388",
+      "data_mp": "2026-08-24",
+      "acao": "00YN",
+      "autorizado": "0.60",
+      "pago": "0.59",
+      "disponivel": "0.01"
+    },
+    {
+      "mp_credito": "1388",
+      "data_mp": "2026-08-24",
+      "acao": "00YO",
+      "autorizado": "2.55",
+      "pago": "2.53",
+      "disponivel": "0.02"
+    },
+    {
+      "mp_credito": "1389",
+      "data_mp": "2026-09-08",
+      "acao": "00YN",
+      "autorizado": "1.00",
+      "pago": "0.57",
+      "disponivel": "0.43"
+    },
+    {
+      "mp_credito": "1389",
+      "data_mp": "2026-09-08",
+      "acao": "00YO",
+      "autorizado": "5.61",
+      "pago": "3.01",
+      "disponivel": "2.60"
+    },
+    {
+      "mp_credito": "1395",
+      "data_mp": "2026-10-08",
+      "acao": "00YN",
+      "autorizado": "1.35",
+      "pago": "0.00",
+      "disponivel": "1.35"
+    },
+    {
+      "mp_credito": "1395",
+      "data_mp": "2026-10-08",
+      "acao": "00YO",
+      "autorizado": "6.17",
+      "pago": "0.07",
+      "disponivel": "6.10"
+    }
+  ],
+  "published_table5_totals": {
+    "autorizado": "31.96",
+    "pago": "20.50",
+    "disponivel": "11.46"
+  },
+  "independently_reported_checks": [
+    {
+      "metric": "pagamentos_subvencoes_2026_jan_set_ob",
+      "value": "15.5",
+      "start": "2026-01-01",
+      "end": "2026-09-30",
+      "coverage": "closed_period",
+      "locator": "p.30",
+      "type": "observed_as_reported_by_IFI"
+    },
+    {
+      "metric": "pagamentos_subvencoes_2026_jan_set_rtn",
+      "value": "15.4",
+      "start": "2026-01-01",
+      "end": "2026-09-30",
+      "coverage": "closed_period",
+      "locator": "p.30",
+      "type": "observed_RTN_as_reported_by_IFI"
+    },
+    {
+      "metric": "pagamentos_subvencoes_outubro",
+      "value": "3.1",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "coverage": "closed_period",
+      "locator": "p.31",
+      "type": "observed_as_reported_by_IFI"
+    },
+    {
+      "metric": "pagamentos_subvencoes_novembro_parcial",
+      "value": "1.9",
+      "start": "2026-11-01",
+      "end": "2026-11-17",
+      "coverage": "partial_month",
+      "locator": "p.31",
+      "type": "observed_as_reported_by_IFI"
+    },
+    {
+      "metric": "imposto_exportacao_bruto_mar_out",
+      "value": "15.8",
+      "start": "2026-03-01",
+      "end": "2026-10-31",
+      "coverage": "closed_period",
+      "locator": "p.13, nota 23",
+      "type": "observed_Siga_as_reported_by_IFI"
+    },
+    {
+      "metric": "imposto_exportacao_bruto_outubro",
+      "value": "2.9",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "coverage": "closed_period",
+      "locator": "p.13, nota 23",
+      "type": "observed_Siga_as_reported_by_IFI"
+    }
+  ]
+}
