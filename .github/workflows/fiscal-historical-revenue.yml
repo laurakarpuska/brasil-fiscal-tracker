@@ -1,0 +1,23 @@
+name: Acquire historical CGU revenue dates
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-historical-revenue.yml'
+      - 'siga_short_term/scripts/acquire_historical_revenue.py'
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 siga_short_term/scripts/acquire_historical_revenue.py siga_short_term/data/historical_revenue/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/historical_revenue/
+          git commit -m "Archive historical CGU daily revenue inventories and acquisition manifest"
+          git pull --rebase origin main
+          git push origin HEAD:main
