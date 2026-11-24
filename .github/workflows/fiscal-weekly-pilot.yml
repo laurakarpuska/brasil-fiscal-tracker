@@ -1,0 +1,22 @@
+name: Weekly fiscal revenue surprise pilot
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-weekly-pilot.yml'
+      - 'siga_short_term/scripts/weekly_revenue_pilot.py'
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 siga_short_term/scripts/weekly_revenue_pilot.py --out siga_short_term/data/weekly_pilot/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/weekly_pilot/
+          git commit -m "Archive weekly revenue surprise pilot"
+          git pull --rebase origin main
+          git push origin HEAD:main
