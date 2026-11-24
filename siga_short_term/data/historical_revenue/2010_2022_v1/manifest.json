@@ -1,0 +1,140 @@
+[
+  {
+    "year": 2010,
+    "status": "failed",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2010_Receitas.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2011,
+    "status": "failed",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2011_Receitas.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2012,
+    "status": "failed",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2012_Receitas.zip",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "year": 2013,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2013_Receitas.zip",
+    "sha256": "9ff9909d05c5a7e2e41dc46a4e31a9cace25a2a10e571e3e7e2114061f8cc33d",
+    "rows": 4498,
+    "undated_rows": 0,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 189361371909978,
+    "first": "2013-12-31",
+    "last": "2013-12-31"
+  },
+  {
+    "year": 2014,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2014_Receitas.zip",
+    "sha256": "2e8f8efd826abc9ec95591401069362d511521ddf132549ef42cbdb99eec3711",
+    "rows": 4553,
+    "undated_rows": 0,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 223855107932788,
+    "first": "2014-12-31",
+    "last": "2014-12-31"
+  },
+  {
+    "year": 2015,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2015_Receitas.zip",
+    "sha256": "1d14efe0595b9cf9b22a79f2dc2a2a938c85c36ab848a370ccc6bd11c1f69ee9",
+    "rows": 4523,
+    "undated_rows": 0,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 266568537515913,
+    "first": "2015-12-31",
+    "last": "2015-12-31"
+  },
+  {
+    "year": 2016,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2016_Receitas.zip",
+    "sha256": "272e0990ba4c931f3686385d1c088ed756de2f30a5898329b9bf38ca00ce0356",
+    "rows": 194533,
+    "undated_rows": 82,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 283971158346282,
+    "first": "2016-01-01",
+    "last": "2016-12-31"
+  },
+  {
+    "year": 2017,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2017_Receitas.zip",
+    "sha256": "dad7bd478884451378581d7c8a0d159bdc7d088f4ce1fccda968b332f0090b04",
+    "rows": 190479,
+    "undated_rows": 86,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 255804741286696,
+    "first": "2017-01-01",
+    "last": "2017-12-31"
+  },
+  {
+    "year": 2018,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2018_Receitas.zip",
+    "sha256": "ea7c1219bf21ecf1a81ac04a8c44d8daed8ca674737ff7890839be14d3da8180",
+    "rows": 173944,
+    "undated_rows": 115,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 294238787287397,
+    "first": "2018-01-01",
+    "last": "2018-12-31"
+  },
+  {
+    "year": 2019,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2019_Receitas.zip",
+    "sha256": "f84cb75ab3b5b6692c72e02160248b50aace64345722ea02ae2957b61606f0b2",
+    "rows": 176828,
+    "undated_rows": 86,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 299156473825826,
+    "first": "2019-01-01",
+    "last": "2019-12-31"
+  },
+  {
+    "year": 2020,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2020_Receitas.zip",
+    "sha256": "7e0e08de242e3be82c059d337facd55425b6979790bfe8426ad998292a2e65da",
+    "rows": 142348,
+    "undated_rows": 86,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 363144862952417,
+    "first": "2020-01-01",
+    "last": "2020-12-30"
+  },
+  {
+    "year": 2021,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2021_Receitas.zip",
+    "sha256": "6260b5a5c07f7e043a249984d22baf0d0c0e59eef7f9030c8b774677d3638bbc",
+    "rows": 146945,
+    "undated_rows": 123,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 408023178784941,
+    "first": "2021-01-01",
+    "last": "2021-12-30"
+  },
+  {
+    "year": 2022,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2022_Receitas.zip",
+    "sha256": "369ae38df21a42be044aa8e6fa34e1997e35713b2bd667264e48f1c7cbc87cae",
+    "rows": 160767,
+    "undated_rows": 123,
+    "undated_absolute_cents": 0,
+    "dated_signed_cents": 420804825880522,
+    "first": "2022-01-01",
+    "last": "2022-12-31"
+  }
+]
