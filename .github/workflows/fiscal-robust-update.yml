@@ -1,0 +1,22 @@
+name: Audit robust fiscal revenue update
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-robust-update.yml'
+      - 'siga_short_term/scripts/robust_update_pilot.py'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 siga_short_term/scripts/robust_update_pilot.py --out siga_short_term/data/robust_update/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/robust_update/
+          git commit -m "Archive exploratory robust update audit"
+          git pull --rebase origin main
+          git push origin HEAD:main
