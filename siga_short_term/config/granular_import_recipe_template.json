@@ -1,0 +1,6 @@
+{
+  "bundle_template": "bundle_template.json",
+  "exports": [],
+  "status": "template_only",
+  "notes": "Add one recipe per real export and reusable exact header mapping; do not infer raw dimensions. See granular_csv_import.md."
+}
