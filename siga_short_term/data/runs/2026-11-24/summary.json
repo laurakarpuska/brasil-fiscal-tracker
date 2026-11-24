@@ -1,0 +1,309 @@
+{
+  "status": "exploratory_not_certified",
+  "config": {
+    "as_of": "2026-11-24",
+    "last_published_month": "2026-09",
+    "target_months": [
+      "2026-10",
+      "2026-11"
+    ],
+    "siga_extracted": "2026-11-23",
+    "siga_updated": "2026-11-19",
+    "allow_inferred_unit_and_unverified_closure": true,
+    "paths": {
+      "rtn": "data/rtn/2026-09/rtn_monthly.csv",
+      "comp": "data/rtn/2026-09/rtn_components_monthly.csv",
+      "paid": "data/rtn/2026-09/rtn_value_paid_monthly.csv",
+      "exp": "data/siga_direct/multiyear_2026-11-23/monthly.csv",
+      "rev": "data/siga_direct/revenue_2026/monthly.csv",
+      "bcb": "data/bcb/bcb_monthly.csv",
+      "debt": "data/bcb_debt/2026-11-23/monthly.csv"
+    },
+    "detail_paths": {},
+    "detail_controls": {},
+    "note": "Frozen exploratory run; transaction coverage and formal closure not confirmed."
+  },
+  "bridge_months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ],
+  "bridge": {
+    "revenue": 91.22278834006283,
+    "paid": 2431.8804963099537,
+    "cash": 31.10788403153299
+  },
+  "bridge_backtest": {
+    "n": 6,
+    "rmse": 691.9882093500039,
+    "mae": 607.6938823221454,
+    "bias": -364.0922247375476
+  },
+  "seasonal_backtest_2month_lag": {
+    "0": {
+      "n": 24,
+      "rmse": 39030.50191579911,
+      "mae": 22723.336483120005,
+      "bias": -7826.3001234291
+    },
+    "3": {
+      "n": 24,
+      "rmse": 40701.682212421634,
+      "mae": 24583.72335022187,
+      "bias": -3597.3977733315382
+    },
+    "6": {
+      "n": 24,
+      "rmse": 40314.626597948125,
+      "mae": 25071.137058097516,
+      "bias": -3928.385786023089
+    }
+  },
+  "fx_fit": {
+    "n": 189,
+    "intercept": -0.016129769805747943,
+    "slope": -14.471680899598299
+  },
+  "results": {
+    "2026-10": {
+      "observation": {
+        "revenue_before_sharing": 297067.59833855,
+        "broad_primary_paid": 242777.2500755,
+        "raw_difference": 54290.34826305002,
+        "partial": false,
+        "coverage": "past_month_closure_unverified",
+        "expense_coverage": "past_calendar_month_status_unavailable"
+      },
+      "forecast": {
+        "mode": "aggregate_siga_reconciliation",
+        "revenue": 297158.8211268901,
+        "sharing": null,
+        "expenditure": null,
+        "expense_plus_sharing": 245240.2384558415,
+        "primary": 51918.582671048585,
+        "net_adjustment": 0
+      },
+      "seasonal_rtn_comparisons": {
+        "0": {
+          "components": {
+            "rfb_administered_revenue_brl_mn": 177307.51524320996,
+            "tax_incentives_signed_brl_mn": 0,
+            "rgps_net_collection_brl_mn": 57953.587791419995,
+            "non_rfb_revenue_brl_mn": 32924.57050629,
+            "rgps_benefits_brl_mn": 78674.41839093,
+            "personnel_brl_mn": 31147.73660907,
+            "other_mandatory_expenditure_brl_mn": 29977.49200131556,
+            "executive_expenditure_subject_to_programming_brl_mn": 52665.93046619,
+            "revenue_sharing_brl_mn": 39104.29814316952
+          },
+          "revenue": 268185.67354091996,
+          "sharing": 39104.29814316952,
+          "expenditure": 192465.57746750556,
+          "primary": 36615.79793024488
+        },
+        "3": {
+          "components": {
+            "rfb_administered_revenue_brl_mn": 198302.36783808714,
+            "tax_incentives_signed_brl_mn": 0,
+            "rgps_net_collection_brl_mn": 64187.74287418347,
+            "non_rfb_revenue_brl_mn": 40162.100957951545,
+            "rgps_benefits_brl_mn": 84378.2293545973,
+            "personnel_brl_mn": 31265.394898025024,
+            "other_mandatory_expenditure_brl_mn": 40357.84582502981,
+            "executive_expenditure_subject_to_programming_brl_mn": 47812.66072569166,
+            "revenue_sharing_brl_mn": 45192.195692366055
+          },
+          "revenue": 302652.21167022217,
+          "sharing": 45192.195692366055,
+          "expenditure": 203814.13080334378,
+          "primary": 53645.88517451234
+        },
+        "6": {
+          "components": {
+            "rfb_administered_revenue_brl_mn": 201697.46318149837,
+            "tax_incentives_signed_brl_mn": 0,
+            "rgps_net_collection_brl_mn": 64113.47587772062,
+            "non_rfb_revenue_brl_mn": 38143.7856612253,
+            "rgps_benefits_brl_mn": 84525.65370217006,
+            "personnel_brl_mn": 32211.130101074323,
+            "other_mandatory_expenditure_brl_mn": 35637.15299117012,
+            "executive_expenditure_subject_to_programming_brl_mn": 54159.36733239481,
+            "revenue_sharing_brl_mn": 44985.32491610981
+          },
+          "revenue": 303954.7247204443,
+          "sharing": 44985.32491610981,
+          "expenditure": 206533.30412680932,
+          "primary": 52436.09567752518
+        }
+      },
+      "bcb": {
+        "gc_primary": 51729.38805700735,
+        "spc_primary": 48533.48805700735,
+        "gc_interest": 102880.81,
+        "spc_interest": 105933.65,
+        "gc_nominal": -51151.421942992645,
+        "spc_nominal": -57400.16194299264,
+        "gdp12": 13462356.1,
+        "monthlyGDP": 1173076.4,
+        "gc_gap": -189.19461404123194,
+        "other_primary": -3195.9000000000033,
+        "gdp_projected": false,
+        "gc_primary_12m_pct": -0.2762720854115027,
+        "spc_primary_12m_pct": -0.400966231631569,
+        "gc_nominal_12m_pct": -8.492413612079336,
+        "spc_nominal_12m_pct": -9.292281994702197,
+        "debt_zero_brl_mn": 9436679.251942992,
+        "debt_zero_pct": 70.09678827276744,
+        "fx_observed": 5.4206,
+        "debt_fx_brl_mn": 9346168.193974098,
+        "debt_fx_pct": 69.42446124994494
+      }
+    },
+    "2026-11": {
+      "observation": {
+        "revenue_before_sharing": 35938.18632039,
+        "broad_primary_paid": 182970.58552056,
+        "raw_difference": -147032.39920017,
+        "partial": true,
+        "coverage": "partial_at_data_update",
+        "expense_coverage": "current_partial_month"
+      },
+      "forecast": {
+        "mode": "siga_informed_seasonal_not_intramonth",
+        "revenue": 242048.27877688577,
+        "sharing": null,
+        "expenditure": null,
+        "expense_plus_sharing": 257798.10655031804,
+        "primary": -15749.827773432276,
+        "net_adjustment": 0,
+        "projected_broad_siga": 255335.11816997654,
+        "growthR": 1.1080339124884289,
+        "growthE": 1.0847491011148447,
+        "growth_months": [
+          "2026-08",
+          "2026-09",
+          "2026-10"
+        ],
+        "diagnostic_implied_unobserved_revenue": 206018.8696681557,
+        "diagnostic_implied_unobserved_broad_expense": 72364.53264941653
+      },
+      "seasonal_rtn_comparisons": {
+        "0": {
+          "components": {
+            "rfb_administered_revenue_brl_mn": 145287.28649539,
+            "tax_incentives_signed_brl_mn": 0,
+            "rgps_net_collection_brl_mn": 58086.37528379,
+            "non_rfb_revenue_brl_mn": 15074.777432659997,
+            "rgps_benefits_brl_mn": 79371.88815564,
+            "personnel_brl_mn": 33528.300084605,
+            "other_mandatory_expenditure_brl_mn": 25951.415266735552,
+            "executive_expenditure_subject_to_programming_brl_mn": 48249.49664744,
+            "revenue_sharing_brl_mn": 51494.9814075029
+          },
+          "revenue": 218448.43921183998,
+          "sharing": 51494.9814075029,
+          "expenditure": 187101.10015442054,
+          "primary": -20147.64235008345
+        },
+        "3": {
+          "components": {
+            "rfb_administered_revenue_brl_mn": 162490.64733261327,
+            "tax_incentives_signed_brl_mn": 0,
+            "rgps_net_collection_brl_mn": 64334.81451792415,
+            "non_rfb_revenue_brl_mn": 18388.53852485263,
+            "rgps_benefits_brl_mn": 85126.26492928903,
+            "personnel_brl_mn": 33654.95077736758,
+            "other_mandatory_expenditure_brl_mn": 34937.65309753984,
+            "executive_expenditure_subject_to_programming_brl_mn": 43803.2100253205,
+            "revenue_sharing_brl_mn": 59511.905019298174
+          },
+          "revenue": 245214.00037539005,
+          "sharing": 59511.905019298174,
+          "expenditure": 197522.07882951695,
+          "primary": -11819.983473425062
+        },
+        "6": {
+          "components": {
+            "rfb_administered_revenue_brl_mn": 165272.6173419541,
+            "tax_incentives_signed_brl_mn": 0,
+            "rgps_net_collection_brl_mn": 64260.3773554957,
+            "non_rfb_revenue_brl_mn": 17464.436754678634,
+            "rgps_benefits_brl_mn": 85274.99623313954,
+            "personnel_brl_mn": 34672.96675992146,
+            "other_mandatory_expenditure_brl_mn": 30850.964989247816,
+            "executive_expenditure_subject_to_programming_brl_mn": 49617.69761590805,
+            "revenue_sharing_brl_mn": 59239.48466442902
+          },
+          "revenue": 246997.43145212843,
+          "sharing": 59239.48466442902,
+          "expenditure": 200416.62559821687,
+          "primary": -12658.67881051745
+        }
+      },
+      "bcb": {
+        "gc_primary": -15939.02238747351,
+        "spc_primary": -12890.882387473512,
+        "gc_interest": 102880.81,
+        "spc_interest": 105933.65,
+        "gc_nominal": -118819.8323874735,
+        "spc_nominal": -118824.5323874735,
+        "gdp12": 13531434.070689404,
+        "monthlyGDP": 1153378.0706894042,
+        "gc_gap": -189.19461404123194,
+        "other_primary": 3048.1399999999976,
+        "gdp_projected": true,
+        "gc_primary_12m_pct": -0.26793164819831267,
+        "spc_primary_12m_pct": -0.38761563672012134,
+        "gc_nominal_12m_pct": -8.639947164675519,
+        "spc_nominal_12m_pct": -9.371864487574273,
+        "debt_zero_brl_mn": 9555503.784330465,
+        "debt_zero_pct": 70.6170811934025,
+        "fx_observed": null,
+        "debt_fx_brl_mn": null,
+        "debt_fx_pct": null
+      }
+    }
+  },
+  "monthRows": [
+    {
+      "month": "2026-10",
+      "mode": "aggregate_siga_reconciliation",
+      "revenue_brl_mn": 297158.8211268901,
+      "expense_plus_sharing_brl_mn": 245240.2384558415,
+      "primary_rtn_brl_mn": 51918.582671048585,
+      "gc_primary_12m_pct": -0.2762720854115027,
+      "spc_primary_12m_pct": -0.400966231631569,
+      "spc_nominal_12m_pct": -9.292281994702197,
+      "spc_debt_zero_pct": 70.09678827276744,
+      "spc_debt_fx_pct": 69.42446124994494
+    },
+    {
+      "month": "2026-11",
+      "mode": "siga_informed_seasonal_not_intramonth",
+      "revenue_brl_mn": 242048.27877688577,
+      "expense_plus_sharing_brl_mn": 257798.10655031804,
+      "primary_rtn_brl_mn": -15749.827773432276,
+      "gc_primary_12m_pct": -0.26793164819831267,
+      "spc_primary_12m_pct": -0.38761563672012134,
+      "spc_nominal_12m_pct": -9.371864487574273,
+      "spc_debt_zero_pct": 70.6170811934025,
+      "spc_debt_fx_pct": null
+    }
+  ],
+  "input_git_blob_sha": {
+    "rtn": "62047aecb76bce50c9749562ebb2c4edef09de38",
+    "comp": "f1b4354c4f6c3ac51fce564115dd61765607ab65",
+    "paid": "1170a02d9128c50ef6e31cb8bd3d8c66f67c382b",
+    "exp": "04f1a80c021f8720af3a1f649585456b69ba4614",
+    "rev": "f049d0799ea1b440c18023a6e7a3e74149f4e959",
+    "bcb": "c01e812974a8e67a1bd5d6f1132fb7078cc41dc8",
+    "debt": "d922e617d31d695ff51ab3b5f957b6da013bf0af"
+  },
+  "source_commit": "56e9f69dc49475f3999e1e6c8de60be21d7aaedf"
+}

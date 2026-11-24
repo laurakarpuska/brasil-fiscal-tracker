@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-11-24",
+  "last_published_month": "2026-09",
+  "target_months": [
+    "2026-10",
+    "2026-11"
+  ],
+  "siga_extracted": "2026-11-23",
+  "siga_updated": "2026-11-19",
+  "allow_inferred_unit_and_unverified_closure": true,
+  "paths": {
+    "rtn": "data/rtn/2026-09/rtn_monthly.csv",
+    "comp": "data/rtn/2026-09/rtn_components_monthly.csv",
+    "paid": "data/rtn/2026-09/rtn_value_paid_monthly.csv",
+    "exp": "data/siga_direct/multiyear_2026-11-23/monthly.csv",
+    "rev": "data/siga_direct/revenue_2026/monthly.csv",
+    "bcb": "data/bcb/bcb_monthly.csv",
+    "debt": "data/bcb_debt/2026-11-23/monthly.csv"
+  },
+  "detail_paths": {},
+  "detail_controls": {},
+  "note": "Frozen exploratory run; transaction coverage and formal closure not confirmed."
+}

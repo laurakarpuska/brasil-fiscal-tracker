@@ -1,5 +1,7 @@
 # Siga Brasil — projeção fiscal bottom-up
 
+**Entrada operacional:** [METHODOLOGY.md](METHODOLOGY.md) · [rodada executável 24/11/2026](data/runs/2026-11-24/README.md). A rotina agregada reproduz outubro em R$51,92 bi e gera cenário sazonal de novembro em −R$15,75 bi; o modelo granular e o intramensal permanecem não certificados.
+
 **Objetivo confirmado em 23/11/2026:** construir uma projeção própria a partir da execução detalhada do Siga Brasil. O primário mensal é a soma de receitas, transferências e despesas conciliadas; depois calculamos o acumulado em 12 meses/% do PIB e a passagem para nominal e dívida.
 
 **Correção de escopo:** a persistência do BCB, as regressões agregadas e as prévias de outras instituições não entregam esse modelo. Os R$ 36,4 bilhões eram a conversão de um benchmark, os R$ 51,9–52,0 bilhões eram prévias externas e os R$ 54,3 bilhões eram uma diferença bruta Siga ainda sem conciliação. Nenhum desses valores constitui, por si só, nossa projeção bottom-up.
@@ -29,8 +31,8 @@ A regressão simples tem papel de estimar e avaliar pontes entre execução orç
 | Receita por natureza/rubrica e despesa por ação/classificação RTN | Nova extração em andamento |
 | Separação das transferências e exclusões intraorçamentárias | Em conciliação |
 | História RTN em valores correntes e critério Valor Pago | Adquirida; apoio ao mapeamento e às pontes |
-| Projeção própria bottom-up de outubro | **Ainda não concluída** |
-| Nominal e dívida derivados desse primário | Dependem da conclusão do primário e de juros/ajustes compatíveis |
+| Projeção própria bottom-up de outubro | Granular não reproduzível a partir dos arquivos publicados; conciliação agregada executável disponível |
+| Nominal e dívida derivados desse primário | Extensões condicionais da conciliação agregada disponíveis |
 
 Unidade Siga inferida e fechamento formal não observado permanecem explícitos. As linhas ainda sem cobertura não são preenchidas com zero ou com previsões externas.
 
