@@ -1,0 +1,38 @@
+name: Daily fiscal source vintages
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 14 * * *'
+  push:
+    paths:
+      - '.github/workflows/daily-fiscal-vintages.yml'
+      - 'siga_short_term/scripts/capture_daily_vintages.py'
+permissions:
+  contents: write
+concurrency:
+  group: daily-fiscal-vintages
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture official source snapshots
+        id: capture
+        continue-on-error: true
+        run: python3 siga_short_term/scripts/capture_daily_vintages.py
+      - name: Persist observations and unique source objects
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/daily_vintages/
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive daily CGU fiscal vintage"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Flag incomplete acquisition
+        if: steps.capture.outcome != 'success'
+        run: exit 1
