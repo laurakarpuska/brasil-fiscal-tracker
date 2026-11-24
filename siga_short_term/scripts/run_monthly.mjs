@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-export function calculate(files,cfg){
+export function calculate(files,cfg,granularByMonth){
  const check=(ok,s)=>{if(!ok)throw Error(s)};
  const parse=s=>{const [h,...ls]=s.trim().split(/\r?\n/),cs=h.split(","),o={};for(const l of ls){const v=l.split(",");check(v.length===cs.length,"Invalid CSV width");check(!o[v[0]],"Duplicate key "+v[0]);o[v[0]]=Object.fromEntries(cs.map((c,i)=>[c,v[i]]))}return o};
  const val=(r,k)=>r?.[k]!=null&&r[k]!==""&&Number.isFinite(Number(r[k]))?Number(r[k]):NaN;
@@ -21,14 +21,14 @@ export function calculate(files,cfg){
  const hist=Object.keys(d.rtn).filter(m=>m<=last).sort();check(hist.at(-1)===last,"RTN last month missing");
  const h3=hist.slice(-3),h12=hist.slice(-12);
  const common=hist.filter(m=>m>="2019-01"&&Number.isFinite(R(m))&&Number.isFinite(E(m))&&Number.isFinite(n("paid",m,"primary_expenditure_paid_brl_mn"))).slice(-12);
- check(common.length>=4,"Need four matched prior months");
+ check(granularByMonth||common.length>=4,"Need four matched prior months");
  function bridges(ms){return {revenue:med(ms.map(m=>n("rtn",m,"gross_revenue_brl_mn")-R(m))),paid:med(ms.map(m=>n("paid",m,"primary_expenditure_paid_brl_mn")+n("paid",m,"revenue_sharing_paid_brl_mn")-E(m))),cash:med(ms.map(m=>n("paid",m,"revenue_sharing_effective_minus_paid_brl_mn")+n("paid",m,"primary_expenditure_effective_minus_paid_brl_mn")))}}
- const bridge=bridges(common);
+ const bridge=common.length>=4?bridges(common):null;
  const keys=["rfb_administered_revenue_brl_mn","tax_incentives_signed_brl_mn","rgps_net_collection_brl_mn","non_rfb_revenue_brl_mn","rgps_benefits_brl_mn","personnel_brl_mn","other_mandatory_expenditure_brl_mn","executive_expenditure_subject_to_programming_brl_mn","revenue_sharing_brl_mn"];
  function seasonal(m,end,k){let components={};for(const f of keys){const src=f===keys[8]?"rtn":"comp",ly=need(n(src,shift(m,-12),f),f+" lag12");let growth=hist.filter(t=>t<=end).slice(-k).map(t=>n(src,t,f)/n(src,shift(t,-12),f)).filter(v=>Number.isFinite(v)&&v>0);components[f]=k&&growth.length?ly*med(growth):ly}const revenue=sum(keys.slice(0,4).map(f=>components[f])),expenditure=sum(keys.slice(4,8).map(f=>components[f])),sharing=components[keys[8]];return {components,revenue,sharing,expenditure,primary:revenue-sharing-expenditure}}
  const metrics=e=>({n:e.length,rmse:Math.sqrt(sum(e.map(x=>x*x))/e.length),mae:sum(e.map(Math.abs))/e.length,bias:sum(e)/e.length});
  const backtest=Object.fromEntries([0,3,6].map(k=>[k,metrics(hist.slice(-24).map(m=>seasonal(m,shift(m,-2),k).primary-n("rtn",m,"primary_balance_above_line_brl_mn")))]));
- const bridgeBacktest=metrics(common.slice(3).map((m,i)=>{const b=bridges(common.slice(0,i+3));return R(m)-E(m)+b.revenue-b.paid-b.cash-n("rtn",m,"primary_balance_above_line_brl_mn")}));
+ const bridgeBacktest=common.length>=4?metrics(common.slice(3).map((m,i)=>{const b=bridges(common.slice(0,i+3));return R(m)-E(m)+b.revenue-b.paid-b.cash-n("rtn",m,"primary_balance_above_line_brl_mn")})):null;
  function detailed(m,raw){const rows=Object.values(parse(raw)),control=cfg.detail_controls?.[m];check(rows.length&&control?.financial_source&&control?.extra_siafi_source,"Detail independent controls and sources required");let rev=0,broad=0,fin=0,rr=0,tt=0,gg=0,aa=0,extraCount=0;
   for(const a of rows){check(a.month===m&&a.id&&a.source&&a.rule&&a.status==="mapped","Invalid/unmapped detail row");let o=need(val(a,"observed_brl_mn"),a.id),rem=need(val(a,"remaining_brl_mn"),a.id),adj=need(val(a,"adjustment_brl_mn"),a.id),v=o+rem+adj;check(m>=asMonth||rem===0,"Closed month remainder must be zero");
    if(a.control==="revenue"){check(a.bucket==="revenue","Revenue bucket");rev+=o;rr+=v}
@@ -48,11 +48,19 @@ export function calculate(files,cfg){
  const xm=sum(x)/x.length,ym=sum(y)/y.length,b=sum(x.map((v,i)=>(v-xm)*(y[i]-ym)))/sum(x.map(v=>(v-xm)**2)),a=ym-b*xm;
  const results={},monthRows=[];
  for(const m of targets){const partial=m>=asMonth,r=need(R(m),"revenue "+m),e=need(E(m),"expense "+m);
-  check(d.rev[m].data_update_date===cfg.siga_updated,"Update date mismatch");
+  check(d.rev[m].data_update_date===(cfg.siga_updated_by_month?.[m]??cfg.siga_updated),"Update date mismatch");
   check(near(n("rev",m,"primary_gross_brl_inferred")+n("rev",m,"primary_deduction_signed_brl_inferred"),n("rev",m,"primary_net_brl_inferred"),1),"Revenue identity");
   check(near(n("exp",m,"primary_paid_exercise_brl")+n("exp",m,"primary_rap_paid_brl"),n("exp",m,"primary_cash_brl"),1),"Payment identity");
   const seasons=Object.fromEntries([0,3,6].map(k=>[k,seasonal(m,last,k)]));let f;
-  if(files["detail:"+m])f=detailed(m,files["detail:"+m]);
+  if(granularByMonth){
+   const g=granularByMonth[m];check(g?.status==="granular_provisional"&&g.month===m&&g.as_of===cfg.as_of&&g.mode===(partial?"partial":"closed"),"Granular run absent, blocked or wrong vintage "+m);
+   check(g.components?.length===39,"Granular v1 must have 39 components");
+   const ids=new Set();for(const row of g.components){check(row.rubric_id&&!ids.has(row.rubric_id)&&["R","T","G"].includes(row.block),"Invalid granular component");ids.add(row.rubric_id)}
+   const control=g.raw_controls;check(near(control?.R_PRIMARY,r)&&near(control?.E_PRIMARY,e)&&near(control?.R_FINANCIAL,n("rev",m,"financial_net_brl_inferred")/1e6)&&near(control?.E_FINANCIAL,n("exp",m,"financial_cash_brl")/1e6),"Granular and aggregate independent controls mismatch "+m);
+   const s=b=>sum(g.components.filter(x=>x.block===b).map(x=>x.forecast_brl_mn));
+   check(near(s("R"),g.revenue)&&near(s("T")+g.cash_bridge.sharing_brl_mn,g.sharing)&&near(s("G")+g.cash_bridge.expenditure_brl_mn,g.expenditure)&&near(g.revenue-g.sharing-g.expenditure,g.primary),"Granular identities "+m);
+   f={mode:"granular_siga_provisional",revenue:g.revenue,sharing:g.sharing,expenditure:g.expenditure,net_adjustment:0,primary:g.primary,sharing_paid:g.sharing_paid,expense_paid:g.expense_paid,cash_bridge:g.cash_bridge,taxonomy_version:g.taxonomy_version,unvalidated_rubrics:g.unvalidated_rubrics};
+  }else if(files["detail:"+m])f=detailed(m,files["detail:"+m]);
   else if(!partial){const revenue=r+bridge.revenue,total=e+bridge.paid+bridge.cash;f={mode:"aggregate_siga_reconciliation",revenue,sharing:null,expenditure:null,expense_plus_sharing:total,primary:revenue-total,net_adjustment:0}}
   else{const prev=Object.keys(d.rev).filter(t=>t<m&&t<asMonth&&Number.isFinite(R(t))&&Number.isFinite(E(t))&&Number.isFinite(E(shift(t,-12)))&&Number.isFinite(n("rtn",shift(t,-12),"gross_revenue_brl_mn"))).sort().slice(-3);check(prev.length===3,"Missing three earlier comparable SIGA months");
    const growthR=med(prev.map(t=>(R(t)+bridge.revenue)/n("rtn",shift(t,-12),"gross_revenue_brl_mn"))),growthE=med(prev.map(t=>E(t)/E(shift(t,-12))));

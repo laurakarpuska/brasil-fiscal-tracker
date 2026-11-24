@@ -1,5 +1,7 @@
 # Siga Brasil — projeção fiscal bottom-up
 
+**Modelo principal (v2): granular, 39 rubricas.** [Dicionário](config/rubrics_v1.json) · [referência histórica e teste de 36 meses](data/granular_reference/2026-11-24/README.md) · [contrato de insumos](config/granular_input_contract.md). O motor granular e sua integração com nominal/dívida foram implementados; sem os exports detalhados reais, não há previsão granular certificada. A rotina agregada é benchmark.
+
 **Entrada operacional:** [METHODOLOGY.md](METHODOLOGY.md) · [rodada executável 24/11/2026](data/runs/2026-11-24/README.md). A rotina agregada reproduz outubro em R$51,92 bi e gera cenário sazonal de novembro em −R$15,75 bi; o modelo granular e o intramensal permanecem não certificados.
 
 **Objetivo confirmado em 23/11/2026:** construir uma projeção própria a partir da execução detalhada do Siga Brasil. O primário mensal é a soma de receitas, transferências e despesas conciliadas; depois calculamos o acumulado em 12 meses/% do PIB e a passagem para nominal e dívida.

@@ -1,0 +1,8 @@
+{
+  "monthly_config": "config/run_2026-11-24.json",
+  "taxonomy": "config/rubrics_v1.json",
+  "vintages": {},
+  "release_calendar": {},
+  "status": "template_only_no_granular_bundles",
+  "note": "Fill all targets with real bundles and verified calendars; template intentionally blocks."
+}

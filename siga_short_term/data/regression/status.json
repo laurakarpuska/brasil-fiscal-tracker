@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-11-24",
-  "status": "aggregate_bottom_up_fallback_reproduced_granular_pending",
+  "status": "granular_engine_and_rtn_reference_implemented_acquisition_pending",
   "bcb_acquisition": "complete_14_official_series",
   "siga_acquisition": {
     "direct_ui_capture_acquired": true,
@@ -48,7 +48,7 @@
   "sensitivity_results": "../regression_ipea/2026-11-23_with_class7/summary.json",
   "bcb_benchmark_results": "../benchmark_bcb/2026-11-23/summary.json",
   "finding": "Aggregate regression and stock-flow benchmark results remain reproducible but are not the requested bottom-up forecast. Own forecast must first sum explicitly mapped monthly budget components and identified adjustments; then convert to rolling12m/%GDP and connect to nominal and debt.",
-  "next_input": "Recover or re-extract granular October data and exact fiscal crosswalk; collect daily historical profiles and refreshed November transactions; run full pipeline.",
+  "next_input": "Acquire and archive granular SIGA exports and Treasury classification files; build real year-specific crosswalk and paired historical inputs; capture November daily vintages; run strict granular command and evaluate.",
   "bcb_debt_acquisition": {
     "series": 6,
     "manifest": "../bcb_debt/2026-11-23/manifest.json",
@@ -99,5 +99,9 @@
   },
   "aggregate_reconciliation_run": "data/runs/2026-11-24/summary.json",
   "granular_bottom_up_certified": false,
-  "intramonth_validated": false
+  "intramonth_validated": false,
+  "primary_model": "granular_39_rubrics",
+  "granular_reference": "data/granular_reference/2026-11-24/summary.json",
+  "granular_engine": "scripts/granular_engine.mjs",
+  "granular_runner": "scripts/run_granular_monthly.mjs"
 }

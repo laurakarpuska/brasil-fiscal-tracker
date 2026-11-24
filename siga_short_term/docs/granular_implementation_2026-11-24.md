@@ -1,0 +1,8 @@
+# Implementação granular — registro 24/11/2026
+- Taxonomia de 39 rubricas (14 R, 6 T, 19 G) e 5 memorandos não aditivos.
+- Histórico RTN 225 meses/28 componentes disponíveis, 1.350 identidades, max erro 4.85e-9 R$ milhão; teste sazonal comum de 36 meses preservado.
+- Classificador por chave exata, evidência e quatro controles independentes, aritmética em centavos, auditoria de excluídos/não mapeados, ajuste conhecido e residual por rubrica. Seleção cronológica zero/mediana/OLS, séries constantes tratadas.
+- Orquestrador granular estrito com hashes, calendário, BCB e comparação agregada independente.
+- Testes de funções executados no ambiente: granular sintético (11 verificações), histórico RTN real, integração BCB (histórico real + entrada granular simulada), rejeição de ausência/controle errado e ponte constante; saída agregada anterior idêntica antes/depois da modificação. CLI de sistema de arquivos não executada com export real. 
+- Fonte [RTN detalhe 2026](https://www.tesourotransparente.gov.br/ckan/dataset/despesas-e-transferencias-totais/resource/a3e4e64b-3378-4d9c-9ee2-f70e69614e53) identificada, tentativa de download falhou por DNS no ambiente; SIGA e anexo RTN também indisponíveis via rede local. Os 6.838/25.132 registros mencionados na sessão anterior não foram encontrados na main. Nenhuma reclassificação real de outubro foi reconstruída ou valor imputado para novembro.
+- Próxima aquisição: export de out/nov 2026 por chave e controles, arquivo detalhado Tesouro set/26 (e anos anteriores), natureza de receita e série mensal RTN 1.2. Gerar records reais, medir colisões e reconciliar; depois ampliar para 36+ meses e capturar vintages diários.
