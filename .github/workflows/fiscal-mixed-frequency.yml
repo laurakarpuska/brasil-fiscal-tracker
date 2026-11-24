@@ -1,0 +1,23 @@
+name: Mixed frequency fiscal model comparison
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-mixed-frequency.yml'
+      - 'siga_short_term/scripts/mixed_frequency_pilot.py'
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy==2.2.6 matplotlib==3.10.7
+      - run: python3 siga_short_term/scripts/mixed_frequency_pilot.py --out siga_short_term/data/mixed_frequency/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/mixed_frequency/
+          git commit -m "Archive mixed-frequency model comparison and charts"
+          git pull --rebase origin main
+          git push origin HEAD:main
