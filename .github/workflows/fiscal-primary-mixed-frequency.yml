@@ -1,0 +1,25 @@
+name: Primary balance mixed frequency evaluation
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Mixed frequency fiscal model comparison"]
+    types: [completed]
+permissions:
+  contents: write
+jobs:
+  evaluate:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install matplotlib==3.10.7
+      - run: python3 siga_short_term/scripts/primary_mixed_frequency.py --out siga_short_term/data/primary_mixed_frequency/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/primary_mixed_frequency/
+          git commit -m "Archive primary balance mixed frequency evaluation"
+          git pull --rebase origin main
+          git push origin HEAD:main
