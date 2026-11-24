@@ -1,0 +1,26 @@
+{
+  "status": "alternative_experimental_not_promoted",
+  "as_of": "2026-11-24",
+  "october_primary_brl_mn": 51918.582671048585,
+  "november": {
+    "previous_primary": 4527.613362014905,
+    "previous_revenue": 261252.82471276395,
+    "tax_pilot_revenue": 251437.44352953564,
+    "seasonal_revenue": 251347.37942277,
+    "sharing": 58921.96495819346,
+    "expense": 197803.2463925556,
+    "tax_pilot_primary": -5287.767821213405,
+    "seasonal_primary": -5377.831927979045
+  },
+  "selection": {
+    "tested": 9,
+    "selected": [
+      "r_iof"
+    ]
+  },
+  "limitations": [
+    "Four retrospective evaluation months per tested tax; model selection and evaluation share same sample.",
+    "CGU launch date not verified as cash date; same calendar day ignores business days and statutory payment calendar.",
+    "No independent prospective holdout; expense assumptions unchanged; no automatic promotion."
+  ]
+}

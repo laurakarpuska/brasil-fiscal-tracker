@@ -1,0 +1,3 @@
+# Tax pilot decision — 2026-11-24
+
+Workflow 45415558964 completed successfully. Eight of nine tested tax groups reject the partial ratio estimator under the predefined MAE gate. IOF alone passes, on four retrospective observations. Do not interpret as prospective validation. The alternative full-month primary is -5.288 BRL bn, versus prior hybrid 4.528; difference is entirely revenue. Keep both vintages and label the alternative experimental. Next test must align business days and statutory payment dates, distinguish missing coverage from zero, and use prospective archived snapshots. Do not fit to October or November published outcomes after forecast cutoff. No BCB revision is published here.
