@@ -1,0 +1,2553 @@
+{
+  "created_utc": "2026-11-24T13:28:51.453272+00:00",
+  "config_sha256": "608bf3a4281616d4423e2713e28d40d8fcb1e5631eabfce302bad596f77c208d",
+  "source_results": [
+    {
+      "id": "stn_paid_2026_09",
+      "requested_url": "https://www.tesourotransparente.gov.br/ckan/dataset/8675a0a4-31c5-4593-a24d-fb8e17376eca/resource/a3e4e64b-3378-4d9c-9ee2-f70e69614e53/download/limite-gastos-lc200set26.xlsx",
+      "period": "2026-09",
+      "catalog": "https://www.tesourotransparente.gov.br/ckan/dataset/despesas-e-transferencias-totais/resource/a3e4e64b-3378-4d9c-9ee2-f70e69614e53",
+      "role": "RTN fiscal mapping, value paid",
+      "started_at_utc": "2026-11-24T13:28:19.717908+00:00",
+      "transport": "direct_official_https",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "finished_at_utc": "2026-11-24T13:28:31.867044+00:00"
+    },
+    {
+      "id": "cgu_expense_2026_10",
+      "requested_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202610_Despesas.zip",
+      "period": "2026-10",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+      "role": "Independent monthly execution check",
+      "started_at_utc": "2026-11-24T13:28:34.867258+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202610_Despesas.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "7039179",
+        "Last-Modified": "Wed, 11 Nov 2026 00:52:00 GMT",
+        "ETag": "\"0486ed91d81878fee5cd0c1b1ffdd68e\""
+      },
+      "bytes": 7039179,
+      "schema": {
+        "members": [
+          {
+            "name": "202610_Despesas.csv",
+            "bytes": 59314623,
+            "compressed_bytes": 7039007
+          }
+        ],
+        "csv_headers": [
+          {
+            "member": "202610_Despesas.csv",
+            "encoding_header_only": "latin-1",
+            "delimiter": ";",
+            "columns": [
+              "Ano e mês do lançamento",
+              "Código Órgão Superior",
+              "Nome Órgão Superior",
+              "Código Órgão Subordinado",
+              "Nome Órgão Subordinado",
+              "Código Unidade Gestora",
+              "Nome Unidade Gestora",
+              "Código Gestão",
+              "Nome Gestão",
+              "Código Unidade Orçamentária",
+              "Nome Unidade Orçamentária",
+              "Código Função",
+              "Nome Função",
+              "Código Subfução",
+              "Nome Subfunção",
+              "Código Programa Orçamentário",
+              "Nome Programa Orçamentário",
+              "Código Ação",
+              "Nome Ação",
+              "Código Plano Orçamentário",
+              "Plano Orçamentário",
+              "Código Programa Governo",
+              "Nome Programa Governo",
+              "UF",
+              "Município",
+              "Código Subtítulo",
+              "Nome Subtítulo",
+              "Código Localizador",
+              "Nome Localizador",
+              "Sigla Localizador",
+              "Descrição Complementar Localizador",
+              "Código Autor Emenda",
+              "Nome Autor Emenda",
+              "Código Categoria Econômica",
+              "Nome Categoria Econômica",
+              "Código Grupo de Despesa",
+              "Nome Grupo de Despesa",
+              "Código Elemento de Despesa",
+              "Nome Elemento de Despesa",
+              "Código Modalidade da Despesa",
+              "Modalidade da Despesa",
+              "Valor Empenhado (R$)",
+              "Valor Liquidado (R$)",
+              "Valor Pago (R$)",
+              "Valor Restos a Pagar Inscritos (R$)",
+              "Valor Restos a Pagar Cancelado (R$)",
+              "Valor Restos a Pagar Pagos (R$)"
+            ]
+          }
+        ]
+      },
+      "sha256": "3b76a04403cd3b9b9a28537862f634657b7ef4d459151ec099e06db6aae7e9a0",
+      "file": "cgu_expense_2026_10.zip",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-11-24T13:28:35.776164+00:00"
+    },
+    {
+      "id": "cgu_expense_2026_11",
+      "requested_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202611_Despesas.zip",
+      "period": "2026-11",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+      "role": "Partial month; actual coverage must be verified",
+      "started_at_utc": "2026-11-24T13:28:38.776368+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202611_Despesas.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "6689663",
+        "Last-Modified": "Thu, 19 Nov 2026 23:10:01 GMT",
+        "ETag": "\"23d26b5b10c166c0bb66d8f1c808cbc2\""
+      },
+      "bytes": 6689663,
+      "schema": {
+        "members": [
+          {
+            "name": "202611_Despesas.csv",
+            "bytes": 53287519,
+            "compressed_bytes": 6689491
+          }
+        ],
+        "csv_headers": [
+          {
+            "member": "202611_Despesas.csv",
+            "encoding_header_only": "latin-1",
+            "delimiter": ";",
+            "columns": [
+              "Ano e mês do lançamento",
+              "Código Órgão Superior",
+              "Nome Órgão Superior",
+              "Código Órgão Subordinado",
+              "Nome Órgão Subordinado",
+              "Código Unidade Gestora",
+              "Nome Unidade Gestora",
+              "Código Gestão",
+              "Nome Gestão",
+              "Código Unidade Orçamentária",
+              "Nome Unidade Orçamentária",
+              "Código Função",
+              "Nome Função",
+              "Código Subfução",
+              "Nome Subfunção",
+              "Código Programa Orçamentário",
+              "Nome Programa Orçamentário",
+              "Código Ação",
+              "Nome Ação",
+              "Código Plano Orçamentário",
+              "Plano Orçamentário",
+              "Código Programa Governo",
+              "Nome Programa Governo",
+              "UF",
+              "Município",
+              "Código Subtítulo",
+              "Nome Subtítulo",
+              "Código Localizador",
+              "Nome Localizador",
+              "Sigla Localizador",
+              "Descrição Complementar Localizador",
+              "Código Autor Emenda",
+              "Nome Autor Emenda",
+              "Código Categoria Econômica",
+              "Nome Categoria Econômica",
+              "Código Grupo de Despesa",
+              "Nome Grupo de Despesa",
+              "Código Elemento de Despesa",
+              "Nome Elemento de Despesa",
+              "Código Modalidade da Despesa",
+              "Modalidade da Despesa",
+              "Valor Empenhado (R$)",
+              "Valor Liquidado (R$)",
+              "Valor Pago (R$)",
+              "Valor Restos a Pagar Inscritos (R$)",
+              "Valor Restos a Pagar Cancelado (R$)",
+              "Valor Restos a Pagar Pagos (R$)"
+            ]
+          }
+        ]
+      },
+      "sha256": "9c96a4bc3264e96c6c7fd0b3f457c6a2f67299e34bca39d83bb3e72f7eb9d772",
+      "file": "cgu_expense_2026_11.zip",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-11-24T13:28:38.949222+00:00"
+    },
+    {
+      "id": "cgu_revenue_2026",
+      "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/receitas/2026",
+      "period": "2026",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/receitas",
+      "role": "Independent revenue candidate; inspect date and definition",
+      "started_at_utc": "2026-11-24T13:28:41.949404+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "1748653",
+        "Last-Modified": "Tue, 24 Nov 2026 11:07:49 GMT",
+        "ETag": "\"b713e803ee244b6e7ffbd7829e475d72\""
+      },
+      "bytes": 1748653,
+      "schema": {
+        "members": [
+          {
+            "name": "2026_Receitas.csv",
+            "bytes": 48597450,
+            "compressed_bytes": 1748485
+          }
+        ],
+        "csv_headers": [
+          {
+            "member": "2026_Receitas.csv",
+            "encoding_header_only": "latin-1",
+            "delimiter": ";",
+            "columns": [
+              "CÓDIGO ÓRGÃO SUPERIOR",
+              "NOME ÓRGÃO SUPERIOR",
+              "CÓDIGO ÓRGÃO",
+              "NOME ÓRGÃO",
+              "CÓDIGO UNIDADE GESTORA",
+              "NOME UNIDADE GESTORA",
+              "CATEGORIA ECONÔMICA",
+              "ORIGEM RECEITA",
+              "ESPÉCIE RECEITA",
+              "DETALHAMENTO",
+              "VALOR PREVISTO ATUALIZADO",
+              "VALOR LANÇADO",
+              "VALOR REALIZADO",
+              "PERCENTUAL REALIZADO",
+              "DATA LANÇAMENTO",
+              "ANO EXERCÍCIO"
+            ]
+          }
+        ]
+      },
+      "sha256": "51a77095ed83bd2eb3592ecdccccf5d4bac1f75983c0a6a0e4ceeffe601417be",
+      "file": "cgu_revenue_2026.zip",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-11-24T13:28:44.474282+00:00"
+    },
+    {
+      "id": "stn_rtn_2026_09",
+      "requested_url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+      "period": "2026-09",
+      "catalog": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/9",
+      "role": "Full RTN 1.2 detailed revenue reference",
+      "started_at_utc": "2026-11-24T13:28:47.474470+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56116_1789206/anexos/29566_977289/serie_historica_set26.xlsx",
+      "headers": {
+        "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "Content-Length": "4329384",
+        "Last-Modified": "Thu, 29 Oct 2026 18:31:33 GMT",
+        "ETag": "\"0x8DF35EADBBB1EF9\""
+      },
+      "bytes": 4329384,
+      "schema": {
+        "members": [
+          {
+            "name": "[Content_Types].xml",
+            "bytes": 5073,
+            "compressed_bytes": 506
+          },
+          {
+            "name": "_rels/.rels",
+            "bytes": 737,
+            "compressed_bytes": 285
+          },
+          {
+            "name": "xl/workbook.xml",
+            "bytes": 4785,
+            "compressed_bytes": 1269
+          },
+          {
+            "name": "xl/_rels/workbook.xml.rels",
+            "bytes": 4403,
+            "compressed_bytes": 413
+          },
+          {
+            "name": "xl/worksheets/sheet1.xml",
+            "bytes": 8361,
+            "compressed_bytes": 2374
+          },
+          {
+            "name": "xl/worksheets/sheet2.xml",
+            "bytes": 1150838,
+            "compressed_bytes": 286512
+          },
+          {
+            "name": "xl/worksheets/sheet3.xml",
+            "bytes": 1186683,
+            "compressed_bytes": 317380
+          },
+          {
+            "name": "xl/worksheets/sheet4.xml",
+            "bytes": 2631839,
+            "compressed_bytes": 596563
+          },
+          {
+            "name": "xl/worksheets/sheet5.xml",
+            "bytes": 2690168,
+            "compressed_bytes": 657528
+          },
+          {
+            "name": "xl/worksheets/sheet6.xml",
+            "bytes": 2704363,
+            "compressed_bytes": 657728
+          },
+          {
+            "name": "xl/worksheets/sheet7.xml",
+            "bytes": 788755,
+            "compressed_bytes": 179452
+          },
+          {
+            "name": "xl/worksheets/sheet8.xml",
+            "bytes": 818183,
+            "compressed_bytes": 202503
+          },
+          {
+            "name": "xl/worksheets/sheet9.xml",
+            "bytes": 589309,
+            "compressed_bytes": 165713
+          },
+          {
+            "name": "xl/worksheets/sheet10.xml",
+            "bytes": 608840,
+            "compressed_bytes": 172322
+          },
+          {
+            "name": "xl/worksheets/sheet11.xml",
+            "bytes": 1183359,
+            "compressed_bytes": 274338
+          },
+          {
+            "name": "xl/worksheets/sheet12.xml",
+            "bytes": 1217865,
+            "compressed_bytes": 310688
+          },
+          {
+            "name": "xl/worksheets/sheet13.xml",
+            "bytes": 69743,
+            "compressed_bytes": 17732
+          },
+          {
+            "name": "xl/worksheets/sheet14.xml",
+            "bytes": 105574,
+            "compressed_bytes": 27671
+          },
+          {
+            "name": "xl/worksheets/sheet15.xml",
+            "bytes": 116041,
+            "compressed_bytes": 30019
+          },
+          {
+            "name": "xl/worksheets/sheet16.xml",
+            "bytes": 239504,
+            "compressed_bytes": 58437
+          },
+          {
+            "name": "xl/worksheets/sheet17.xml",
+            "bytes": 257817,
+            "compressed_bytes": 63342
+          },
+          {
+            "name": "xl/worksheets/sheet18.xml",
+            "bytes": 77717,
+            "compressed_bytes": 19040
+          },
+          {
+            "name": "xl/worksheets/sheet19.xml",
+            "bytes": 84434,
+            "compressed_bytes": 21180
+          },
+          {
+            "name": "xl/worksheets/sheet20.xml",
+            "bytes": 57876,
+            "compressed_bytes": 15758
+          },
+          {
+            "name": "xl/worksheets/sheet21.xml",
+            "bytes": 62436,
+            "compressed_bytes": 16375
+          },
+          {
+            "name": "xl/worksheets/sheet22.xml",
+            "bytes": 109451,
+            "compressed_bytes": 27597
+          },
+          {
+            "name": "xl/worksheets/sheet23.xml",
+            "bytes": 117134,
+            "compressed_bytes": 30742
+          },
+          {
+            "name": "xl/worksheets/sheet24.xml",
+            "bytes": 160214,
+            "compressed_bytes": 40433
+          },
+          {
+            "name": "xl/worksheets/sheet25.xml",
+            "bytes": 89413,
+            "compressed_bytes": 22542
+          },
+          {
+            "name": "xl/worksheets/sheet26.xml",
+            "bytes": 159130,
+            "compressed_bytes": 43462
+          },
+          {
+            "name": "xl/worksheets/sheet27.xml",
+            "bytes": 85373,
+            "compressed_bytes": 21806
+          },
+          {
+            "name": "xl/theme/theme1.xml",
+            "bytes": 7127,
+            "compressed_bytes": 1661
+          },
+          {
+            "name": "xl/styles.xml",
+            "bytes": 99191,
+            "compressed_bytes": 7532
+          },
+          {
+            "name": "xl/sharedStrings.xml",
+            "bytes": 79069,
+            "compressed_bytes": 15625
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet19.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet20.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet21.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet23.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet24.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet25.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet26.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet27.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/webextensions/_rels/taskpanes.xml.rels",
+            "bytes": 284,
+            "compressed_bytes": 192
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet17.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet5.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/webextensions/taskpanes.xml",
+            "bytes": 368,
+            "compressed_bytes": 241
+          },
+          {
+            "name": "xl/webextensions/webextension1.xml",
+            "bytes": 2030,
+            "compressed_bytes": 584
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet1.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 193
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet2.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet3.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet4.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet6.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet7.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet8.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet9.xml.rels",
+            "bytes": 322,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet11.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 194
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet12.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet13.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet14.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet15.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet16.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet18.xml.rels",
+            "bytes": 323,
+            "compressed_bytes": 195
+          },
+          {
+            "name": "xl/printerSettings/printerSettings1.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings2.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings3.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings4.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings5.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings6.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings7.bin",
+            "bytes": 220,
+            "compressed_bytes": 69
+          },
+          {
+            "name": "xl/printerSettings/printerSettings8.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings9.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings10.bin",
+            "bytes": 220,
+            "compressed_bytes": 69
+          },
+          {
+            "name": "xl/printerSettings/printerSettings15.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings16.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "docProps/core.xml",
+            "bytes": 593,
+            "compressed_bytes": 320
+          },
+          {
+            "name": "docProps/app.xml",
+            "bytes": 2486,
+            "compressed_bytes": 624
+          },
+          {
+            "name": "xl/printerSettings/printerSettings13.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings14.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings12.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings17.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings18.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings19.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings20.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings11.bin",
+            "bytes": 220,
+            "compressed_bytes": 74
+          },
+          {
+            "name": "xl/printerSettings/printerSettings21.bin",
+            "bytes": 220,
+            "compressed_bytes": 69
+          },
+          {
+            "name": "xl/printerSettings/printerSettings22.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings23.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings24.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          },
+          {
+            "name": "xl/printerSettings/printerSettings25.bin",
+            "bytes": 220,
+            "compressed_bytes": 71
+          }
+        ],
+        "sheets": [
+          {
+            "name": "Índice",
+            "sheet_id": "94"
+          },
+          {
+            "name": "1.1",
+            "sheet_id": "112"
+          },
+          {
+            "name": "1.1-A",
+            "sheet_id": "116"
+          },
+          {
+            "name": "1.2",
+            "sheet_id": "45"
+          },
+          {
+            "name": "1.2-A",
+            "sheet_id": "52"
+          },
+          {
+            "name": "1.2-B",
+            "sheet_id": "111"
+          },
+          {
+            "name": "1.3",
+            "sheet_id": "20"
+          },
+          {
+            "name": "1.3-A",
+            "sheet_id": "21"
+          },
+          {
+            "name": "1.4",
+            "sheet_id": "132"
+          },
+          {
+            "name": "1.4-A",
+            "sheet_id": "133"
+          },
+          {
+            "name": "1.5",
+            "sheet_id": "101"
+          },
+          {
+            "name": "1.5-A",
+            "sheet_id": "107"
+          },
+          {
+            "name": "1.6",
+            "sheet_id": "140"
+          },
+          {
+            "name": "2.1",
+            "sheet_id": "113"
+          },
+          {
+            "name": "2.1-A",
+            "sheet_id": "117"
+          },
+          {
+            "name": "2.2",
+            "sheet_id": "35"
+          },
+          {
+            "name": "2.2-A",
+            "sheet_id": "53"
+          },
+          {
+            "name": "2.3",
+            "sheet_id": "60"
+          },
+          {
+            "name": "2.3-A",
+            "sheet_id": "61"
+          },
+          {
+            "name": "2.4",
+            "sheet_id": "134"
+          },
+          {
+            "name": "2.4-A",
+            "sheet_id": "135"
+          },
+          {
+            "name": "2.5",
+            "sheet_id": "30"
+          },
+          {
+            "name": "2.5-A",
+            "sheet_id": "50"
+          },
+          {
+            "name": "3.1",
+            "sheet_id": "97"
+          },
+          {
+            "name": "3.2",
+            "sheet_id": "99"
+          },
+          {
+            "name": "4.1",
+            "sheet_id": "129"
+          },
+          {
+            "name": "4.2",
+            "sheet_id": "130"
+          }
+        ],
+        "worksheet_schema_preview": [
+          {
+            "member": "xl/worksheets/sheet1.xml",
+            "first_five_text_rows": [
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Séries Históricas"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": []
+              },
+              {
+                "row": "4",
+                "text_cells": [
+                  {
+                    "cell": "A4",
+                    "text": "1."
+                  },
+                  {
+                    "cell": "B4",
+                    "text": "Resultado Fiscal do Governo Central - Dados Mensais"
+                  }
+                ]
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "1.1."
+                  },
+                  {
+                    "cell": "B5",
+                    "text": "Resultado Primário do Governo Central - Mensal - Resumida - Valores Correntes"
+                  }
+                ]
+              },
+              {
+                "row": "6",
+                "text_cells": [
+                  {
+                    "cell": "A6",
+                    "text": "1.1-A"
+                  },
+                  {
+                    "cell": "B6",
+                    "text": "Resultado Primário do Governo Central - Mensal - Resumida - Valores Constantes (IPCA)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet2.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.1. Resultado Primário do Governo Central - Brasil - Mensal - Resumida"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet3.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.1-A Resultado Primário do Governo Central - Brasil - Mensal - Resumida"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores de Set/2026 - IPCA"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet4.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.2. Resultado Primário do Governo Central - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet5.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.2-A Resultado Primário do Governo Central - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores de Set/2026 - IPCA"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet6.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.2-B Resultado Primário do Governo Central - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores de Set/2026 - IPCA - Acumulado em 12 meses"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet7.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.3. Investimento do Governo Central 1/ - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Investimento por Grupo de Despesa (GND) e Função "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet8.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.3-A Investimento do Governo Central 1/ - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores de Set/2026 - IPCA"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Investimento por Grupo de Despesa (GND) e Função "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet9.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.4. Custeio Administrativo do Governo Central 1/ - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Custeio Administrativo por Grupo e Item"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet10.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.4 - A Custeio Administrativo do Governo Central 1/ - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores de Set/2026 - IPCA"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Custeio Administrativo por Grupo e Item"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet11.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.5. Transferências e despesas primárias do Governo Central apuradas pelo critério de \"valor pago\" 1/ - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet12.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.5-A Transferências e despesas primárias do Governo Central apuradas pelo critério de \"valor pago\" 1/ - Brasil - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores de Set/2026 - IPCA"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet13.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 1.6. Receita Líquida Ajustada - Lei Complementar 200/2023 - Mensal"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet14.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.1 Resultado Primário do Governo Central - Brasil - Anual - Resumida"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet15.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.1-A Resultado Primário do Governo Central - Brasil - Anual - Resumido"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "% do PIB"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet16.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.2 Resultado Primário do Governo Central - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet17.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.2-A Resultado Primário do Governo Central - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "% do PIB"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet18.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.3. Investimento do Governo Central 1/ - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Investimento por Grupo de Despesa (GND) e Função "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet19.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.3-A Investimento do Governo Central 1/ - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "% do PIB"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Investimento por Grupo de Despesa (GND) e Função "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet20.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.4. Custeio Administrativo do Governo Central 1/ - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Custeio Administrativo por Grupo e Item"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet21.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.4 - A Custeio Administrativo do Governo Central 1/ - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "% do PIB"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Custeio Administrativo por Grupo e Item"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet22.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.5 Transferências e despesas primárias do Governo Central apuradas pelo critério de \"valor pago\" 1/ - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet23.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 2.5-A Transferências e despesas primárias do Governo Central apuradas pelo critério de \"valor pago\" 1/ - Brasil - Anual"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "% do PIB"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet24.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 3.1. Resultado Primário do Governo Central - Brasil"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores a preços correntes, exceto se indicado \"real\" (atualização pelo IPCA)"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  },
+                  {
+                    "cell": "B5",
+                    "text": "Setembro"
+                  },
+                  {
+                    "cell": "D5",
+                    "text": "Variação Nominal"
+                  },
+                  {
+                    "cell": "F5",
+                    "text": "Variação Real"
+                  },
+                  {
+                    "cell": "H5",
+                    "text": "Acumulado Jan-Set"
+                  },
+                  {
+                    "cell": "J5",
+                    "text": "Variação Nominal"
+                  },
+                  {
+                    "cell": "L5",
+                    "text": "Variação Real"
+                  },
+                  {
+                    "cell": "N5",
+                    "text": "Acumulado 12 meses (Real)"
+                  },
+                  {
+                    "cell": "P5",
+                    "text": "Variação Real"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet25.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 3.2. Transferências e despesas primárias - critério \"valor pago\" - Brasil"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores a preços correntes, exceto se indicado \"real\" (atualização pelo IPCA)"
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  },
+                  {
+                    "cell": "B5",
+                    "text": "Setembro"
+                  },
+                  {
+                    "cell": "D5",
+                    "text": "Variação Nominal"
+                  },
+                  {
+                    "cell": "F5",
+                    "text": "Variação Real"
+                  },
+                  {
+                    "cell": "H5",
+                    "text": "Acumulado Jan-Set"
+                  },
+                  {
+                    "cell": "J5",
+                    "text": "Variação Nominal"
+                  },
+                  {
+                    "cell": "L5",
+                    "text": "Variação Real"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet26.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 4.1. Demonstrativo de Operações do Governo Central Orçamentário - Metodologia Manual de Estatísticas de Finanças Públicas 2014 - Brasil - Trimestral"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "4",
+                "text_cells": []
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Governo Central Orçamentário 1/"
+                  },
+                  {
+                    "cell": "C5",
+                    "text": "2006-I"
+                  },
+                  {
+                    "cell": "D5",
+                    "text": "2006-II"
+                  },
+                  {
+                    "cell": "E5",
+                    "text": "2006-III"
+                  },
+                  {
+                    "cell": "F5",
+                    "text": "2006-IV"
+                  },
+                  {
+                    "cell": "G5",
+                    "text": "2007-I"
+                  },
+                  {
+                    "cell": "H5",
+                    "text": "2007-II"
+                  },
+                  {
+                    "cell": "I5",
+                    "text": "2007-III"
+                  },
+                  {
+                    "cell": "J5",
+                    "text": "2007-IV"
+                  },
+                  {
+                    "cell": "K5",
+                    "text": "2008-I"
+                  },
+                  {
+                    "cell": "L5",
+                    "text": "2008-II"
+                  },
+                  {
+                    "cell": "M5",
+                    "text": "2008-III"
+                  },
+                  {
+                    "cell": "N5",
+                    "text": "2008-IV"
+                  },
+                  {
+                    "cell": "O5",
+                    "text": "2009-I"
+                  },
+                  {
+                    "cell": "P5",
+                    "text": "2009-II"
+                  },
+                  {
+                    "cell": "Q5",
+                    "text": "2009-III"
+                  },
+                  {
+                    "cell": "R5",
+                    "text": "2009-IV"
+                  },
+                  {
+                    "cell": "S5",
+                    "text": "2010-I"
+                  },
+                  {
+                    "cell": "T5",
+                    "text": "2010-II"
+                  },
+                  {
+                    "cell": "U5",
+                    "text": "2010-III"
+                  },
+                  {
+                    "cell": "V5",
+                    "text": "2010-IV"
+                  },
+                  {
+                    "cell": "W5",
+                    "text": "2011-I"
+                  },
+                  {
+                    "cell": "X5",
+                    "text": "2011-II"
+                  },
+                  {
+                    "cell": "Y5",
+                    "text": "2011-III"
+                  },
+                  {
+                    "cell": "Z5",
+                    "text": "2011-IV"
+                  },
+                  {
+                    "cell": "AA5",
+                    "text": "2012-I"
+                  },
+                  {
+                    "cell": "AB5",
+                    "text": "2012-II"
+                  },
+                  {
+                    "cell": "AC5",
+                    "text": "2012-III"
+                  },
+                  {
+                    "cell": "AD5",
+                    "text": "2012-IV"
+                  },
+                  {
+                    "cell": "AE5",
+                    "text": "2013-I"
+                  },
+                  {
+                    "cell": "AF5",
+                    "text": "2013-II"
+                  },
+                  {
+                    "cell": "AG5",
+                    "text": "2013-III"
+                  },
+                  {
+                    "cell": "AH5",
+                    "text": "2013-IV"
+                  },
+                  {
+                    "cell": "AI5",
+                    "text": "2014-I"
+                  },
+                  {
+                    "cell": "AJ5",
+                    "text": "2014-II"
+                  },
+                  {
+                    "cell": "AK5",
+                    "text": "2014-III"
+                  },
+                  {
+                    "cell": "AL5",
+                    "text": "2014-IV"
+                  },
+                  {
+                    "cell": "AM5",
+                    "text": "2015-I"
+                  },
+                  {
+                    "cell": "AN5",
+                    "text": "2015-II"
+                  },
+                  {
+                    "cell": "AO5",
+                    "text": "2015-III"
+                  },
+                  {
+                    "cell": "AP5",
+                    "text": "2015-IV"
+                  },
+                  {
+                    "cell": "AQ5",
+                    "text": "2016-I"
+                  },
+                  {
+                    "cell": "AR5",
+                    "text": "2016-II"
+                  },
+                  {
+                    "cell": "AS5",
+                    "text": "2016-III"
+                  },
+                  {
+                    "cell": "AT5",
+                    "text": "2016-IV"
+                  },
+                  {
+                    "cell": "AU5",
+                    "text": "2017-I"
+                  },
+                  {
+                    "cell": "AV5",
+                    "text": "2017-II"
+                  },
+                  {
+                    "cell": "AW5",
+                    "text": "2017-III"
+                  },
+                  {
+                    "cell": "AX5",
+                    "text": "2017-IV"
+                  },
+                  {
+                    "cell": "AY5",
+                    "text": "2018-I"
+                  },
+                  {
+                    "cell": "AZ5",
+                    "text": "2018-II"
+                  },
+                  {
+                    "cell": "BA5",
+                    "text": "2018-III"
+                  },
+                  {
+                    "cell": "BB5",
+                    "text": "2018-IV"
+                  },
+                  {
+                    "cell": "BC5",
+                    "text": "2019-I"
+                  },
+                  {
+                    "cell": "BD5",
+                    "text": "2019-II"
+                  },
+                  {
+                    "cell": "BE5",
+                    "text": "2019-III"
+                  },
+                  {
+                    "cell": "BF5",
+                    "text": "2019-IV"
+                  },
+                  {
+                    "cell": "BG5",
+                    "text": "2020-I"
+                  },
+                  {
+                    "cell": "BH5",
+                    "text": "2020-II"
+                  },
+                  {
+                    "cell": "BI5",
+                    "text": "2020-III"
+                  },
+                  {
+                    "cell": "BJ5",
+                    "text": "2020-IV"
+                  },
+                  {
+                    "cell": "BK5",
+                    "text": "2021-I"
+                  },
+                  {
+                    "cell": "BL5",
+                    "text": "2021-II"
+                  },
+                  {
+                    "cell": "BM5",
+                    "text": "2021-III"
+                  },
+                  {
+                    "cell": "BN5",
+                    "text": "2021-IV"
+                  },
+                  {
+                    "cell": "BO5",
+                    "text": "2022-I"
+                  },
+                  {
+                    "cell": "BP5",
+                    "text": "2022-II"
+                  },
+                  {
+                    "cell": "BQ5",
+                    "text": "2022-III"
+                  },
+                  {
+                    "cell": "BR5",
+                    "text": "2022-IV"
+                  },
+                  {
+                    "cell": "BS5",
+                    "text": "2023-I"
+                  },
+                  {
+                    "cell": "BT5",
+                    "text": "2023-II"
+                  },
+                  {
+                    "cell": "BU5",
+                    "text": "2023-III"
+                  },
+                  {
+                    "cell": "BV5",
+                    "text": "2023-IV"
+                  },
+                  {
+                    "cell": "BW5",
+                    "text": "2024-I"
+                  },
+                  {
+                    "cell": "BX5",
+                    "text": "2024-II"
+                  },
+                  {
+                    "cell": "BY5",
+                    "text": "2024-III"
+                  },
+                  {
+                    "cell": "BZ5",
+                    "text": "2024-IV"
+                  },
+                  {
+                    "cell": "CA5",
+                    "text": "2025-I"
+                  },
+                  {
+                    "cell": "CB5",
+                    "text": "2025-II"
+                  },
+                  {
+                    "cell": "CC5",
+                    "text": "2025-III"
+                  },
+                  {
+                    "cell": "CD5",
+                    "text": "2025-IV"
+                  },
+                  {
+                    "cell": "CE5",
+                    "text": "2026-I"
+                  },
+                  {
+                    "cell": "CF5",
+                    "text": "2026-II"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "member": "xl/worksheets/sheet27.xml",
+            "first_five_text_rows": [
+              {
+                "row": "1",
+                "text_cells": [
+                  {
+                    "cell": "A1",
+                    "text": "Voltar"
+                  }
+                ]
+              },
+              {
+                "row": "2",
+                "text_cells": [
+                  {
+                    "cell": "A2",
+                    "text": "Tabela 4.2. Conciliação do Resultado Primário do RTN e o Resultado de Operações do Governo Central Orçamentário (GCO) - Trimestral"
+                  }
+                ]
+              },
+              {
+                "row": "3",
+                "text_cells": [
+                  {
+                    "cell": "A3",
+                    "text": "R$ Milhões - Valores Correntes "
+                  }
+                ]
+              },
+              {
+                "row": "5",
+                "text_cells": [
+                  {
+                    "cell": "A5",
+                    "text": "Discriminação"
+                  },
+                  {
+                    "cell": "C5",
+                    "text": "2020-I"
+                  },
+                  {
+                    "cell": "D5",
+                    "text": "2020-II"
+                  },
+                  {
+                    "cell": "E5",
+                    "text": "2020-III"
+                  },
+                  {
+                    "cell": "F5",
+                    "text": "2020-IV"
+                  },
+                  {
+                    "cell": "G5",
+                    "text": "2021-I"
+                  },
+                  {
+                    "cell": "H5",
+                    "text": "2021-II"
+                  },
+                  {
+                    "cell": "I5",
+                    "text": "2021-III"
+                  },
+                  {
+                    "cell": "J5",
+                    "text": "2021-IV"
+                  },
+                  {
+                    "cell": "K5",
+                    "text": "2022-I"
+                  },
+                  {
+                    "cell": "L5",
+                    "text": "2022-II"
+                  },
+                  {
+                    "cell": "M5",
+                    "text": "2022-III"
+                  },
+                  {
+                    "cell": "N5",
+                    "text": "2022-IV"
+                  },
+                  {
+                    "cell": "O5",
+                    "text": "2023-I"
+                  },
+                  {
+                    "cell": "P5",
+                    "text": "2023-II"
+                  },
+                  {
+                    "cell": "Q5",
+                    "text": "2023-III"
+                  },
+                  {
+                    "cell": "R5",
+                    "text": "2023-IV"
+                  },
+                  {
+                    "cell": "S5",
+                    "text": "2024-I"
+                  },
+                  {
+                    "cell": "T5",
+                    "text": "2024-II"
+                  },
+                  {
+                    "cell": "U5",
+                    "text": "2024-III"
+                  },
+                  {
+                    "cell": "V5",
+                    "text": "2024-IV"
+                  },
+                  {
+                    "cell": "W5",
+                    "text": "2025-I"
+                  },
+                  {
+                    "cell": "X5",
+                    "text": "2025-II"
+                  },
+                  {
+                    "cell": "Y5",
+                    "text": "2025-III"
+                  },
+                  {
+                    "cell": "Z5",
+                    "text": "2025-IV"
+                  },
+                  {
+                    "cell": "AA5",
+                    "text": "2026-I"
+                  },
+                  {
+                    "cell": "AB5",
+                    "text": "2026-II"
+                  }
+                ]
+              },
+              {
+                "row": "6",
+                "text_cells": [
+                  {
+                    "cell": "B6",
+                    "text": "Receita"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sha256": "8eb4abf01278d083b17d3bd4d381173416bd11965394d22afdd63294207aaab4",
+      "file": "stn_rtn_2026_09.xlsx",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-11-24T13:28:51.453172+00:00"
+    }
+  ],
+  "status": "acquisition_only_no_fiscal_estimate"
+}

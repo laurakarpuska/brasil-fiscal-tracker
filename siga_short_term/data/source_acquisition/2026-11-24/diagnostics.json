@@ -1,0 +1,130 @@
+{
+  "source_workflow_run_id": 45403745950,
+  "status": "source_diagnostics_and_rtn_reference_not_forecast",
+  "expense_october": {
+    "rows": 69828,
+    "months": {
+      "2026/10": 69828
+    },
+    "gnd_groups": 6,
+    "limitations": "No EOF, original RAP year, source or sphere fields; GND alone is not a primary classifier."
+  },
+  "expense_november": {
+    "rows": 62471,
+    "months": {
+      "2026/11": 62471
+    },
+    "gnd_groups": 6,
+    "limitations": "No EOF, original RAP year, source or sphere fields; GND alone is not a primary classifier."
+  },
+  "revenue_cgu": {
+    "rows": 150847,
+    "first_launch": "2026-01-01",
+    "last_launch": "2026-11-19",
+    "exercise": {
+      "2026": 150847
+    },
+    "negative_realized_rows": 3720,
+    "limitations": "DATA LANÇAMENTO not yet verified as effective cash date; realized revenue includes financing and intra-budget flows. No EOF/primary indicator; no gross/deductions decomposition."
+  },
+  "revenue_rtn": {
+    "months": 357,
+    "first": "1997-01",
+    "last": "2026-09",
+    "rubrics": 14,
+    "identities": 1071,
+    "max_error_brl_mn": "6.0299797E-11",
+    "source_sheet": "1.2",
+    "group_rows": {
+      "r_irpj": [
+        17
+      ],
+      "r_irpf": [
+        16
+      ],
+      "r_irrf": [
+        18
+      ],
+      "r_csll": [
+        26
+      ],
+      "r_pis_cofins": [
+        24,
+        25
+      ],
+      "r_ipi": [
+        9
+      ],
+      "r_iof": [
+        23
+      ],
+      "r_trade": [
+        8
+      ],
+      "r_rfb_other": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "r_rgps": [
+        31
+      ],
+      "r_royalties": [
+        47
+      ],
+      "r_dividends": [
+        36
+      ],
+      "r_concessions": [
+        35
+      ],
+      "r_non_rfb_other": [
+        46,
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    "labels": {
+      "6": "1. RECEITA TOTAL 1/",
+      "7": "1.1 -  Receita Administrada pela RFB",
+      "8": "1.1.01    Imposto sobre a Importação",
+      "9": "1.1.02    IPI",
+      "16": "1.1.03.1  I.R. - Pessoa Física",
+      "17": "1.1.03.2  I.R. - Pessoa Jurídica",
+      "18": "1.1.03.3  I.R. - Retido na fonte",
+      "23": "1.1.04    IOF",
+      "24": "1.1.05    Cofins",
+      "25": "1.1.06    PIS/Pasep",
+      "26": "1.1.07    CSLL",
+      "27": "1.1.08    CPMF",
+      "28": "1.1.09    CIDE - Combustíveis",
+      "29": "1.1.10  Outras Receitas Administradas pela RFB",
+      "30": "1.2 -  Incentivos Fiscais",
+      "31": "1.3 -  Arrecadação Líquida para o RGPS",
+      "34": "1.4 -  Receitas Não Administradas pela RFB",
+      "35": "1.4.1  Concessões e Permissões",
+      "36": "1.4.2  Dividendos e Participações",
+      "46": "1.4.3  Contr. Plano de Seguridade Social do Servidor",
+      "47": "1.4.4  Receitas de Exploração de Recursos Naturais",
+      "48": "1.4.5  Receitas Próprias (fontes 50, 81 e 82)",
+      "49": "1.4.6  Contribuição do Salário Educação",
+      "50": "1.4.7  Complemento para o FGTS (LC nº 110/01)",
+      "51": "1.4.8  Demais Receitas Não Administradas pela RFB"
+    },
+    "limitations": "r_trade is separately reported import tax; any export taxes embedded in other RFB remain there; r_rfb_other includes signed incentives. No allocation of aggregates by assumed shares."
+  },
+  "files": {
+    "acquisition_manifest.json": "7cdf638be87e80c7eea98f5dbf4691e723639a4ffb157a854da29f5af75162d4",
+    "expense_2026_10_gnd.csv": "5611a13d9f3cf736582c9c2cf23a61ae8d82de454c69090f01cdd4daba895e21",
+    "expense_2026_11_gnd.csv": "ca482aefa0ba43db82eba8c448049f957af45730f0804ed83466a4743b963ef6",
+    "raw/cgu_expense_2026_10.zip": "3b76a04403cd3b9b9a28537862f634657b7ef4d459151ec099e06db6aae7e9a0",
+    "raw/cgu_expense_2026_11.zip": "9c96a4bc3264e96c6c7fd0b3f457c6a2f67299e34bca39d83bb3e72f7eb9d772",
+    "raw/cgu_revenue_2026.zip": "51a77095ed83bd2eb3592ecdccccf5d4bac1f75983c0a6a0e4ceeffe601417be",
+    "raw/stn_rtn_2026_09.xlsx": "8eb4abf01278d083b17d3bd4d381173416bd11965394d22afdd63294207aaab4",
+    "revenue_cgu_2026_daily_by_category.csv": "c366de35b3984864373bbd80a522e4f1c0753dd4ffeae31eaae19011486c6937",
+    "revenue_rtn_14_rubrics.csv": "6db0dfce5adbd239e05c00034175fbc7b29f32f73d0f5a47655c1adfbcdb6f4a"
+  }
+}
