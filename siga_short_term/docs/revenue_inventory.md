@@ -1,0 +1,2 @@
+# Revenue detail inventory
+Extract exact CGU category/origin/species/detail combinations and daily signed cents from original ZIP. Retain negative values and reconcile totals. No tax classification is inferred from truncated labels; review inventory before mapping to RTN. Launch date is not certified cash date. Run python3 siga_short_term/scripts/inventory_cgu_revenue.py SOURCE.zip NEW_OUTPUT. Workflow freezes November 24 source only; later vintages use same CLI. No forecast change.
