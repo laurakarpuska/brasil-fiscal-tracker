@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "notes": "Official public aggregate fiscal files; no credential needed. Candidate URL for CGU revenue annual is unverified and must return a valid ZIP, not HTML. No automatic use as SIGA substitute.",
+  "sources": [
+    {
+      "id": "stn_paid_2026_09",
+      "type": "xlsx",
+      "period": "2026-09",
+      "required": true,
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/8675a0a4-31c5-4593-a24d-fb8e17376eca/resource/a3e4e64b-3378-4d9c-9ee2-f70e69614e53/download/limite-gastos-lc200set26.xlsx",
+      "catalog": "https://www.tesourotransparente.gov.br/ckan/dataset/despesas-e-transferencias-totais/resource/a3e4e64b-3378-4d9c-9ee2-f70e69614e53",
+      "role": "RTN fiscal mapping, value paid"
+    },
+    {
+      "id": "cgu_expense_2026_10",
+      "type": "zip",
+      "period": "2026-10",
+      "required": false,
+      "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202610_Despesas.zip",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+      "role": "Independent monthly execution check"
+    },
+    {
+      "id": "cgu_expense_2026_11",
+      "type": "zip",
+      "period": "2026-11",
+      "required": false,
+      "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202611_Despesas.zip",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+      "role": "Partial month; actual coverage must be verified"
+    },
+    {
+      "id": "cgu_revenue_2026",
+      "type": "zip",
+      "period": "2026",
+      "required": false,
+      "url": "https://portaldatransparencia.gov.br/download-de-dados/receitas/2026",
+      "url_status": "candidate_not_verified",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/receitas",
+      "role": "Independent revenue candidate; inspect date and definition"
+    },
+    {
+      "id": "stn_rtn_2026_09",
+      "type": "xlsx",
+      "period": "2026-09",
+      "required": false,
+      "url": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/29566",
+      "catalog": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/9",
+      "role": "Full RTN 1.2 detailed revenue reference"
+    }
+  ]
+}

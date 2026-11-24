@@ -1,0 +1,27 @@
+name: Acquire public fiscal source files
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/acquire-fiscal-sources.yml'
+      - 'siga_short_term/scripts/acquire_fiscal_sources.py'
+      - 'siga_short_term/config/acquisition_probe_2026-11-24.json'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and inspect public official sources
+        run: |
+          python3 siga_short_term/scripts/acquire_fiscal_sources.py --config siga_short_term/config/acquisition_probe_2026-11-24.json --out fiscal-acquisition
+      - name: Preserve acquired originals and manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fiscal-source-acquisition-${{ github.run_id }}
+          path: fiscal-acquisition/
+          if-no-files-found: warn
+          retention-days: 30
