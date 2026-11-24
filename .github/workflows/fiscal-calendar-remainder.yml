@@ -1,0 +1,22 @@
+name: Evaluate calendar remainder revenue model
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-calendar-remainder.yml'
+      - 'siga_short_term/scripts/calendar_remainder_pilot.py'
+permissions:
+  contents: write
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 siga_short_term/scripts/calendar_remainder_pilot.py --out siga_short_term/data/calendar_remainder/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/calendar_remainder/
+          git commit -m "Archive calendar remainder model evaluation"
+          git pull --rebase origin main
+          git push origin HEAD:main
