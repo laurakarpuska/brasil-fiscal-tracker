@@ -1,0 +1,2 @@
+# Historical expansion
+Probe 2010–2022 annual CGU revenue archives. Preserve original ZIP and signed daily detail; quarantine undated rows separately with absolute amounts, never assign fabricated dates. Coverage and classification must be audited before pooling. Historical revised dates are not vintages. Expense payment-date history and contemporaneous event registry remain separate blockers; monthly expense files do not provide weekly observations. Freeze model specifications until coverage audit.
