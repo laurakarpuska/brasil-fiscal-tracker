@@ -42,3 +42,13 @@ Despesa primária ampla Siga inclui transferências ainda não conciliadas: é i
 Manter bases e versões separadas. Não concatenar Ipea tratado com Siga direto nem preencher classificações ausentes com RTN. Histórico revisado permite avaliação retrospectiva, mas não reconstrói a informação disponível no passado.
 
 Nenhuma atualização automática foi agendada. Os cenários anuais dos demais módulos permanecem independentes deste exercício.
+
+## Incremento 24/11/2026 — aquisição histórica granular e eventos
+
+O README já registra motor de 39 rubricas e referência histórica com teste de 36 meses; isso não certifica execução granular real. Prioridade operacional: adquirir receita anual por natureza antes de ampliar modelos. Lote piloto 2026 e depois 2025, 2024, 2023, retrocedendo até 2010 e, se compatível, 2004. Para cada ano usar Receita Execução, mês, esfera, ID primário, natureza, UO, fonte, bruta, dedução assinada e líquida; registrar nomes nativos efetivamente disponíveis. Repetir controle agregado independente no mesmo corte. Não presumir que códigos ou dimensões são estáveis entre anos. Dividir consultas grandes por período, sem sobreposição de chaves; preservar originais, manifesto e hashes. Validar identidade bruta + dedução = líquida e reconciliação em centavos. Não preencher lacunas com RTN.
+
+Fontes auxiliares para validação (não substitutos silenciosos do SIGA): [manual oficial SIGA](https://www12.senado.leg.br/orcamento/documentos/precisa-de-ajuda/apostila-completa-siga-brasil), [catálogo Tesouro](https://www.tesourotransparente.gov.br/ckan/) com dividendos, transferências constitucionais e despesas mensais desde 2008. Acesso especialista com consultas persistentes pode facilitar atualização; acesso ainda não testado nesta rodada.
+
+Camada de eventos: cada registro deve ter event_id, revision_id, published_on, source_url, target_month, rubric_id, amount_brl (nulo se desconhecido), status (announced/scheduled/paid/cancelled), supersedes, scope e evidence. Na origem de previsão usar apenas revisões publicadas até o corte. Ajustar somente o restante não observado de uma rubrica e deduzir a parcela já incorporada no benchmark; não somar anúncio e pagamento. Precatórios de março/2026 são caso piloto a verificar em fontes primárias, sem promover datas ou valores da conversa a dados certificados. Comparar erros em amostra comum com e sem eventos, separando histórico revisado de vintage real.
+
+Status desta rodada: documentação e identificação de fontes; nenhum novo export granular obtido, nenhum backtest executado. Próximo gate: export piloto 2026 com controles e auditoria de cobertura. Manter AGENDA e README sincronizados a cada entrega material.
