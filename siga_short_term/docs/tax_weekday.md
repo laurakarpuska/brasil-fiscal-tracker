@@ -1,0 +1,2 @@
+# Weekday alignment pilot
+Same frozen CGU and RTN inputs, same candidate mapping and MAE gate as tax pilot. Historical cut is last calendar date with at least as many remaining Monday-Friday days as target cut. Does not account for holidays, statutory due dates, or reporting lags. Retrospective revised data, not genuine vintages. No promotion or automatic forecast revision. Compare against original pilot before proceeding.
