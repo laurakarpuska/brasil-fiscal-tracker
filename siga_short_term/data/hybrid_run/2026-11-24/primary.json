@@ -1,0 +1,181 @@
+{
+  "oct": {
+    "revenue": 297158.8211268901,
+    "sharing": 44137.148931403455,
+    "expense": 201103.08952443802,
+    "primary": 51918.582671048585,
+    "method": "SIGA aggregate bridge, CGU sharing split indicative"
+  },
+  "nov": {
+    "revenue": 261252.82471276395,
+    "sharing": 58921.96495819346,
+    "expense": 197803.2463925556,
+    "primary": 4527.613362014905,
+    "method": "CGU current revenue day19 ratio to RTN; expenditure seasonal by rubric constrained by partial CGU",
+    "revenue_ratios": [
+      6.79373565762043,
+      6.65716638102223,
+      7.58198140492822,
+      6.940370560727013,
+      5.853316392611725,
+      4.505922501957995,
+      7.186635342821075,
+      7.2193362430326395,
+      5.277039711168968
+    ],
+    "components": [
+      {
+        "rubric": "t_fpe_fpm",
+        "partial": 28334.526700910585,
+        "baseline": 44026.78180476,
+        "forecast": 44026.78180476
+      },
+      {
+        "rubric": "t_constitutional",
+        "partial": 2080.0716492,
+        "baseline": 2069.4760678699995,
+        "forecast": 2080.0716492
+      },
+      {
+        "rubric": "t_education",
+        "partial": 1887.33285626,
+        "baseline": 1941.5251498,
+        "forecast": 1941.5251498
+      },
+      {
+        "rubric": "t_natural",
+        "partial": 27.95414786,
+        "baseline": 10572.05829724,
+        "forecast": 10572.05829724
+      },
+      {
+        "rubric": "t_cide",
+        "partial": 0,
+        "baseline": 0,
+        "forecast": 0
+      },
+      {
+        "rubric": "t_other",
+        "partial": 233.79764703941674,
+        "baseline": 297.16355498999997,
+        "forecast": 297.16355498999997
+      },
+      {
+        "rubric": "g_rgps",
+        "partial": 64075.52749097001,
+        "baseline": 85138.96531259002,
+        "forecast": 85138.96531259002
+      },
+      {
+        "rubric": "g_personnel",
+        "partial": 26334.203848900026,
+        "baseline": 33438.632341789984,
+        "forecast": 33438.632341789984
+      },
+      {
+        "rubric": "g_abono",
+        "partial": 3472.34514202,
+        "baseline": 5284.524447599998,
+        "forecast": 5284.524447599998
+      },
+      {
+        "rubric": "g_bpc",
+        "partial": 6039.1224335199995,
+        "baseline": 11657.669025989999,
+        "forecast": 11657.669025989999
+      },
+      {
+        "rubric": "g_support",
+        "partial": 3.47635385,
+        "baseline": -112.74702822,
+        "forecast": 3.47635385
+      },
+      {
+        "rubric": "g_extraordinary",
+        "partial": 2208.8358888248686,
+        "baseline": 4763.106204770002,
+        "forecast": 4763.106204770002
+      },
+      {
+        "rubric": "g_currency",
+        "partial": 0,
+        "baseline": 135.02028287,
+        "forecast": 135.02028287
+      },
+      {
+        "rubric": "g_fundeb",
+        "partial": 0,
+        "baseline": 5695.3473170199995,
+        "forecast": 5695.3473170199995
+      },
+      {
+        "rubric": "g_fcdf",
+        "partial": 476.52872989999986,
+        "baseline": 376.0057326099999,
+        "forecast": 476.52872989999986
+      },
+      {
+        "rubric": "g_judicial_occ",
+        "partial": 121.32055351000001,
+        "baseline": 690.7619844199999,
+        "forecast": 690.7619844199999
+      },
+      {
+        "rubric": "g_subsidies",
+        "partial": 1243.24566991,
+        "baseline": 2048.67051096,
+        "forecast": 2048.67051096
+      },
+      {
+        "rubric": "g_fies",
+        "partial": 0,
+        "baseline": 183.14590075,
+        "forecast": 183.14590075
+      },
+      {
+        "rubric": "g_other_mandatory",
+        "partial": 236.53916095,
+        "baseline": 2473.0963919300007,
+        "forecast": 2473.0963919300007
+      },
+      {
+        "rubric": "g_server_benefits",
+        "partial": 1531.6774263400039,
+        "baseline": 1987.3187782800026,
+        "forecast": 1987.3187782800026
+      },
+      {
+        "rubric": "g_bolsa",
+        "partial": 14827.625861299999,
+        "baseline": 12661.53822359,
+        "forecast": 14827.625861299999
+      },
+      {
+        "rubric": "g_health_flow",
+        "partial": 12166.47151067216,
+        "baseline": 14419.032488099994,
+        "forecast": 14419.032488099994
+      },
+      {
+        "rubric": "g_education_flow",
+        "partial": 396.30298062436333,
+        "baseline": 514.1104126800001,
+        "forecast": 514.1104126800001
+      },
+      {
+        "rubric": "g_other_flow",
+        "partial": 586.02049438,
+        "baseline": 538.18140089,
+        "forecast": 586.02049438
+      },
+      {
+        "rubric": "g_discretionary",
+        "partial": 12985.56912113861,
+        "baseline": 13325.404934229999,
+        "forecast": 13325.404934229999
+      }
+    ]
+  },
+  "cashT": 4.364502203454,
+  "cashG": 154.78861914556
+}

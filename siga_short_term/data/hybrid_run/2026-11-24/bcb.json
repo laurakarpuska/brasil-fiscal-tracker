@@ -1,0 +1,26 @@
+[
+  {
+    "month": "2026-10",
+    "mode": "hybrid_exploratory_not_granular_certified",
+    "revenue_brl_mn": 297158.8211268901,
+    "expense_plus_sharing_brl_mn": 245240.2384558415,
+    "primary_rtn_brl_mn": 51918.582671048585,
+    "gc_primary_12m_pct": -0.2762720854115027,
+    "spc_primary_12m_pct": -0.400966231631569,
+    "spc_nominal_12m_pct": -9.292281994702197,
+    "spc_debt_zero_pct": 70.09678827276744,
+    "spc_debt_fx_pct": 69.42446124994494
+  },
+  {
+    "month": "2026-11",
+    "mode": "hybrid_exploratory_not_granular_certified",
+    "revenue_brl_mn": 261252.82471276395,
+    "expense_plus_sharing_brl_mn": 256725.21135074904,
+    "primary_rtn_brl_mn": 4527.613362014905,
+    "gc_primary_12m_pct": -0.11807730881701695,
+    "spc_primary_12m_pct": -0.23776129733882556,
+    "spc_nominal_12m_pct": -9.222010148192977,
+    "spc_debt_zero_pct": 70.4672268540212,
+    "spc_debt_fx_pct": null
+  }
+]
