@@ -1,0 +1,9 @@
+{
+  "status": "inventory_only_not_primary_classification",
+  "source_sha256": "902166955a5ff4efbbc658eb5f99f9db10739808bf525ce3c27cc5ac1962175b",
+  "rows": 171435,
+  "keys": 664,
+  "daily_keys": 47139,
+  "signed_cents": 477814491203049,
+  "last_launch": "2024-12-31"
+}

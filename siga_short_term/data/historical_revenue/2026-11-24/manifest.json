@@ -1,0 +1,29 @@
+[
+  {
+    "year": 2022,
+    "status": "failed",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2022_Receitas.zip",
+    "error": "time data '' does not match format '%d/%m/%Y'"
+  },
+  {
+    "year": 2023,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2023_Receitas.zip",
+    "bytes": 1863713,
+    "sha256": "0087950a216fecca05394671e736a290731634ff63d1678fa260a92adf0fa8fe"
+  },
+  {
+    "year": 2024,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2024_Receitas.zip",
+    "bytes": 1893778,
+    "sha256": "902166955a5ff4efbbc658eb5f99f9db10739808bf525ce3c27cc5ac1962175b"
+  },
+  {
+    "year": 2025,
+    "status": "ok",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2025_Receitas.zip",
+    "bytes": 1945083,
+    "sha256": "ec42fcafa9795bf5256ca8542c69c009a045fd8626d0a193059f79148fa19160"
+  }
+]
