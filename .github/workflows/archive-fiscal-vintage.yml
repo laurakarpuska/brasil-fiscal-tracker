@@ -1,0 +1,37 @@
+name: Archive verified fiscal source vintage
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive-fiscal-vintage.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: fiscal-source-acquisition-45403745950
+          run-id: '45403745950'
+          github-token: ${{ github.token }}
+          path: /tmp/fiscal-originals
+      - name: Verify exact originals and derive reference data
+        run: |
+          python3 siga_short_term/scripts/archive_fiscal_vintage_20261124.py --input /tmp/fiscal-originals --out siga_short_term/data/source_acquisition/2026-11-24
+      - name: Commit immutable data and diagnostics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/source_acquisition/2026-11-24
+          git commit -m "Archive verified 24 Nov fiscal originals and RTN revenue history"
+          git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fiscal-archive-diagnostics-${{ github.run_id }}
+          path: siga_short_term/data/source_acquisition/2026-11-24/
+          retention-days: 30
