@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-11-24",
+  "closed_month": "2026-10",
+  "partial_month": "2026-11",
+  "last_published_month": "2026-09",
+  "history_kind": "revised_transaction_dates",
+  "launch_day": 19,
+  "closed_cgu_sharing": 44132.7844292,
+  "partial": {
+    "t_fpe_fpm": 28334.526700910585,
+    "t_constitutional": 2080.0716492,
+    "t_education": 1887.33285626,
+    "t_natural": 27.95414786,
+    "t_cide": 0,
+    "t_other": 233.79764703941674,
+    "g_rgps": 64075.52749097001,
+    "g_personnel": 26334.203848900026,
+    "g_abono": 3472.34514202,
+    "g_bpc": 6039.1224335199995,
+    "g_support": 3.47635385,
+    "g_extraordinary": 2208.8358888248686,
+    "g_currency": 0,
+    "g_fundeb": 0,
+    "g_fcdf": 476.52872989999986,
+    "g_judicial_occ": 121.32055351000001,
+    "g_subsidies": 1243.24566991,
+    "g_fies": 0,
+    "g_other_mandatory": 236.53916095,
+    "g_server_benefits": 1531.6774263400039,
+    "g_bolsa": 14827.625861299999,
+    "g_health_flow": 12166.47151067216,
+    "g_education_flow": 396.30298062436333,
+    "g_other_flow": 586.02049438,
+    "g_discretionary": 12985.56912113861
+  },
+  "revenue_cut": {
+    "2026-10": {
+      "day": 19,
+      "amount": 44204.43016727
+    },
+    "2026-11": {
+      "day": 19,
+      "amount": 38454.95878541
+    },
+    "2026-01": {
+      "day": 19,
+      "amount": 47409.68007536
+    },
+    "2026-02": {
+      "day": 19,
+      "amount": 32901.45297014
+    },
+    "2026-03": {
+      "day": 19,
+      "amount": 30997.91999637
+    },
+    "2026-04": {
+      "day": 19,
+      "amount": 40270.39340965
+    },
+    "2026-05": {
+      "day": 19,
+      "amount": 43774.05327818
+    },
+    "2026-06": {
+      "day": 19,
+      "amount": 55909.42579478
+    },
+    "2026-07": {
+      "day": 19,
+      "amount": 38388.47343806
+    },
+    "2026-08": {
+      "day": 19,
+      "amount": 33515.63061439
+    },
+    "2026-09": {
+      "day": 19,
+      "amount": 48447.80739045
+    }
+  },
+  "source_sha256": "ebca7f83ceb50189b106babc9c6c6475c43d317599b796b436fdf67b07c81727",
+  "notes": "Frozen pilot adapter. Absent categories explicitly zero in prior mapping output; not independently verified. Ambiguous within-block allocation remains provisional."
+}
