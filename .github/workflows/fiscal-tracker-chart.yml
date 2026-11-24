@@ -1,0 +1,23 @@
+name: Reproduce historical fiscal tracker chart
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-tracker-chart.yml'
+      - 'siga_short_term/scripts/plot_tracker_history.py'
+permissions:
+  contents: write
+jobs:
+  plot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install matplotlib==3.10.7
+      - run: python3 siga_short_term/scripts/plot_tracker_history.py --out siga_short_term/data/tracker_chart/2026-11-24
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add siga_short_term/data/tracker_chart/
+          git commit -m "Archive historical fiscal tracker chart and metrics"
+          git pull --rebase origin main
+          git push origin HEAD:main
