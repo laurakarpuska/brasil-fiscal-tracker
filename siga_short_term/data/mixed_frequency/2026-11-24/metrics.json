@@ -1,0 +1,146 @@
+[
+  {
+    "week": 1,
+    "model": "baseline",
+    "n": 21,
+    "mae": 7.622311747463324,
+    "rmse": 10.100835989139416,
+    "surprise_correlation": null,
+    "directional_accuracy": 0.0
+  },
+  {
+    "week": 1,
+    "model": "bridge",
+    "n": 21,
+    "mae": 8.615010494214927,
+    "rmse": 12.021193073932654,
+    "surprise_correlation": -0.38366374973286377,
+    "directional_accuracy": 0.5714285714285714
+  },
+  {
+    "week": 1,
+    "model": "umidas",
+    "n": 21,
+    "mae": 8.615010494214927,
+    "rmse": 12.021193073932654,
+    "surprise_correlation": -0.38366374973286377,
+    "directional_accuracy": 0.5714285714285714
+  },
+  {
+    "week": 1,
+    "model": "state",
+    "n": 21,
+    "mae": 8.61496227714172,
+    "rmse": 12.02201895462056,
+    "surprise_correlation": -0.38494854245808846,
+    "directional_accuracy": 0.5714285714285714
+  },
+  {
+    "week": 2,
+    "model": "baseline",
+    "n": 21,
+    "mae": 7.622311747463324,
+    "rmse": 10.100835989139416,
+    "surprise_correlation": null,
+    "directional_accuracy": 0.0
+  },
+  {
+    "week": 2,
+    "model": "bridge",
+    "n": 21,
+    "mae": 9.44577754575766,
+    "rmse": 12.238766698930187,
+    "surprise_correlation": -0.11886451090349143,
+    "directional_accuracy": 0.42857142857142855
+  },
+  {
+    "week": 2,
+    "model": "umidas",
+    "n": 21,
+    "mae": 9.4413937638117,
+    "rmse": 12.229974792596813,
+    "surprise_correlation": -0.11342655361181034,
+    "directional_accuracy": 0.42857142857142855
+  },
+  {
+    "week": 2,
+    "model": "state",
+    "n": 21,
+    "mae": 9.358534979887745,
+    "rmse": 12.159432808240709,
+    "surprise_correlation": -0.12449307932273525,
+    "directional_accuracy": 0.47619047619047616
+  },
+  {
+    "week": 3,
+    "model": "baseline",
+    "n": 21,
+    "mae": 7.622311747463324,
+    "rmse": 10.100835989139416,
+    "surprise_correlation": null,
+    "directional_accuracy": 0.0
+  },
+  {
+    "week": 3,
+    "model": "bridge",
+    "n": 21,
+    "mae": 7.585735468734888,
+    "rmse": 11.073185923717727,
+    "surprise_correlation": -0.03421126585173835,
+    "directional_accuracy": 0.6190476190476191
+  },
+  {
+    "week": 3,
+    "model": "umidas",
+    "n": 21,
+    "mae": 8.757309659104473,
+    "rmse": 12.739924643083212,
+    "surprise_correlation": -0.1948006057741831,
+    "directional_accuracy": 0.6190476190476191
+  },
+  {
+    "week": 3,
+    "model": "state",
+    "n": 21,
+    "mae": 8.738800750832809,
+    "rmse": 12.628467195310307,
+    "surprise_correlation": -0.20824727351471098,
+    "directional_accuracy": 0.6190476190476191
+  },
+  {
+    "week": 4,
+    "model": "baseline",
+    "n": 21,
+    "mae": 7.622311747463324,
+    "rmse": 10.100835989139416,
+    "surprise_correlation": null,
+    "directional_accuracy": 0.0
+  },
+  {
+    "week": 4,
+    "model": "bridge",
+    "n": 21,
+    "mae": 9.341233671641854,
+    "rmse": 16.79752992517124,
+    "surprise_correlation": -0.5497821515171316,
+    "directional_accuracy": 0.5238095238095238
+  },
+  {
+    "week": 4,
+    "model": "umidas",
+    "n": 21,
+    "mae": 9.119408910992979,
+    "rmse": 12.886801732092072,
+    "surprise_correlation": 0.37501977174529616,
+    "directional_accuracy": 0.6666666666666666
+  },
+  {
+    "week": 4,
+    "model": "state",
+    "n": 21,
+    "mae": 8.563667571130328,
+    "rmse": 11.98066946976341,
+    "surprise_correlation": 0.34900030661493736,
+    "directional_accuracy": 0.6190476190476191
+  }
+]
