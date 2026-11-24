@@ -1,0 +1,365 @@
+{
+  "version": "1.0.0",
+  "price_basis": "nominal",
+  "currency": "BRL",
+  "unit": "BRL_million",
+  "scope": "central_government_RTN",
+  "source_rtn_edition": "2026-09",
+  "rubrics": [
+    {
+      "id": "r_irpj",
+      "block": "R",
+      "label": "IRPJ",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_irpf",
+      "block": "R",
+      "label": "IRPF",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_irrf",
+      "block": "R",
+      "label": "IRRF",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_csll",
+      "block": "R",
+      "label": "CSLL",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_pis_cofins",
+      "block": "R",
+      "label": "PIS/Cofins",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_ipi",
+      "block": "R",
+      "label": "IPI",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_iof",
+      "block": "R",
+      "label": "IOF",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_trade",
+      "block": "R",
+      "label": "Impostos sobre comércio exterior",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_rfb_other",
+      "block": "R",
+      "label": "Demais administradas e incentivos assinados",
+      "reference_group": "rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_rgps",
+      "block": "R",
+      "label": "Arrecadação líquida RGPS",
+      "reference_group": "rgps",
+      "sign": 1
+    },
+    {
+      "id": "r_royalties",
+      "block": "R",
+      "label": "Exploração de recursos naturais",
+      "reference_group": "non_rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_dividends",
+      "block": "R",
+      "label": "Dividendos e participações",
+      "reference_group": "non_rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_concessions",
+      "block": "R",
+      "label": "Concessões e permissões",
+      "reference_group": "non_rfb",
+      "sign": 1
+    },
+    {
+      "id": "r_non_rfb_other",
+      "block": "R",
+      "label": "Demais não administradas",
+      "reference_group": "non_rfb",
+      "sign": 1
+    },
+    {
+      "id": "t_fpe_fpm",
+      "block": "T",
+      "label": "FPM/FPE/IPI-EE",
+      "rtn_paid_accounts": [
+        "1.1"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "t_constitutional",
+      "block": "T",
+      "label": "Fundos constitucionais líquidos",
+      "rtn_paid_accounts": [
+        "1.2"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "t_education",
+      "block": "T",
+      "label": "Salário-educação",
+      "rtn_paid_accounts": [
+        "1.3"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "t_natural",
+      "block": "T",
+      "label": "Repartição de exploração de recursos naturais",
+      "rtn_paid_accounts": [
+        "1.4"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "t_cide",
+      "block": "T",
+      "label": "CIDE combustíveis",
+      "rtn_paid_accounts": [
+        "1.5"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "t_other",
+      "block": "T",
+      "label": "Demais repartições",
+      "rtn_paid_accounts": [
+        "1.6"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_rgps",
+      "block": "G",
+      "label": "Benefícios previdenciários",
+      "rtn_paid_accounts": [
+        "2.1"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_personnel",
+      "block": "G",
+      "label": "Pessoal e encargos",
+      "rtn_paid_accounts": [
+        "2.2"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_abono",
+      "block": "G",
+      "label": "Abono e seguro-desemprego",
+      "rtn_paid_accounts": [
+        "2.3.1"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_bpc",
+      "block": "G",
+      "label": "BPC/LOAS/RMV",
+      "rtn_paid_accounts": [
+        "2.3.5"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_support",
+      "block": "G",
+      "label": "Apoio financeiro a estados e municípios",
+      "rtn_paid_accounts": [
+        "2.3.3"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_extraordinary",
+      "block": "G",
+      "label": "Créditos extraordinários contabilizados em 2.3.7",
+      "rtn_paid_accounts": [
+        "2.3.7"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_currency",
+      "block": "G",
+      "label": "Fabricação de cédulas e moedas",
+      "rtn_paid_accounts": [
+        "2.3.9"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_fundeb",
+      "block": "G",
+      "label": "Complementação Fundeb",
+      "rtn_paid_accounts": [
+        "2.3.10"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_fcdf",
+      "block": "G",
+      "label": "Fundo Constitucional DF",
+      "rtn_paid_accounts": [
+        "2.3.11"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_judicial_occ",
+      "block": "G",
+      "label": "Sentenças e precatórios OCC",
+      "rtn_paid_accounts": [
+        "2.3.14"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_subsidies",
+      "block": "G",
+      "label": "Subsídios, subvenções e Proagro",
+      "rtn_paid_accounts": [
+        "2.3.15"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_fies",
+      "block": "G",
+      "label": "Impacto primário FIES",
+      "rtn_paid_accounts": [
+        "2.3.18"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_other_mandatory",
+      "block": "G",
+      "label": "Demais obrigatórias",
+      "rtn_paid_accounts": [
+        "2.3.2",
+        "2.3.4",
+        "2.3.6",
+        "2.3.8",
+        "2.3.12",
+        "2.3.13",
+        "2.3.16",
+        "2.3.17",
+        "2.3.19",
+        "2.3.20"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_server_benefits",
+      "block": "G",
+      "label": "Benefícios a servidores públicos",
+      "rtn_paid_accounts": [
+        "2.4.1.1"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_bolsa",
+      "block": "G",
+      "label": "Bolsa Família/Auxílio Brasil",
+      "rtn_paid_accounts": [
+        "2.4.1.2"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_health_flow",
+      "block": "G",
+      "label": "Saúde obrigatória com controle de fluxo",
+      "rtn_paid_accounts": [
+        "2.4.1.3"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_education_flow",
+      "block": "G",
+      "label": "Educação obrigatória com controle de fluxo",
+      "rtn_paid_accounts": [
+        "2.4.1.4"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_other_flow",
+      "block": "G",
+      "label": "Demais obrigatórias com controle de fluxo",
+      "rtn_paid_accounts": [
+        "2.4.1.5"
+      ],
+      "sign": -1
+    },
+    {
+      "id": "g_discretionary",
+      "block": "G",
+      "label": "Discricionárias",
+      "rtn_paid_accounts": [
+        "2.4.2"
+      ],
+      "sign": -1
+    }
+  ],
+  "memoranda": [
+    {
+      "id": "rap",
+      "description": "Pagamentos RAP já incorporados no gasto da rubrica; não aditivo."
+    },
+    {
+      "id": "judicial",
+      "description": "Precatórios identificados nas diversas rubricas; não aditivo."
+    },
+    {
+      "id": "investment",
+      "description": "GND 4 transversal; não aditivo."
+    },
+    {
+      "id": "amendments",
+      "description": "Emendas parlamentares transversais; não aditivo."
+    },
+    {
+      "id": "extraordinary",
+      "description": "Crédito extraordinário em rubricas já classificadas; memorandos m.* não aditivos."
+    }
+  ],
+  "notes": "Taxonomia analítica inicial, não substitui mapeamento de códigos SIAFI por exercício. RTN 1.5 fornece valor pago de 25 rubricas T/G; receita histórica existente fornece somente três grupos. Não distribuir grupos de receita entre folhas."
+}

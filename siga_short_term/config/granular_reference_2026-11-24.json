@@ -1,0 +1,16 @@
+{
+  "taxonomy": "config/rubrics_v1.json",
+  "paths": {
+    "paid": "data/rtn/2026-09/rtn_value_paid_components.csv",
+    "meta": "data/rtn/2026-09/rtn_value_paid_metadata.json",
+    "rtn": "data/rtn/2026-09/rtn_monthly.csv",
+    "components": "data/rtn/2026-09/rtn_components_monthly.csv",
+    "bridge": "data/rtn/2026-09/rtn_value_paid_monthly.csv"
+  },
+  "cutoff": "2026-09",
+  "target_months": [
+    "2026-10",
+    "2026-11"
+  ],
+  "note": "Reference data frozen at RTN Sep 2026; 36 month revised-data holdout with t-2 information lag; no SIGA granular inputs."
+}
