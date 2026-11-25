@@ -28,3 +28,7 @@ Update agenda after each substantive work session. Record date, discovery, evide
 - Budget gap 2025 located by scope/category; external contractual residual not fully reconciled. Earlier monthly discrepancies and external cancellations unresolved. Full cash GFN perimeter/forecast not certified.
 - Local frozen raw-data package rerun in fresh directory, byte-identical outputs; code published here, complete raw inputs not uploaded. Continue handoff work only after validation status is clear.
 - Prioritize orange monitoring; other lines retained as audit, no new indicators.
+
+## 2026-11-25 — historical/forward consistency
+- [PAF bridge and daily feasibility](replication/orange_validation/paf_daily_bridge.md). PAF 2026 pages 7 and 18 independently rechecked: opening market DPF cash service 1571.8bn, of which interest 381.2bn, not net financing needs 1677.9bn. PAF excludes payments on same-year future issues and discretionary early redemptions. Forecast the same observed gross payment concept by modeling these additions consistently.
+- Frozen historical runner reexecuted in a fresh output directory; all outputs identical. No full forward model or daily observed GFN validated. Need contractual-flow backtest vs PAF, daily source coverage test, complete raw-input upload, clean clone and projection reconciliation. Original legacy method unavailable; no claim of empirically superior forecasts.
