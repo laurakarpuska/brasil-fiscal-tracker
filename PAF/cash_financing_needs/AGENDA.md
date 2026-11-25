@@ -38,3 +38,6 @@ Update agenda after each substantive work session. Record date, discovery, evide
 
 ## 2026-11-25 — three-series presentation
 - [Recalculated table and forecast assumptions](replication/orange_validation/presentation_2026-11-25.md). Corrected cash orange and raw RMD carrying cost checked; Orange+ remains prior maturity-share sensitivity, not measured unpaid interest. 2025 11.92/17.59/6.91, Sep26 LTM 13.54/19.87/7.78, 2026E 12.94/19.42/7.85 (% GDP; cash/illustrative plus/green). Year-end projection uses provisional Q4 carrying-value maturity calendar, not full contractual flows. Local chart and CSVs executed; full inputs and chart not yet synchronized. Do not claim completed forward or Orange+ validation.
+
+## Revision communication and Orange+ overlap
+- [Revision bridge and intertemporal accounting](replication/orange_validation/revision_communication.md). Compare old presentation 18.9/18.8 with revised 11.92/12.94 (2026E provisional). Do not attribute the full difference to double counting without the original spreadsheet and matched vintages. Orange+ original is not additive across years even if within-window overlap is eliminated. Net deferred-interest change would be a different accrual-style metric, not validated. Recommend cash GFN and separate carrying cost; finish forecast before final circulation.
