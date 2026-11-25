@@ -6,9 +6,9 @@ Three complementary indicators:
 
 | Pillar | Definition | Status |
 |---|---|---|
-| Fiscal stance | Negative change in cyclically adjusted primary balance (CAPB), in pp of potential GDP; report BCB-style detrended level separately | Methodology documented; cycle adjustment pending |
+| Fiscal stance | Negative change in cyclically adjusted primary balance (CAPB), in pp of potential GDP; report BCB-style detrended level separately | Official SPE 2023–25 stance ingested; own cycle adjustment pending |
 | Fiscal demand impulse | Multiplier-weighted discretionary revenue and expenditure changes, with separate timing and sensitivity cases | SPE spending-only benchmark identified; full indicator pending |
-| Structural fiscal adjustment | Change in structural primary balance (SPB), in pp of potential GDP; supplement with implemented permanent measures | SPE benchmark identified; replication pending |
+| Structural fiscal adjustment | Change in structural primary balance (SPB), in pp of potential GDP; supplement with implemented permanent measures | Official SPE 2023–25 structural benchmark ingested; own replication pending |
 
 **Positive** stance/demand = expansion; positive structural adjustment = consolidation. The unadjusted headline impulse is a diagnostic benchmark, NOT a cyclically adjusted stance or causal demand estimate.
 
@@ -16,6 +16,8 @@ Three complementary indicators:
 - [Methodology and sources](METHODOLOGY.md)
 - [Headline benchmark — first results](results/README.md)
 - [Executable benchmark](scripts/headline.mjs)
+- [SPE 2025 official benchmark, source status and diagnostics](data/spe/2026-11/README.md)
+- [RTN–BCB–SPE annual bridge 1997–2025](results/spe_annual_bridge.csv) · [reproduction script](scripts/spe_bridge.mjs)
 - [Existing RTN vintage and provenance](../siga_short_term/data/rtn/2026-09/README.md)
 - [BCB panel metadata](../siga_short_term/data/bcb/manifest.json)
 - [Fiscal measures tracker](../tracker/index.md)
