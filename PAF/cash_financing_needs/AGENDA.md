@@ -35,3 +35,6 @@ Update agenda after each substantive work session. Record date, discovery, evide
 
 ## 2026-11-25 — optional Orange+ companion
 - [Orange+ definition and implementation gates](replication/orange_validation/orange_plus.md). Cash GFN unchanged; add only current-window remuneration still unpaid at endpoint, not all accrued interest or accrual less total interest payments. Separate FX valuation and specify indexation/effective-interest convention. Monthly rolling windows require cohort allocation. Official monthly stock metadata supports security-level approximation but not full identification. Historical purple is sensitivity only. No numeric validation or new model execution; forward cash GFN and clean handoff remain primary.
+
+## 2026-11-25 — three-series presentation
+- [Recalculated table and forecast assumptions](replication/orange_validation/presentation_2026-11-25.md). Corrected cash orange and raw RMD carrying cost checked; Orange+ remains prior maturity-share sensitivity, not measured unpaid interest. 2025 11.92/17.59/6.91, Sep26 LTM 13.54/19.87/7.78, 2026E 12.94/19.42/7.85 (% GDP; cash/illustrative plus/green). Year-end projection uses provisional Q4 carrying-value maturity calendar, not full contractual flows. Local chart and CSVs executed; full inputs and chart not yet synchronized. Do not claim completed forward or Orange+ validation.
