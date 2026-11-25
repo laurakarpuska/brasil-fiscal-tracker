@@ -1,0 +1,23 @@
+{
+  "years": 29,
+  "first": 1997,
+  "last": 2025,
+  "maxGDP": 0.20000000041909516,
+  "maxBridge": 1.1641532182693481e-10,
+  "maxBCB": 0.9500000000002728,
+  "maxPublished": 0.004964502144259697,
+  "warnings": [
+    {
+      "year": 1997,
+      "type": "RTN below vs BCB",
+      "gap_brl_mn": -0.9500000000002728
+    }
+  ],
+  "sources": {
+    "siga_short_term/data/rtn/2026-09/rtn_monthly.csv": "62047aecb76bce50c9749562ebb2c4edef09de38",
+    "siga_short_term/data/rtn/2026-09/reconciliation_monthly.csv": "0e12c41a1f0b0f33b28d1c1b07be1e8d269338a5",
+    "siga_short_term/data/bcb/bcb_monthly.csv": "c01e812974a8e67a1bd5d6f1132fb7078cc41dc8"
+  },
+  "official_spe_text_pages": "4, 10–13, 16–18",
+  "status": "executed accounting bridge; SPE full historical workbook pending"
+}
