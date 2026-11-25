@@ -44,3 +44,6 @@ Update agenda after each substantive work session. Record date, discovery, evide
 
 ## Handoff after email
 - [External reproduction instructions](replication/orange_validation/HANDOFF.md). Frozen ZIP with raw inputs and original presentation runner tested in fresh directory; email table byte-identical. GitHub now has a separate presentation runner with assertions and frozen maturity shares. Raw files still require transfer, GitHub-only clean clone not tested. Live ingestion and contractual forecast validation remain open.
+
+## 2027 presentation addendum
+- [Frozen 2027 scenario](replication/orange_validation/forecast_2027_addendum.csv) uses prior forecast inputs: GDP 14533.4bn, primary deficit 0.6% (not reconfirmed team forecast), book maturities 1882.019004bn, accrued 1184.620623bn. Cash proxy 13.55%, accrued 8.15%; partial contractual alternative 14.32%. Interest split extrapolates 2026 PAF share only, not 2027 contractual decomposition. Deferred interest left missing because opening 2027 maturity share is not established. No new contractual model execution; addendum not integrated into main runner yet.
