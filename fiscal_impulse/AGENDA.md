@@ -4,11 +4,15 @@
 - [x] Create project in existing private fiscal tracker.
 - [x] Identify BCB 2011 fiscal impulse box, BCB 2024 IS specification, SPE structural balance and expenditure impulse.
 - [x] Reuse archived RTN September 2026 and BCB nominal GDP panel; construct headline benchmark and verify primary balance identity.
-- [ ] Independently validate BCB nominal GDP series and source vintage; reconcile with IBGE quarterly nominal GDP and official primary/GDP series.
-- [ ] Obtain SPE workbook and methodological note; freeze hashes, publication dates, coverage and source vintages.
+- [x] Internal GDP and primary/GDP validation: 29 complete years, 1997–2025; calculated BCB ratios match published rounding (max 0.004965 pp); 4380 vs 4382 maximum annual GDP difference BRL 0.2m.
+- [ ] Independently cross-check GDP against IBGE quarterly national accounts and preserve its vintage.
+- [x] Locate SPE 2025 bulletin (Nov 2026), 2024 workbook landing page, and 2023 methodological note (Jan 2025); ingest exact prose-published 2023–25 benchmarks.
+- [x] Reconcile RTN above-the-line to below-the-line BCB, including PIS/Pasep, LC194, cash/accrual, Itaipu, statistical discrepancy, 1997–2025; 1997 sub-million residual explicitly retained.
+- [ ] Acquire official XLSX (DNS and unsupported-content-type blocker) and latest methodological note; record SHA256, workbook schema and source vintage.
 
 ## Phase 1 — fiscal stance
-- [ ] Reproduce SPE published cyclically adjusted and headline series before estimating ourselves.
+- [x] Ingest published SPE headline and stance 2023–25; match headline with published BCB ratio exactly at 2 decimals.
+- [ ] Obtain full quarterly historical CAPB and reproduce SPE adjustment algorithm before estimating ourselves.
 - [ ] Implement BCB 2011 Dutch and OECD methods with exact conventions; benchmark historical table.
 - [ ] Reconstruct elasticities by tax base; sensitivity to output gap, commodity prices, expenditure automatic stabilizers.
 - [ ] Approximate BCB 2024 fiscal regressor: central-government cycle/outlier-adjusted primary balance relative to trend; document detrending and filter endpoint uncertainty. Do not call exact replication until verified.
@@ -22,7 +26,8 @@
 - [ ] Add revenue side and distributed lags, distinguish accounting changes from shocks and avoid causal claims without identification. Assess monetary policy response and risk premium separately.
 
 ## Phase 3 — structural fiscal adjustment
-- [ ] Replicate SPE structural primary balance, distinguishing cyclical and nonrecurring components.
+- [x] Ingest exact published SPE SPB levels 2023–25 and verify 2024/25 changes.
+- [ ] Replicate full SPE structural primary balance independently, distinguishing cyclical and nonrecurring components.
 - [ ] Decompose changes: cycle, commodity effects, one-offs, residual structural; reconcile exactly to observed primary.
 - [ ] Link legislative tracker and realized implementation; distinguish durable measures, tax-base drift, timing and temporary measures.
 - [ ] Report positive consolidation in pp GDP, and separate structural balance level from fiscal sustainability.
