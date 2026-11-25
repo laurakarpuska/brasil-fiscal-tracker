@@ -47,3 +47,8 @@ Update agenda after each substantive work session. Record date, discovery, evide
 
 ## 2027 presentation addendum
 - [Frozen 2027 scenario](replication/orange_validation/forecast_2027_addendum.csv) uses prior forecast inputs: GDP 14533.4bn, primary deficit 0.6% (not reconfirmed team forecast), book maturities 1882.019004bn, accrued 1184.620623bn. Cash proxy 13.55%, accrued 8.15%; partial contractual alternative 14.32%. Interest split extrapolates 2026 PAF share only, not 2027 contractual decomposition. Deferred interest left missing because opening 2027 maturity share is not established. No new contractual model execution; addendum not integrated into main runner yet.
+
+## 2026-11-25 — operational handoff checkpoint
+- Added orange_validation/run_all.py and pinned requirements.txt. Verified editable 2027 assumptions exist. Single command requires frozen raw inputs; GitHub runner not independently tested.
+- Extracted original handoff ZIP in fresh directory and executed historical and presentation scripts successfully; reproduced 2025 11.9177229364, Sep26 13.5354329348, 2026E 12.9426852915 cash proxy and original three-series table.
+- Direct git ls-remote failed DNS resolution for github.com in execution environment. Connector text writes succeed but raw ZIP upload and clean clone remain blocked. Live official ingestion, automated refresh, contractual forecasts and scheduled workflow not completed. Do not claim production readiness. See UPDATE.md for refresh triggers.
