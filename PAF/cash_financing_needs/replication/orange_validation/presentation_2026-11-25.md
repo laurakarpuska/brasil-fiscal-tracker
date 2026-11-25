@@ -1,0 +1,10 @@
+# Three-series presentation — September 2026 vintage
+2026-11-25. Recomputed from the corrected orange monthly CSV and the original RMD Annex 2.9 rows 14,39,40,41, combined with the prior audit maturity profile. Green total accrual was checked against domestic plus external accrual. External valuation effects are included (RMD note 10). Orange+ remains an illustrative sensitivity, not a measured current-window unpaid-interest cohort. Formula: adjusted orange + green * (1 - opening 12m maturity book value / opening DPF stock). This is the prior purple approximation applied to the corrected orange; no exact coupon allocation, timing, FX separation or rigorous bounds.
+| % GDP | 2025 | Sep26 LTM | 2026E |
+|---|---:|---:|---:|
+| Adjusted cash GFN proxy |11.917723|13.535433|12.942685|
+| Orange+ illustrative |17.590824|19.866053|19.419646|
+| Accrued carrying cost |6.907824|7.780495|7.846872|
+| Deferred accrual sensitivity |5.673101|6.330620|6.476961|
+2026E uses the prior assumptions, not a final contractual projection: GDP BRL13667.1bn, primary deficit 0.4% GDP, YTD adjusted service BRL1588.829791bn, Q4 carrying-value calendar BRL125.391550bn, accrued interest BRL1072.439905bn, opening maturity share 0.1745805657. Q4 is not complete cash service; do not treat year-end values as validated. Sep26 LTM uses observed monthly inputs. Historical cash proxy retains mixed perimeter and other limitations documented in orange_validation. Green reached its sample maximum in Sep26 (7.780495% GDP). Chart uses monthly 12m observations, 2007–Sep26; dashed Orange+ to distinguish it from measured inputs.
+Local presentation script executed and chart and CSVs generated. Script inputs are prior audit files plus raw frozen RMD and corrected orange outputs; complete input/output files are not synchronized into GitHub. Do not claim clean checkout reproducibility. Preserve orange as core GFN; develop contractual projection and current-period accrual ledger separately.
