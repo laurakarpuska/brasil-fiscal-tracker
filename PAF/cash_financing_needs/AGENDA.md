@@ -41,3 +41,6 @@ Update agenda after each substantive work session. Record date, discovery, evide
 
 ## Revision communication and Orange+ overlap
 - [Revision bridge and intertemporal accounting](replication/orange_validation/revision_communication.md). Compare old presentation 18.9/18.8 with revised 11.92/12.94 (2026E provisional). Do not attribute the full difference to double counting without the original spreadsheet and matched vintages. Orange+ original is not additive across years even if within-window overlap is eliminated. Net deferred-interest change would be a different accrual-style metric, not validated. Recommend cash GFN and separate carrying cost; finish forecast before final circulation.
+
+## Handoff after email
+- [External reproduction instructions](replication/orange_validation/HANDOFF.md). Frozen ZIP with raw inputs and original presentation runner tested in fresh directory; email table byte-identical. GitHub now has a separate presentation runner with assertions and frozen maturity shares. Raw files still require transfer, GitHub-only clean clone not tested. Live ingestion and contractual forecast validation remain open.
