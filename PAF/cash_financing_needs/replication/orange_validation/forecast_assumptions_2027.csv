@@ -1,0 +1,16 @@
+parameter,value,unit,source
+gdp,14533.4,BRL bn,IFI proxy; replace with team forecast
+primary_deficit,0.6,pct GDP,working assumption
+average_dpf,10600,BRL bn,working assumption
+weight_selic,0.515986,fraction,RMD Sep26 annex 2.4
+weight_fixed,0.211408,fraction,RMD Sep26 annex 2.4
+weight_price,0.235915,fraction,RMD Sep26 annex 2.4
+weight_fx,0.036690,fraction,RMD Sep26 annex 2.4
+selic,0.115,fraction,working assumption
+fixed_cost,0.125,fraction,working assumption
+ipca,0.04,fraction,working assumption
+real_cost,0.06,fraction,working assumption
+fx_total_cost,0.05,fraction,working assumption
+book_maturities,1882.019004,BRL bn,RMD Sep26 annex 3.1
+paf_interest,381.2,BRL bn,PAF 2026 p7
+paf_service,1571.8,BRL bn,PAF 2026 p7
