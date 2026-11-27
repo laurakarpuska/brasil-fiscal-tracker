@@ -1,0 +1,26 @@
+name: Weekly fiscal V2 audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-weekly-v2.yml'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          set -euo pipefail
+          b=siga_short_term
+          out="$b/data/weekly_v2/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          python3 "$b/scripts/weekly_realtime_v2.py" --daily "$b"/data/historical_revenue/2026-11-24/{2023,2024,2025}/daily.csv "$b/data/revenue_inventory/2026-11-24/daily.csv" --rtn "$b/data/source_acquisition/2026-11-24/revenue_rtn_14_rubrics.csv" --out "$out"
+          cat "$out/audit.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$out"
+          git commit -m "Archive V2 weekly audit and predictions"
+          git pull --rebase origin main
+          git push origin HEAD:main
