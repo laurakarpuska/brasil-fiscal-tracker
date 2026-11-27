@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-11-24",
+  "coverage_through": "2026-09-30",
+  "status": "retrospective_revised_data_pilot",
+  "inputs": {
+    "siga_short_term/data/historical_revenue/2026-11-24/2023/daily.csv": "666906ccdb0fe4f3f155dd00ec5c1c6bf2860ad3283422a07122df039a17fcb8",
+    "siga_short_term/data/historical_revenue/2026-11-24/2024/daily.csv": "a78c20cbc432c010be9f046c77c03cb75ba2e262a659196891e72eb35713126a",
+    "siga_short_term/data/historical_revenue/2026-11-24/2025/daily.csv": "94c1f82584ae6bf5d53e213f120a57dfb48edff379d8badd46876e150a2033a3",
+    "siga_short_term/data/revenue_inventory/2026-11-24/daily.csv": "cd6797138f407575be2fdea6f96a05aa51caec7400117d7e1cc09d66fded39e8",
+    "siga_short_term/data/source_acquisition/2026-11-24/revenue_rtn_14_rubrics.csv": "6db0dfce5adbd239e05c00034175fbc7b29f32f73d0f5a47655c1adfbcdb6f4a"
+  },
+  "metrics": [
+    {
+      "cut_day": 7,
+      "n": 342,
+      "mae": 1721.2200544734778,
+      "baseline_mae": 1721.2200544734778
+    },
+    {
+      "cut_day": 14,
+      "n": 342,
+      "mae": 3055.555488426764,
+      "baseline_mae": 1721.2200544734778
+    },
+    {
+      "cut_day": 21,
+      "n": 342,
+      "mae": 3228.3293629180725,
+      "baseline_mae": 1721.2200544734778
+    },
+    {
+      "cut_day": 28,
+      "n": 342,
+      "mae": 3627.9971262523577,
+      "baseline_mae": 1721.2200544734778
+    },
+    {
+      "cut_day": 31,
+      "n": 324,
+      "mae": 3956.4797693540195,
+      "baseline_mae": 1710.6386480607082
+    }
+  ]
+}
