@@ -1,0 +1,34 @@
+name: Stacked weekly fiscal backtest
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fiscal-stacked-weekly.yml'
+permissions:
+  contents: write
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run historical pilot
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=siga_short_term
+          out="$base/data/stacked_weekly/2026-11-24-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          python3 "$base/scripts/stacked_weekly_profile.py" --daily "$base"/data/historical_revenue/2026-11-24/{2023,2024,2025}/daily.csv "$base/data/revenue_inventory/2026-11-24/daily.csv" --rtn "$base/data/source_acquisition/2026-11-24/revenue_rtn_14_rubrics.csv" --as-of 2026-11-24 --coverage-through 2026-09-30 --out "$out"
+          python3 "$base/scripts/evaluate_stacked_weekly.py" "$out"
+          echo "OUT=$out" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stacked-weekly-backtest
+          path: siga_short_term/data/stacked_weekly/
+      - name: Archive immutable results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT"
+          git commit -m "Archive reconstructed stacked weekly backtest"
+          git pull --rebase origin main
+          git push origin HEAD:main
