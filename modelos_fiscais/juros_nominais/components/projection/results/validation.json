@@ -1,0 +1,162 @@
+[
+  {
+    "scenario": "base",
+    "n_forecast_months": 27,
+    "max_abs_dlsp_identity_gap_brl_mn": 3.4651748137548566e-09,
+    "max_abs_component_sum_gap_pp": 3.552713678800501e-15,
+    "min_selic_monthly_brl_bn": 76.26468268397689,
+    "max_selic_monthly_brl_bn": 83.77321311101073,
+    "min_fixed_monthly_brl_bn": 14.211901588044356,
+    "max_fixed_monthly_brl_bn": 21.07967319334881,
+    "uses_future_realized_targets": false,
+    "uses_partial_november_selic_as_full_month": false,
+    "last_historical_fiscal_month": "2026-09",
+    "last_completed_observed_macro_month": "2026-10",
+    "financing_weights": {
+      "selic": 0.6331436226728805,
+      "ipca": 0.19632855125786108,
+      "fixed": 0.17052782606925843
+    },
+    "other_noncurrency_net_positions_fixed_brl_bn": -324.58664947384784,
+    "annual_fixed_point": [
+      {
+        "year": 2026,
+        "iterations": 33,
+        "max_annual_equation_residual_brl_mn": 5.033678462496027e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.6778931239969097e-06
+      },
+      {
+        "year": 2027,
+        "iterations": 36,
+        "max_annual_equation_residual_brl_mn": 5.330890417098999e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.0363291949033737e-06
+      },
+      {
+        "year": 2028,
+        "iterations": 36,
+        "max_annual_equation_residual_brl_mn": 9.418698027729988e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.6087287804111838e-06
+      }
+    ]
+  },
+  {
+    "scenario": "selic_plus_1pp",
+    "n_forecast_months": 27,
+    "max_abs_dlsp_identity_gap_brl_mn": 2.781689545372501e-09,
+    "max_abs_component_sum_gap_pp": 3.552713678800501e-15,
+    "min_selic_monthly_brl_bn": 76.26468268397689,
+    "max_selic_monthly_brl_bn": 90.57324291467864,
+    "min_fixed_monthly_brl_bn": 14.211901588044356,
+    "max_fixed_monthly_brl_bn": 21.22933780799098,
+    "uses_future_realized_targets": false,
+    "uses_partial_november_selic_as_full_month": false,
+    "last_historical_fiscal_month": "2026-09",
+    "last_completed_observed_macro_month": "2026-10",
+    "financing_weights": {
+      "selic": 0.6331436226728805,
+      "ipca": 0.19632855125786108,
+      "fixed": 0.17052782606925843
+    },
+    "other_noncurrency_net_positions_fixed_brl_bn": -324.58664947384784,
+    "annual_fixed_point": [
+      {
+        "year": 2026,
+        "iterations": 33,
+        "max_annual_equation_residual_brl_mn": 5.033678462496027e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.6778931239969097e-06
+      },
+      {
+        "year": 2027,
+        "iterations": 37,
+        "max_annual_equation_residual_brl_mn": 6.406567990779877e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.1920928955078125e-06
+      },
+      {
+        "year": 2028,
+        "iterations": 37,
+        "max_annual_equation_residual_brl_mn": 9.224982932209969e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.5889090718701482e-06
+      }
+    ]
+  },
+  {
+    "scenario": "selic_minus_1pp",
+    "n_forecast_months": 27,
+    "max_abs_dlsp_identity_gap_brl_mn": 3.4474396670702845e-09,
+    "max_abs_component_sum_gap_pp": 3.552713678800501e-15,
+    "min_selic_monthly_brl_bn": 73.41730254248108,
+    "max_selic_monthly_brl_bn": 78.61567808028494,
+    "min_fixed_monthly_brl_bn": 14.211901588044356,
+    "max_fixed_monthly_brl_bn": 20.930056744947446,
+    "uses_future_realized_targets": false,
+    "uses_partial_november_selic_as_full_month": false,
+    "last_historical_fiscal_month": "2026-09",
+    "last_completed_observed_macro_month": "2026-10",
+    "financing_weights": {
+      "selic": 0.6331436226728805,
+      "ipca": 0.19632855125786108,
+      "fixed": 0.17052782606925843
+    },
+    "other_noncurrency_net_positions_fixed_brl_bn": -324.58664947384784,
+    "annual_fixed_point": [
+      {
+        "year": 2026,
+        "iterations": 33,
+        "max_annual_equation_residual_brl_mn": 5.033678462496027e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.6778931239969097e-06
+      },
+      {
+        "year": 2027,
+        "iterations": 34,
+        "max_annual_equation_residual_brl_mn": 5.828944267705083e-06,
+        "max_monthly_bridge_residual_brl_mn": 6.329464667942375e-07
+      },
+      {
+        "year": 2028,
+        "iterations": 35,
+        "max_annual_equation_residual_brl_mn": 5.802721716463566e-06,
+        "max_monthly_bridge_residual_brl_mn": 7.688213372603059e-07
+      }
+    ]
+  },
+  {
+    "scenario": "extra_spending_40bn_2027",
+    "n_forecast_months": 27,
+    "max_abs_dlsp_identity_gap_brl_mn": 2.9058355721645057e-09,
+    "max_abs_component_sum_gap_pp": 3.552713678800501e-15,
+    "min_selic_monthly_brl_bn": 76.26468268397689,
+    "max_selic_monthly_brl_bn": 84.0282950300018,
+    "min_fixed_monthly_brl_bn": 14.211901588044356,
+    "max_fixed_monthly_brl_bn": 21.112135214232627,
+    "uses_future_realized_targets": false,
+    "uses_partial_november_selic_as_full_month": false,
+    "last_historical_fiscal_month": "2026-09",
+    "last_completed_observed_macro_month": "2026-10",
+    "financing_weights": {
+      "selic": 0.6331436226728805,
+      "ipca": 0.19632855125786108,
+      "fixed": 0.17052782606925843
+    },
+    "other_noncurrency_net_positions_fixed_brl_bn": -324.58664947384784,
+    "annual_fixed_point": [
+      {
+        "year": 2026,
+        "iterations": 33,
+        "max_annual_equation_residual_brl_mn": 5.033678462496027e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.6778931239969097e-06
+      },
+      {
+        "year": 2027,
+        "iterations": 36,
+        "max_annual_equation_residual_brl_mn": 5.4353149607777596e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.0607909644022584e-06
+      },
+      {
+        "year": 2028,
+        "iterations": 36,
+        "max_annual_equation_residual_brl_mn": 9.741983376443386e-06,
+        "max_monthly_bridge_residual_brl_mn": 1.6610720194876194e-06
+      }
+    ]
+  }
+]

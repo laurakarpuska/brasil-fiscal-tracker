@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-11-19",
+  "annual_assumptions": [
+    {
+      "year": 2026,
+      "nominal_gdp_brl_bn": 13667.1,
+      "selic_end_pct_pa": 13.75,
+      "ipca_annual_pct": 4.0,
+      "usdbrl_end": 5.4,
+      "primary_balance_pct_gdp": -0.52
+    },
+    {
+      "year": 2027,
+      "nominal_gdp_brl_bn": 14533.4,
+      "selic_end_pct_pa": 12.75,
+      "ipca_annual_pct": 4.0,
+      "usdbrl_end": 5.45,
+      "primary_balance_pct_gdp": -0.7000000000000001
+    },
+    {
+      "year": 2028,
+      "nominal_gdp_brl_bn": 15457.7,
+      "selic_end_pct_pa": 11.0,
+      "ipca_annual_pct": 4.0,
+      "usdbrl_end": 5.48,
+      "primary_balance_pct_gdp": -0.6
+    }
+  ],
+  "coefficient_source": "results/coefficients_hac.csv, components_exposure/full_sample_beta",
+  "gdp_path": "Log-linear trailing-12m GDP interpolation through observed Sep/Oct2026 and annual December anchors.",
+  "rates_path": "Linear annualized Selic between observed Sep/Oct and year-end anchors; effective monthly rate by twelfth root. October completed observed monthly rate retained; partial November ignored.",
+  "inflation_path": "Observed October2026 retained; November 0.35% and December 0.61% Focus 13Nov2026 expectations; 2027/28 monthly inflation constant equivalent to 4% annually.",
+  "fx_path": "Log-linear monthly scenario through observed Sep/Oct2026 and year-end anchors; not a forecast of monthly average versus spot timing.",
+  "primary_q4_2026": "Explicit bridge assumption: keep observed Sep2026 trailing-12m primary deficit pace of 0.52% of GDP, applied to 2026 GDP one twelfth each Q4 month. Annual.csv 2026 primary/nominal balances are annualized bridge scenarios, not reconstructed full-year primary observations.",
+  "primary_2027_2028": "Annual surplus percentages (negative means deficit) distributed equally over 12 months.",
+  "net_exposure_rule": "Net financing allocated using Sep2026 normalized positive Selic/IPCA/fixed exposures; all remaining net positions fixed nominal except FX revaluation with constant foreign-currency notional.",
+  "debt_concept": "DLSP, not DBGG. Exchange revaluation is a stock adjustment and is separate from NFSP interest including swaps.",
+  "forecast_type": "Annual December regression equations preserved; annual fixed point jointly solves forecast interest and net exposures. Monthly allocation is an explicit temporal bridge, not monthly model predictions. No future realized targets.",
+  "monthly_bridge": "For 2026 retain Jan-Sep actual flows, then allocate the residual annual interest over Q4. For 2027/28 allocate the full-year target. Selic weights are prior-month exposure times monthly Selic; IPCA and fixed weights are prior-month exposure; remaining flows are uniform. Intermediate rolling12 ratios are computed from these flows. Damped fixed point converges at annual-equation and monthly-bridge residuals below 1e-5 BRL million; no positivity floor.",
+  "uncertainty": "Sensitivity cases, not confidence intervals. IPCA accrual and inherited fixed-rate carry remain approximate."
+}

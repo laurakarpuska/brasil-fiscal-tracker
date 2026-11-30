@@ -1,0 +1,78 @@
+{
+  "interpretation": "Fixed-split conditional holdout with realized macro variables and lagged realized stocks/targets; not a real-time or recursive 36-month forecast.",
+  "target": "Component sums of 12-month net nominal interest / same trailing-12-month GDP; official SGS5760 checked separately for rounding.",
+  "common_sample": {
+    "n": 273,
+    "start": "2004-01",
+    "end": "2026-09"
+  },
+  "train": {
+    "n": 237,
+    "start": "2004-01",
+    "end": "2023-09"
+  },
+  "holdout": {
+    "n": 36,
+    "start": "2023-10",
+    "end": "2026-09"
+  },
+  "validation": {
+    "max_component_identity_gap_brl_mn": 3.997411113232374e-08,
+    "max_total_vs_sgs4616_gap_brl_mn": 0.02547191001212923,
+    "max_12m_components_sum_gap_pp": 2.6645352591003757e-15,
+    "median_abs_official_5760_rounding_gap_pp": 0.0023713098783186837
+  },
+  "scores": [
+    {
+      "model": "components_exposure",
+      "rmse_pp": 0.649555177295457,
+      "mae_pp": 0.5424748533280334,
+      "mean_error_pp": -0.3370401345143714,
+      "last_predicted": 9.170846794148478
+    },
+    {
+      "model": "components_rates",
+      "rmse_pp": 1.9221699115692004,
+      "mae_pp": 1.8488228393599444,
+      "mean_error_pp": 1.8488228393599444,
+      "last_predicted": 6.086289291251197
+    },
+    {
+      "model": "aggregate_level",
+      "rmse_pp": 1.60485539034311,
+      "mae_pp": 1.5224620676642446,
+      "mean_error_pp": 1.5224620676642446,
+      "last_predicted": 6.505541284872477
+    },
+    {
+      "model": "aggregate_change",
+      "rmse_pp": 0.8871255905756519,
+      "mae_pp": 0.7411133567246693,
+      "mean_error_pp": 0.6086481895695129,
+      "last_predicted": 8.067773665545559
+    },
+    {
+      "model": "lag12_baseline",
+      "rmse_pp": 0.8393455211710363,
+      "mae_pp": 0.7199317565725875,
+      "mean_error_pp": 0.7066428633594319,
+      "last_predicted": 7.863066298118581
+    }
+  ],
+  "last_observed": {
+    "month": "2026-09",
+    "total": 8.993284114373147,
+    "selic": 6.570762022329148,
+    "ipca": 1.7340393572568948,
+    "fixed": 1.5841500432329827,
+    "remaining": -0.8956673084458799
+  },
+  "limits": [
+    "IPCA exposure uses observed monthly IPCA lagged one month and estimated average real carry, not exact security accrual.",
+    "Fixed-rate component uses exclusively past realized carry adjusted for current exposure; not an observed issuance-rate series.",
+    "Remaining component is an explicit reduced form for IGP/TR/TJLP/TLP/currency/other including swaps, not a pure swaps account.",
+    "Exposures and macro after the training cut are realized, and lag12 targets enter from the holdout after its first year.",
+    "Historical data use the latest source vintage; no real-time-vintage evaluation.",
+    "2027/28 forecasts require monthly macro, net exposure, financing and GDP scenarios; existing aggregate-cost assumptions are insufficient."
+  ]
+}

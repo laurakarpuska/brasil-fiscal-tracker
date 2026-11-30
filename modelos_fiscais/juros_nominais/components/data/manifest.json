@@ -1,0 +1,70 @@
+{
+  "prepared_at_utc": "2026-11-19T19:37:27.086828+00:00",
+  "refreshed": false,
+  "unit_components_stocks": "BRL million, signed net amounts",
+  "macro_existing_csv_preserved": true,
+  "notes": [
+    "IPCA component includes INPC.",
+    "External FX stock is net of reserves and other external assets.",
+    "Other interest includes cash FX swap results.",
+    "Dec2010 is labeled Dec in JurosR$ and is explicitly parsed."
+  ],
+  "stocks": {
+    "rows": 298,
+    "start": "2001-12",
+    "end": "2026-09",
+    "max_identity_gap_million": 1.1175870895385742e-08
+  },
+  "components": {
+    "rows": 298,
+    "start": "2001-12",
+    "end": "2026-09",
+    "max_identity_gap_million": 3.997411113232374e-08
+  },
+  "macro": {
+    "rows": 299,
+    "start": "2002-01",
+    "end": "2026-11"
+  },
+  "sgs4616_check": {
+    "n": 297,
+    "max_abs_gap_million": 0.02547191001212923
+  },
+  "sources": [
+    {
+      "file": "raw/Dlspindexp.xlsx",
+      "url": "https://www.bcb.gov.br/content/estatisticas/Documents/Tabelas_especiais/Dlspindexp.xlsx",
+      "sha256": "b2e63514d84ba98fbd64e8811af4c27e6af6d851d2c29ceb4ca512312603882c",
+      "retrieval_date_known": false,
+      "retrieved_at_utc": null
+    },
+    {
+      "file": "raw/sgs_433.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2001&dataFinal=19%2F11%2F2026",
+      "sha256": "d7042f0ae9d831691af7341461f92319b040efd6f76926d3c2521c201f21c6cb",
+      "retrieval_date_known": false,
+      "retrieved_at_utc": null
+    },
+    {
+      "file": "raw/sgs_4390.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01%2F01%2F2001&dataFinal=19%2F11%2F2026",
+      "sha256": "e73e3c1c91d1cea96a5a73b17819231e70e833238338a8f593f8e6f1c3c5a88e",
+      "retrieval_date_known": false,
+      "retrieved_at_utc": null
+    }
+  ],
+  "outputs": [
+    {
+      "file": "stocks_monthly.csv",
+      "sha256": "a2fa57458bee6e613a17533f71f46a797d5b92091a1d0c17de9c0e15e6a03667"
+    },
+    {
+      "file": "components_monthly.csv",
+      "sha256": "89f205e9bd01c2fe9cb37e1af72d53bc30f20fda2f49874a2e5fc3d973f46b5a"
+    },
+    {
+      "file": "macro_monthly.csv",
+      "sha256": "b577d83ce3bca8ee5b568a038937c0da0f40f4e118ecfec4e25b791fb984e9dc"
+    }
+  ]
+}
