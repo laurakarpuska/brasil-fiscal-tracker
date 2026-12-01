@@ -4,6 +4,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [**Federal Revenue Monitor**](federal_revenue/README.md): Receita Federal, chart pack de divulgação e nowcast; especificação inicial, automação pendente.
+
 - [**Brazil Fiscal Impulse Monitor**](fiscal_impulse/README.md): fiscal stance, demand impulse e ajuste estrutural; agenda, metodologia e benchmark histórico inicial.
 
 - [**Siga Brasil — projeção fiscal bottom-up**](siga_short_term/README.md): construção do primário pela execução detalhada de receitas, transferências e despesas; passagem posterior para nominal e dívida. Históricos Siga/RTN/BCB e benchmarks agregados preservados, com seu papel de comparação explícito.
