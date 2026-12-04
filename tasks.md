@@ -18,6 +18,7 @@ Updated: 2026-12-04 · working branch: `fiscal-impulse` · base branch `main` is
 - [x] Archive BCB SGS 20604 and 20694 monthly histories and build a separate flow/stock monitor through September/October 2026.
 - [x] Extract 621 OSU programme-year values from 2003–2025 with SHA-256 provenance and preserve blank, n.d., and reported statuses.
 - [x] Transcribe and validate the OSU 2025 Appendix C programme bridge for 2020–2024; publish a primary-accounting scope crosswalk.
+- [x] Add and run five regression checks for extraction status, source manifest, method bridge, programme scope, and material programme-level revisions.
 - [x] Audit the OSU/primary-accounting perimeter conceptually; downgrade the one-for-one BFDI to a descriptive sensitivity pending program-level reconciliation.
 - [x] Update project/root READMEs, methodology, literature review, agenda, results note and source provenance.
 
