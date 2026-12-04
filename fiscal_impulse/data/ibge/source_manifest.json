@@ -1,0 +1,12 @@
+{
+  "source": "IBGE SIDRA table 1621, variable 584, Brazil, classification 11255/category 90707",
+  "source_url": "https://apisidra.ibge.gov.br/values/t/1621/n1/1/v/584/p/199601-202609/c11255/90707",
+  "description": "Quarterly seasonally adjusted chained real GDP volume index, average 1995=100; SIDRA series updated through 2026Q3",
+  "retrieved_at_utc": "2026-12-04T20:10:00.750149+00:00",
+  "first_quarter": "1996Q1",
+  "last_quarter": "2026Q3",
+  "observations": 123,
+  "vintage": "Current revised series as retrieved; not a real-time vintage panel",
+  "raw_sha256": "85f5f8239fa80032ee530a0fac8647bd4c78a2b0a0f4195fa911922da9aa5601",
+  "processed_sha256": "b59ec89b5ae6c022be7758312468941127627bc27a3ce4a1586b3bd731bb01ad"
+}

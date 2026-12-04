@@ -1,0 +1,12 @@
+year,imf_method_pp_gdp,oecd_method_pp_gdp,dutch_method_pp_gdp,source_vintage,status,notes
+2001,0.0,0.1,0.0,BCB Relatorio de Inflacao June 2011,Published table; base year,Table 1; values in percent of GDP
+2002,-0.5,-0.5,-0.5,BCB Relatorio de Inflacao June 2011,Published table,
+2003,-0.5,-0.3,-0.5,BCB Relatorio de Inflacao June 2011,Published table,
+2004,0.0,-0.4,0.1,BCB Relatorio de Inflacao June 2011,Published table,
+2005,0.0,0.0,0.0,BCB Relatorio de Inflacao June 2011,Published table,
+2006,0.3,0.3,0.4,BCB Relatorio de Inflacao June 2011,Published table,
+2007,-0.1,-0.3,-0.1,BCB Relatorio de Inflacao June 2011,Published table,
+2008,-0.9,-1.0,-0.9,BCB Relatorio de Inflacao June 2011,Published table,
+2009,1.7,2.0,1.6,BCB Relatorio de Inflacao June 2011,Published table,
+2010,0.2,-0.2,0.2,BCB Relatorio de Inflacao June 2011,Published table; special one-offs excluded,
+2011,-0.9,-1.0,-0.8,BCB Relatorio de Inflacao June 2011,Conditional estimate,Assumes 4 percent real GDP growth; not an outturn
