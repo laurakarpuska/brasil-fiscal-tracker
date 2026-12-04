@@ -1,0 +1,76 @@
+{
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "programs": [
+    "FUNGETUR",
+    "FMM",
+    "FDA",
+    "FDCO",
+    "FDNE",
+    "FIES",
+    "Banco da Terra",
+    "Other credit benefits (unchanged)"
+  ],
+  "all_component_totals_match_official_bridge_within_0_0011_brl_mn": true,
+  "maximum_component_total_discrepancy_brl_mn": 0.0010000000038417056,
+  "checks": [
+    {
+      "year": 2020,
+      "old_total_brl_mn": 8843.374,
+      "old_official_total_brl_mn": 8843.374,
+      "old_error_brl_mn": 0.0,
+      "new_total_brl_mn": -3956.5219999999995,
+      "new_official_total_brl_mn": -3956.522,
+      "new_error_brl_mn": 4.547473508864641e-13
+    },
+    {
+      "year": 2021,
+      "old_total_brl_mn": 30479.534,
+      "old_official_total_brl_mn": 30479.534,
+      "old_error_brl_mn": 0.0,
+      "new_total_brl_mn": 10430.282,
+      "new_official_total_brl_mn": 10430.281,
+      "new_error_brl_mn": 0.0009999999983847374
+    },
+    {
+      "year": 2022,
+      "old_total_brl_mn": 95204.437,
+      "old_official_total_brl_mn": 95204.437,
+      "old_error_brl_mn": 0.0,
+      "new_total_brl_mn": 84906.66200000001,
+      "new_official_total_brl_mn": 84906.663,
+      "new_error_brl_mn": -0.0009999999892897904
+    },
+    {
+      "year": 2023,
+      "old_total_brl_mn": 82849.934,
+      "old_official_total_brl_mn": 82849.933,
+      "old_error_brl_mn": 0.0009999999892897904,
+      "new_total_brl_mn": 70214.91,
+      "new_official_total_brl_mn": 70214.909,
+      "new_error_brl_mn": 0.0010000000038417056
+    },
+    {
+      "year": 2024,
+      "old_total_brl_mn": 50497.633,
+      "old_official_total_brl_mn": 50497.633,
+      "old_error_brl_mn": 0.0,
+      "new_total_brl_mn": 45507.098999999995,
+      "new_official_total_brl_mn": 45507.099,
+      "new_error_brl_mn": -7.275957614183426e-12
+    }
+  ],
+  "official_aggregate_method_change_brl_mn": {
+    "2020": -12799.896,
+    "2021": -20049.253,
+    "2022": -10297.774,
+    "2023": -12635.024,
+    "2024": -4990.534
+  },
+  "interpretation": "Method-only simulated change for 2020-24, not a change in policy or credit quantity."
+}

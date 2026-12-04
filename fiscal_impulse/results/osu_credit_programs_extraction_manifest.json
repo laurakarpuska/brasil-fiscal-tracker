@@ -1,0 +1,34 @@
+{
+  "source_file": "fontes/oficiais/subsidios/OSU_2025_anexo_oficial.xlsx",
+  "source_sha256": "8648f50b5058fdac769605a97a0d635e5f0d15aa91ef92a4ad25f3c270c585ff",
+  "source_sheet": "Tab_1",
+  "source_programme_rows": "39:65",
+  "source_total_row": 38,
+  "source_year_columns": "D:Z",
+  "output_file": "fiscal_impulse/data/osu_credit_programs_annual.csv",
+  "output_rows": 621,
+  "year_min": 2003,
+  "year_max": 2025,
+  "programme_count": 27,
+  "source_value_status_counts": {
+    "blank": 29,
+    "not_disclosed": 15,
+    "reported": 577
+  },
+  "complete_year_total_checks": [
+    {
+      "year": 2024,
+      "component_sum_brl_thousand": 50497633.354231656,
+      "published_total_brl_thousand": 50497633.354231656,
+      "difference_brl_thousand": 0.0
+    },
+    {
+      "year": 2025,
+      "component_sum_brl_thousand": 79647679.66806836,
+      "published_total_brl_thousand": 79647679.66806833,
+      "difference_brl_thousand": 2.9802322387695312e-08
+    }
+  ],
+  "missing_value_rule": "Blank, n.d., and other text values are preserved as separate statuses and never imputed as zero.",
+  "vintage_rule": "The 2025 workbook values use the current method; 2020-24 published values retain the previous method and are separately bridged in OSU 2025 Appendix C, Table 5."
+}

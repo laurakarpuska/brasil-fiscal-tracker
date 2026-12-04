@@ -1,0 +1,7 @@
+osu_workbook_program,tab1_row,primary_impact_status,primary_accounting_treatment,source_basis
+"Fundos Constitucionais de Financiamento - FNE, FNO e FCO",39,partial,"Some Constitutional Financing Funds have an impact on the primary result; the OSU does not publish the primary component alongside this credit-cost row.","OSU 2025, 10th edition, Table 1 footnote and p.21"
+"Fundo de Financiamento ao Estudante do Ensino Superior - FIES",40,partial,"The OSU identifies FIES as having a programme-specific primary impact on the expenditure side; no primary-component split is included in the aggregate credit-cost value.","OSU 2025, 10th edition, Table 1 footnote and p.21"
+"PRONAF (Financiamento)",49,partial,"Part of Pronaf is recorded under net lending: disbursements enter primary expenditure and repayments are deductions; the OSU row does not provide a split.","OSU 2025, 10th edition, p.21"
+"PROEX (Financiamento)",57,partial,"Proex is recorded under net lending: disbursements enter primary expenditure and repayments are deductions; the OSU row does not provide a split.","OSU 2025, 10th edition, p.21"
+"All other individual credit-benefit rows",,not_individually_identified,"The OSU report does not identify the primary component for each remaining line item; this status is unknown, not zero.","OSU 2025, 10th edition, Table 1 footnote and p.21"
+
