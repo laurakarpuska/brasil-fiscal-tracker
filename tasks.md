@@ -16,7 +16,9 @@ Updated: 2026-12-04 · working branch: `fiscal-impulse` · base branch `main` is
 - [x] Run the 24-model HAC robustness grid, expanding-window pseudo-OOS checks and target-information timing test.
 - [x] Produce source-backed result tables, diagnostics and publication-quality SVG figures.
 - [x] Archive BCB SGS 20604 and 20694 monthly histories and build a separate flow/stock monitor through September/October 2026.
-- [x] Audit the OSU/primary-accounting perimeter conceptually; downgrade equal-weight BFDI to a descriptive sensitivity pending program-level reconciliation.
+- [x] Extract 621 OSU programme-year values from 2003–2025 with SHA-256 provenance and preserve blank, n.d., and reported statuses.
+- [x] Transcribe and validate the OSU 2025 Appendix C programme bridge for 2020–2024; publish a primary-accounting scope crosswalk.
+- [x] Audit the OSU/primary-accounting perimeter conceptually; downgrade the one-for-one BFDI to a descriptive sensitivity pending program-level reconciliation.
 - [x] Update project/root READMEs, methodology, literature review, agenda, results note and source provenance.
 
 ## Open research and data requirements
@@ -25,7 +27,7 @@ Updated: 2026-12-04 · working branch: `fiscal-impulse` · base branch `main` is
 - [ ] Independently recompute the BCB 2011 table from the original-vintage elasticities, potential-output series and government flows.
 - [ ] Acquire a vintage-consistent SPE RFE workbook and independently reproduce the complete historical structural-balance series.
 - [ ] Obtain category-level flows for an independent IEG calculation, especially investment (GND 4), and reconcile source vintage/timing.
-- [ ] Reconcile OSU credit-benefit cost by programme with primary-budget treatment of FIES, Pronaf, Proex and Constitutional Financing Funds; separate funding-cost, portfolio, and methodology drivers.
+- [ ] Reconcile OSU credit-benefit cost by programme with primary-budget cash treatment of FIES, Pronaf, Proex and Constitutional Financing Funds; separate funding-cost, portfolio, and methodology drivers. The OSU Appendix C method bridge is transcribed, but it is not the cash reconciliation.
 - [ ] Estimate net additional directed credit against a credible borrower/programme counterfactual; BCB concessions and stock are quantity monitors only.
 - [ ] Add other quasi-fiscal channels only with source-backed coverage.
 - [ ] Reconcile OSU tax and financial benefits with recorded primary revenue and expenditure before adding to BFDI.

@@ -90,7 +90,7 @@ BFDI_t(\lambda)=-100\Delta(PB^{BCB}_t/Y_t)+\lambda\,100\Delta(C_t^{OSU}/Y_t),\qu
 
 ### Construct-validity audit
 
-The OSU credit-benefit amount can move with the Treasury opportunity-cost benchmark, portfolio and accounting changes, and methodology vintage; some programmes also have a primary-accounting component. The 1-for-1 aggregate is retained only as a descriptive accounting sensitivity. See [PARAFISCAL_AUDIT.md](PARAFISCAL_AUDIT.md). BCB concessions and credit stocks are separate quantity monitors, not BFDI components.
+The OSU credit-benefit amount can move with the Treasury opportunity-cost benchmark, portfolio and accounting changes, and methodology vintage; some programmes also have a primary-accounting component. The 1-for-1 aggregate is retained only as a descriptive accounting sensitivity. We now transcribe the 27 programme rows for 2003–2025, preserve missing-value statuses, and publish the OSU 2025 Appendix C method bridge by programme. The five-year aggregate revisions are -R$12.800bn, -R$20.049bn, -R$10.298bn, -R$12.635bn, and -R$4.991bn for 2020–24, respectively; they are methodology re-estimates, not policy changes. The bridge still does not reconcile programme cash flows to primary accounting. See [PARAFISCAL_AUDIT.md](PARAFISCAL_AUDIT.md) and the [extraction manifest](results/osu_credit_programs_extraction_manifest.json). BCB concessions and credit stocks are separate quantity monitors, not BFDI components.
 
 ## 7. Projections
 
@@ -111,7 +111,7 @@ The complete regression grid, forecast-by-forecast file, exact formula, sample, 
 - BCB RTN and nominal-GDP archived data: [source status](../siga_short_term/data/rtn/2026-09/README.md) and [BCB panel manifest](../siga_short_term/data/bcb/manifest.json).
 - IBGE GDP level query and hashes: [IBGE data README](data/ibge/README.md).
 - BCB directed-credit data, scope and vintage: [source note](data/BCB_DIRECTED_CREDIT.md).
-- OSU annual subsidy source workbook: `fontes/oficiais/subsidios/OSU_2025_anexo_oficial.xlsx`; exact report source and measurement caveat in [the official-source README](../../fontes/oficiais/subsidios/README.md).
+- OSU annual subsidy source workbook: `fontes/oficiais/subsidios/OSU_2025_anexo_oficial.xlsx`; exact report source and measurement caveat in [the official-source README](../../fontes/oficiais/subsidios/README.md). Programme extraction: [annual data](data/osu_credit_programs_annual.csv), [source-hash manifest](results/osu_credit_programs_extraction_manifest.json), [method bridge inputs](data/osu_credit_methodology_bridge_programs.csv), and [primary-scope crosswalk](data/osu_credit_primary_scope.csv).
 - Fiscal forecast inputs: [`siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md`](../../siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md) and [`PAF/data/results/primario_cenarios.csv`](../../PAF/data/results/primario_cenarios.csv).
 
 From the repository root, install the pinned dependencies and run:
@@ -121,8 +121,10 @@ python -m pip install -r fiscal_impulse/requirements.txt
 python fiscal_impulse/scripts/update_parafiscal_credit.py
 python fiscal_impulse/scripts/build_parafiscal_credit_monitor.py
 python fiscal_impulse/scripts/extract_osu.py
+python fiscal_impulse/scripts/extract_osu_programs.py
+python fiscal_impulse/scripts/audit_osu_program_bridge.py
 python fiscal_impulse/scripts/build_tracker.py
 python -m unittest discover -s fiscal_impulse/tests -v
 ```
 
-The extraction step reads the official archived OSU workbook. The build step reproduces derived tables, diagnostics and publication-ready SVG/PNG figures from checked-in inputs. The tests validate identities, vintage breaks, scenarios, econometric grid, and pseudo-OOS information timing.
+The extraction steps read the official archived OSU workbook. The programme extractor preserves blank and n.d. statuses and writes a SHA-256 manifest; the bridge audit checks the official five-year aggregate totals and writes programme-level results and an SVG/PNG figure. The main build step reproduces the remaining derived tables, diagnostics and publication-ready figures from checked-in inputs. The tests validate identities, vintage breaks, scenarios, econometric grid, and pseudo-OOS information timing.

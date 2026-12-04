@@ -6,7 +6,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 - [**Federal Revenue Monitor**](federal_revenue/README.md): Receita Federal, chart pack de divulgação e nowcast; especificação inicial, automação pendente.
 
-- [**Brazil Fiscal Impulse Tracker**](fiscal_impulse/README.md): benchmarks RTN/BCB/SPE, monitor de crédito direcionado do BNDES e BFDI contábil provisório sob auditoria metodológica.
+- [**Brazil Fiscal Impulse Tracker**](fiscal_impulse/README.md): benchmarks RTN/BCB/SPE, monitor de crédito direcionado do BNDES, ponte de método da OSU por programa e BFDI contábil provisório sob auditoria metodológica.
 
 - [**Siga Brasil — projeção fiscal bottom-up**](siga_short_term/README.md): construção do primário pela execução detalhada de receitas, transferências e despesas; passagem posterior para nominal e dívida. Históricos Siga/RTN/BCB e benchmarks agregados preservados, com seu papel de comparação explícito.
 

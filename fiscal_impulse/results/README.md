@@ -40,6 +40,22 @@ BFDI sensitivity for 2025: λ=0 gives +0.0756 pp; λ=0.5 gives +0.1950 pp; λ=1 
 
 Concessions were R$64.625bn (0.5486% GDP) in 2024 and R$91.823bn (0.7208%) in 2025, +42.1% nominal. Jan–Oct 2026 was R$69.489bn, +5.8% nominal y/y. The outstanding stock was R$496.366bn in September 2026, +9.2% nominal y/y. These are quantity/stock monitors, not subsidy costs, net additionality, or output impulses.
 
+## OSU programme-level methodology bridge
+
+[Programme-year extraction](../data/osu_credit_programs_annual.csv) records 621 source observations across 27 Tab_1 programmes, 2003–2025. The [manifest](osu_credit_programs_extraction_manifest.json) records the workbook SHA-256, missing-value statuses, and totals checks. Blank and “n.d.” entries remain distinct and are never treated as zero.
+
+| Year | Published method (R$bn) | Revised-method simulation (R$bn) | Change from methodology alone (R$bn) |
+|---:|---:|---:|---:|
+| 2020 | 8.843 | -3.957 | -12.800 |
+| 2021 | 30.480 | 10.430 | -20.049 |
+| 2022 | 95.204 | 84.907 | -10.298 |
+| 2023 | 82.850 | 70.215 | -12.635 |
+| 2024 | 50.498 | 45.507 | -4.991 |
+
+The programme-level inputs are in [Appendix C, Table 5 transcription](../data/osu_credit_methodology_bridge_programs.csv); the [result table](osu_credit_methodology_change_by_program.csv) and [JSON audit](osu_credit_methodology_bridge_audit.json) reproduce the component-to-total check. Maximum difference from the official aggregate bridge is R$0.001mn (R$1,000), consistent with published rounding. In 2024, FIES changes by -R$11.783bn and FMM by +R$9.542bn, with other fund changes partly offsetting these estimates. This is a method revision, not a realized fall in credit or demand. The [primary-scope crosswalk](../data/osu_credit_primary_scope.csv) remains descriptive; cash reconciliation is still open.
+
+![Programme-level OSU methodology bridge](../figures/osu_credit_methodology_bridge.svg)
+
 ## Published BCB and SPE benchmarks
 
 - [BCB 2011 table](../data/bcb_legacy_impulse_table_2011.csv) reproduces its three published approaches for 2001–2011. It is not an independent recalculation from the original potential GDP and elasticity inputs.
@@ -67,6 +83,10 @@ The full grid is in [econometric_validation.csv](econometric_validation.csv), th
 
 ![OSU support footprint](../figures/osu_subsidy_footprint.svg)
 
+### OSU credit-method bridge
+
+![OSU credit-method bridge by programme](../figures/osu_credit_methodology_bridge.svg)
+
 ### Published SPE IEG vintages
 
 ![Annual IEG vintages](../figures/spe_ieg_annual_vintages.svg)
@@ -88,6 +108,8 @@ From repository root:
 ```bash
 python -m pip install -r fiscal_impulse/requirements.txt
 python fiscal_impulse/scripts/extract_osu.py
+python fiscal_impulse/scripts/extract_osu_programs.py
+python fiscal_impulse/scripts/audit_osu_program_bridge.py
 python fiscal_impulse/scripts/build_tracker.py
 python -m unittest discover -s fiscal_impulse/tests -v
 ```
