@@ -9,6 +9,7 @@ Updated: 4 December 2026 · working branch: `fiscal-impulse`.
 - [x] Validate central-government primary balance ratios against the BCB published data to rounding precision.
 - [x] Add IBGE SIDRA quarterly real-GDP levels, raw response, source query, vintage and SHA-256 manifest.
 - [x] Extract OSU 2025 workbook categories and preserve the published/new-method credit bridge for 2020–2025.
+- [x] Archive BCB SGS 20604 and 20694 monthly data and build a separate credit-flow/stock monitor through the latest available months.
 - [x] Make the full panel, results, figures and tests reproducible from one build command plus the OSU extraction command.
 
 ## Phase 1 — BCB and structural stance
@@ -25,10 +26,12 @@ Updated: 4 December 2026 · working branch: `fiscal-impulse`.
 
 - [x] Archive the SPE IEG published annual values (2002–2024, December 2025 vintage) and updated annual estimates/projection (2017–2026, February 2026 vintage) as separate source editions.
 - [x] Archive the published SPE rolling-four-quarter IEG (2023Q1–2025Q4), including the reported precatório re-timing convention.
-- [x] Define a provisional BFDI accounting measure that includes the OSU credit-benefit equivalent and a transparent credit weight.
+- [x] Define a provisional BFDI accounting measure that includes the OSU credit-benefit equivalent and a transparent credit weight; retain it as a descriptive sensitivity after the construct-validity audit.
+- [x] Separate BCB directed-credit concessions and outstanding stock from OSU subsidy cost; publish neither as an output impulse.
 - [x] Apply the OSU's official new-method backcast and leave the 2020 BFDI observation blank at the method break.
 - [ ] Obtain category-level source flows to independently recompute IEG and map spending groups to the SPE definitions, especially GND 4 investment.
-- [ ] Audit whether credit-benefit costs overlap primary outlays and assess their relation to new lending, disbursements, outstanding credit and subsidy-counterfactual costs.
+- [x] Establish the conceptual overlap between OSU credit-cost totals and programmes partly recorded in the primary balance; document OSU cost-of-funds and methodology channels.
+- [ ] Reconcile actual primary components and OSU cost by programme; estimate net additional lending including private-credit substitution before using a composite score.
 - [ ] Add directed-credit flows, guarantees, public-bank/quasi-fiscal operations, FGTS/FAT, state-owned enterprises and regional governments with consolidated perimeters.
 - [ ] Reconcile tax expenditures and financial benefits against primary revenue and expenditure before extending the composite.
 - [ ] Add revenue-side and instrument-level multipliers only after category flows, timing, horizon and identification are documented.

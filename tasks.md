@@ -15,6 +15,8 @@ Updated: 2026-12-04 · working branch: `fiscal-impulse` · base branch `main` is
 - [x] Integrate internal, IFI, RARDP pre/post-contingency and PLOA primary-balance scenarios without splicing unmatched cases.
 - [x] Run the 24-model HAC robustness grid, expanding-window pseudo-OOS checks and target-information timing test.
 - [x] Produce source-backed result tables, diagnostics and publication-quality SVG figures.
+- [x] Archive BCB SGS 20604 and 20694 monthly histories and build a separate flow/stock monitor through September/October 2026.
+- [x] Audit the OSU/primary-accounting perimeter conceptually; downgrade equal-weight BFDI to a descriptive sensitivity pending program-level reconciliation.
 - [x] Update project/root READMEs, methodology, literature review, agenda, results note and source provenance.
 
 ## Open research and data requirements
@@ -23,7 +25,9 @@ Updated: 2026-12-04 · working branch: `fiscal-impulse` · base branch `main` is
 - [ ] Independently recompute the BCB 2011 table from the original-vintage elasticities, potential-output series and government flows.
 - [ ] Acquire a vintage-consistent SPE RFE workbook and independently reproduce the complete historical structural-balance series.
 - [ ] Obtain category-level flows for an independent IEG calculation, especially investment (GND 4), and reconcile source vintage/timing.
-- [ ] Audit OSU credit-benefit cost overlap/additionality against budget outlays, new lending, disbursement and outstanding credit; add other quasi-fiscal channels only with source-backed coverage.
+- [ ] Reconcile OSU credit-benefit cost by programme with primary-budget treatment of FIES, Pronaf, Proex and Constitutional Financing Funds; separate funding-cost, portfolio, and methodology drivers.
+- [ ] Estimate net additional directed credit against a credible borrower/programme counterfactual; BCB concessions and stock are quantity monitors only.
+- [ ] Add other quasi-fiscal channels only with source-backed coverage.
 - [ ] Reconcile OSU tax and financial benefits with recorded primary revenue and expenditure before adding to BFDI.
 - [ ] Build genuine real-time data vintages and repeat the out-of-sample evaluation without revised-data look-ahead.
 - [ ] Develop identified local projections or structural fiscal shocks with transparent assumptions, policy timing and monetary-policy response.

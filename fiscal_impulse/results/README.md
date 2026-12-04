@@ -1,6 +1,6 @@
 # Results and validation — build 0.3
 
-Data cut: **4 December 2026**. Every metric is reported in its own perimeter and vintage. The BFDI below is a candidate accounting proxy, not an estimated output multiplier.
+Data cut: **4 December 2026**. Every metric is reported in its own perimeter and vintage. The BFDI below is an uncalibrated accounting sensitivity, not a validated headline fiscal impulse or output multiplier; see the [parafiscal audit](../PARAFISCAL_AUDIT.md).
 
 ## Headline accounting benchmark
 
@@ -33,6 +33,12 @@ Formula and source coverage: [annual BFDI panel](bfdi_annual.csv), [credit-weigh
 The 2020 BFDI cell is missing because the new OSU method's official backcast begins in 2020; no 2019–2020 comparable credit change is available. The raw budgetary balance change for 2020 is available and kept separately. In the updated method, the OSU credit-benefit level changes from 0.3863% of GDP in 2024 to 0.6252% in 2025. The OSU total support footprint was 5.5713% of GDP in 2025 (tax + financial + credit). That broader level is not the BFDI and does not measure available primary savings.
 
 BFDI sensitivity for 2025: λ=0 gives +0.0756 pp; λ=0.5 gives +0.1950 pp; λ=1 gives +0.3145 pp; λ=1.5 gives +0.4339 pp. λ is an accounting weight, not a statistical confidence range.
+
+## BNDES-resource credit quantity monitor
+
+[Annual and partial-year panel](parafiscal_credit_monitor_annual.csv) separates new PJ investment-credit concessions (BCB SGS 20694) from the outstanding stock (SGS 20604). The archived flow is complete through October 2026; the stock through September. The [figure](../figures/parafiscal_credit_monitor.svg) plots full-year GDP shares and labels partial 2026 values in nominal reais.
+
+Concessions were R$64.625bn (0.5486% GDP) in 2024 and R$91.823bn (0.7208%) in 2025, +42.1% nominal. Jan–Oct 2026 was R$69.489bn, +5.8% nominal y/y. The outstanding stock was R$496.366bn in September 2026, +9.2% nominal y/y. These are quantity/stock monitors, not subsidy costs, net additionality, or output impulses.
 
 ## Published BCB and SPE benchmarks
 

@@ -80,13 +80,17 @@ The first prototype extends the annual observed-balance benchmark with the chang
 BFDI_t(\lambda)=-100\Delta(PB^{BCB}_t/Y_t)+\lambda\,100\Delta(C_t^{OSU}/Y_t),\quad \lambda\geq 0.
 \]
 
-`PBᴮᶜᴮ` is the BCB below-the-line central-government primary result, positive for a surplus. `Cᴼˢᵁ` is the annual OSU credit-benefit amount. Both use the same nominal GDP denominator. A positive value means the measured support footprint expanded relative to the previous year. `λ=1` is an equal-weight accounting convention; `λ=0, 0.5, 1, 1.5` are reported as transparent sensitivity cases. They are not estimated multipliers, confidence intervals, or probability weights.
+`PBᴮᶜᴮ` is the BCB below-the-line central-government primary result, positive for a surplus. `Cᴼˢᵁ` is the annual OSU credit-benefit amount. Both use the same nominal GDP denominator. A positive value means the measured support footprint expanded relative to the previous year. `λ=1` is an arbitrary one-for-one accounting coefficient; common units do not make it an equal economic weight. `λ=0, 0.5, 1, 1.5` are sensitivity cases, not estimated multipliers, confidence intervals, or probability weights. The BFDI is not a validated fiscal-demand measure; see the [parafiscal measurement audit](PARAFISCAL_AUDIT.md).
 
 **Scope and parafiscal treatment.** OSU credit benefits extend the perimeter beyond the ordinary primary result and provide an auditable fiscal-equivalent proxy for directed credit. This is not the volume of new lending, the change in outstanding credit, nor an identified output shock. The OSU credit measure can change because of valuation and reference funding costs as well as the underlying credit programs. It is included as a separate candidate contribution, subject to an unresolved overlap and additionality audit. The OSU financial-benefit and tax-expenditure series are displayed separately and excluded from the BFDI until we can reconcile their timing and overlap with observed primary revenue and expenditure. Guarantees, public-bank balance-sheet actions, FGTS/FAT and other quasi-fiscal channels, state-owned enterprises, and regional governments are not yet covered.
 
 **Method break and vintage.** The OSU 2025 edition changed credit-benefit estimation for seven funds. Its Appendix C reports old-method values and hypothetical new-method simulations for 2020–2024; 2025 uses the new method. The BFDI retains both published and harmonized variants. It leaves the 2020 BFDI missing because there is no method-consistent 2019-to-2020 credit comparison. Do not interpolate or replace that blank with zero. From 2021 onward the comparable series uses official 2020–24 backcasts and the 2025 published new-method total. The source bridge is [osu_credit_methodology_bridge.csv](data/osu_credit_methodology_bridge.csv); the underlying annual OSU categories are in [osu_subsidies_annual.csv](data/osu_subsidies_annual.csv).
 
 **2025 illustration (λ=1).** The budgetary balance-change component is +0.0756 pp of GDP; the harmonized OSU credit-equivalent change is +0.2389 pp; the candidate BFDI is +0.3145 pp. Using the previously published 2024 OSU amount instead gives +0.2721 pp. The difference demonstrates that vintage alignment matters. These values describe the accounting proxy, not a causal output contribution. The 2025 OSU support footprint is 5.57% of GDP, a level across tax, financial and credit categories; it is not a 5.57 pp impulse.
+
+### Construct-validity audit
+
+The OSU credit-benefit amount can move with the Treasury opportunity-cost benchmark, portfolio and accounting changes, and methodology vintage; some programmes also have a primary-accounting component. The 1-for-1 aggregate is retained only as a descriptive accounting sensitivity. See [PARAFISCAL_AUDIT.md](PARAFISCAL_AUDIT.md). BCB concessions and credit stocks are separate quantity monitors, not BFDI components.
 
 ## 7. Projections
 
@@ -100,12 +104,13 @@ For an associational check, the code merges seasonally adjusted real GDP from IB
 
 An expanding-window one-step pseudo-OOS check uses 40 initial quarters, a one-quarter-lagged GDP growth term, and the fiscal balance measure observed two quarters before the target. This leaves a release buffer but uses today's revised GDP vintage. Across 70 RTN and 74 BCB forecasts, adding fiscal balance worsens RMSE by 1.14% and 1.24%, respectively, and worsens MAE in both cases. It is a predictive benchmark, not a real-time or causal validation.
 
-The complete regression grid, forecast-by-forecast file, exact formula, sample, and diagnostics are in [results/](results/README.md) and [validation_diagnostics.json](results/validation_diagnostics.json). A target-quarter perturbation test confirms that the pseudo-OOS model does not use the target GDP outcome to fit its own forecast.
+The complete regression grid, forecast-by-forecast file, exact formula, sample, and diagnostics are in [results/](results/README.md) and [validation_diagnostics.json](results/validation_diagnostics.json). A target-quarter perturbation test confirms that the pseudo-OOS model does not use the target GDP outcome to fit its own forecast. These checks use primary-balance changes; they do not validate BFDI, OSU credit-cost changes, or BCB directed-credit quantities. No causal parafiscal output effect has been estimated.
 
 ## 9. Sources and reproducibility
 
 - BCB RTN and nominal-GDP archived data: [source status](../siga_short_term/data/rtn/2026-09/README.md) and [BCB panel manifest](../siga_short_term/data/bcb/manifest.json).
 - IBGE GDP level query and hashes: [IBGE data README](data/ibge/README.md).
+- BCB directed-credit data, scope and vintage: [source note](data/BCB_DIRECTED_CREDIT.md).
 - OSU annual subsidy source workbook: `fontes/oficiais/subsidios/OSU_2025_anexo_oficial.xlsx`; exact report source and measurement caveat in [the official-source README](../../fontes/oficiais/subsidios/README.md).
 - Fiscal forecast inputs: [`siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md`](../../siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md) and [`PAF/data/results/primario_cenarios.csv`](../../PAF/data/results/primario_cenarios.csv).
 
@@ -113,6 +118,8 @@ From the repository root, install the pinned dependencies and run:
 
 ```bash
 python -m pip install -r fiscal_impulse/requirements.txt
+python fiscal_impulse/scripts/update_parafiscal_credit.py
+python fiscal_impulse/scripts/build_parafiscal_credit_monitor.py
 python fiscal_impulse/scripts/extract_osu.py
 python fiscal_impulse/scripts/build_tracker.py
 python -m unittest discover -s fiscal_impulse/tests -v
