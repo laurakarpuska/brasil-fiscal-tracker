@@ -1,40 +1,37 @@
 # Tasks — Brazil Fiscal Impulse Tracker
 
-Updated: 2026-12-04
-Working branch: `fiscal-impulse`
-Base branch: `main` (read-only for this project)
+Updated: 2026-12-04 · working branch: `fiscal-impulse` · base branch `main` is read-only for this project.
 
-## Completed in this work session
+## Completed
 
-- [x] Confirm `fiscal-impulse` exists and starts from the current `main` commit.
-- [x] Diagnose the prior task-file write failure: repository-root `tasks.md` was absent (GitHub contents API returned 404); create this file on the working branch.
-- [x] Audit the existing headline monthly series, RTN–BCB bridge, source vintages, and forecast inputs before extending them.
-- [x] Verify current BCB model documentation and distinguish the Copom fiscal regressor from the older 2011 impulse formulas.
-- [x] Locate source-backed Brazilian and international multiplier studies.
-- [x] Inspect the official OSU 2025 workbook and confirm its annual subsidy categories and coverage.
+- [x] Confirm the working branch and diagnose the earlier task-file write error; create this root task file on `fiscal-impulse`.
+- [x] Confirm the GitHub repository is private before documenting the existing unsubmitted Year Ahead forecast draft.
+- [x] Audit the current RTN, BCB, SPE, OSU, IBGE and projection inputs before building the extension.
+- [x] Verify the current BCB description of the Copom model system and document the public fiscal regressor's limited specification.
+- [x] Transcribe the BCB June 2011 IMF/OECD/Dutch impulse table and publish formulas, values and replication limits.
+- [x] Archive the SPE IEG annual vintages (2002–2024 and updated 2017–2026 projection) and rolling-four-quarter observations (2023Q1–2025Q4).
+- [x] Independently reproduce the RTN monthly headline series and accounting identities.
+- [x] Build annual BFDI candidate with OSU credit support, preserve published and harmonized variants, and keep the 2020 method-break value blank.
+- [x] Integrate internal, IFI, RARDP pre/post-contingency and PLOA primary-balance scenarios without splicing unmatched cases.
+- [x] Run the 24-model HAC robustness grid, expanding-window pseudo-OOS checks and target-information timing test.
+- [x] Produce source-backed result tables, diagnostics and publication-quality SVG figures.
+- [x] Update project/root READMEs, methodology, literature review, agenda, results note and source provenance.
 
-## Current milestone
+## Open research and data requirements
 
-- [ ] Document the BCB model, legacy benchmarks, literature, own metric, parafiscal accounting, and limits.
-- [ ] Reproduce and validate the existing headline benchmark from source files.
-- [ ] Build an annual historical panel of official fiscal/structural benchmarks and OSU parafiscal subsidy measures.
-- [ ] Integrate internal, IFI, RARDP, and PLOA primary-balance projections without splicing incompatible perimeters.
-- [ ] Run and document econometric/pseudo-out-of-sample diagnostics and robustness cases.
-- [ ] Produce publication-quality figures and a single reproducible build command.
-- [ ] Update project and repository READMEs with results and reproduction instructions.
+- [ ] Recover the current Copom regressor's exact outlier, cyclical-adjustment, trend, endpoint and vintage procedures.
+- [ ] Independently recompute the BCB 2011 table from the original-vintage elasticities, potential-output series and government flows.
+- [ ] Acquire a vintage-consistent SPE RFE workbook and independently reproduce the complete historical structural-balance series.
+- [ ] Obtain category-level flows for an independent IEG calculation, especially investment (GND 4), and reconcile source vintage/timing.
+- [ ] Audit OSU credit-benefit cost overlap/additionality against budget outlays, new lending, disbursement and outstanding credit; add other quasi-fiscal channels only with source-backed coverage.
+- [ ] Reconcile OSU tax and financial benefits with recorded primary revenue and expenditure before adding to BFDI.
+- [ ] Build genuine real-time data vintages and repeat the out-of-sample evaluation without revised-data look-ahead.
+- [ ] Develop identified local projections or structural fiscal shocks with transparent assumptions, policy timing and monetary-policy response.
+- [ ] Extend to general government after intergovernmental transfers can be consolidated consistently.
 
-## Open research/data requirements
+## Reproducibility rules
 
-- [ ] Acquire a public, vintage-consistent quarterly SPE structural-balance workbook and reproduce its complete historical series.
-- [ ] Recover the current BCB model's outlier, cycle-adjustment, and detrending procedure; public documentation does not specify an exact replication algorithm.
-- [ ] Obtain category-level historical spending data that maps one-to-one to SPE IEG groups, especially GND 4 investment.
-- [ ] Reconcile OSU tax-expenditure estimates and credit/financial subsidy costs against RTN, budget outlays, and public-credit flows before adding them to a composite.
-- [ ] Add historic directed-credit flows and guarantee-equivalent costs with documented coverage and vintages.
-- [ ] Build genuine real-time vintages; current retrospective tests use revised data.
-
-## Rules
-
-- Keep all writes and commits on `fiscal-impulse`; do not modify or merge into `main`.
-- Preserve source vintages, units, scope, sign, and missing values.
-- Do not turn blank observations into zero or present approximate replication as exact.
-- Keep accounting impulse, structural stance, multiplier-weighted demand, and parafiscal fiscal-equivalent measures distinct until their perimeter and identification are reconciled.
+- Keep all commits on `fiscal-impulse`; never edit or merge into `main` as part of this task.
+- Preserve original source files, vintages, units, scope, sign and missing values.
+- Do not interpolate blanks, conflate published value transcription with independent calculation, or call a proxy a causal multiplier.
+- Keep the observed balance change, Copom conditioning variable, SPE IEG, SPE structural balance, and BFDI candidate as distinct measures.

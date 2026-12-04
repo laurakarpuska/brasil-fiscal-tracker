@@ -1,41 +1,54 @@
-# Research agenda — fiscal impulse
+# Research agenda — Brazil Fiscal Impulse Tracker
 
-## Phase 0 — common observed baseline (in progress, 2026-11-25)
-- [x] Create project in existing private fiscal tracker.
-- [x] Identify BCB 2011 fiscal impulse box, BCB 2024 IS specification, SPE structural balance and expenditure impulse.
-- [x] Reuse archived RTN September 2026 and BCB nominal GDP panel; construct headline benchmark and verify primary balance identity.
-- [x] Internal GDP and primary/GDP validation: 29 complete years, 1997–2025; calculated BCB ratios match published rounding (max 0.004965 pp); 4380 vs 4382 maximum annual GDP difference BRL 0.2m.
-- [ ] Independently cross-check GDP against IBGE quarterly national accounts and preserve its vintage.
-- [x] Locate SPE 2025 bulletin (Nov 2026), 2024 workbook landing page, and 2023 methodological note (Jan 2025); ingest exact prose-published 2023–25 benchmarks.
-- [x] Reconcile RTN above-the-line to below-the-line BCB, including PIS/Pasep, LC194, cash/accrual, Itaipu, statistical discrepancy, 1997–2025; 1997 sub-million residual explicitly retained.
-- [ ] Acquire official XLSX (DNS and unsupported-content-type blocker) and latest methodological note; record SHA256, workbook schema and source vintage.
+Updated: 4 December 2026 · working branch: `fiscal-impulse`.
 
-## Phase 1 — fiscal stance
-- [x] Ingest published SPE headline and stance 2023–25; match headline with published BCB ratio exactly at 2 decimals.
-- [ ] Obtain full quarterly historical CAPB and reproduce SPE adjustment algorithm before estimating ourselves.
-- [ ] Implement BCB 2011 Dutch and OECD methods with exact conventions; benchmark historical table.
-- [ ] Reconstruct elasticities by tax base; sensitivity to output gap, commodity prices, expenditure automatic stabilizers.
-- [ ] Approximate BCB 2024 fiscal regressor: central-government cycle/outlier-adjusted primary balance relative to trend; document detrending and filter endpoint uncertainty. Do not call exact replication until verified.
-- [ ] Quarterly panels and monthly rolling nowcast; distinguish q/q, y/y and annual comparisons.
+## Phase 0 — observed benchmarks and reproducibility
 
-## Phase 2 — fiscal demand impulse
-- [ ] Reproduce official SPE spending-only IEG (including its precatorio timing convention).
-- [ ] Reconcile nonoverlapping RTN spending groups and net tax revenue categories, including revenue sharing; separate direct federal demand from intergovernmental transfers.
-- [ ] Construct event-level adjustment ledger with statutory date, cash date, beneficiary, permanence, GDP-normalized amount and expected transmission.
-- [ ] Compare literature multipliers by instrument and horizon; avoid applying cumulative four-quarter multipliers to every quarter. Include sensitivity bands, not confidence intervals.
-- [ ] Add revenue side and distributed lags, distinguish accounting changes from shocks and avoid causal claims without identification. Assess monetary policy response and risk premium separately.
+- [x] Reproduce the RTN monthly headline benchmark (1997-12–2026-09), accounting decompositions and identities.
+- [x] Bridge RTN above-the-line to BCB below-the-line, retaining Itaipu, cash/accrual, PIS/Pasep, LC194 and statistical discrepancy.
+- [x] Validate central-government primary balance ratios against the BCB published data to rounding precision.
+- [x] Add IBGE SIDRA quarterly real-GDP levels, raw response, source query, vintage and SHA-256 manifest.
+- [x] Extract OSU 2025 workbook categories and preserve the published/new-method credit bridge for 2020–2025.
+- [x] Make the full panel, results, figures and tests reproducible from one build command plus the OSU extraction command.
 
-## Phase 3 — structural fiscal adjustment
-- [x] Ingest exact published SPE SPB levels 2023–25 and verify 2024/25 changes.
-- [ ] Replicate full SPE structural primary balance independently, distinguishing cyclical and nonrecurring components.
-- [ ] Decompose changes: cycle, commodity effects, one-offs, residual structural; reconcile exactly to observed primary.
-- [ ] Link legislative tracker and realized implementation; distinguish durable measures, tax-base drift, timing and temporary measures.
-- [ ] Report positive consolidation in pp GDP, and separate structural balance level from fiscal sustainability.
+## Phase 1 — BCB and structural stance
 
-## Phase 4 — forward-looking monitor
-- [ ] Integrate documented RTN/nowcast inputs and annual scenario projections for 2027–28; label forecasts and never silently extend actuals.
-- [ ] Publish three charts, contributions, vintage/revision table, and methodological sensitivities.
-- [ ] Expand to regional governments / general government with consolidation of transfers.
-- [ ] Validate out-of-sample and establish revision log; no look-ahead in pseudo-real-time tests.
+- [x] Document the current Copom semi-structural model's fiscal regressor and its role in the IS equation.
+- [x] Transcribe the published BCB 2011 IMF/OECD/Dutch impulse table at its source precision and document each formula.
+- [x] Preserve published SPE RFE, stance and structural-adjustment measures for 2023–2025.
+- [ ] Recover the current Copom regressor's outlier treatment, cyclical adjustment, detrending filter, endpoint rule and real-time vintage; public documentation is incomplete.
+- [ ] Re-estimate the BCB 2011 formulas from original-vintage actual/potential output, elasticities, and primary revenue/expenditure inputs; current result is an exact transcription of published table, not an independent recomputation.
+- [ ] Obtain the vintage-consistent quarterly SPE RFE workbook and independently reproduce the full historical structural primary balance.
+- [ ] Build a CAPB/RFE sensitivity to alternative output-gap, commodity and one-off treatments after source reconciliation.
 
-Completion requires source-backed numbers, scripts, tests, reconciliation, and limitations. Update this agenda and results at each material milestone.
+## Phase 2 — demand impulse and parafiscal extension
+
+- [x] Archive the SPE IEG published annual values (2002–2024, December 2025 vintage) and updated annual estimates/projection (2017–2026, February 2026 vintage) as separate source editions.
+- [x] Archive the published SPE rolling-four-quarter IEG (2023Q1–2025Q4), including the reported precatório re-timing convention.
+- [x] Define a provisional BFDI accounting measure that includes the OSU credit-benefit equivalent and a transparent credit weight.
+- [x] Apply the OSU's official new-method backcast and leave the 2020 BFDI observation blank at the method break.
+- [ ] Obtain category-level source flows to independently recompute IEG and map spending groups to the SPE definitions, especially GND 4 investment.
+- [ ] Audit whether credit-benefit costs overlap primary outlays and assess their relation to new lending, disbursements, outstanding credit and subsidy-counterfactual costs.
+- [ ] Add directed-credit flows, guarantees, public-bank/quasi-fiscal operations, FGTS/FAT, state-owned enterprises and regional governments with consolidated perimeters.
+- [ ] Reconcile tax expenditures and financial benefits against primary revenue and expenditure before extending the composite.
+- [ ] Add revenue-side and instrument-level multipliers only after category flows, timing, horizon and identification are documented.
+- [ ] Add an event ledger that separates announcement, legal approval, cash execution and expected demand-incidence dates.
+
+## Phase 3 — econometric validation
+
+- [x] Estimate a 24-specification OLS/HAC robustness grid for RTN/BCB fiscal-balance changes at 1/2/4-quarter lags, q/q and y/y GDP growth, with and without COVID quarters.
+- [x] Run expanding-window pseudo-OOS comparisons using a two-quarter-lagged fiscal input and a target-outcome perturbation check.
+- [x] Record the weak/non-robust in-sample and predictive evidence and make no causal claim.
+- [ ] Acquire real-time GDP and fiscal-data vintages; repeat expanding-window tests using the information available at each forecast origin.
+- [ ] Estimate identified shocks/local projections with transparent restrictions and sensitivity to announcements, cash timing, fiscal news and monetary response.
+- [ ] Assess regime and state dependence only after constructing a harmonized quarterly panel with sufficient effective sample.
+
+## Phase 4 — monitor and communication
+
+- [x] Integrate internal Year Ahead, IFI, RARDP and PLOA primary-balance paths with source/status/perimeter labels; keep unmatched PLOA 2027 comparison blank.
+- [x] Produce publication-quality SVG charts for headline, BFDI, OSU support, published IEG, structural balance, projections and regression diagnostics.
+- [x] Update project README, results README, task list, source notes, and reproducible commands.
+- [ ] Add quarterly revisions/vintage tracking and automated data-source change checks.
+- [ ] Expand to general government after transfer consolidation and a consistent denominator are built.
+
+Completion standard: explicit benchmark and extension, exact units/sign/perimeter/vintage, source-backed inputs, fully reproducible code, reconciliation and tests, and a clear distinction between estimated facts, published values, scenarios and open conjectures.

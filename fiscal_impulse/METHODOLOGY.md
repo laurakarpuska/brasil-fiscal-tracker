@@ -1,34 +1,121 @@
-# Methodological specification (v0.2, 2026-11-25)
+# Methodology and replication record
 
-## Common accounting
+Version: **0.3** · data cut: **4 December 2026** · branch: `fiscal-impulse`.
 
-Government central RTN above-the-line, nominal BRL million. Net revenue R = total revenue minus sharing; primary expenditure G; primary surplus P = R - G. BCB nominal GDP rolling 12-month series is a preliminary scaling denominator. Use rolling 12-month sum of flows divided by published rolling nominal GDP at month end; do not sum the already rolling GDP series. End-quarter rolling-year levels are not seasonally adjusted quarterly flows. Annual comparisons are December-to-December. September 2026 is rolling-year, not 2026 full-year. No target exclusions from observed expenditures. Preserve below-the-line comparison independently. SPE benchmark uses BCB below-the-line primary balance; the exact 2023–25 reported observed ratios match BCB at two decimals. RTN above-the-line + methodological adjustments (Itaipu, cash/accrual, PIS/Pasep, LC194) + statistical discrepancy = RTN below-the-line; retain any difference with BCB rather than forcing equality. See data/spe/2026-11/README.md.
+This note separates four objects that are often called “fiscal impulse”: (1) the cyclical fiscal regressor used in a macro model, (2) a change in the observed primary balance, (3) a multiplier-weighted contribution of fiscal instruments to output, and (4) a structural balance measure. They answer different questions and are not interchangeable.
 
-Headline diagnostic H(t) = -(P12(t)/Y12(t) - P12(t-12)/Y12(t-12))*100. Decompose exactly as change in expenditure share minus change in net revenue share. In nominal GDP ratios, changes can include denominator, composition and cycle effects.
+## 1. Benchmark and sign conventions
 
-## Pillar 1 — stance
+Let `PB_t` be the primary balance, with a surplus positive; `R_t` net primary revenue; `G_t` primary expenditure; and `Y_t` nominal GDP. A deterioration in the balance is defined as expansionary. For an observed-balance benchmark:
 
-CAPB = cyclically adjusted primary balance, retaining genuine demand-relevant one-offs for this convention; report both nominal balance adjusted and % potential GDP. Stance = -change(CAPB share); positive expansion. Separately, BCB-style stance level = minus deviation of cycle/outlier-adjusted primary balance from trend; this is not the same as change in CAPB. Document time horizon and vintage-specific potential GDP. BCB 2011 methods: fixed-base IMF-style, moving-base Dutch, estimated-elasticity OECD. Reproduce original equations, data/units and benchmarks before applying updated sample.
+\[
+I^{raw}_t=-100\Delta(PB_t/Y_t) = 100\Delta(G_t/Y_t)-100\Delta(R_t/Y_t).
+\]
 
-## Pillar 2 — demand
+This identity is exact if the numerator and denominator, timing, and perimeter match. It is not a discretionary or cyclically adjusted fiscal stance. The denominator moves with nominal GDP, revenue and spending automatically respond to the cycle, one-offs can dominate, and equal balance changes can have different demand effects.
 
-Benchmark official SPE IEG, spending only: sum over expenditure groups of four-quarter multipliers times changes in expenditure/GDP shares. SPE 2025 bulletin reports personnel 0.74, transfers 2.68, investment 3.45, other 0.74. These are published model-dependent estimates, not chosen central calibration. Full proposed indicator = spending contributions minus revenue contributions using positive magnitudes for tax multipliers. Distinguish unadjusted official benchmark, cycle-adjusted accounting proxy, and identified dynamic shocks. Apply each multiplier at its estimated horizon, avoid double-counting lags. Consider redistribution, oil windfalls, concessions, dividends, precatorios, subsidies, public credit and tax compensation separately. No causal attribution from observed ratio changes alone.
+The existing monthly headline series uses RTN central-government above-the-line flows over rolling 12-month windows and the matching BCB rolling nominal-GDP denominator. For month `m`, the reported year-on-year impulse is the negative change in the rolling primary-balance/GDP ratio from `m-12` to `m`. It decomposes exactly into changes in spending and net revenue shares. The measure is not seasonally adjusted or corrected for the cycle. September 2026 compares Oct 2025–Sep 2026 with Oct 2024–Sep 2025; it is not a calendar-year estimate.
 
-## Pillar 3 — structural adjustment
+## 2. BCB methods: what the Copom uses today
 
-SPB removes cyclical effects, commodity-price deviations and nonrecurring events in line with SPE conventions; use potential GDP and documented vintage. Structural adjustment = change in SPB share; positive consolidation. Maintain bridge observed = structural + cyclical + one-offs (and any denominator/reconciliation adjustment explicitly identified). A structural balance estimate is not automatically a measure of permanent legislation; cross-check fiscal measures and execution.
+The BCB describes its aggregate and disaggregate small semi-structural models as the **main** macroeconomic models used to prepare projections and scenarios for Copom meetings. Its model system also includes DSGE, VAR, satellite and judgmental tools. The models organize conditional scenarios; they do not replace the Copom's economic assessment.
 
-## Verified official reference catalog (2026-11-25)
+In the June 2024 documentation for the small semi-structural models, the IS equation includes a central-government primary-balance variable corrected for outliers, adjusted for the cycle and represented as a deviation from trend. This is a **model conditioning regressor**; it is not the BCB's published multiplier-weighted estimate of the causal output effect of a fiscal package. A reported coefficient in this equation is a conditional model parameter, not a fiscal multiplier.
 
-- BCB, Relatorio de Inflacao, June 2011, box Impulso Fiscal: https://www.bcb.gov.br/content/ri/relatorioinflacao/201106/RELINF201106-ri201106b2p.pdf
-- BCB, Relatorio de Inflacao, June 2024, box Atualização dos modelos semiestruturais de pequeno porte, IS equation: https://www.bcb.gov.br/content/ri/relatorioinflacao/202406/ri202406b12p.pdf — defines fiscal regressor as central government primary balance corrected for outliers, cycle-adjusted and detrended. Exact filter/outlier implementation not yet verified.
-- SPE structural fiscal balance, methodology, data, R code: https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural
-- SPE published workbooks: https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados — latest workbook verified in this catalog is 2024; bulletin includes preliminary 2025 H1. Do not assume later vintages acquired.
-- SPE, Impulso Estrutural do Gasto, 2024 and preview 2025: https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/estudos-economicos/2025/boletim-ieg-2024-previa-de-2025.pdf
-- RTN: https://www.tesourotransparente.gov.br/ckan/dataset/resultado-do-tesouro-nacional ; archived edition and provenance linked in project README.
+The estimation sample in that update is quarterly, 2003Q4–2023Q4. The posterior mode for the primary-balance coefficient `β₃` is 0.030 in both models; its 90% credible interval is [0.027, 0.032] in the aggregate model and [0.027, 0.033] in the disaggregated model. Those are coefficients on the model's filtered fiscal regressor in the IS equation. They cannot be read as “0.03 of GDP per 1% fiscal impulse” or as an output multiplier without the regressor's exact units, scaling, dynamic system and counterfactual shock. The paper also accounts for unusual observations by allowing higher shock variances during crisis periods.
 
-- SPE 2025 bulletin, November 2026: https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf (pp. 4, 10–13, 16–18).
-- SPE 2023 methodological note, January 2025, sections 3.1, 4.1, 4.5–4.6: https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/notas-metodologicas/nota-metodologica-rfe-2024-2023-_final.pdf/@@download/file. Revenue adjustment by group uses potential/actual output ratio raised to tax-specific elasticities; adjust cyclical unemployment benefits separately if used; commodity gaps obtained from HP filters on real USD prices. Need exact current-vintage parameters and application details before implementation. Potential output uses production-function approach; do not silently substitute HP output gap and call it replication.
-- 2024 workbook landing page: https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/view
+**Replication status:** we have verified the public description and reproduced the surrounding public data benchmarks, but not the Copom regressor. The public box does not give a complete operational recipe for the outlier treatment, cyclical adjustment, detrending filter, endpoint treatment, or historical data vintage. We therefore do not claim to replicate the current BCB series. An unadjusted balance change, HP gap, or our BFDI must not be labelled the BCB measure.
 
-Status: headline diagnostic and historical RTN–BCB bridge implemented; published SPE stance/SPB benchmarks for 2023–25 ingested. No independent CAPB, SPB or multiplier-weighted demand estimates yet. Full XLSX download blocked by DNS; source table acquisition and independent replication remain open. Nominal-gap structural sensitivity and tax-offset sensitivity documented separately. 
+Primary sources: [BCB, Sistema de análise e projeções](https://www.bcb.gov.br/controleinflacao/sistema-analise-projecoes); [BCB, small semi-structural models update, June 2024](https://www.bcb.gov.br/content/ri/relatorioinflacao/202406/ri202406b12p.pdf).
+
+## 3. Replicated legacy BCB fiscal-impulse benchmark (2011)
+
+The BCB's June 2011 Inflation Report compares the IMF, OECD, and Dutch approaches for central government in 2001–2011. We have copied the published Table 1 into [the machine-readable benchmark](data/bcb_legacy_impulse_table_2011.csv) and chart it separately from the current Copom specification.
+
+With `G` expenditure, `T` revenue, actual GDP `Y`, potential GDP `Yᵖ`, elasticities `ρ_G` and `ρ_T`, base year `0`, and previous year `t−1`, the report prints:
+
+\[
+I^{IMF}_t=\left(\Delta G_t-\frac{G_0}{Y_0^p}\Delta Y_t^p\right)-\left(\Delta T_t-\frac{T_0}{Y_0}\Delta Y_t\right),
+\]
+
+\[
+I^{OECD}_t=\Delta\left(G_t-\rho_G\frac{G_{t-1}}{Y_{t-1}}(Y_t-Y_t^p)\right)-\Delta\left(T_t-\rho_T\frac{T_{t-1}}{Y_{t-1}}(Y_t-Y_t^p)\right),
+\]
+
+\[
+I^{Dutch}_t=\left(\Delta G_t-\frac{G_{t-1}}{Y_{t-1}^p}\Delta Y_t^p\right)-\left(\Delta T_t-\frac{T_{t-1}}{Y_{t-1}}\Delta Y_t\right).
+\]
+
+The IMF version uses 2001 as a base year close to potential output and implicitly unit elasticities. The OECD version uses estimated revenue and expenditure elasticities. The Dutch version rolls the base forward one year. The BCB used potential GDP from Areosa (2008), combining HP filtering and a production-function approach; the elasticities came from Treasury central-government net revenue and total expenditure series. It adjusted 2010 for the oil-transfer revenue and Petrobras capitalization. The 2011 values are conditional on 4% real GDP growth.
+
+**Replication status:** the BCB table has been transcribed exactly to its published 0.1 pp precision. This is a source-table replication, not an independent recomputation: the original potential-GDP vintage, elasticity estimates, and all working series were not provided in the box. Table values are a historical benchmark, not an update to current data.
+
+## 4. SPE's multiplier-weighted expenditure benchmark (IEG)
+
+The SPE's Impulso Estrutural do Gasto (IEG) is a distinct demand-side benchmark. The 2025 bulletin estimates SVAR responses using Blanchard–Perotti-style identification, fixes the revenue/output elasticity at 1.13 estimated by ARDL, and converts impulse responses to four-quarter fiscal multipliers. Published spending multipliers are 0.74 for personnel, 2.68 for income transfers, 3.45 for investment, and 0.74 for other expenditure. The report's expenditure groups include salaries, specified social benefits, GND 4 investment and remaining expenditure.
+
+For expenditure group `j`, the published annual index is:
+
+\[
+IEG_t=\sum_{j\in\{personnel,transfers,investment,other\}}\mu_j\,\Delta(G_{j,t}/Y_t).
+\]
+
+The official report also published a 2002–2024 annual series and the 2026 macrofiscal report updates the 2017–2025 annual estimates and publishes a 2026 LOA-based projection. The two releases are preserved as separate vintages in [spe_ieg_annual.csv](data/spe_ieg_annual.csv); updated published annual and rolling-four-quarter series have separate charts. The rolling-four-quarter values for 2023Q1–2025Q4 are archived in [spe_ieg_rolling4q.csv](data/spe_ieg_rolling4q.csv). In the 2025 bulletin, R$95.3bn of delayed precatórios is shifted from 2023Q4 to 2024Q1 to align the cash payment with its presumed economic effect.
+
+The IEG is spending-only and uses the SPE's estimated, horizon-specific multipliers. It is not the BCB IS regressor, not a structural primary balance, and not a comprehensive net fiscal impulse. The multiplier is an estimated model object; it is not a direct estimate of the output response to every real-time policy change. The published chart values are reproduced as reported, not recalculated, because matching category-by-category source flows and vintages are still incomplete.
+
+Primary sources: [SPE IEG bulletin (December 2025)](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/estudos-economicos/2025/boletim-ieg-2024-previa-de-2025.pdf); [SPE, Balanço macrofiscal de 2025 e perspectivas para 2026 (February 2026)](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/boletim-macrofiscal/2025/balanco_macrofiscal_2025.pdf).
+
+## 5. Structural-balance benchmark
+
+The SPE Resultado Fiscal Estrutural (RFE) adjusts the observed primary balance for cyclical effects, commodity-price deviations, and nonrecurring operations. The 2023 methodological note describes a production-function potential-output approach, tax-base elasticities and commodity-price adjustment; it is not equivalent to a mechanical HP filter. Published SPE 2023–2025 estimates are retained in [the annual bridge](results/spe_annual_bridge.csv) with the source measure and potential-GDP basis intact.
+
+We do not claim an independent RFE or cyclically adjusted primary balance (CAPB) series. The public source workbooks and a fully reconciled current-vintage input set were not available in the source package used for this build. The published figures are benchmarks, not a fitted series. See [SPE methodology and data](https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural) and [the source-status note](data/spe/2026-11/README.md).
+
+## 6. Proprietary candidate: Brazil Fiscal Demand Impulse (BFDI)
+
+The first prototype extends the annual observed-balance benchmark with the change in the União's implicit credit-subsidy equivalent:
+
+\[
+BFDI_t(\lambda)=-100\Delta(PB^{BCB}_t/Y_t)+\lambda\,100\Delta(C_t^{OSU}/Y_t),\quad \lambda\geq 0.
+\]
+
+`PBᴮᶜᴮ` is the BCB below-the-line central-government primary result, positive for a surplus. `Cᴼˢᵁ` is the annual OSU credit-benefit amount. Both use the same nominal GDP denominator. A positive value means the measured support footprint expanded relative to the previous year. `λ=1` is an equal-weight accounting convention; `λ=0, 0.5, 1, 1.5` are reported as transparent sensitivity cases. They are not estimated multipliers, confidence intervals, or probability weights.
+
+**Scope and parafiscal treatment.** OSU credit benefits extend the perimeter beyond the ordinary primary result and provide an auditable fiscal-equivalent proxy for directed credit. This is not the volume of new lending, the change in outstanding credit, nor an identified output shock. The OSU credit measure can change because of valuation and reference funding costs as well as the underlying credit programs. It is included as a separate candidate contribution, subject to an unresolved overlap and additionality audit. The OSU financial-benefit and tax-expenditure series are displayed separately and excluded from the BFDI until we can reconcile their timing and overlap with observed primary revenue and expenditure. Guarantees, public-bank balance-sheet actions, FGTS/FAT and other quasi-fiscal channels, state-owned enterprises, and regional governments are not yet covered.
+
+**Method break and vintage.** The OSU 2025 edition changed credit-benefit estimation for seven funds. Its Appendix C reports old-method values and hypothetical new-method simulations for 2020–2024; 2025 uses the new method. The BFDI retains both published and harmonized variants. It leaves the 2020 BFDI missing because there is no method-consistent 2019-to-2020 credit comparison. Do not interpolate or replace that blank with zero. From 2021 onward the comparable series uses official 2020–24 backcasts and the 2025 published new-method total. The source bridge is [osu_credit_methodology_bridge.csv](data/osu_credit_methodology_bridge.csv); the underlying annual OSU categories are in [osu_subsidies_annual.csv](data/osu_subsidies_annual.csv).
+
+**2025 illustration (λ=1).** The budgetary balance-change component is +0.0756 pp of GDP; the harmonized OSU credit-equivalent change is +0.2389 pp; the candidate BFDI is +0.3145 pp. Using the previously published 2024 OSU amount instead gives +0.2721 pp. The difference demonstrates that vintage alignment matters. These values describe the accounting proxy, not a causal output contribution. The 2025 OSU support footprint is 5.57% of GDP, a level across tax, financial and credit categories; it is not a 5.57 pp impulse.
+
+## 7. Projections
+
+The project plots the existing central-government primary-balance projections without extending BFDI beyond the observed/harmonized OSU series: internal Year Ahead draft, IFI, RARDP before and after contingency (the latter is a conditional arithmetic case), and the PLOA. The PLOA 2027 case has no matched PLOA 2026 observation, so its change is blank. Forecast balances use their own scenario, year, source and status; they are not spliced into realized data or interpreted as demand multipliers. The internal Year Ahead values are an unsubmitted working draft and are retained as such in this private repository.
+
+## 8. Validation and econometric diagnostics
+
+The tracker verifies the existing monthly RTN benchmark independently: 346 ratios from December 1997 through September 2026, maximum absolute difference below `5e-8` pp/ratio units and maximum accounting-identity residual below `5e-8` BRL million. The below-the-line BCB primary balance in the annual bridge is also compared with the source's published GDP ratios; the maximum rounding difference in 1997–2025 is below 0.005 pp.
+
+For an associational check, the code merges seasonally adjusted real GDP from IBGE SIDRA (1996Q1–2026Q3, current revised vintage) with the RTN/BCB rolling-year fiscal-balance change. It estimates 24 OLS specifications: q/q seasonally adjusted and y/y log GDP growth, 1/2/4-quarter fiscal lags, both fiscal sources, and full versus COVID-excluded samples. Each equation includes one lag of GDP growth; standard errors use Newey–West HAC with four lags and finite-sample correction. The HAC construction does not bridge time gaps after dropping 2020Q2–2021Q4. All 24 95% intervals include zero; the fiscal coefficients change sign under several COVID-exclusion checks. This is evidence that the raw balance change is not a stable reduced-form demand measure in this small specification. It does **not** test a causal multiplier.
+
+An expanding-window one-step pseudo-OOS check uses 40 initial quarters, a one-quarter-lagged GDP growth term, and the fiscal balance measure observed two quarters before the target. This leaves a release buffer but uses today's revised GDP vintage. Across 70 RTN and 74 BCB forecasts, adding fiscal balance worsens RMSE by 1.14% and 1.24%, respectively, and worsens MAE in both cases. It is a predictive benchmark, not a real-time or causal validation.
+
+The complete regression grid, forecast-by-forecast file, exact formula, sample, and diagnostics are in [results/](results/README.md) and [validation_diagnostics.json](results/validation_diagnostics.json). A target-quarter perturbation test confirms that the pseudo-OOS model does not use the target GDP outcome to fit its own forecast.
+
+## 9. Sources and reproducibility
+
+- BCB RTN and nominal-GDP archived data: [source status](../siga_short_term/data/rtn/2026-09/README.md) and [BCB panel manifest](../siga_short_term/data/bcb/manifest.json).
+- IBGE GDP level query and hashes: [IBGE data README](data/ibge/README.md).
+- OSU annual subsidy source workbook: `fontes/oficiais/subsidios/OSU_2025_anexo_oficial.xlsx`; exact report source and measurement caveat in [the official-source README](../../fontes/oficiais/subsidios/README.md).
+- Fiscal forecast inputs: [`siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md`](../../siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md) and [`PAF/data/results/primario_cenarios.csv`](../../PAF/data/results/primario_cenarios.csv).
+
+From the repository root, install the pinned dependencies and run:
+
+```bash
+python -m pip install -r fiscal_impulse/requirements.txt
+python fiscal_impulse/scripts/extract_osu.py
+python fiscal_impulse/scripts/build_tracker.py
+python -m unittest discover -s fiscal_impulse/tests -v
+```
+
+The extraction step reads the official archived OSU workbook. The build step reproduces derived tables, diagnostics and publication-ready SVG/PNG figures from checked-in inputs. The tests validate identities, vintage breaks, scenarios, econometric grid, and pseudo-OOS information timing.
