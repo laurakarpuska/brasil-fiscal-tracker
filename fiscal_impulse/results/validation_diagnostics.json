@@ -1,0 +1,107 @@
+{
+  "headline_reproduction": {
+    "observations": 346,
+    "first_month": "1997-12",
+    "last_month": "2026-09",
+    "max_abs_error_pp_or_ratio": 4.992532054437504e-09,
+    "max_accounting_identity_error_brl_mn": 4.8603396862745285e-09,
+    "tolerance": 5e-08,
+    "status": "PASS"
+  },
+  "quarterly_panel": {
+    "observations": 123,
+    "first_quarter": "1996Q1",
+    "last_quarter": "2026Q3",
+    "source": "IBGE SIDRA table 1621, variable 584, seasonally adjusted volume index; current vintage retrieved 2026-12-04",
+    "dependent_variable": "log change in seasonally adjusted real GDP volume index",
+    "limitations": [
+      "current revised vintage, not real-time",
+      "fiscal balance changes are endogenous, not identified fiscal shocks",
+      "short sample for regime-specific causal estimates"
+    ]
+  },
+  "econometric_design": {
+    "specification": "real GDP growth_t = intercept + lagged GDP growth_(t-1) + fiscal balance-change impulse_(t-k) + error_t",
+    "fiscal_lags_quarters": [
+      1,
+      2,
+      4
+    ],
+    "outcomes": [
+      "q/q seasonally adjusted log growth",
+      "year-over-year log growth"
+    ],
+    "covariance": "Newey-West HAC with Bartlett kernel, 4 lags, finite-sample correction",
+    "covid_exclusion": "2020Q2–2021Q4",
+    "interpretation": "predictive robustness diagnostic only; not causal identification",
+    "expanding_window_pseudo_oos": [
+      {
+        "measure": "RTN above-the-line",
+        "first_oos_quarter": "2009Q2",
+        "last_oos_quarter": "2026Q3",
+        "n_oos": 70,
+        "minimum_training_observations": 40,
+        "fiscal_predictor_lag_quarters": 2,
+        "ar1": {
+          "rmse": 2.1227523394509267,
+          "mae": 1.0127549044781383
+        },
+        "ar1_plus_fiscal": {
+          "rmse": 2.1469315071553035,
+          "mae": 1.050886500821048
+        },
+        "fiscal_minus_ar1_rmse_pct": 1.1390479828952138,
+        "first_origin_training_n": 40,
+        "first_origin_last_training_quarter": "2009Q1",
+        "first_origin_fiscal_source_quarter": "2008Q4",
+        "status": "expanding-window pseudo-OOS on current revised data; two-quarter fiscal lag; not a real-time vintage evaluation"
+      },
+      {
+        "measure": "BCB below-the-line",
+        "first_oos_quarter": "2008Q2",
+        "last_oos_quarter": "2026Q3",
+        "n_oos": 74,
+        "minimum_training_observations": 40,
+        "fiscal_predictor_lag_quarters": 2,
+        "ar1": {
+          "rmse": 2.1131768423775275,
+          "mae": 1.0719392594141077
+        },
+        "ar1_plus_fiscal": {
+          "rmse": 2.139372450796258,
+          "mae": 1.098389176324537
+        },
+        "fiscal_minus_ar1_rmse_pct": 1.2396316244530636,
+        "first_origin_training_n": 40,
+        "first_origin_last_training_quarter": "2008Q1",
+        "first_origin_fiscal_source_quarter": "2007Q4",
+        "status": "expanding-window pseudo-OOS on current revised data; two-quarter fiscal lag; not a real-time vintage evaluation"
+      }
+    ],
+    "oos_forecast_origin": "previous observed GDP quarter; fiscal predictor lagged two quarters to allow a release buffer; current revised vintage still prevents genuine real-time evaluation"
+  },
+  "annual_metric": {
+    "formula": "BFDI_t = -Δ(BCB central-government primary balance/actual GDP)_t + Δ(OSU credit-benefit equivalent/actual GDP)_t; equal-weight accounting sum",
+    "sign": "positive = broader fiscal-equivalent support expands",
+    "scope": "central-government BCB primary balance plus OSU implicit credit subsidy change",
+    "overlap_rule": "OSU tax expenditures and explicit financial benefits are shown separately and excluded because they overlap with the primary balance perimeter",
+    "method_break": "OSU 2020-24 credit values use official Appendix C simulations under the new method; 2025 uses the new-method published value; 2019-20 impulse is blank",
+    "limitations": [
+      "credit-benefit cost is not new loan volume or an identified demand shock",
+      "unit weighting is an accounting convention, not an estimated multiplier",
+      "not all parafiscal or quasi-fiscal channels are covered"
+    ],
+    "years": [
+      2003,
+      2025
+    ],
+    "first_impulse_year": 2004,
+    "credit_weight_sensitivity": [
+      0.0,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "weight_sensitivity_is": "accounting scenario range, not statistical uncertainty"
+  }
+}

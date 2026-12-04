@@ -1,8 +1,10 @@
-# Headline benchmark — v0.1 (2026-11-25)
+# Results and validation — build 0.3
 
-Not adjusted for the economic cycle, one-offs or multipliers. Not any of the three final indicators.
+Data cut: **4 December 2026**. Every metric is reported in its own perimeter and vintage. The BFDI below is a candidate accounting proxy, not an estimated output multiplier.
 
-[Full monthly CSV](headline_monthly.csv). RTN Sep 2026 vintage, archived BCB GDP panel; independent GDP provenance validation pending. 357 RTN monthly observations; 346 rolling-year ratios (1997-12 to 2026-09); 334 year-on-year impulses. BCB panel has an existing overall identity-check warning; only its GDP denominator is used here. No validation of the whole panel is implied.
+## Headline accounting benchmark
+
+[Monthly series](headline_monthly.csv) compares current and prior rolling-year primary-balance shares using archived RTN and BCB data. It is not cycle-adjusted or seasonally adjusted.
 
 | End month | Primary balance (% GDP) | Revenue contribution (pp) | Spending contribution (pp) | Headline impulse (pp) |
 |---|---:|---:|---:|---:|
@@ -15,14 +17,73 @@ Not adjusted for the economic cycle, one-offs or multipliers. Not any of the thr
 | 2025-12 | -0.484 | 0.042 | 0.078 | 0.120 |
 | 2026-09 | -0.385 | -0.454 | 0.523 | 0.069 |
 
-Positive impulse = expansion relative to previous rolling year. Revenue contribution = negative change in net revenue share; expenditure contribution = change in expenditure share. These are accounting contributions, not causal GDP effects. September 2026 compares Oct 2025–Sep 2026 with Oct 2024–Sep 2025, not calendar 2026 vs 2025.
+Independent reproduction: 346 observations, 1997-12–2026-09; maximum difference from committed headline is `4.99e-9`; maximum RTN identity residual is `4.86e-9` BRL million. Revenue plus expenditure contributions reproduce the balance-change benchmark to machine precision. The BCB annual bridge's calculated ratio differs from the published two-decimal ratio by at most 0.00497 pp in 1997–2025.
 
-Calculated directly from archived GitHub CSV contents with JavaScript. Max monthly net-revenue minus spending identity residual: 0.000e+0 BRL million; gross revenue minus sharing residual: 4.860e-9 BRL million; max contribution bridge residual: 1.288e-14 pp. Standalone Node script written to reproduce calculations; CLI execution not yet tested in this environment.
+## BFDI candidate and OSU support
 
-Reproduce from repository checkout (Node.js 18+):
+Formula and source coverage: [annual BFDI panel](bfdi_annual.csv), [credit-weight sensitivity](bfdi_weight_sensitivity.csv), [OSU category data](../data/osu_subsidies_annual.csv), [official 2020–2025 method bridge](../data/osu_credit_methodology_bridge.csv).
+
+| 2025 contribution | pp of actual GDP |
+|---|---:|
+| Budgetary balance-change benchmark | +0.0756 |
+| OSU credit-benefit equivalent change, harmonized method | +0.2389 |
+| **BFDI candidate, λ=1** | **+0.3145** |
+| BFDI using the published 2024 OSU credit value | +0.2721 |
+
+The 2020 BFDI cell is missing because the new OSU method's official backcast begins in 2020; no 2019–2020 comparable credit change is available. The raw budgetary balance change for 2020 is available and kept separately. In the updated method, the OSU credit-benefit level changes from 0.3863% of GDP in 2024 to 0.6252% in 2025. The OSU total support footprint was 5.5713% of GDP in 2025 (tax + financial + credit). That broader level is not the BFDI and does not measure available primary savings.
+
+BFDI sensitivity for 2025: λ=0 gives +0.0756 pp; λ=0.5 gives +0.1950 pp; λ=1 gives +0.3145 pp; λ=1.5 gives +0.4339 pp. λ is an accounting weight, not a statistical confidence range.
+
+## Published BCB and SPE benchmarks
+
+- [BCB 2011 table](../data/bcb_legacy_impulse_table_2011.csv) reproduces its three published approaches for 2001–2011. It is not an independent recalculation from the original potential GDP and elasticity inputs.
+- [SPE annual IEG vintages](../data/spe_ieg_annual.csv) retain the 2025 bulletin's published history (2002–2024) and the later 2026 macrofiscal publication (2017–2025), plus the 2026 LOA-based projection. In particular, 2024 is 1.1 pp in the earlier edition and 1.2 pp in the later edition; the series are not silently spliced.
+- [SPE rolling-four-quarter IEG](../data/spe_ieg_rolling4q.csv) records the published 2023Q1–2025Q4 values. The precatório timing adjustment in the 2025 bulletin assigns R$95.3bn from 2023Q4 to 2024Q1.
+- [Published SPE structural balance bridge](spe_annual_bridge.csv) retains the reported 2023–2025 structural-balance/stance values and their potential-GDP basis.
+
+## Econometric validation
+
+The full grid is in [econometric_validation.csv](econometric_validation.csv), the estimation panel in [quarterly_validation_panel.csv](quarterly_validation_panel.csv), and every one-step forecast in [pseudo_oos_forecasts.csv](pseudo_oos_forecasts.csv). The machine-readable design and statistics are in [validation_diagnostics.json](validation_diagnostics.json).
+
+- IBGE SIDRA real-GDP index: 123 quarterly observations, 1996Q1–2026Q3, current revised vintage. Transformations: q/q seasonally adjusted log change and y/y log change.
+- 24 OLS specifications: both fiscal series × both GDP growth measures × 1/2/4-quarter fiscal lags × full/COVID-excluded samples; each includes lagged GDP growth.
+- Newey–West HAC covariance: Bartlett kernel, 4 lags, finite-sample correction; lags bridge only genuinely adjacent quarters in COVID-excluded samples.
+- All 24 95% fiscal-coefficient intervals include zero. At one-quarter lag in the full sample, RTN coefficients are 0.0651 (q/q, p=0.551) and 0.2663 (y/y, p=0.098); BCB coefficients are 0.0567 (q/q, p=0.595) and 0.2426 (y/y, p=0.121). These regressions are associational, not causal.
+- Expanding-window pseudo-OOS: 40-quarter minimum training sample, one-quarter lagged GDP growth, fiscal input lagged two quarters, current revised data. RTN: 70 forecasts, AR(1) RMSE 2.1228 vs 2.1469 with fiscal input (+1.14%). BCB: 74 forecasts, 2.1132 vs 2.1394 (+1.24%). MAE also rises in both cases.
+
+## Figures
+
+### Observed, parafiscal and structural benchmarks
+
+![Annual fiscal impulse benchmarks](../figures/annual_impulse_benchmarks.svg)
+
+### OSU support footprint
+
+![OSU support footprint](../figures/osu_subsidy_footprint.svg)
+
+### Published SPE IEG vintages
+
+![Annual IEG vintages](../figures/spe_ieg_annual_vintages.svg)
+
+![Rolling four-quarter IEG](../figures/spe_ieg_rolling4q.svg)
+
+### Forecast scenarios and validation
+
+![Primary-balance scenarios](../figures/primary_balance_scenarios.svg)
+
+![Fiscal predictive associations](../figures/predictive_associations.svg)
+
+![BCB 2011 legacy methods](../figures/bcb_2011_legacy_methods.svg)
+
+## Reproduction
+
+From repository root:
+
 ```bash
-node fiscal_impulse/scripts/headline.mjs /tmp/headline_reproduced.csv
-diff fiscal_impulse/results/headline_monthly.csv /tmp/headline_reproduced.csv
+python -m pip install -r fiscal_impulse/requirements.txt
+python fiscal_impulse/scripts/extract_osu.py
+python fiscal_impulse/scripts/build_tracker.py
+python -m unittest discover -s fiscal_impulse/tests -v
 ```
 
-Source blob SHAs: RTN 62047aecb76bce50c9749562ebb2c4edef09de38; BCB c01e812974a8e67a1bd5d6f1132fb7078cc41dc8. See project methodology and agenda for next steps.
+Missing observations stay blank. No forecast, IEG vintage, OSU method, or structural measure is silently interpolated or spliced into the BFDI.
