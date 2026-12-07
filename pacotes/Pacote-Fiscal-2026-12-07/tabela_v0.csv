@@ -1,0 +1,18 @@
+id,categoria,medida,desenho_preliminar,impacto_min_r_bi,impacto_max_r_bi,ano_impacto,nota_auditoria,fonte_codigo
+D01,Despesa,Gatilho sobre crescimento de despesas,Limite de crescimento real inferior a 2% com trajetória ascendente da dívida pública; parâmetros e vigência legal a confirmar,,,2027–2030 (hipótese; confirmar),Regra estrutural; não atribuir economia isolada,REUTERS
+D02,Despesa,Emendas parlamentares,Redução de 30% do montante de emendas,,15,2027 (indicação de imprensa),Estimativa individual de até R$ 15 bi citada em levantamento prévio; NÃO confirmada em fonte primária; manter como teto e não somar sem auditoria,EXAME
+D03,Despesa,Custeio administrativo,"Redução de até 30%, potencialmente condicionada ao gatilho",,,A confirmar,Percentual não é estimativa em reais,UOL
+D04,Despesa,Fundos partidário e eleitoral,"Redução de 30%, potencialmente condicionada ao gatilho",,,A confirmar,Confirmar alcance e base de cálculo,UOL
+D05,Despesa,Previdência: revisão administrativa,Possível revisão de benefícios e pagamentos indevidos,,,A confirmar,Escopo ainda não identificado nas fontes pré-anúncio auditadas; item a verificar,
+D06,Despesa,BPC: revisão administrativa,Possível revisão administrativa,,,A confirmar,Escopo ainda não identificado nas fontes pré-anúncio auditadas; item a verificar,
+D07,Despesa,Precatórios,Possível revisão do cronograma ou pagamentos,,,2027? A confirmar,Não confundir postergação de caixa com poupança permanente; item a verificar,
+D08,Despesa,Programas sociais,Possíveis limites em dotações específicas,,,A confirmar,Item a verificar nos textos; sem afirmação de corte efetivo,
+R01,Receita,CSLL dos bancos,Alíquota de 20% para 25%,5,,2027 (projeção de imprensa),"Estimativa MAIS DE R$ 5 bi; piso aberto, não valor pontual",FOLHA
+R02,Receita,Renda rural de alta renda,Incluir renda rural no imposto mínimo de até 10% para rendimentos acima de R$ 600 mil/ano,6,,2027 (projeção de imprensa),Impacto R$ 6 bi reportado; confirmar anterioridade e incidência,FOLHA
+R03,Receita,CIDE sobre plataformas digitais,Nova contribuição sobre grandes empresas de tecnologia,7,,2027 (projeção de imprensa),"Estimativa MAIS DE R$ 7 bi; piso aberto, não valor pontual",FOLHA
+R04,Receita,Redução de benefícios tributários,Nova rodada de redução de renúncias tributárias; percentual de 20% citado em reportagem,,,A confirmar,Verificar interação com iniciativas anteriores e PLP 299,UOL
+R05,Receita,Compensações tributárias,Restrições à compensação cruzada e utilização de créditos,,,A confirmar,Verificar sobreposição com PLP 299 e se há antecipação de caixa,UOL
+E01,Estrutural,Novas vinculações,Proibição de novas vinculações de despesas à receita até 2030,,,Até 2030 (restrição),Não confundir flexibilização com redução imediata de despesa,REUTERS
+E02,Estrutural,Pisos de saúde e educação,Manutenção das vinculações existentes,,,A confirmar,Sem economia diretamente anunciada,REUTERS
+E03,Estrutural,Conselho de governança fiscal,Criação de conselho de governança entre Poderes,,,A confirmar,Impacto fiscal direto não divulgado,UOL
+I01,Investimento,Fundo de investimentos,Possível destinação de até R$ 35 bi de ganhos fiscais a investimento,,35,2027? A confirmar,Valor de R$ 35 bi era antecipação de imprensa e precisa ser reconfirmado; não classificar como contingenciamento nem despesa incremental sem dispositivo legal,
