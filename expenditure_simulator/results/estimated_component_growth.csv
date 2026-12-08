@@ -1,0 +1,13 @@
+component,chosen_method,estimated_real_annual_growth_pct,fit_start_year,fit_end_year,n_observations,holdout_2024_25_mape_pct,interpretation
+RGPS,logtrend5,3.601688,2008,2025,18,0.724577,reduced-form real-spending trend; not a causal elasticity
+Payroll,logtrend5,-0.479997,2008,2025,18,5.035035,reduced-form real-spending trend; not a causal elasticity
+Abono_UI_combined,naive,0.000000,2008,2025,18,4.629234,reduced-form real-spending trend; not a causal elasticity
+BPC,mean3,11.413264,2008,2025,18,4.786778,reduced-form real-spending trend; not a causal elasticity
+Fundeb,naive,0.000000,2008,2025,18,17.073296,reduced-form real-spending trend; not a causal elasticity
+Judicial_OCC,naive,0.000000,2008,2025,18,62.765013,reduced-form real-spending trend; not a causal elasticity
+Other_mandatory,naive,0.000000,2008,2025,18,11.955709,reduced-form real-spending trend; not a causal elasticity
+Bolsa_Familia,naive,0.000000,2008,2025,18,7.393445,reduced-form real-spending trend; not a causal elasticity
+Other_flow_controlled,naive,0.000000,2008,2025,18,8.866849,reduced-form real-spending trend; not a causal elasticity
+Discretionary,naive,0.000000,2008,2025,18,3.681544,reduced-form real-spending trend; not a causal elasticity
+Unemployment_insurance,naive,0.000000,2008,2024,17,,MTE formal-worker UI and derived abono residual; scope mismatch; not a Treasury split
+Wage_bonus_residual,logtrend5,8.556782,2008,2024,17,,MTE formal-worker UI and derived abono residual; scope mismatch; not a Treasury split

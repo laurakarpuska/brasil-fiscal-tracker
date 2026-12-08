@@ -1,0 +1,11 @@
+{
+  "source": "Banco Central do Brasil, SGS 13762",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/12/2006&dataFinal=31/10/2026",
+  "retrieved_at_utc": "2026-12-08T16:46:51.896912+00:00",
+  "raw_sha256": "b76dc1db431938af196f4fde58d9296415bf4e99cb00a7787313107cc134bec1",
+  "raw_bytes": 9083,
+  "rows": 239,
+  "latest_month": "2026-10",
+  "latest_dbgg_pct_gdp": 83.7,
+  "definition": "General-government gross debt at month-end as percent of GDP; official BCB series."
+}

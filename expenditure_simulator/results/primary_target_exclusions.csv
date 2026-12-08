@@ -1,0 +1,22 @@
+year,item,value_brl_bn,scope,source_note
+2026,Precatórios/RPVs,53.531400,RARDP 2026 target exclusion,Treasury RARDP fifth bimonthly report
+2026,Strategic defense,5.000000,RARDP 2026 target exclusion,Treasury RARDP fifth bimonthly report
+2026,Temporary health/education,6.928000,RARDP 2026 target exclusion,Treasury RARDP fifth bimonthly report
+2026,ADPF 1236 restitution,1.025200,RARDP 2026 target exclusion,Treasury RARDP fifth bimonthly report
+2026,LC239 fuel subsidy,10.500000,RARDP 2026 target exclusion,Treasury RARDP fifth bimonthly report
+2026,Total,76.984700,RARDP 2026 authoritative displayed total; not sum rounded lines,Treasury RARDP fifth bimonthly report
+2027,Precatórios outside target,59.180400,PLOA itemized target exclusion,PLOA 2027 Table 11
+2027,Precatórios/RPVs within target,38.477100,Calculated as total PLOA precatórios/RPVs less outside-target amount; affects effective spending and target balance,PLOA 2027 Tables 11 and 15; calculated bridge
+2027,Strategic defense,5.000000,LC221 target exclusion,PLOA 2027
+2027,Temporary health/education,0.555200,LC223 target exclusion,PLOA 2027
+2027,Total,64.735600,official deductions from target,PLOA 2027
+2028,Total,60.120000,aggregate projected; composition not detailed,PLDO 2027
+2029,Total,53.600000,aggregate projected; composition not detailed,PLDO 2027
+2030,Total,43.560000,aggregate projected; composition not detailed,PLDO 2027
+2031,"Outside-target precatórios, scenario",38.600000,older PLDO-vintage approximate path,scenario assumption; not current PLOA
+2032,"Outside-target precatórios, scenario",32.100000,older PLDO-vintage approximate path,scenario assumption; not current PLOA
+2033,"Outside-target precatórios, scenario",25.700000,older PLDO-vintage approximate path,scenario assumption; not current PLOA
+2034,"Outside-target precatórios, scenario",19.300000,older PLDO-vintage approximate path,scenario assumption; not current PLOA
+2035,"Outside-target precatórios, scenario",12.900000,older PLDO-vintage approximate path,scenario assumption; not current PLOA
+2036,"Outside-target precatórios, scenario",6.400000,older PLDO-vintage approximate path,scenario assumption; not current PLOA
+2031,Strategic defense,5.000000,"LC221 extension, maximum scenario",scenario assumption; subject to appropriation

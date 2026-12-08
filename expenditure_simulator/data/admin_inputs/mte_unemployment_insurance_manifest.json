@@ -1,0 +1,12 @@
+{
+  "source": "Ministry of Labour and Employment, Formal Unemployment Insurance historical tables 3 and 4",
+  "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/seguro-desemprego/3-serie-historica-do-seguro-desemprego-2000-a-2025-atualizado-em-14-05-2025.xlsx",
+  "retrieved_at_utc": "2026-12-08T16:46:55.646984+00:00",
+  "raw_sha256": "d062be9bc8a1de0175c7628f55a5f480b91f1a00f4122a7ee41638157a9856e4",
+  "raw_bytes": 1596151,
+  "rows": 304,
+  "first_month": "2000-01",
+  "last_month": "2025-04",
+  "measurement": "formal-worker monthly benefit installments paid and BRL paid; table 4 is payment by month",
+  "coverage_limit": "latest workbook observation is 2025-04; not a full unemployment-insurance universe or Treasury cash-account split"
+}

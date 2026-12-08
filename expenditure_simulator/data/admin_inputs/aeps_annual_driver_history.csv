@@ -1,0 +1,25 @@
+year,component,benefits_year_end,benefits_average_monthly,issued_value_brl,count_measure,value_measure
+2005,rgps,21158137.000000,,132997639838.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2005,bpc,2277365.000000,,7523861444.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2006,rgps,21644885.000000,,146525407214.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2006,bpc,2477485.000000,,9718787581.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2007,rgps,22066263.000000,,159218194995.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2007,bpc,2680823.000000,,11548344925.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2008,rgps,22776205.000000,,175068615094.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2008,bpc,2934472.000000,,13785788691.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2009,rgps,23534497.000000,,199046918923.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2009,bpc,3166845.000000,,16859412606.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2010,rgps,24426882.000000,,223429749322.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2010,bpc,3401541.000000,,20104033027.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2011,rgps,25176323.000000,,246802865437.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2011,bpc,3595337.000000,,22854838824.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2012,rgps,26032855.000000,,278777983678.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2012,bpc,3771842.000000,,27434934653.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2013,rgps,27009011.000000,,311562631772.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2013,bpc,3964192.000000,,31412336945.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2014,rgps,27818973.000000,,343289475063.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2014,bpc,4130432.000000,,35141429411.000000,December position; historical supplement,annual issued benefits; source table is in R$
+2024,rgps,34396083.000000,34060027.250000,785559587000.000000,December position and arithmetic mean of monthly issued-benefit stocks,sum of monthly issued-value table; R$ thousand converted to R$
+2024,bpc,6305316.000000,6046784.083333,89956927000.000000,December position and arithmetic mean of monthly issued-benefit stocks,sum of monthly issued-value table; R$ thousand converted to R$
+2025,rgps,35173071.000000,34656758.083333,846842224000.000000,December position and arithmetic mean of monthly issued-benefit stocks,sum of monthly issued-value table; R$ thousand converted to R$
+2025,bpc,6407294.000000,6414053.416667,101775414000.000000,December position and arithmetic mean of monthly issued-benefit stocks,sum of monthly issued-value table; R$ thousand converted to R$

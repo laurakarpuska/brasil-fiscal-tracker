@@ -1,0 +1,89 @@
+{
+  "history_start": 2008,
+  "history_end": 2025,
+  "projection_start": 2027,
+  "projection_end": 2036,
+  "historical_rows": 18,
+  "forecast_scenarios": [
+    "LC200_baseline",
+    "LC239_conditional",
+    "PEC_non_cumulative",
+    "PEC_cumulative_1.8",
+    "PEC_plus_LC239"
+  ],
+  "real_component_growth_estimates_pct": {
+    "RGPS": 3.6017,
+    "Payroll": -0.48,
+    "Unemployment_insurance": 0.0,
+    "Wage_bonus_residual": 8.5568,
+    "BPC": 4.1277,
+    "Fundeb": 0.0,
+    "Judicial_OCC": 0.0,
+    "Other_mandatory": 0.0,
+    "Bolsa_Familia": 0.0,
+    "Other_flow_controlled": 0.0,
+    "Discretionary": 0.0
+  },
+  "public_sector_primary_bridge_estimate_pct_gdp": 0.115,
+  "effective_nominal_interest_proxy_estimate_pct": 9.0166,
+  "revenue_real_growth_2028_plus_assumption_pct": 3.0,
+  "gdp_real_growth_2028_plus_assumption_pct": 2.3,
+  "gdp_deflator_2028_plus_assumption_pct": 3.0,
+  "dbgg_start_oct_2026_pct_gdp": 83.7,
+  "ui_bonus_split_2024_share_ui": 0.5614905609576079,
+  "administrative_driver_extension_decisions": [
+    {
+      "component": "RGPS",
+      "count_method_selected_on_validation": "mean3",
+      "unit_value_method_selected_on_validation": "naive",
+      "driver_validation_mape_pct": 0.040957,
+      "driver_holdout_2024_25_mape_pct": 4.116919,
+      "direct_cash_method": "logtrend5",
+      "direct_validation_mape_pct": 2.772359,
+      "direct_holdout_2024_25_mape_pct": 0.724577,
+      "driver_real_growth_rate_pct": 8.803674,
+      "driver_extension_adopted": false,
+      "decision_rule": "adopt only if driver MAPE is lower than selected direct cash method in validation and holdout"
+    },
+    {
+      "component": "BPC",
+      "count_method_selected_on_validation": "logtrend5",
+      "unit_value_method_selected_on_validation": "naive",
+      "driver_validation_mape_pct": 0.208868,
+      "driver_holdout_2024_25_mape_pct": 2.294411,
+      "direct_cash_method": "mean3",
+      "direct_validation_mape_pct": 3.348583,
+      "direct_holdout_2024_25_mape_pct": 4.786778,
+      "driver_real_growth_rate_pct": 4.127686,
+      "driver_extension_adopted": true,
+      "decision_rule": "adopt only if driver MAPE is lower than selected direct cash method in validation and holdout"
+    }
+  ],
+  "pec_targeted_2027_savings_official_faq_brl_bn": 21.3,
+  "pec_investment_fund_is_inside_ceiling_and_target": true,
+  "pec_2027_unallocated_gross_cut_needed_for_half_reinvestment_brl_bn": 13.300000000000363,
+  "sensitivity_rows": 81,
+  "sensitivity_dbgg_2036_min_pct": 73.32083422097855,
+  "sensitivity_dbgg_2036_max_pct": 116.94091675635485,
+  "rolling_origin_bottom_up_logtrend5_all": {
+    "n": 12,
+    "mape_pct": 7.095345146135085,
+    "mae_real2025_brl_bn": 157.1270688333333,
+    "rmse_real2025_brl_bn": 225.30642244831347
+  },
+  "rolling_origin_bottom_up_logtrend5_2014_2019_mape_pct": 4.726357974834783,
+  "rolling_origin_bottom_up_logtrend5_2020_2025_mape_pct": 9.464332317435387,
+  "unanchored_2027_official_benchmark_forecast_brl_bn": 2753.2445179528195,
+  "provisional_limitations": [
+    "Direct cash-trend estimates are reduced-form; only the BPC AEPS count × real issued-value extension passes both the validation and 2024–25 holdout comparisons. RGPS remains on the direct RTN trend.",
+    "AEPS historical counts are year-end stocks through 2023, while monthly averages are available for 2024–25; AEPS annual issued values and Treasury cash have different timing and classification.",
+    "MTE unemployment-insurance data cover formal-worker payments through 2025-04; RTN records unemployment insurance and wage bonus jointly.",
+    "Wage-bonus cash is the residual of RTN combined account less MTE formal-worker insurance; this is a scope-mismatched proxy, not a separate Treasury series.",
+    "The cap-excluded cash-spending share is held at the PLOA 2027 implied share; full monthly historical statutory-exclusion mapping is unavailable.",
+    "Health and education floors are non-additive overlays; forward denominators are revenue-growth proxies and not full RCL/net-tax projections.",
+    "Debt projection is a consolidated DBGG identity with a historical central-to-public primary balance bridge; future stock-flow adjustments are zero by assumption.",
+    "The PEC remains a government-announced proposal; no filed legislative text was available at the model cutoff. The central non-cumulative interpretation follows the official FAQ's non-incorporation-in-base description.",
+    "The official FAQ places the PEC investment fund inside the spending ceiling and primary target. The 2027 constraint plus half-reinvestment identity requires R$13.3bn in additional unallocated gross cuts beyond the R$21.3bn amendment/admin estimate; this residual is displayed, not assigned to components or treated as an estimated saving.",
+    "Other announced PEC spending and revenue measures are catalogued separately; they are not added to core scenarios where budgetary/cash/target overlaps or annualization remain unresolved."
+  ]
+}

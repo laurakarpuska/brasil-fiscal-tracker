@@ -1,0 +1,12 @@
+component,historical_definition,2027_anchor,scope_and_overlap,included_in_historical_total_once,full_historical_ceiling_status_identified
+RGPS,2.1,PLOA financial projection; cash,Observed parent RTN account,True,False
+Payroll,2.2,PLOA financial projection; cash,Observed parent RTN account,True,False
+Unemployment_insurance,"MTE Table 4, formal workers",2027 PLOA abono+insurance split by 2024 MTE share,Proxy split; MTE scope differs from RTN,True,False
+Wage_bonus_residual,RTN 2.3.1 combined less MTE formal UI,2027 PLOA abono+insurance split by 2024 MTE share,Derived residual; not separately reported Treasury cash,True,False
+BPC,2.3.5,PLOA financial projection; cash,Observed parent RTN account,True,False
+Fundeb,2.3.10,PLOA financial projection; cash,Observed parent RTN account; legally outside cap,True,False
+Judicial_OCC,2.3.14,PLOA selected cash line; classification caveat,Do not equate with all precatórios or target exclusions,True,False
+Other_mandatory,Residual: RTN paid total less selected components,PLOA other mandatory cash residual plus R$0.0265bn rounding,Residual; not a separately observed homogeneous line,True,False
+Bolsa_Familia,2.4.1.2,PLOA cash; flow-controlled subline,Separate program account,True,False
+Other_flow_controlled,2.4.1 parent less 2.4.1.2,PLOA flow-controlled cash less Bolsa Família,Includes health/education and other flow-controlled spending,True,False
+Discretionary,2.4.2,PLOA financial projection; cash,Observed parent RTN account,True,False

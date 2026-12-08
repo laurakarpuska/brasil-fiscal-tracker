@@ -1,0 +1,10 @@
+{
+  "source": "Banco Central do Brasil, SGS 433 (IPCA monthly change)",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2008&dataFinal=31/12/2025",
+  "retrieved_at_utc": "2026-12-08T16:46:50.399881+00:00",
+  "raw_sha256": "455b9efecf22dd9fc07472e03fc54203d7ee436b6bd685ea1011d4f6bbfc8fb1",
+  "rows": 216,
+  "first_month": "2008-01",
+  "last_month": "2025-12",
+  "unit": "percent month over month"
+}

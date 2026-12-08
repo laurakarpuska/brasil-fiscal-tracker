@@ -1,0 +1,25 @@
+item,reported_value_brl_bn,scope_and_overlap,table_status,additive_to_official_total
+Revenue sharing/transfers,592.362200,PLOA Table 14 transfer: outside primary spending and not part of Table 15,separate perimeter,False
+PLOA Table 15 authoritative exclusions total,249.544400,Official Table 15 aggregate; only exclusion row to sum,authoritative total,True
+Fundeb Union complement,74.550400,PLOA Table 15; expenditure is excluded from ceiling,reported category; do not add to total,False
+Federal District Constitutional Fund (FCDF),22.992100,PLOA Table 15; reported total includes operating/capital detail,reported category; do not add to total,False
+FCDF operating/capital subline,6.981100,Nested detail within FCDF total,nested/non-additive,False
+Precatórios and RPVs,97.657500,PLOA Table 15; contains sublines and payment-vintage detail,reported category; do not add to total,False
+Extraordinary credits,0.000000,No PLOA 2027 exclusion amount reported,reported zero,False
+Nonrecurring election expenses,0.039700,Nested under legislative/Judiciary/MPU/DPU operating and capital,nested/non-additive,False
+Legislative/Judiciary/MPU/DPU operating and capital,1.089400,PLOA Table 15; contains election expense detail,reported category; do not add to total,False
+Controlled-flow exclusions,8.999400,PLOA Table 15 aggregate; detail lines below overlap,reported category; do not add to total,False
+Strategic defense projects under LC 221,5.000000,PLOA 2027 allocation under statutory ceiling,nested in controlled-flow exclusions,False
+Temporary health and education under LC 223,0.555200,PLOA 2027 allocation,nested in controlled-flow exclusions,False
+Directly executed works,0.101000,Reported controlled-flow subitem,nested/non-additive,False
+Disaster-related transfers/expenditure,0.501800,Reported controlled-flow subitem,nested/non-additive,False
+ICT/IFE institutions and related entities,2.841300,Reported controlled-flow subitem; distinct table hierarchies require care,nested/non-additive,False
+IPI-to-Selective-Tax compensation,33.777600,PLOA Table 15 line,reported category; do not add to total,False
+Judiciary/MPU own-source revenue spending,3.030900,Own-source spending; includes personnel and other sublines,reported category; do not add to total,False
+Judiciary/MPU own-source personnel subline,1.464400,Nested within Judiciary/MPU own-source total,nested/non-additive,False
+Judiciary/MPU own-source other subline,1.566400,Nested within Judiciary/MPU own-source total,nested/non-additive,False
+"Higher-education, EBSERH and science-institution subline",0.426300,Reported institutional detail; hierarchy overlap to be checked against ICT/IFE lines,nested/overlap unresolved,False
+Personal expenses in excluded institutions,23.458200,PLOA Table 15 detail; hierarchy overlap unresolved,nested/overlap unresolved,False
+Fund for Constitutional Financing (FCBF),0.000000,No separate 2027 amount displayed,reported zero,False
+National Fund for Regional Development (FNDR),0.000000,No separate 2027 amount displayed,reported zero,False
+Other statutory categories without a separately published amount,,May be embedded in Table 15 aggregate or not appropriated; no value imputed,unitemized,False

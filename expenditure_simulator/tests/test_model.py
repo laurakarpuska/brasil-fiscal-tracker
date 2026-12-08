@@ -1,0 +1,76 @@
+import sys
+import unittest
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import run_model as model
+
+
+class ExpenditureSimulatorTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.history = pd.read_csv(ROOT / "results/history_components.csv")
+        cls.projection = pd.read_csv(ROOT / "results/annual_projection.csv")
+
+    def test_historical_components_reconcile_to_rtn_total(self):
+        total = self.history[[c for c in model.HISTORY_COMPONENTS]].sum(axis=1)
+        np.testing.assert_allclose(total, self.history.Primary_total, rtol=0, atol=1e-6)
+
+    def test_2027_official_cash_anchor_and_component_partition(self):
+        self.assertAlmostEqual(sum(model.PLOA_CASH.values()), model.PLOA_CASH_TOTAL, places=6)
+        base = self.projection.query("scenario == 'LC200_baseline' and year == 2027").iloc[0]
+        self.assertAlmostEqual(base.unconstrained_primary_expenditure_brl_bn, model.PLOA_CASH_TOTAL, places=5)
+        self.assertAlmostEqual(base.effective_primary_balance_brl_bn, 18.6, places=4)
+        self.assertAlmostEqual(base.target_adjusted_primary_balance_brl_bn, 83.3356, places=4)
+
+    def test_ceiling_and_balance_identities(self):
+        expected_total = (self.projection.outside_ceiling_spending_proxy_brl_bn
+                          + self.projection.inside_ceiling_spending_brl_bn)
+        np.testing.assert_allclose(expected_total, self.projection.total_primary_expenditure_brl_bn, atol=1e-6)
+        np.testing.assert_allclose(self.projection.inside_ceiling_nonfund_spending_brl_bn
+                                   + self.projection.pec_investment_fund_reallocation_brl_bn,
+                                   self.projection.inside_ceiling_spending_brl_bn, atol=1e-6)
+        self.assertTrue((self.projection.inside_ceiling_spending_brl_bn
+                         <= self.projection.ceiling_brl_bn + 1e-6).all())
+        np.testing.assert_allclose(self.projection.revenue_brl_bn - self.projection.total_primary_expenditure_brl_bn,
+                                   self.projection.effective_primary_balance_brl_bn, atol=1e-6)
+        np.testing.assert_allclose(self.projection.effective_primary_balance_brl_bn
+                                   + self.projection.target_adjustment_brl_bn,
+                                   self.projection.target_adjusted_primary_balance_brl_bn, atol=1e-6)
+
+    def test_legal_scenarios_are_distinct_and_triggered_with_lags(self):
+        y27 = self.projection.query("year == 2027").set_index("scenario")
+        self.assertTrue(bool(y27.loc["PEC_non_cumulative", "debt_trigger_lagged_dbgg_increase"]))
+        self.assertAlmostEqual(y27.loc["LC239_conditional", "ceiling_brl_bn"], 2564.026722, places=3)
+        self.assertAlmostEqual(y27.loc["PEC_non_cumulative", "ceiling_brl_bn"],
+                               model.PLOA_CEILING - model.PEC_2027_ANNOUNCED_SAVING, places=4)
+        self.assertAlmostEqual(y27.loc["PEC_non_cumulative", "pec_investment_fund_reallocation_brl_bn"], 17.3, places=3)
+        self.assertAlmostEqual(y27.loc["PEC_non_cumulative", "additional_unallocated_pec_cut_required_brl_bn"], 13.3, places=3)
+        y28 = self.projection.query("year == 2028").set_index("scenario")
+        self.assertNotAlmostEqual(y28.loc["PEC_non_cumulative", "ceiling_brl_bn"],
+                                  y28.loc["PEC_cumulative_1.8", "ceiling_brl_bn"], places=3)
+
+    def test_floor_is_cross_cutting_not_added(self):
+        row = self.projection.query("scenario == 'LC200_baseline' and year == 2027").iloc[0]
+        self.assertAlmostEqual(row.floor_protected_health_education_brl_bn, 272.16 + 138.8, places=4)
+        self.assertLess(row.floor_protected_health_education_brl_bn,
+                        row.inside_ceiling_demand_brl_bn)
+        self.assertAlmostEqual(row.total_primary_expenditure_brl_bn, model.PLOA_CASH_TOTAL, places=4)
+
+    def test_rolling_origin_backtests_and_dashboard_exist(self):
+        scores = pd.read_csv(ROOT / "results/backtest_scores.csv")
+        self.assertIn("validation", set(scores.period))
+        self.assertIn("holdout", set(scores.period))
+        self.assertTrue((ROOT / "results/benchmark_backtests.csv").exists())
+        self.assertTrue((ROOT / "results/model_vs_official_benchmarks.csv").exists())
+        self.assertTrue((ROOT / "results/dashboard.html").exists())
+        self.assertTrue((ROOT / "results/pec_announced_measures.csv").exists())
+        self.assertTrue((ROOT / "results/figures/debt_scenarios.png").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

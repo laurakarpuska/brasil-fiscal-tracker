@@ -1,0 +1,63 @@
+source,year,metric,value_brl_bn,perimeter,source_note
+PLOA,2027,total_primary_budget,3418.450600,budgetary appropriation,official PLOA Table 14
+PLOA,2027,revenue_sharing_transfers,592.362200,transfer; outside primary expenditure and ceiling base,official PLOA Table 14
+PLOA,2027,net_primary_budgetary_expenditure,2826.088400,budgetary net of transfers,official PLOA Table 14
+PLOA,2027,within_ceiling_budgetary_spending,2576.544100,budgetary appropriation,official PLOA Table 14
+PLOA,2027,official_individualized_expenditure_limit,2576.544600,statutory limit; R$0.0005bn above displayed Table 14 in-cap appropriation due to rounding,official PLOA Table 14 / limit notice
+PLOA,2027,other_primary_budgetary_exclusions,249.544400,budgetary appropriation; official total,official PLOA Table 14
+PLOA,2027,cash_primary_expenditure,2830.100000,financial/cash projection,official PLOA/IFI joint note
+PLOA,2027,cash_outside_ceiling_implied,253.555400,cash projection less ceiling; implied,calculated bridge
+PLOA,2027,cash_minus_budgetary_spending_bridge,4.011600,cash minus budgetary net expenditure,calculated bridge
+PLOA,2027,budgetary_net_minus_cash_expenditure,-4.011600,budgetary net expenditure less financial/cash projection; scope/timing bridge,calculated bridge
+PLOA,2027,cash_within_ceiling_implied,2576.544600,cash projection less implied outside-ceiling cash,calculated bridge; not a direct budgetary line
+PLOA,2027,cash_line_rounding_reconciliation,0.026500,calculated residual from individually rounded published cash lines,calculated bridge
+PLOA,2027,net_primary_revenue_cash,2848.700000,financial/cash projection,official PLOA/IFI joint note
+PLOA,2027,effective_primary_balance_cash,18.600000,cash revenue less cash expenditure,official PLOA/IFI joint note
+IFI,2027,net_primary_revenue_cash,2720.800000,financial/cash projection,official PLOA/IFI joint note
+IFI,2027,primary_expenditure_cash,2806.900000,financial/cash projection,official PLOA/IFI joint note
+IFI,2027,effective_primary_balance_cash,-86.100000,cash revenue less cash expenditure,official PLOA/IFI joint note
+PLOA_minus_IFI,2027,net_primary_revenue_cash,127.900000,PLOA less IFI cash projection,calculated comparison
+PLOA_minus_IFI,2027,primary_expenditure_cash,23.200000,PLOA less IFI cash projection,calculated comparison
+PLOA_minus_IFI,2027,effective_primary_balance_cash,104.700000,PLOA less IFI cash projection,calculated comparison
+Treasury_RARDP,2026,effective_primary_balance_cash,-89.306500,five-bimester projection,Treasury RARDP 2026
+Treasury_RARDP,2026,primary_target_exclusions,76.984700,reported target adjustment; displayed aggregate,Treasury RARDP 2026 fifth bimonthly report
+Treasury_RARDP,2026,target_adjusted_primary_balance,-12.321800,effective plus legal target exclusions,Treasury RARDP 2026
+PLOA,2027,gross_primary_revenue,3459.300000,gross primary cash revenue,official PLOA/IFI joint cash table; selected line
+IFI,2027,gross_primary_revenue,3395.100000,gross primary cash revenue,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,gross_primary_revenue,64.200000,gross primary cash revenue,calculated selected-line comparison
+PLOA,2027,administered_revenue,2222.500000,selected revenue line,official PLOA/IFI joint cash table; selected line
+IFI,2027,administered_revenue,2208.100000,selected revenue line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,administered_revenue,14.400000,selected revenue line,calculated selected-line comparison
+PLOA,2027,RGPS_revenue,875.100000,selected revenue line,official PLOA/IFI joint cash table; selected line
+IFI,2027,RGPS_revenue,808.500000,selected revenue line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,RGPS_revenue,66.600000,selected revenue line,calculated selected-line comparison
+PLOA,2027,non_administered_revenue,361.700000,selected revenue line,official PLOA/IFI joint cash table; selected line
+IFI,2027,non_administered_revenue,378.400000,selected revenue line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,non_administered_revenue,-16.700000,selected revenue line,calculated selected-line comparison
+PLOA,2027,revenue_sharing_transfers_signed,-610.600000,negative transfer line in the cash revenue table,official PLOA/IFI joint cash table; selected line
+IFI,2027,revenue_sharing_transfers_signed,-674.300000,negative transfer line in the cash revenue table,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,revenue_sharing_transfers_signed,63.700000,negative transfer line in the cash revenue table,calculated selected-line comparison
+PLOA,2027,RGPS_expenditure,1215.100000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+IFI,2027,RGPS_expenditure,1239.200000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,RGPS_expenditure,-24.100000,selected cash expenditure line,calculated selected-line comparison
+PLOA,2027,payroll_expenditure,474.100000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+IFI,2027,payroll_expenditure,457.100000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,payroll_expenditure,17.000000,selected cash expenditure line,calculated selected-line comparison
+PLOA,2027,BPC_expenditure,154.200000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+IFI,2027,BPC_expenditure,161.900000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,BPC_expenditure,-7.700000,selected cash expenditure line,calculated selected-line comparison
+PLOA,2027,abono_plus_unemployment_insurance,104.800000,joint cash line; not separately reported by RTN,official PLOA/IFI joint cash table; selected line
+IFI,2027,abono_plus_unemployment_insurance,113.100000,joint cash line; not separately reported by RTN,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,abono_plus_unemployment_insurance,-8.300000,joint cash line; not separately reported by RTN,calculated selected-line comparison
+PLOA,2027,Fundeb_complement,73.900000,selected cash expenditure line; ceiling treatment differs from cash perimeter,official PLOA/IFI joint cash table; selected line
+IFI,2027,Fundeb_complement,66.700000,selected cash expenditure line; ceiling treatment differs from cash perimeter,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,Fundeb_complement,7.200000,selected cash expenditure line; ceiling treatment differs from cash perimeter,calculated selected-line comparison
+PLOA,2027,judicial_sentences_selected_line,31.500000,selected cash line; do not equate to all precatórios or target exclusions,official PLOA/IFI joint cash table; selected line
+IFI,2027,judicial_sentences_selected_line,48.800000,selected cash line; do not equate to all precatórios or target exclusions,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,judicial_sentences_selected_line,-17.300000,selected cash line; do not equate to all precatórios or target exclusions,calculated selected-line comparison
+PLOA,2027,other_flow_controlled_selected,396.300000,selected cash line; includes Bolsa Família and other controlled-flow items,official PLOA/IFI joint cash table; selected line
+IFI,2027,other_flow_controlled_selected,406.300000,selected cash line; includes Bolsa Família and other controlled-flow items,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,other_flow_controlled_selected,-10.000000,selected cash line; includes Bolsa Família and other controlled-flow items,calculated selected-line comparison
+PLOA,2027,discretionary_expenditure,266.800000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+IFI,2027,discretionary_expenditure,240.400000,selected cash expenditure line,official PLOA/IFI joint cash table; selected line
+PLOA_minus_IFI,2027,discretionary_expenditure,26.400000,selected cash expenditure line,calculated selected-line comparison

@@ -1,0 +1,12 @@
+component,projection_real_growth_pct,forecast_basis
+RGPS,3.601688,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Payroll,-0.479997,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Unemployment_insurance,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Wage_bonus_residual,8.556782,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+BPC,4.127686,AEPS benefit-stock × unit-value decomposition passed both validation and holdout
+Fundeb,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Judicial_OCC,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Other_mandatory,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Bolsa_Familia,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Other_flow_controlled,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted
+Discretionary,0.000000,selected direct RTN cash-series reduced-form trend; AEPS driver extension not adopted

@@ -1,0 +1,4 @@
+forecast_year,forecast_vintage,model_forecast_brl_bn,official_benchmark_brl_bn,benchmark,error_brl_bn,error_pct,benchmark_scope_note
+2026,training data through 2025; no policy cap applied,2564.372185,2694.467500,Treasury RARDP 2026 fifth bimonthly projection,-130.095315,-4.828238,PLOA/RTN cash perimeter close but not identical; component history is value paid
+2027,training data through 2025; no policy cap applied,2753.244518,2830.100000,PLOA 2027 cash/financial projection,-76.855482,-2.715645,PLOA/RTN cash perimeter close but not identical; component history is value paid
+2027,training data through 2025; no policy cap applied,2753.244518,2806.900000,IFI 2027 cash/financial projection,-53.655482,-1.911557,"PLOA/IFI uses different macro, revenue and spending assumptions"

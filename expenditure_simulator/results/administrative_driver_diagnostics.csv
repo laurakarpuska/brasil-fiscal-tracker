@@ -1,0 +1,6 @@
+driver,reference_period,quantity,cash_expenditure_reference_brl_bn,unit_cost_proxy_brl_month,status
+RGPS monthly benefits issued,2025 average month,34656758.083333,1026.330917,2467.846999,"admin quantity available for one year; unit-cost proxy, not estimated elasticity"
+BPC monthly benefits issued,2025 average month,6414053.416667,127.236474,1653.094980,"admin quantity available for one year; unit-cost proxy, not estimated elasticity"
+Bolsa Família recipient families,2025 December,18439725.000000,158.185671,714.877213,December snapshot; AL uses November 2025 because December workbook unavailable
+Formal unemployment insurance installments,2024 full year,26197812.000000,45.397978,1732.891968,MTE formal-worker cash R$bn=45.398; RTN combined abono+UI cash R$bn=80.712; scope differs
+Wage bonus,2008–2024,,,,"RTN abono+UI account less MTE formal UI cash; derived residual, not separately reported Treasury cash"

@@ -1,0 +1,30 @@
+{
+  "historical_supplement": {
+    "url": "https://www.gov.br/previdencia/pt-br/assuntos/previdencia-social/arquivos/aeps_supl_historico_2023.zip",
+    "sha256": "ed14aab305db88804db6dafa6b2eb2c68ad5cc658be1f09fae718218f72ebe7f",
+    "bytes": 3579790,
+    "inner_workbook": "AEPS2023_Suplemento historico_XLSX.zip"
+  },
+  "annual_monthly_tables": {
+    "2024": {
+      "url": "https://www.gov.br/previdencia/pt-br/assuntos/previdencia-social/arquivos/aeps_2024.zip",
+      "sha256": "40208b1bc65fa764324ad5ce520bd4181cbb94778d4e2caeda055ffffbc585f7",
+      "bytes": 10126856,
+      "tables": {
+        "quantity": "AEPS_2024 - SEÇÃO I - BENEFÍCIOS/AEPS_2024 - SEÇÃO I - SUBSEÇÃO B - EMITIDOS/24SB07.xlsx",
+        "value": "AEPS_2024 - SEÇÃO I - BENEFÍCIOS/AEPS_2024 - SEÇÃO I - SUBSEÇÃO B - EMITIDOS/24SB08.xlsx"
+      }
+    },
+    "2025": {
+      "url": "https://www.gov.br/previdencia/pt-br/assuntos/previdencia-social/arquivos/aeps_2025-1.zip",
+      "sha256": "a4705e8a93742481ea1604b912c6484f24ae23701f4df57707f290d1b516a2cf",
+      "bytes": 9409161,
+      "tables": {
+        "quantity": "AEPS_2025/AEPS_2025 - SEÇÃO I - BENEFÍCIOS/AEPS_2025 - SEÇÃO I - SUBSEÇÃO B - EMITIDOS/25SB07.xlsx",
+        "value": "AEPS_2025/AEPS_2025 - SEÇÃO I - BENEFÍCIOS/AEPS_2025 - SEÇÃO I - SUBSEÇÃO B - EMITIDOS/25SB08.xlsx"
+      }
+    }
+  },
+  "retrieved_at_utc": "2026-12-08T17:46:29.453917+00:00",
+  "interpretation": "Administrative issued-benefit counts and values are drivers/diagnostics, not interchangeable with Treasury cash spending. Historical counts are December stocks; monthly averages are available for 2024-25 from the imported monthly tables."
+}
