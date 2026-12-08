@@ -11,6 +11,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 - [**Siga Brasil — projeção fiscal bottom-up**](siga_short_term/README.md): construção do primário pela execução detalhada de receitas, transferências e despesas; passagem posterior para nominal e dívida. Históricos Siga/RTN/BCB e benchmarks agregados preservados, com seu papel de comparação explícito.
 
 - [**Receitas e despesas do governo central — histórico desde 1997 e PLOA × IFI 2027**](governo_central/README.md): comparação por rubrica, fontes oficiais e plano de harmonização da série longa.
+- [**Brazil Expenditure Simulator — projeções e cenários até 2036**](expenditure_simulator/README.md): histórico RTN em caixa, drivers administrativos, backtests, reconciliação PLOA/IFI/Tesouro, regras fiscais, tabelas anuais e dashboard. O README separa resultados empíricos de hipóteses e pendências de pesquisa.
 
 - [**Modelos fiscais — versões recomendadas e critérios de validação**](modelos_fiscais/README.md): distingue exercícios arquivados, sensibilidades reproduzíveis e tracker mensal ainda não validado.
 

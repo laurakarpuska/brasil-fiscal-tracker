@@ -15,3 +15,16 @@ mandatory_selected,Precatorios e sentencas judiciais,31.5,48.8,classification ch
 mandatory_selected,Outras obrigatorias com controle de fluxo,396.3,406.3,not total mandatory
 discretionary,Despesas discricionarias,266.8,240.4,
 balance,Resultado primario governo central,18.6,-86.1,
+budgetary_bridge,Orçamento primário total — Tabela 14,3418.4506,,Dotação orçamentária total
+budgetary_bridge,Transferências de receita,592.3622,,Transferência; fora da despesa primária e do total de exclusões da Tabela 15
+budgetary_bridge,Despesa primária líquida orçamentária,2826.0884,,Total da Tabela 14 líquido de transferências
+budgetary_bridge,Dotação dentro do limite individualizado,2576.5441,,"Dotação orçamentária; diferença de R$0,0005 bi para o limite é arredondamento"
+budgetary_bridge,Limite individualizado oficial,2576.5446,,Limite legal 2027
+ceiling_exclusions,Total oficial de exclusões do limite — Tabela 15,249.5444,,Somente o total oficial é aditivo; linhas detalhadas são aninhadas/sobrepostas
+budgetary_cash_bridge,Caixa menos despesa orçamentária líquida,4.0116,,Diferença de escopo e timing entre Tabela 14 e projeção financeira; não igualar os perímetros
+primary_target_exclusions,Exclusões da meta primária itemizadas — PLOA,64.7356,,"Exclusões da meta, não retiradas da despesa efetiva; Tabela 11"
+target_adjusted_balance,Resultado primário efetivo PLOA — caixa,18.6,,Receita líquida menos despesa de caixa
+target_adjusted_balance,Resultado primário ajustado à meta PLOA,83.3356,,"Resultado efetivo mais R$64,7356 bi em exclusões itemizadas"
+target_adjusted_balance,Resultado primário efetivo Tesouro — RARDP 2026,-89.3065,,Projeção do quinto relatório bimestral
+target_adjusted_balance,Exclusões da meta Tesouro — RARDP 2026,76.9847,,Total informado no quinto relatório bimestral
+target_adjusted_balance,Resultado ajustado à meta Tesouro — RARDP 2026,-12.3218,,Resultado efetivo mais exclusões reportadas
