@@ -998,7 +998,8 @@ def _make_charts(annual: pd.DataFrame, scenarios: pd.DataFrame, backtests: pd.Da
     # Historical validation chart: rolling-origin total expenditure benchmark.
     fig, ax = plt.subplots(figsize=(10.5, 5.7), dpi=180)
     selected = backtests[(backtests.method.isin(["bottom_up_naive", "bottom_up_mean3", "bottom_up_logtrend5",
-                                                  "top_down_naive", "top_down_mean3", "top_down_logtrend5"]))]
+                                                  "bottom_up_nested_selected", "top_down_naive", "top_down_mean3",
+                                                  "top_down_logtrend5"]))]
     for name, grp in selected.groupby("method"):
         ax.plot(grp.target_year, grp.error_brl_bn, marker="o", ms=3, lw=1.5, label=name.replace("_", " "))
     ax.axhline(0, color="#111111", lw=1)
@@ -1084,6 +1085,26 @@ def main() -> None:
               "rmse_real2025_brl_bn": float(np.sqrt(np.mean(bt.error_brl_bn ** 2)))}
     bt_pre = bt[bt.target_year.le(2019)]
     bt_post = bt[bt.target_year.ge(2020)]
+    # Report aggregate benchmark methods and the component-wise selected strategy side by side.
+    method_summary = []
+    for method, group in benchmark.groupby("method"):
+        group = group.copy()
+        group["ape_pct"] = (group.error_brl_bn / group.actual_real2025_brl_bn).abs() * 100
+        for period, subset in (("all", group),
+                               ("validation_2014_2023", group[group.target_year.le(2023)]),
+                               ("holdout_2024_2025", group[group.target_year.ge(2024)])):
+            if subset.empty:
+                continue
+            method_summary.append({"method": method, "period": period, "n_forecasts": len(subset),
+                                   "mape_pct": float(subset.ape_pct.mean()),
+                                   "mae_real2025_brl_bn": float(subset.error_brl_bn.abs().mean()),
+                                   "rmse_real2025_brl_bn": float(np.sqrt(np.mean(subset.error_brl_bn ** 2)))})
+    method_summary = pd.DataFrame(method_summary)
+    method_summary.to_csv(OUT / "benchmark_method_summary.csv", index=False, float_format="%.6f")
+    component_selected = method_summary[method_summary.method.eq("bottom_up_nested_selected")].set_index("period")
+    component_selected_all = component_selected.loc["all"].to_dict()
+    component_selected_validation = component_selected.loc["validation_2014_2023"].to_dict()
+    component_selected_holdout = component_selected.loc["holdout_2024_2025"].to_dict()
     admin_driver_scores = pd.read_csv(OUT / "admin_driver_backtest_scores.csv")
     _make_charts(annual, scenarios, benchmark)
     _dashboard(scenarios, backtest_scores)
@@ -1113,6 +1134,10 @@ def main() -> None:
         "rolling_origin_bottom_up_logtrend5_all": bt_all,
         "rolling_origin_bottom_up_logtrend5_2014_2019_mape_pct": float(bt_pre.ape_pct.mean()),
         "rolling_origin_bottom_up_logtrend5_2020_2025_mape_pct": float(bt_post.ape_pct.mean()),
+        "rolling_origin_componentwise_selected_all": component_selected_all,
+        "rolling_origin_componentwise_selected_validation_2014_2023": component_selected_validation,
+        "rolling_origin_componentwise_selected_holdout_2024_2025": component_selected_holdout,
+        "aggregate_validation_best_benchmark": "bottom_up_logtrend5; lower validation MAPE than componentwise nested selection",
         "unanchored_2027_official_benchmark_forecast_brl_bn": float(official_benchmark.loc[official_benchmark.forecast_year.eq(2027), "model_forecast_brl_bn"].iloc[0]),
         "provisional_limitations": [
             "Direct cash-trend estimates are reduced-form; only the BPC AEPS count × real issued-value extension passes both the validation and 2024–25 holdout comparisons. RGPS remains on the direct RTN trend.",

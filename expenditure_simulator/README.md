@@ -18,7 +18,7 @@ The current empirical benchmark uses monthly Treasury expenditure paid data for 
 | AEPS count × unit-value extension, BPC | Validation MAPE 0.21%; 2024–25 holdout 2.29%, vs direct RTN 3.35% / 4.79% | Adopted for BPC forecast growth under the two-window rule |
 | AEPS count × unit-value extension, RGPS | Validation MAPE 0.04%; holdout 4.12%, vs direct RTN 2.77% / 0.72% | Rejected despite very low validation error; RGPS uses direct cash trend |
 
-Forecasts are one-year-ahead rolling-origin comparisons for 2014–25, with 2014–23 used to select methods and 2024–25 held out for later evaluation. Small holdout size limits inference. Scores and errors by component and method are in `results/backtest_scores.csv`, `results/rolling_origin_predictions.csv`, and `results/benchmark_backtests.csv`.
+Forecasts are one-year-ahead rolling-origin comparisons for 2014–25, with 2014–23 used to select methods and 2024–25 held out for later evaluation. Across aggregate alternatives, common bottom-up `logtrend5` has 8.15% validation MAPE and 1.83% holdout MAPE; the component-wise validation-selected combination used for the scenario projection has 9.66% and 0.86%, respectively. The holdout has only two forecasts and cannot outweigh validation performance on its own. We retain component-level selection for projection transparency, but show the simpler logtrend benchmark beside it and flag aggregate method selection as open research. See `results/benchmark_method_summary.csv`; component scores and errors are in `results/backtest_scores.csv` and `results/rolling_origin_predictions.csv`.
 
 ## Sources and imported data
 

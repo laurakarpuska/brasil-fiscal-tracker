@@ -7,6 +7,7 @@ Updated 8 December 2026. Branch: `expenditure-simulator`.
 - [x] Import and version monthly IPCA and DBGG inputs; import official MTE UI and AEPS historical RGPS/BPC quantity/value data; import Bolsa Família December snapshots.
 - [x] Build 2008–25 RTN cash expenditure components in constant prices with an exact residual reconciliation to total paid expenditure.
 - [x] Compare candidate one-year forecasts by rolling origin; select on 2014–23 validation and report 2024–25 holdout separately.
+- [x] Publish aggregate benchmark-method comparison and distinguish the best common log-trend benchmark from component-wise selection used in the policy projection.
 - [x] Benchmark unanchored 2026/27 expenditure projections against Treasury RARDP, PLOA and IFI; retain and disclose the 2026 miss.
 - [x] Reconcile PLOA budgetary and cash expenditure, Table 14/15 ceiling exclusions, primary-target exclusions and IFI/Treasury effective vs target-adjusted balances.
 - [x] Add AEPS count × unit-value backtest gate. BPC passes both validation and holdout; RGPS fails the holdout comparison and remains on the direct cash-series method.
@@ -35,5 +36,5 @@ Updated 8 December 2026. Branch: `expenditure-simulator`.
 
 ## Last local verification
 
-- `python expenditure_simulator/run_model.py` — completed; regenerated annual projections, diagnostic CSVs, figures, dashboard and `results/run_report.json`.
+- `python expenditure_simulator/run_model.py` — completed; regenerated annual projections, diagnostic CSVs, benchmark-method summary, figures, dashboard and `results/run_report.json`.
 - `python -m unittest discover -s expenditure_simulator/tests -v` — passed (6 tests).

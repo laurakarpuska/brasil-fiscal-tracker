@@ -73,6 +73,28 @@
   },
   "rolling_origin_bottom_up_logtrend5_2014_2019_mape_pct": 4.726357974834783,
   "rolling_origin_bottom_up_logtrend5_2020_2025_mape_pct": 9.464332317435387,
+  "rolling_origin_componentwise_selected_all": {
+    "method": "bottom_up_nested_selected",
+    "n_forecasts": 12,
+    "mape_pct": 8.195215358983743,
+    "mae_real2025_brl_bn": 179.30429208333337,
+    "rmse_real2025_brl_bn": 274.81924518903077
+  },
+  "rolling_origin_componentwise_selected_validation_2014_2023": {
+    "method": "bottom_up_nested_selected",
+    "n_forecasts": 10,
+    "mape_pct": 9.662132922393418,
+    "mae_real2025_brl_bn": 211.0637874,
+    "rmse_real2025_brl_bn": 300.8246119426187
+  },
+  "rolling_origin_componentwise_selected_holdout_2024_2025": {
+    "method": "bottom_up_nested_selected",
+    "n_forecasts": 2,
+    "mape_pct": 0.8606275419353591,
+    "mae_real2025_brl_bn": 20.506815500000002,
+    "rmse_real2025_brl_bn": 26.009025461867015
+  },
+  "aggregate_validation_best_benchmark": "bottom_up_logtrend5; lower validation MAPE than componentwise nested selection",
   "unanchored_2027_official_benchmark_forecast_brl_bn": 2753.2445179528195,
   "provisional_limitations": [
     "Direct cash-trend estimates are reduced-form; only the BPC AEPS count × real issued-value extension passes both the validation and 2024–25 holdout comparisons. RGPS remains on the direct RTN trend.",
