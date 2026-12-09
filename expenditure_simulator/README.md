@@ -72,6 +72,16 @@ The PLOA/IFI source CSV is `../governo_central/projecoes_2027_ploa_ifi.csv`. Ful
 
 The official FAQ classifies the investment fund as inside the expenditure limit and primary target. Since reinvesting half of gross cuts leaves only half as net cap relief, the 2027 standalone R$17.3bn net gap requires R$34.6bn gross cuts. Identified amendment and administrative cuts total R$21.3bn, so the model displays R$13.3bn of additional **unallocated required gross cuts**. It does not assign this residual to programs or treat it as estimated savings. The FAQ's R$78.4bn headline expenditure package is catalogued in `results/pec_announced_measures.csv`; overlapping precatório, benefit-management, judicial award and Fundeb substitutions are not added to the core model. Announced revenue measures are listed separately.
 
+### Savings by plan and interaction accounting
+
+Every plan is compared with `LC200_baseline` using the same revenue and macro paths. Annual net cash-spending savings equal baseline total primary expenditure minus scenario total primary expenditure; positive numbers mean lower expenditure. This includes the PEC investment-fund spending inside the ceiling, so the comparison is net of reinvestment. Cumulative savings sum annual differences in constant 2027 reais; they are not discounted present values.
+
+The fiscal rule feeds target attainment back into future ceiling growth. A policy path can therefore save spending in early years and later have a higher ceiling than the baseline; negative annual savings are possible even when cumulative savings remain positive. Read annual, cumulative and debt effects together.
+
+`results/plan_savings_comparison.csv` reports annual and cumulative savings, primary-balance gains, DBGG changes, PEC gross cuts and the unallocated adjustment. `results/plan_interactions.csv` compares standalone LC 239 and central PEC savings with the combined scenario. The interaction is `combined − (LC239 standalone + PEC standalone)`: a negative amount is savings erosion from overlap; it must not be assigned to either policy twice. The cumulative path uses the same constant-2027-real convention. The 1.8% path is shown as a separate counterfactual and is not added to the PEC central path.
+
+To add a future plan, implement its rule in `simulate_scenario`, register its display label, classification, constituent policy modules and additivity note in `SCENARIO_REGISTRY`, and add an explicit combination path before treating its savings as additive. The generated registry and interaction tables then make the inclusion and overlap assumptions visible.
+
 ### Health and education floors
 
 Health and education are modeled as cross-cutting in-ceiling constraints, carved from the flexible expenditure envelope and never added to aggregate primary spending a second time. The PLOA floor values are scaled with projected net revenue because a complete annual statutory revenue denominator series is not imported. PLOA LOA appropriations are also shown as slack proxies. These are policy-floor overlays, not department-level estimates; `results/floor_overlay.csv` preserves the separate values and assumptions.
@@ -84,11 +94,14 @@ The engine reports effective primary balance as net primary revenue less total c
 
 - `results/annual_projection.csv`: all five scenario paths, 2027–36, annual components, expenditure ceiling, primary balances, triggers and DBGG.
 - `results/annual_projection_central_pec.csv`: central non-cumulative PEC path.
-- `results/dashboard.html`: self-contained interactive scenario selector, charts, annual table and holdout scores; no external JavaScript or service dependencies.
-- `results/figures/`: publication-style PNGs for historical/composition, ceiling scenarios, primary balance, debt, rolling forecast errors and sensitivity.
+- `results/dashboard.html`: self-contained interactive dashboard with all scenarios on shared annual-savings, cumulative-savings and debt charts; a year selector updates the savings and overlap tables. No external JavaScript or service dependencies.
+- `results/plan_savings_comparison.csv`, `results/plan_interactions.csv`, `results/policy_scenario_registry.csv`: auditable net-savings, marginal and overlap accounting for policy combinations.
+- `results/figures/`: publication-style PNGs for historical/composition, ceiling scenarios, all-plan savings, primary balance, debt, rolling forecast errors and sensitivity.
 - `results/backtest_scores.csv`, `results/benchmark_backtests.csv`, `results/model_vs_official_benchmarks.csv`, `results/sensitivity_grid.csv`: model diagnostics.
 - `results/projection_reconciliation.csv`, `results/ceiling_exclusions.csv`, `results/primary_target_exclusions.csv`, `results/component_classification_map.csv`, `results/pec_announced_measures.csv`: source/accounting maps.
 - `results/run_report.json`: key results, assumptions and limitations.
+
+Repository layout is now explicit: imported inputs in `data/`, data-import scripts in `scripts/`, the dashboard source in `templates/`, generated tables/figures in `results/`, and regression tests in `tests/`. The superseded `benchmark_2027.csv`, unreferenced raw MTE workbook copy and Python bytecode caches were removed; the MTE importer fetches and fingerprints the official workbook on replication.
 
 ## Limitations and next research steps
 

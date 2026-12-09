@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brazil Expenditure Simulator</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#172534;background:#f4f6f8}
+body{margin:0;font-size:15px;line-height:1.5}main{max-width:1280px;margin:auto;padding:28px}h1{margin:0 0 4px}h2{font-size:19px;margin:0 0 8px}.sub,.note{color:#596b79}.sub{margin:0 0 22px}.note{font-size:13px}.card{background:#fff;border:1px solid #dbe1e6;border-radius:12px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #1725340a}.control{display:flex;align-items:center;gap:12px;flex-wrap:wrap}label{font-weight:650}select{font:inherit;padding:8px 12px;border:1px solid #bdc8d1;border-radius:6px;background:#fff}canvas{display:block;width:100%;height:360px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.metric{background:#f4f6f8;padding:12px;border-radius:8px}.metric span{display:block;color:#586a78;font-size:13px}.metric b{display:block;font-size:19px;margin-top:3px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #e4e9ed;padding:8px;vertical-align:top}th:first-child,td:first-child{text-align:left}thead{background:#f4f6f8}td:first-child{font-weight:600}.positive{color:#23744e}.negative{color:#a34444}@media(max-width:760px){main{padding:14px}.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}canvas{height:300px}.card{padding:14px}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Brazil Expenditure Simulator</h1>
+  <p class="sub">All fiscal paths compared with the LC 200 baseline. Savings are changes in modeled primary cash expenditure, including the investment fund where applicable.</p>
+
+  <section class="card">
+    <div class="control">
+      <label for="compareYear">Comparison year</label>
+      <select id="compareYear" aria-label="Choose year for the tables"></select>
+      <span class="note">Cumulative savings use constant 2027 reais. They are not discounted present values.</span>
+    </div>
+    <div class="metrics" id="metrics"></div>
+  </section>
+
+  <section class="card">
+    <h2>Annual spending savings vs LC 200</h2>
+    <p class="note">Positive values mean lower primary cash expenditure than the LC 200 path; all plans appear together. Because target attainment feeds back into later ceiling growth, negative annual savings can occur after earlier savings.</p>
+    <canvas id="annualSavings" width="1200" height="360"></canvas>
+  </section>
+
+  <section class="card">
+    <h2>Cumulative real spending savings vs LC 200</h2>
+    <p class="note">Annual differences are summed after conversion to constant 2027 prices. The LC 200 baseline is the zero line.</p>
+    <canvas id="cumulativeSavings" width="1200" height="360"></canvas>
+  </section>
+
+  <section class="card">
+    <h2>Debt paths</h2>
+    <p class="note">DBGG as a share of GDP under the same macro assumptions.</p>
+    <canvas id="debtPaths" width="1200" height="360"></canvas>
+  </section>
+
+  <section class="card">
+    <h2>Selected-year plan comparison</h2>
+    <div style="overflow:auto"><table id="comparisonTable"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Does the second plan add savings or overlap?</h2>
+    <p class="note">Interaction = combined savings minus the sum of standalone savings. A negative value means overlap erodes the simple sum; the marginal rows show what adding one rule contributes after the other is already in place.</p>
+    <div style="overflow:auto"><table id="interactionTable"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Forecast validation</h2>
+    <p class="note">Rolling-origin one-year forecasts. Methods are selected on 2014–2023 and assessed separately on the 2024–2025 holdout.</p>
+    <div style="overflow:auto"><table id="scoresTable"></table></div>
+  </section>
+
+  <p class="note">The PEC central path is non-cumulative. Cumulative real 1.8% growth is shown only as a counterfactual. Health and education floors are cross-cutting constraints and are not added again to total expenditure. See the README for sources, assumptions, and scope limitations.</p>
+</main>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const brl = x => new Intl.NumberFormat('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}).format(Number(x));
+const pct = x => `${Number(x).toFixed(2)} pp`;
+const years = [...new Set(D.savings.map(x=>x.year))].sort((a,b)=>a-b);
+const yearSelect = $('compareYear');
+years.forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;yearSelect.appendChild(o)});
+yearSelect.value=years[years.length-1];
+
+function chart(canvasId, series, labels, unit) {
+  const canvas=$(canvasId), ctx=canvas.getContext('2d'), w=canvas.width, h=canvas.height;
+  ctx.clearRect(0,0,w,h);
+  const pad={left:76,right:285,top:26,bottom:48};
+  const vals=series.flatMap(s=>s.values);
+  let lo=Math.min(0,...vals), hi=Math.max(0,...vals);
+  if(lo===hi){lo-=1;hi+=1}
+  const span=hi-lo||1, x=i=>pad.left+i*(w-pad.left-pad.right)/Math.max(1,labels.length-1);
+  const y=v=>h-pad.bottom-(v-lo)*(h-pad.top-pad.bottom)/span;
+  ctx.font='12px system-ui';ctx.strokeStyle='#e1e6ea';ctx.fillStyle='#5b6b77';ctx.lineWidth=1;
+  for(let j=0;j<=4;j++){
+    const v=lo+span*j/4, yy=y(v);ctx.beginPath();ctx.moveTo(pad.left,yy);ctx.lineTo(w-pad.right,yy);ctx.stroke();
+    ctx.fillText(`${brl(v)} ${unit}`,5,yy+4);
+  }
+  labels.forEach((v,i)=>ctx.fillText(String(v),x(i)-13,h-17));
+  ctx.save();ctx.setLineDash([5,4]);ctx.strokeStyle='#697783';ctx.beginPath();ctx.moveTo(pad.left,y(0));ctx.lineTo(w-pad.right,y(0));ctx.stroke();ctx.restore();
+  series.forEach(s=>{
+    ctx.strokeStyle=s.color;ctx.lineWidth=2.8;ctx.beginPath();
+    s.values.forEach((v,i)=>i?ctx.lineTo(x(i),y(v)):ctx.moveTo(x(i),y(v)));ctx.stroke();
+  });
+  let ly=pad.top+8;
+  series.forEach(s=>{
+    ctx.strokeStyle=s.color;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(w-pad.right+20,ly);ctx.lineTo(w-pad.right+42,ly);ctx.stroke();
+    ctx.fillStyle='#243746';ctx.fillText(s.name,w-pad.right+50,ly+4);ly+=25;
+  });
+  ctx.fillStyle='#566674';ctx.fillText('Year',w/2,h-3);
+}
+
+function table(id, columns, rows) {
+  const t=$(id);
+  t.innerHTML='<thead><tr>'+columns.map(c=>`<th>${c[0]}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+columns.map(c=>`<td>${c[1](r)}</td>`).join('')+'</tr>').join('')+'</tbody>';
+}
+function signed(x){const v=Number(x);return `<span class="${v>=0?'positive':'negative'}">${brl(v)}</span>`}
+function render(){
+  const year=Number(yearSelect.value), current=D.savings.filter(x=>x.year===year);
+  const byScenario=Object.fromEntries(current.map(x=>[x.scenario,x]));
+  const interaction=D.interactions.find(x=>x.year===year);
+  const metricRows=[
+    ['LC 239 — annual saving',byScenario.LC239_conditional.annual_savings_nominal_brl_bn],
+    ['PEC central — annual saving',byScenario.PEC_non_cumulative.annual_savings_nominal_brl_bn],
+    ['PEC + LC 239 — annual saving',byScenario.PEC_plus_LC239.annual_savings_nominal_brl_bn],
+    ['Overlap vs simple sum',interaction.interaction_annual_combined_minus_standalone_sum_brl_bn]
+  ];
+  $('metrics').innerHTML=metricRows.map(([k,v])=>`<div class="metric"><span>${k} (${year}, R$bn)</span><b>${brl(v)}</b></div>`).join('');
+
+  const scenarioSeries=D.registry.map(meta=>{
+    const rows=D.savings.filter(x=>x.scenario===meta.scenario).sort((a,b)=>a.year-b.year);
+    return {name:meta.label,color:meta.color,annual:rows.map(x=>x.annual_savings_nominal_brl_bn),cumulative:rows.map(x=>x.cumulative_savings_real2027_brl_bn)};
+  });
+  chart('annualSavings',scenarioSeries.map(s=>({name:s.name,color:s.color,values:s.annual})),years,'R$bn');
+  chart('cumulativeSavings',scenarioSeries.map(s=>({name:s.name,color:s.color,values:s.cumulative})),years,'R$bn');
+  const debtSeries=D.registry.map(meta=>{
+    const rows=D.scenarios.filter(x=>x.scenario===meta.scenario).sort((a,b)=>a.year-b.year);
+    return {name:meta.label,color:meta.color,values:rows.map(x=>x.dbgg_pct_gdp_model)};
+  });
+  chart('debtPaths',debtSeries,years,'% GDP');
+
+  table('comparisonTable',[
+    ['Plan',r=>r.scenario_label],
+    ['Annual saving, R$bn',r=>signed(r.annual_savings_nominal_brl_bn)],
+    ['Cumulative saving, 2027 R$bn',r=>brl(r.cumulative_savings_real2027_brl_bn)],
+    ['Primary-balance improvement, R$bn',r=>signed(r.effective_primary_balance_improvement_brl_bn)],
+    ['DBGG change, pp',r=>pct(r.dbgg_change_vs_lc200_pct_points)],
+    ['Extra unallocated gross cut, R$bn',r=>brl(r.additional_unallocated_pec_cut_required_brl_bn||0)]
+  ],current);
+
+  table('interactionTable',[
+    ['Plan accounting',r=>r.label],
+    ['Annual effect, R$bn',r=>signed(r.annual)],
+    ['Cumulative effect, 2027 R$bn',r=>signed(r.cumulative)]
+  ],[
+    {label:'LC 239 on its own',annual:interaction.lc239_standalone_annual_savings_brl_bn,cumulative:interaction.lc239_standalone_cumulative_real2027_brl_bn},
+    {label:'PEC central on its own',annual:interaction.pec_standalone_annual_savings_brl_bn,cumulative:interaction.pec_standalone_cumulative_real2027_brl_bn},
+    {label:'Simple sum (assumes no overlap)',annual:interaction.standalone_sum_annual_savings_brl_bn,cumulative:interaction.standalone_sum_cumulative_real2027_brl_bn},
+    {label:'Combined PEC + LC 239',annual:interaction.combined_annual_savings_brl_bn,cumulative:interaction.combined_cumulative_real2027_brl_bn},
+    {label:'Overlap / erosion: combined minus sum',annual:interaction.interaction_annual_combined_minus_standalone_sum_brl_bn,cumulative:interaction.interaction_cumulative_combined_minus_standalone_sum_real2027_brl_bn},
+    {label:'Marginal PEC added after LC 239',annual:interaction.pec_marginal_annual_saving_on_lc239_brl_bn,cumulative:interaction.pec_marginal_cumulative_on_lc239_real2027_brl_bn},
+    {label:'Marginal LC 239 added after PEC',annual:interaction.lc239_marginal_annual_saving_on_pec_brl_bn,cumulative:interaction.lc239_marginal_cumulative_on_pec_real2027_brl_bn}
+  ]);
+
+  const hold=D.scores.filter(x=>x.period==='holdout').sort((a,b)=>a.component.localeCompare(b.component)||a.method.localeCompare(b.method));
+  table('scoresTable',[
+    ['Component',r=>r.component.replaceAll('_',' ')],['Method',r=>r.method],['N',r=>r.n_forecasts],
+    ['MAPE, %',r=>brl(r.mape_pct)],['RMSE, R$bn (2025 prices)',r=>brl(r.rmse_real2025_brl_bn)]
+  ],hold);
+}
+yearSelect.addEventListener('change',render);
+render();
+</script>
+</body>
+</html>

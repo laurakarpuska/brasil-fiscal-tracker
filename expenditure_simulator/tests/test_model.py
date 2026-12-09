@@ -74,6 +74,25 @@ class ExpenditureSimulatorTests(unittest.TestCase):
         self.assertTrue((ROOT / "results/pec_announced_measures.csv").exists())
         self.assertTrue((ROOT / "results/figures/debt_scenarios.png").exists())
 
+    def test_plan_savings_and_overlap_accounting(self):
+        savings = pd.read_csv(ROOT / "results/plan_savings_comparison.csv")
+        interactions = pd.read_csv(ROOT / "results/plan_interactions.csv")
+        self.assertEqual(set(savings.scenario), set(model.SCENARIOS))
+        baseline = savings[savings.scenario.eq("LC200_baseline")]
+        np.testing.assert_allclose(baseline.annual_savings_nominal_brl_bn, 0.0, atol=1e-8)
+        np.testing.assert_allclose(baseline.cumulative_savings_real2027_brl_bn, 0.0, atol=1e-8)
+        np.testing.assert_allclose(savings.effective_primary_balance_improvement_brl_bn,
+                                   savings.annual_savings_nominal_brl_bn, atol=1e-6)
+        row = interactions.query("year == 2027").iloc[0]
+        self.assertAlmostEqual(row.interaction_annual_combined_minus_standalone_sum_brl_bn,
+                               row.combined_annual_savings_brl_bn - row.standalone_sum_annual_savings_brl_bn,
+                               places=6)
+        self.assertTrue((ROOT / "results/policy_scenario_registry.csv").exists())
+        self.assertTrue((ROOT / "results/figures/scenario_savings_all_plans.png").exists())
+        dashboard = (ROOT / "results/dashboard.html").read_text(encoding="utf-8")
+        self.assertIn("Cumulative real spending savings vs LC 200", dashboard)
+        self.assertIn("Overlap / erosion", dashboard)
+
 
 if __name__ == "__main__":
     unittest.main()

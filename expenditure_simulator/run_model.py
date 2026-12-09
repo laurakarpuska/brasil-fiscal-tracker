@@ -34,10 +34,20 @@ FORECAST_COMPONENTS = [
     "Other_flow_controlled", "Discretionary",
 ]
 METHODS = ("naive", "mean3", "logtrend5")
-SCENARIOS = (
-    "LC200_baseline", "LC239_conditional", "PEC_non_cumulative",
-    "PEC_cumulative_1.8", "PEC_plus_LC239",
-)
+SCENARIO_REGISTRY = [
+    {"scenario": "LC200_baseline", "label": "LC 200 baseline", "classification": "benchmark",
+     "includes": [], "color": "#15324b", "additivity_note": "Reference path; zero savings by construction."},
+    {"scenario": "LC239_conditional", "label": "LC 239", "classification": "standalone_policy",
+     "includes": ["LC239"], "color": "#6c8e7b", "additivity_note": "Standalone comparison against the LC 200 baseline."},
+    {"scenario": "PEC_non_cumulative", "label": "PEC — non-cumulative (central)", "classification": "standalone_policy",
+     "includes": ["PEC_non_cumulative"], "color": "#db6b38", "additivity_note": "Central PEC interpretation; compare as a standalone path."},
+    {"scenario": "PEC_cumulative_1.8", "label": "PEC — cumulative 1.8% (counterfactual)", "classification": "counterfactual",
+     "includes": ["PEC_cumulative_1.8"], "color": "#a23b47", "additivity_note": "Counterfactual path; not the central legal interpretation."},
+    {"scenario": "PEC_plus_LC239", "label": "PEC + LC 239", "classification": "combined",
+     "includes": ["PEC_non_cumulative", "LC239"], "color": "#805d93",
+     "additivity_note": "Combined scenario; do not add the two standalone savings. Interaction is shown explicitly."},
+]
+SCENARIOS = tuple(row["scenario"] for row in SCENARIO_REGISTRY)
 
 # Official PLOA 2027 financial/cash projections, R$ billion, current prices.
 PLOA_CASH = {
@@ -1048,19 +1058,123 @@ def _make_charts(annual: pd.DataFrame, scenarios: pd.DataFrame, backtests: pd.Da
     (FIG / "chart_palette.json").write_text(json.dumps(colors, indent=2) + "\n")
 
 
-def _dashboard(scenarios: pd.DataFrame, backtest_scores: pd.DataFrame) -> None:
-    records = scenarios.to_dict(orient="records")
-    scores = backtest_scores.to_dict(orient="records")
-    data = json.dumps({"scenarios": records, "scores": scores}, allow_nan=False)
-    html = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brazil Expenditure Simulator</title>
-<style>body{font:15px/1.5 system-ui,sans-serif;margin:0;background:#f4f6f8;color:#172534}main{max-width:1160px;margin:auto;padding:28px}h1{margin:0 0 4px}.sub{color:#586a78;margin:0 0 22px}.card{background:#fff;border:1px solid #dbe1e6;border-radius:12px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #1725340a}label{font-weight:650}select{font:inherit;padding:8px 12px;margin-left:8px}canvas{width:100%;height:350px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.metric{background:#f4f6f8;padding:12px;border-radius:8px}.metric b{display:block;font-size:19px}.note{font-size:13px;color:#566674}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #e4e9ed;padding:7px}th:first-child,td:first-child{text-align:left}@media(max-width:760px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}main{padding:14px}}</style></head><body><main><h1>Brazil Expenditure Simulator</h1><p class="sub">Bottom-up cash expenditure scenarios, anchored to PLOA 2027. Historical trends are reduced-form estimates.</p>
-<div class="card"><label for="scenario">Fiscal framework</label><select id="scenario"></select><div class="metrics" id="metrics"></div></div>
-<div class="grid"><div class="card"><h2>In-ceiling spending and ceiling</h2><canvas id="spend" width="900" height="350"></canvas></div><div class="card"><h2>Gross debt</h2><canvas id="debt" width="900" height="350"></canvas></div></div>
-<div class="card"><h2>Annual projection</h2><div style="overflow:auto"><table id="table"></table></div></div>
-<div class="card"><h2>Validation</h2><p class="note">Rolling-origin one-year forecasts, component-by-component methods selected on 2014–2023 validation errors, then assessed on the 2024–2025 holdout. The dashboard reports absolute forecast errors for individual categories in the backtest CSV.</p><div style="overflow:auto"><table id="scores"></table></div></div>
-<p class="note">Cross-cutting health and education floors are carved out of flexible in-ceiling demand and are not added to the aggregate. The PEC's central interpretation is non-cumulative; the cumulative 1.8% path is a counterfactual. See README for scope and assumptions.</p></main>
-<script>const D=__DATA__;const names=[...new Set(D.scenarios.map(x=>x.scenario))];const sel=document.getElementById('scenario');names.forEach(n=>{let o=document.createElement('option');o.value=n;o.textContent=n.replaceAll('_',' ');sel.appendChild(o)});sel.value='PEC_non_cumulative';const fmt=x=>Number(x).toLocaleString('en-US',{maximumFractionDigits:1});function rows(){return D.scenarios.filter(x=>x.scenario===sel.value).sort((a,b)=>a.year-b.year)}function draw(id,series,labels){let c=document.getElementById(id),ctx=c.getContext('2d'),w=c.width,h=c.height;ctx.clearRect(0,0,w,h);let all=series.flatMap(s=>s.values),mn=Math.min(...all),mx=Math.max(...all),pad={l:58,r:20,t:20,b:42};if(mn===mx)mx=mn+1;let X=i=>pad.l+i*(w-pad.l-pad.r)/(labels.length-1),Y=v=>h-pad.b-(v-mn)*(h-pad.t-pad.b)/(mx-mn);ctx.strokeStyle='#dce3e8';ctx.fillStyle='#566674';ctx.font='12px system-ui';for(let j=0;j<=4;j++){let v=mn+(mx-mn)*j/4,yy=Y(v);ctx.beginPath();ctx.moveTo(pad.l,yy);ctx.lineTo(w-pad.r,yy);ctx.stroke();ctx.fillText(fmt(v),4,yy+4)}labels.forEach((v,i)=>{ctx.fillText(v,X(i)-12,h-12)});series.forEach(s=>{ctx.strokeStyle=s.color;ctx.lineWidth=3;ctx.beginPath();s.values.forEach((v,i)=>i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v)));ctx.stroke()});let y0=pad.t;series.forEach(s=>{ctx.fillStyle=s.color;ctx.fillRect(pad.l,y0,14,3);ctx.fillStyle='#263849';ctx.fillText(s.name,pad.l+20,y0+5);y0+=18})}function tab(id,columns,data){let t=document.getElementById(id);t.innerHTML='<thead><tr>'+columns.map(c=>'<th>'+c[1]+'</th>').join('')+'</tr></thead><tbody>'+data.map(r=>'<tr>'+columns.map(c=>'<td>'+c[2](r[c[0]])+'</td>').join('')+'</tr>').join('')+'</tbody>'}function render(){let d=rows(),last=d[d.length-1],first=d[0];document.getElementById('metrics').innerHTML=[['Primary spending 2036',fmt(last.total_primary_expenditure_brl_bn)+' R$bn'],['Ceiling 2036',fmt(last.ceiling_brl_bn)+' R$bn'],['Target-adjusted balance 2036',fmt(last.target_adjusted_primary_balance_brl_bn)+' R$bn'],['DBGG 2036',fmt(last.dbgg_pct_gdp_model)+'% GDP']].map(x=>'<div class="metric"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>').join('');let labels=d.map(x=>x.year);draw('spend',[{name:'In-ceiling expenditure',color:'#db6b38',values:d.map(x=>x.inside_ceiling_spending_brl_bn)},{name:'Ceiling',color:'#15324b',values:d.map(x=>x.ceiling_brl_bn)}],labels);draw('debt',[{name:'DBGG',color:'#805d93',values:d.map(x=>x.dbgg_pct_gdp_model)}],labels);tab('table',[['year','Year',x=>x],['total_primary_expenditure_brl_bn','Total spending, R$bn',fmt],['ceiling_brl_bn','Ceiling, R$bn',fmt],['effective_primary_balance_brl_bn','Effective balance, R$bn',fmt],['target_adjusted_primary_balance_brl_bn','Target-adjusted balance, R$bn',fmt],['dbgg_pct_gdp_model','DBGG, % GDP',fmt]],d);let ss=D.scores.filter(x=>x.period==='holdout').sort((a,b)=>a.component.localeCompare(b.component)||a.method.localeCompare(b.method));tab('scores',[['component','Component',x=>x.replaceAll('_',' ')],['method','Method',x=>x],['n_forecasts','N',x=>x],['mape_pct','MAPE, %',fmt],['rmse_real2025_brl_bn','RMSE, R$bn (2025 prices)',fmt]],ss)}sel.addEventListener('change',render);render();</script></body></html>""".replace("__DATA__", data)
-    (OUT / "dashboard.html").write_text(html, encoding="utf-8")
+def _write_policy_scenario_registry() -> None:
+    frame = pd.DataFrame([{
+        "scenario": row["scenario"],
+        "display_name": row["label"],
+        "classification": row["classification"],
+        "included_policy_modules": "+".join(row["includes"]),
+        "additivity_note": row["additivity_note"],
+    } for row in SCENARIO_REGISTRY])
+    frame.to_csv(OUT / "policy_scenario_registry.csv", index=False)
+
+
+def build_plan_savings_comparison(scenarios: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Measure each plan against LC 200, then expose the combined-plan overlap."""
+    base = scenarios.loc[scenarios.scenario.eq("LC200_baseline"), [
+        "year", "total_primary_expenditure_brl_bn", "effective_primary_balance_brl_bn",
+        "target_adjusted_primary_balance_brl_bn", "dbgg_pct_gdp_model",
+    ]].rename(columns={
+        "total_primary_expenditure_brl_bn": "baseline_spending_brl_bn",
+        "effective_primary_balance_brl_bn": "baseline_effective_primary_balance_brl_bn",
+        "target_adjusted_primary_balance_brl_bn": "baseline_target_adjusted_primary_balance_brl_bn",
+        "dbgg_pct_gdp_model": "baseline_dbgg_pct_gdp",
+    })
+    if base.empty:
+        raise ValueError("LC200 baseline is required to calculate plan savings")
+
+    frames = []
+    for meta in SCENARIO_REGISTRY:
+        current = scenarios.loc[scenarios.scenario.eq(meta["scenario"])].copy()
+        merged = current.merge(base, on="year", validate="one_to_one")
+        merged = merged.sort_values("year")
+        annual = merged.baseline_spending_brl_bn - merged.total_primary_expenditure_brl_bn
+        # Report cumulative savings in 2027 purchasing power, not as an undiscounted nominal sum.
+        deflator_to_2027 = np.array([1.03 ** (int(y) - 2027) for y in merged.year])
+        real_annual = annual.to_numpy() / deflator_to_2027
+        merged["scenario_label"] = meta["label"]
+        merged["classification"] = meta["classification"]
+        merged["included_policy_modules"] = "+".join(meta["includes"])
+        merged["annual_savings_nominal_brl_bn"] = annual.to_numpy()
+        merged["annual_savings_real2027_brl_bn"] = real_annual
+        merged["cumulative_savings_real2027_brl_bn"] = np.cumsum(real_annual)
+        merged["annual_savings_pct_of_baseline"] = annual / merged.baseline_spending_brl_bn * 100
+        merged["effective_primary_balance_improvement_brl_bn"] = (
+            merged.effective_primary_balance_brl_bn - merged.baseline_effective_primary_balance_brl_bn)
+        merged["target_adjusted_primary_balance_improvement_brl_bn"] = (
+            merged.target_adjusted_primary_balance_brl_bn - merged.baseline_target_adjusted_primary_balance_brl_bn)
+        merged["dbgg_change_vs_lc200_pct_points"] = merged.dbgg_pct_gdp_model - merged.baseline_dbgg_pct_gdp
+        frames.append(merged)
+    savings = pd.concat(frames, ignore_index=True)
+
+    wide_nominal = savings.pivot(index="year", columns="scenario", values="annual_savings_nominal_brl_bn")
+    wide_cumulative = savings.pivot(index="year", columns="scenario", values="cumulative_savings_real2027_brl_bn")
+    interaction_rows = []
+    for year in wide_nominal.index:
+        lc239 = float(wide_nominal.loc[year, "LC239_conditional"])
+        pec = float(wide_nominal.loc[year, "PEC_non_cumulative"])
+        combined = float(wide_nominal.loc[year, "PEC_plus_LC239"])
+        lc239_real = float(wide_cumulative.loc[year, "LC239_conditional"])
+        pec_real = float(wide_cumulative.loc[year, "PEC_non_cumulative"])
+        combined_real = float(wide_cumulative.loc[year, "PEC_plus_LC239"])
+        interaction_rows.append({
+            "year": int(year),
+            "lc239_standalone_annual_savings_brl_bn": lc239,
+            "pec_standalone_annual_savings_brl_bn": pec,
+            "standalone_sum_annual_savings_brl_bn": lc239 + pec,
+            "combined_annual_savings_brl_bn": combined,
+            "interaction_annual_combined_minus_standalone_sum_brl_bn": combined - lc239 - pec,
+            "pec_marginal_annual_saving_on_lc239_brl_bn": combined - lc239,
+            "lc239_marginal_annual_saving_on_pec_brl_bn": combined - pec,
+            "lc239_standalone_cumulative_real2027_brl_bn": lc239_real,
+            "pec_standalone_cumulative_real2027_brl_bn": pec_real,
+            "standalone_sum_cumulative_real2027_brl_bn": lc239_real + pec_real,
+            "combined_cumulative_real2027_brl_bn": combined_real,
+            "interaction_cumulative_combined_minus_standalone_sum_real2027_brl_bn": combined_real - lc239_real - pec_real,
+            "pec_marginal_cumulative_on_lc239_real2027_brl_bn": combined_real - lc239_real,
+            "lc239_marginal_cumulative_on_pec_real2027_brl_bn": combined_real - pec_real,
+        })
+    interactions = pd.DataFrame(interaction_rows)
+    savings.to_csv(OUT / "plan_savings_comparison.csv", index=False, float_format="%.6f")
+    interactions.to_csv(OUT / "plan_interactions.csv", index=False, float_format="%.6f")
+    _write_policy_scenario_registry()
+    return savings, interactions
+
+
+def _make_savings_chart(savings: pd.DataFrame) -> None:
+    fig, axes = plt.subplots(2, 1, figsize=(11, 8.6), dpi=180, sharex=True)
+    for meta in SCENARIO_REGISTRY:
+        subset = savings.loc[savings.scenario.eq(meta["scenario"])].sort_values("year")
+        axes[0].plot(subset.year, subset.annual_savings_nominal_brl_bn, lw=2.2,
+                     color=meta["color"], label=meta["label"])
+        axes[1].plot(subset.year, subset.cumulative_savings_real2027_brl_bn, lw=2.2,
+                     color=meta["color"], label=meta["label"])
+    axes[0].axhline(0, color="#111111", lw=1)
+    axes[0].set(title="Annual primary-spending savings against LC 200", ylabel="R$ billion, current prices")
+    axes[1].axhline(0, color="#111111", lw=1)
+    axes[1].set(title="Cumulative primary-spending savings against LC 200", xlabel="Year",
+                ylabel="R$ billion, constant 2027 prices")
+    for ax in axes:
+        ax.grid(axis="y", alpha=.22)
+        ax.spines[["top", "right"]].set_visible(False)
+    axes[0].legend(frameon=False, ncol=2, loc="upper left", fontsize=8)
+    fig.tight_layout()
+    fig.savefig(FIG / "scenario_savings_all_plans.png", bbox_inches="tight")
+    plt.close(fig)
+
+
+def _dashboard(scenarios: pd.DataFrame, backtest_scores: pd.DataFrame,
+               savings: pd.DataFrame, interactions: pd.DataFrame) -> None:
+    payload = {
+        "scenarios": scenarios.to_dict(orient="records"),
+        "scores": backtest_scores.to_dict(orient="records"),
+        "savings": savings.to_dict(orient="records"),
+        "interactions": interactions.to_dict(orient="records"),
+        "registry": SCENARIO_REGISTRY,
+    }
+    data = json.dumps(payload, ensure_ascii=False, allow_nan=False)
+    template = (ROOT / "templates" / "dashboard.html").read_text(encoding="utf-8")
+    (OUT / "dashboard.html").write_text(template.replace("__DATA__", data), encoding="utf-8")
 
 
 def main() -> None:
@@ -1077,6 +1191,7 @@ def main() -> None:
     scenarios = pd.concat([simulate_scenario(s, rates) for s in SCENARIOS], ignore_index=True)
     scenarios.to_csv(OUT / "annual_projection.csv", index=False, float_format="%.6f")
     sensitivity = build_sensitivity(rates, interest)
+    savings, interactions = build_plan_savings_comparison(scenarios)
     benchmark = pd.read_csv(OUT / "benchmark_backtests.csv")
     bt = benchmark[benchmark.method.eq("bottom_up_logtrend5")].copy()
     bt["ape_pct"] = (bt.error_brl_bn / bt.actual_real2025_brl_bn).abs() * 100
@@ -1107,7 +1222,8 @@ def main() -> None:
     component_selected_holdout = component_selected.loc["holdout_2024_2025"].to_dict()
     admin_driver_scores = pd.read_csv(OUT / "admin_driver_backtest_scores.csv")
     _make_charts(annual, scenarios, benchmark)
-    _dashboard(scenarios, backtest_scores)
+    _make_savings_chart(savings)
+    _dashboard(scenarios, backtest_scores, savings, interactions)
     # Compact annual component table from the central PEC path.
     central = scenarios[scenarios.scenario.eq("PEC_non_cumulative")]
     central.to_csv(OUT / "annual_projection_central_pec.csv", index=False, float_format="%.6f")
@@ -1115,6 +1231,15 @@ def main() -> None:
         "history_start": int(annual.year.min()), "history_end": int(annual.year.max()),
         "projection_start": 2027, "projection_end": 2036,
         "historical_rows": len(annual), "forecast_scenarios": list(SCENARIOS),
+        "policy_savings_definition": "LC200 total primary cash expenditure minus scenario total; cumulative savings are summed in constant 2027 prices and are not discounted present values",
+        "policy_savings_cumulative_2027_2036_real2027_brl_bn": {
+            row["scenario"]: float(row["cumulative_savings_real2027_brl_bn"])
+            for row in savings.loc[savings.year.eq(2036), ["scenario", "cumulative_savings_real2027_brl_bn"]].to_dict(orient="records")
+        },
+        "pec_lc239_interaction_2036_annual_brl_bn": float(
+            interactions.loc[interactions.year.eq(2036), "interaction_annual_combined_minus_standalone_sum_brl_bn"].iloc[0]),
+        "pec_lc239_interaction_2027_2036_cumulative_real2027_brl_bn": float(
+            interactions.loc[interactions.year.eq(2036), "interaction_cumulative_combined_minus_standalone_sum_real2027_brl_bn"].iloc[0]),
         "real_component_growth_estimates_pct": {k: round(v * 100, 4) for k, v in rates.items()},
         "public_sector_primary_bridge_estimate_pct_gdp": round(bridge * 100, 4),
         "effective_nominal_interest_proxy_estimate_pct": round(interest * 100, 4),

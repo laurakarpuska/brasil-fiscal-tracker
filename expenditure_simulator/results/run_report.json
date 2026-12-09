@@ -11,6 +11,16 @@
     "PEC_cumulative_1.8",
     "PEC_plus_LC239"
   ],
+  "policy_savings_definition": "LC200 total primary cash expenditure minus scenario total; cumulative savings are summed in constant 2027 prices and are not discounted present values",
+  "policy_savings_cumulative_2027_2036_real2027_brl_bn": {
+    "LC200_baseline": 0.0,
+    "LC239_conditional": 12.517877728000258,
+    "PEC_non_cumulative": 38.130116995934735,
+    "PEC_cumulative_1.8": 208.42019237013534,
+    "PEC_plus_LC239": 38.130116995934735
+  },
+  "pec_lc239_interaction_2036_annual_brl_bn": 0.0,
+  "pec_lc239_interaction_2027_2036_cumulative_real2027_brl_bn": -12.517877728000258,
   "real_component_growth_estimates_pct": {
     "RGPS": 3.6017,
     "Payroll": -0.48,
