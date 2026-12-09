@@ -42,6 +42,30 @@ body{margin:0;font-size:15px;line-height:1.5}main{max-width:1280px;margin:auto;p
   </section>
 
   <section class="card">
+    <h2>Mandatory / flow-controlled and discretionary spending</h2>
+    <div class="control">
+      <label for="allocationRule">Category allocation view</label>
+      <select id="allocationRule" aria-label="Choose a category allocation view">
+        <option value="discretionary_first">Discretionary absorbs in-ceiling cuts first</option>
+        <option value="pro_rata">Pro-rata allocation of in-ceiling spending</option>
+        <option value="unconstrained_demand">Unconstrained component demand</option>
+      </select>
+      <span class="note">Select a year above to update the accounting table.</span>
+    </div>
+    <p class="note">Fiscal rules constrain total expenditure; they do not identify which category absorbs the adjustment. Cap-adjusted curves show two explicit accounting alternatives, not estimated or observed category execution. The unconstrained demand view is common to all rules. Health and education floors remain cross-cutting and are not assigned to either group.</p>
+    <div class="grid">
+      <div><h3>Mandatory / flow-controlled</h3><canvas id="mandatoryPaths" width="1200" height="360"></canvas></div>
+      <div><h3>Discretionary</h3><canvas id="discretionaryPaths" width="1200" height="360"></canvas></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Selected-year category accounting</h2>
+    <p class="note">PEC investment-fund spending is shown separately. The total reconciles to the model's primary cash expenditure under the selected allocation view.</p>
+    <div style="overflow:auto"><table id="categoryTable"></table></div>
+  </section>
+
+  <section class="card">
     <h2>Selected-year plan comparison</h2>
     <div style="overflow:auto"><table id="comparisonTable"></table></div>
   </section>
@@ -67,6 +91,7 @@ const brl = x => new Intl.NumberFormat('pt-BR',{minimumFractionDigits:1,maximumF
 const pct = x => `${Number(x).toFixed(2)} pp`;
 const years = [...new Set(D.savings.map(x=>x.year))].sort((a,b)=>a-b);
 const yearSelect = $('compareYear');
+const allocationSelect = $('allocationRule');
 years.forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;yearSelect.appendChild(o)});
 yearSelect.value=years[years.length-1];
 
@@ -127,6 +152,17 @@ function render(){
   });
   chart('debtPaths',debtSeries,years,'% GDP');
 
+  const allocation=allocationSelect.value;
+  const categoryRows=D.categorySpending.filter(x=>x.allocation_rule===allocation);
+  const categorySeries=(field)=>allocation==='unconstrained_demand'
+    ? [{name:'Common component demand',color:'#455a64',values:years.map(y=>categoryRows.find(x=>x.year===y)?.[field]||0)}]
+    : D.registry.map(meta=>{
+        const rows=categoryRows.filter(x=>x.scenario===meta.scenario).sort((a,b)=>a.year-b.year);
+        return {name:meta.label,color:meta.color,values:rows.map(x=>x[field])};
+      });
+  chart('mandatoryPaths',categorySeries('mandatory_flow_controlled_brl_bn'),years,'R$bn');
+  chart('discretionaryPaths',categorySeries('discretionary_brl_bn'),years,'R$bn');
+
   table('comparisonTable',[
     ['Plan',r=>r.scenario_label],
     ['Annual saving, R$bn',r=>signed(r.annual_savings_nominal_brl_bn)],
@@ -135,6 +171,16 @@ function render(){
     ['DBGG change, pp',r=>pct(r.dbgg_change_vs_lc200_pct_points)],
     ['Extra unallocated gross cut, R$bn',r=>brl(r.additional_unallocated_pec_cut_required_brl_bn||0)]
   ],current);
+
+  const selectedCategoryRows=categoryRows.filter(x=>x.year===year);
+  table('categoryTable',[
+    ['Plan',r=>r.scenario_label],
+    ['Mandatory / flow-controlled, R$bn',r=>brl(r.mandatory_flow_controlled_brl_bn)],
+    ['Discretionary, R$bn',r=>brl(r.discretionary_brl_bn)],
+    ['PEC investment fund, R$bn',r=>brl(r.pec_investment_fund_brl_bn)],
+    ['Reconciled total, R$bn',r=>brl(r.total_grouped_spending_brl_bn)],
+    ['Model total, R$bn',r=>brl(r.scenario_total_primary_expenditure_brl_bn)]
+  ],selectedCategoryRows);
 
   table('interactionTable',[
     ['Plan accounting',r=>r.label],
@@ -157,6 +203,7 @@ function render(){
   ],hold);
 }
 yearSelect.addEventListener('change',render);
+allocationSelect.addEventListener('change',render);
 render();
 </script>
 </body>

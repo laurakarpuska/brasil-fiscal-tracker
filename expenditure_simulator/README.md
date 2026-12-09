@@ -82,6 +82,16 @@ The fiscal rule feeds target attainment back into future ceiling growth. A polic
 
 To add a future plan, implement its rule in `simulate_scenario`, register its display label, classification, constituent policy modules and additivity note in `SCENARIO_REGISTRY`, and add an explicit combination path before treating its savings as additive. The generated registry and interaction tables then make the inclusion and overlap assumptions visible.
 
+### Mandatory / flow-controlled and discretionary paths
+
+The dashboard also plots mandatory / flow-controlled and discretionary spending for every framework, alongside a common unconstrained-demand view. The fiscal rules in this version constrain aggregate expenditure; they do not identify which account takes the adjustment. The chart therefore offers two transparent **accounting allocations**, not estimates of realized program execution:
+
+- **Discretionary first:** preserves the broad mandatory / flow-controlled group and assigns in-ceiling reductions to discretionary expenditure first; mandatory / flow-controlled expenditure falls only after discretionary in-ceiling demand is exhausted.
+- **Pro rata:** allocates the in-ceiling nonfund spending envelope in proportion to the two groups' modeled demand.
+- **Unconstrained demand:** displays the component-driver projection before ceilings; this path is common across policy rules.
+
+All components except the RTN discretionary account are grouped as “mandatory / flow-controlled” for this display. That broad grouping contains residual and flow-controlled items and should not be read as a legal classification of each item. The model's fixed outside-ceiling share is distributed uniformly across component groups. PEC investment-fund spending is shown separately and included in the total. Every cap-adjusted group split reconciles to scenario cash expenditure. Health and education floors remain aggregate, cross-cutting constraints: because their component attribution is not identified, neither allocation should be interpreted as estimating how the floors change the composition of actual spending. The selected-year accounting table and `results/component_group_scenario_paths.csv` expose these choices and the reconciliation error.
+
 ### Health and education floors
 
 Health and education are modeled as cross-cutting in-ceiling constraints, carved from the flexible expenditure envelope and never added to aggregate primary spending a second time. The PLOA floor values are scaled with projected net revenue because a complete annual statutory revenue denominator series is not imported. PLOA LOA appropriations are also shown as slack proxies. These are policy-floor overlays, not department-level estimates; `results/floor_overlay.csv` preserves the separate values and assumptions.
@@ -94,9 +104,10 @@ The engine reports effective primary balance as net primary revenue less total c
 
 - `results/annual_projection.csv`: all five scenario paths, 2027–36, annual components, expenditure ceiling, primary balances, triggers and DBGG.
 - `results/annual_projection_central_pec.csv`: central non-cumulative PEC path.
-- `results/dashboard.html`: self-contained interactive dashboard with all scenarios on shared annual-savings, cumulative-savings and debt charts; a year selector updates the savings and overlap tables. No external JavaScript or service dependencies.
+- `results/dashboard.html`: self-contained interactive dashboard with all scenarios on shared savings, debt, mandatory / flow-controlled and discretionary charts; the allocation selector changes the category split, and the year selector updates the savings, interaction and category accounting tables. No external JavaScript or service dependencies.
 - `results/plan_savings_comparison.csv`, `results/plan_interactions.csv`, `results/policy_scenario_registry.csv`: auditable net-savings, marginal and overlap accounting for policy combinations.
-- `results/figures/`: publication-style PNGs for historical/composition, ceiling scenarios, all-plan savings, primary balance, debt, rolling forecast errors and sensitivity.
+- `results/component_group_scenario_paths.csv`: unconstrained component demand and both cap-adjusted category accounting allocations for every plan, with scenario totals and reconciliation errors.
+- `results/figures/`: publication-style PNGs for historical/composition, ceiling scenarios, all-plan savings, mandatory / flow-controlled and discretionary paths, primary balance, debt, rolling forecast errors and sensitivity.
 - `results/backtest_scores.csv`, `results/benchmark_backtests.csv`, `results/model_vs_official_benchmarks.csv`, `results/sensitivity_grid.csv`: model diagnostics.
 - `results/projection_reconciliation.csv`, `results/ceiling_exclusions.csv`, `results/primary_target_exclusions.csv`, `results/component_classification_map.csv`, `results/pec_announced_measures.csv`: source/accounting maps.
 - `results/run_report.json`: key results, assumptions and limitations.
@@ -114,6 +125,7 @@ Repository layout is now explicit: imported inputs in `data/`, data-import scrip
 7. The DBGG bridge, interest proxy and zero future stock-flow adjustment do not substitute for a full Treasury–BCB flow-of-funds reconciliation.
 8. The PEC legal text was not filed at the cutoff. Headline measures are not equivalent to net realized savings; benefit, judicial, precatório and Fundeb effects need measure-by-measure budget, cash, ceiling and target mapping.
 9. Component forecast rates are empirical reduced-form selections, not structural causal estimates. The model is suitable for transparent scenario comparison and ongoing research, not as a stand-alone official fiscal forecast.
+10. The mandatory / flow-controlled versus discretionary allocation under a binding ceiling is not empirically identified. The two dashboard splits are accounting alternatives; component-level adjustment incidence, floor attribution and legal classification require better administrative and budget execution data.
 
 ## Replication
 

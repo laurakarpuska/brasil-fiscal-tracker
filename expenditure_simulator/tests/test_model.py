@@ -93,6 +93,44 @@ class ExpenditureSimulatorTests(unittest.TestCase):
         self.assertIn("Cumulative real spending savings vs LC 200", dashboard)
         self.assertIn("Overlap / erosion", dashboard)
 
+    def test_category_paths_reconcile_and_show_allocation_assumptions(self):
+        paths = pd.read_csv(ROOT / "results/component_group_scenario_paths.csv")
+        self.assertEqual(set(paths.allocation_rule), {
+            "unconstrained_demand", "discretionary_first", "pro_rata"
+        })
+        for rule in paths.allocation_rule.unique():
+            rows = paths[paths.allocation_rule.eq(rule)]
+            self.assertEqual(set(rows.scenario), set(model.SCENARIOS))
+            self.assertEqual(len(rows), len(model.SCENARIOS) * 10)
+            if rule == "unconstrained_demand":
+                np.testing.assert_allclose(
+                    rows.total_grouped_spending_brl_bn,
+                    rows.scenario_total_primary_expenditure_brl_bn, atol=1e-6
+                )
+            else:
+                np.testing.assert_allclose(
+                    rows.total_grouped_spending_brl_bn,
+                    rows.scenario_total_primary_expenditure_brl_bn, atol=1e-6
+                )
+                np.testing.assert_allclose(
+                    rows.allocation_reconciliation_error_brl_bn, 0.0, atol=1e-6
+                )
+        demand = paths[paths.allocation_rule.eq("unconstrained_demand")]
+        np.testing.assert_allclose(
+            demand.groupby("year").mandatory_flow_controlled_brl_bn.nunique(), 1
+        )
+        np.testing.assert_allclose(
+            demand.groupby("year").discretionary_brl_bn.nunique(), 1
+        )
+        self.assertTrue((ROOT / "results/figures/mandatory_discretionary_scenarios.png").exists())
+        dashboard = (ROOT / "results/dashboard.html").read_text(encoding="utf-8")
+        for expected in ("Mandatory / flow-controlled and discretionary spending",
+                         "Discretionary absorbs in-ceiling cuts first",
+                         "Pro-rata allocation of in-ceiling spending",
+                         "not estimated or observed category execution",
+                         "id=\"categoryTable\""):
+            self.assertIn(expected, dashboard)
+
 
 if __name__ == "__main__":
     unittest.main()

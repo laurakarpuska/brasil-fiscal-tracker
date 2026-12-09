@@ -1141,6 +1141,94 @@ def build_plan_savings_comparison(scenarios: pd.DataFrame) -> tuple[pd.DataFrame
     return savings, interactions
 
 
+def build_category_spending_scenarios(scenarios: pd.DataFrame) -> pd.DataFrame:
+    """Reconcile mandatory/flow-controlled and discretionary paths under explicit allocations.
+
+    The fiscal rules constrain aggregate spending; they do not identify the allocation
+    of cuts across categories. We therefore publish unconstrained demand plus two
+    accounting allocations, never as estimated component execution.
+    """
+    component_columns = {c: f"component_{c}_brl_bn" for c in FORECAST_COMPONENTS}
+    mandatory_components = [c for c in FORECAST_COMPONENTS if c != "Discretionary"]
+    rows = []
+    for _, item in scenarios.iterrows():
+        mandatory_demand = float(sum(item[component_columns[c]] for c in mandatory_components))
+        discretionary_demand = float(item[component_columns["Discretionary"]])
+        outside_share = float(item.outside_cap_share_assumption)
+        mandatory_inside_demand = mandatory_demand * (1 - outside_share)
+        discretionary_inside_demand = discretionary_demand * (1 - outside_share)
+        inside_nonfund = float(item.inside_ceiling_nonfund_spending_brl_bn)
+        fund = float(item.pec_investment_fund_reallocation_brl_bn)
+
+        # The demand-only path does not impose the ceiling and is common across rules.
+        rows.append({
+            "scenario": item.scenario, "scenario_label": next(m["label"] for m in SCENARIO_REGISTRY if m["scenario"] == item.scenario),
+            "year": int(item.year), "allocation_rule": "unconstrained_demand",
+            "mandatory_flow_controlled_brl_bn": mandatory_demand,
+            "discretionary_brl_bn": discretionary_demand,
+            "pec_investment_fund_brl_bn": 0.0,
+            "total_grouped_spending_brl_bn": mandatory_demand + discretionary_demand,
+            "scenario_total_primary_expenditure_brl_bn": float(item.unconstrained_primary_expenditure_brl_bn),
+            "allocation_reconciliation_error_brl_bn": 0.0,
+            "mandatory_flow_controlled_demand_brl_bn": mandatory_demand,
+            "discretionary_demand_brl_bn": discretionary_demand,
+            "allocation_note": "Unconstrained component demand; the legal expenditure ceiling is not allocated.",
+        })
+
+        # Under both cap-adjusted cases, out-of-ceiling expenditure remains at the
+        # model's uniform-share proxy. The investment fund is shown as its own group.
+        mandatory_outside = mandatory_demand * outside_share
+        discretionary_outside = discretionary_demand * outside_share
+
+        # Alternative 1: preserve mandatory/flow-controlled spending first; discretionary
+        # absorbs the in-ceiling reduction until exhausted, then mandatory pressure appears.
+        mandatory_inside_discretionary_first = min(mandatory_inside_demand, inside_nonfund)
+        discretionary_inside_discretionary_first = min(
+            discretionary_inside_demand,
+            max(0.0, inside_nonfund - mandatory_inside_discretionary_first),
+        )
+        mandatory_first_total = (mandatory_outside + mandatory_inside_discretionary_first
+                                 + discretionary_outside + discretionary_inside_discretionary_first + fund)
+        rows.append({
+            "scenario": item.scenario, "scenario_label": next(m["label"] for m in SCENARIO_REGISTRY if m["scenario"] == item.scenario),
+            "year": int(item.year), "allocation_rule": "discretionary_first",
+            "mandatory_flow_controlled_brl_bn": mandatory_outside + mandatory_inside_discretionary_first,
+            "discretionary_brl_bn": discretionary_outside + discretionary_inside_discretionary_first,
+            "pec_investment_fund_brl_bn": fund,
+            "total_grouped_spending_brl_bn": mandatory_first_total,
+            "scenario_total_primary_expenditure_brl_bn": float(item.total_primary_expenditure_brl_bn),
+            "allocation_reconciliation_error_brl_bn": mandatory_first_total - float(item.total_primary_expenditure_brl_bn),
+            "mandatory_flow_controlled_demand_brl_bn": mandatory_demand,
+            "discretionary_demand_brl_bn": discretionary_demand,
+            "allocation_note": "Accounting scenario: mandatory/flow-controlled spending absorbs cuts only after discretionary in-ceiling spending is exhausted; cross-cutting floors remain unassigned within categories.",
+        })
+
+        # Alternative 2: spread the in-ceiling nonfund outturn proportionally over
+        # the two group demands. This is a neutral accounting allocation, not execution data.
+        in_cap_demand = mandatory_inside_demand + discretionary_inside_demand
+        scale = inside_nonfund / in_cap_demand if in_cap_demand > 0 else 0.0
+        mandatory_pro_rata = mandatory_outside + mandatory_inside_demand * scale
+        discretionary_pro_rata = discretionary_outside + discretionary_inside_demand * scale
+        prorata_total = mandatory_pro_rata + discretionary_pro_rata + fund
+        rows.append({
+            "scenario": item.scenario, "scenario_label": next(m["label"] for m in SCENARIO_REGISTRY if m["scenario"] == item.scenario),
+            "year": int(item.year), "allocation_rule": "pro_rata",
+            "mandatory_flow_controlled_brl_bn": mandatory_pro_rata,
+            "discretionary_brl_bn": discretionary_pro_rata,
+            "pec_investment_fund_brl_bn": fund,
+            "total_grouped_spending_brl_bn": prorata_total,
+            "scenario_total_primary_expenditure_brl_bn": float(item.total_primary_expenditure_brl_bn),
+            "allocation_reconciliation_error_brl_bn": prorata_total - float(item.total_primary_expenditure_brl_bn),
+            "mandatory_flow_controlled_demand_brl_bn": mandatory_demand,
+            "discretionary_demand_brl_bn": discretionary_demand,
+            "allocation_note": "Accounting scenario: in-ceiling nonfund outturn allocated pro rata to mandatory/flow-controlled and discretionary demand; cross-cutting floors are not attributed by category.",
+        })
+
+    frame = pd.DataFrame(rows)
+    frame.to_csv(OUT / "component_group_scenario_paths.csv", index=False, float_format="%.6f")
+    return frame
+
+
 def _make_savings_chart(savings: pd.DataFrame) -> None:
     fig, axes = plt.subplots(2, 1, figsize=(11, 8.6), dpi=180, sharex=True)
     for meta in SCENARIO_REGISTRY:
@@ -1163,16 +1251,62 @@ def _make_savings_chart(savings: pd.DataFrame) -> None:
     plt.close(fig)
 
 
+def _make_category_spending_chart(category_paths: pd.DataFrame) -> None:
+    paths = category_paths.loc[category_paths.allocation_rule.eq("discretionary_first")]
+    fig, axes = plt.subplots(2, 1, figsize=(11, 8.6), dpi=180, sharex=True)
+    for meta in SCENARIO_REGISTRY:
+        subset = paths.loc[paths.scenario.eq(meta["scenario"])].sort_values("year")
+        axes[0].plot(subset.year, subset.mandatory_flow_controlled_brl_bn, lw=2.2,
+                     color=meta["color"], label=meta["label"])
+        axes[1].plot(subset.year, subset.discretionary_brl_bn, lw=2.2,
+                     color=meta["color"], label=meta["label"])
+    axes[0].set(title="Mandatory / flow-controlled spending: discretionary-first allocation",
+                ylabel="R$ billion, current prices")
+    axes[1].set(title="Discretionary spending: discretionary-first allocation", xlabel="Year",
+                ylabel="R$ billion, current prices")
+    for ax in axes:
+        ax.grid(axis="y", alpha=.22)
+        ax.spines[["top", "right"]].set_visible(False)
+    axes[0].legend(frameon=False, ncol=2, loc="upper left", fontsize=8)
+    fig.tight_layout()
+    fig.savefig(FIG / "mandatory_discretionary_scenarios.png", bbox_inches="tight")
+    plt.close(fig)
+
+
 def _dashboard(scenarios: pd.DataFrame, backtest_scores: pd.DataFrame,
-               savings: pd.DataFrame, interactions: pd.DataFrame) -> None:
+               savings: pd.DataFrame, interactions: pd.DataFrame,
+               category_paths: pd.DataFrame) -> None:
+    # Keep the self-contained page light by embedding only the fields it renders.
+    savings_fields = [
+        "year", "scenario", "scenario_label", "annual_savings_nominal_brl_bn",
+        "cumulative_savings_real2027_brl_bn", "effective_primary_balance_improvement_brl_bn",
+        "dbgg_change_vs_lc200_pct_points", "additional_unallocated_pec_cut_required_brl_bn",
+    ]
+    interaction_fields = [
+        "year", "lc239_standalone_annual_savings_brl_bn", "pec_standalone_annual_savings_brl_bn",
+        "standalone_sum_annual_savings_brl_bn", "combined_annual_savings_brl_bn",
+        "interaction_annual_combined_minus_standalone_sum_brl_bn",
+        "pec_marginal_annual_saving_on_lc239_brl_bn", "lc239_marginal_annual_saving_on_pec_brl_bn",
+        "lc239_standalone_cumulative_real2027_brl_bn", "pec_standalone_cumulative_real2027_brl_bn",
+        "standalone_sum_cumulative_real2027_brl_bn", "combined_cumulative_real2027_brl_bn",
+        "interaction_cumulative_combined_minus_standalone_sum_real2027_brl_bn",
+        "pec_marginal_cumulative_on_lc239_real2027_brl_bn", "lc239_marginal_cumulative_on_pec_real2027_brl_bn",
+    ]
+    category_fields = [
+        "scenario", "scenario_label", "year", "allocation_rule",
+        "mandatory_flow_controlled_brl_bn", "discretionary_brl_bn", "pec_investment_fund_brl_bn",
+        "total_grouped_spending_brl_bn", "scenario_total_primary_expenditure_brl_bn",
+    ]
     payload = {
-        "scenarios": scenarios.to_dict(orient="records"),
-        "scores": backtest_scores.to_dict(orient="records"),
-        "savings": savings.to_dict(orient="records"),
-        "interactions": interactions.to_dict(orient="records"),
+        "scenarios": scenarios[["scenario", "year", "dbgg_pct_gdp_model"]].to_dict(orient="records"),
+        "scores": backtest_scores[["period", "component", "method", "n_forecasts", "mape_pct",
+                                    "rmse_real2025_brl_bn"]].to_dict(orient="records"),
+        "savings": savings[savings_fields].to_dict(orient="records"),
+        "interactions": interactions[interaction_fields].to_dict(orient="records"),
+        "categorySpending": category_paths[category_fields].to_dict(orient="records"),
         "registry": SCENARIO_REGISTRY,
     }
-    data = json.dumps(payload, ensure_ascii=False, allow_nan=False)
+    data = json.dumps(payload, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
     template = (ROOT / "templates" / "dashboard.html").read_text(encoding="utf-8")
     (OUT / "dashboard.html").write_text(template.replace("__DATA__", data), encoding="utf-8")
 
@@ -1192,6 +1326,7 @@ def main() -> None:
     scenarios.to_csv(OUT / "annual_projection.csv", index=False, float_format="%.6f")
     sensitivity = build_sensitivity(rates, interest)
     savings, interactions = build_plan_savings_comparison(scenarios)
+    category_paths = build_category_spending_scenarios(scenarios)
     benchmark = pd.read_csv(OUT / "benchmark_backtests.csv")
     bt = benchmark[benchmark.method.eq("bottom_up_logtrend5")].copy()
     bt["ape_pct"] = (bt.error_brl_bn / bt.actual_real2025_brl_bn).abs() * 100
@@ -1223,7 +1358,8 @@ def main() -> None:
     admin_driver_scores = pd.read_csv(OUT / "admin_driver_backtest_scores.csv")
     _make_charts(annual, scenarios, benchmark)
     _make_savings_chart(savings)
-    _dashboard(scenarios, backtest_scores, savings, interactions)
+    _make_category_spending_chart(category_paths)
+    _dashboard(scenarios, backtest_scores, savings, interactions, category_paths)
     # Compact annual component table from the central PEC path.
     central = scenarios[scenarios.scenario.eq("PEC_non_cumulative")]
     central.to_csv(OUT / "annual_projection_central_pec.csv", index=False, float_format="%.6f")
@@ -1251,6 +1387,15 @@ def main() -> None:
         "administrative_driver_extension_decisions": admin_driver_scores.to_dict(orient="records"),
         "pec_targeted_2027_savings_official_faq_brl_bn": PEC_TARGETED_SAVING,
         "pec_investment_fund_is_inside_ceiling_and_target": True,
+        "component_allocation_note": (
+            "Unconstrained demand is by RTN account grouping; cap-adjusted mandatory/flow-controlled and "
+            "discretionary outputs use discretionary-first and pro-rata accounting alternatives, not "
+            "estimated realized allocations. The health and education floors remain cross-cutting."
+        ),
+        "category_reconciliation_max_abs_brl_bn": float(
+            category_paths.loc[category_paths.allocation_rule.ne("unconstrained_demand"),
+                               "allocation_reconciliation_error_brl_bn"].abs().max()
+        ),
         "pec_2027_unallocated_gross_cut_needed_for_half_reinvestment_brl_bn": float(
             scenarios.query("scenario == 'PEC_non_cumulative' and year == 2027").additional_unallocated_pec_cut_required_brl_bn.iloc[0]),
         "sensitivity_rows": len(sensitivity),
@@ -1271,6 +1416,7 @@ def main() -> None:
             "Wage-bonus cash is the residual of RTN combined account less MTE formal-worker insurance; this is a scope-mismatched proxy, not a separate Treasury series.",
             "The cap-excluded cash-spending share is held at the PLOA 2027 implied share; full monthly historical statutory-exclusion mapping is unavailable.",
             "Health and education floors are non-additive overlays; forward denominators are revenue-growth proxies and not full RCL/net-tax projections.",
+            "Mandatory/flow-controlled versus discretionary cap-adjusted paths are accounting allocations, not estimated or observed execution; component incidence and floor attribution remain unidentified.",
             "Debt projection is a consolidated DBGG identity with a historical central-to-public primary balance bridge; future stock-flow adjustments are zero by assumption.",
             "The PEC remains a government-announced proposal; no filed legislative text was available at the model cutoff. The central non-cumulative interpretation follows the official FAQ's non-incorporation-in-base description.",
             "The official FAQ places the PEC investment fund inside the spending ceiling and primary target. The 2027 constraint plus half-reinvestment identity requires R$13.3bn in additional unallocated gross cuts beyond the R$21.3bn amendment/admin estimate; this residual is displayed, not assigned to components or treated as an estimated saving.",
