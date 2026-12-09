@@ -1052,12 +1052,6 @@ def _make_charts(annual: pd.DataFrame, scenarios: pd.DataFrame, backtests: pd.Da
     ax.legend(frameon=False, ncol=2, loc="upper left", fontsize=8)
     fig.tight_layout(); fig.savefig(FIG / "historical_and_projection_components.png", bbox_inches="tight"); plt.close(fig)
 
-    # Projection table component values in constant 2027 prices for dashboard/replication.
-    price = {2027: 1}
-    for y in range(2028, 2037): price[y] = price[y - 1] * 1.03
-    (FIG / "chart_palette.json").write_text(json.dumps(colors, indent=2) + "\n")
-
-
 def _write_policy_scenario_registry() -> None:
     frame = pd.DataFrame([{
         "scenario": row["scenario"],

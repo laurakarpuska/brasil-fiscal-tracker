@@ -73,6 +73,7 @@ class ExpenditureSimulatorTests(unittest.TestCase):
         self.assertTrue((ROOT / "results/dashboard.html").exists())
         self.assertTrue((ROOT / "results/pec_announced_measures.csv").exists())
         self.assertTrue((ROOT / "results/figures/debt_scenarios.png").exists())
+        self.assertFalse((ROOT / "results/figures/chart_palette.json").exists())
 
     def test_plan_savings_and_overlap_accounting(self):
         savings = pd.read_csv(ROOT / "results/plan_savings_comparison.csv")
