@@ -1,6 +1,6 @@
 scenario,display_name,classification,included_policy_modules,additivity_note
 LC200_baseline,LC 200 baseline,benchmark,,Reference path; zero savings by construction.
 LC239_conditional,LC 239,standalone_policy,LC239,Standalone comparison against the LC 200 baseline.
-PEC_non_cumulative,PEC — non-cumulative (central),standalone_policy,PEC_non_cumulative,Central PEC interpretation; compare as a standalone path.
+PEC_non_cumulative,PEC 26/2026 — non-cumulative (central),standalone_policy,PEC_non_cumulative,"PEC 26/2026 as-filed central mapping, anchored to the FAQ's 2027 gap; not a full line-item implementation."
 PEC_cumulative_1.8,PEC — cumulative 1.8% (counterfactual),counterfactual,PEC_cumulative_1.8,Counterfactual path; not the central legal interpretation.
 PEC_plus_LC239,PEC + LC 239,combined,PEC_non_cumulative+LC239,Combined scenario; do not add the two standalone savings. Interaction is shown explicitly.

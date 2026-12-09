@@ -1,5 +1,6 @@
 import sys
 import unittest
+import json
 from pathlib import Path
 
 import numpy as np
@@ -53,6 +54,19 @@ class ExpenditureSimulatorTests(unittest.TestCase):
         y28 = self.projection.query("year == 2028").set_index("scenario")
         self.assertNotAlmostEqual(y28.loc["PEC_non_cumulative", "ceiling_brl_bn"],
                                   y28.loc["PEC_cumulative_1.8", "ceiling_brl_bn"], places=3)
+
+    def test_filed_pec_text_is_mapped_separately_from_faq_scenario_inputs(self):
+        mapping = pd.read_csv(ROOT / "results/pec26_legal_mapping.csv")
+        self.assertGreaterEqual(len(mapping), 12)
+        self.assertEqual(set(mapping.proposal), {"PEC 26/2026, initial Senate text filed 2026-12-08"})
+        self.assertIn("Tax expenditures", set(mapping.measure))
+        self.assertIn("Temporary below-1.8% spending growth", set(mapping.measure))
+        growth = mapping.loc[mapping.measure.eq("Temporary below-1.8% spending growth"),
+                             "core_model_treatment"].iloc[0]
+        self.assertIn("not stated as a statutory amount", growth)
+        report = json.loads((ROOT / "results/run_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["pec_legislative_status"]["identifier"], "PEC 26/2026")
+        self.assertEqual(report["pec_legislative_status"]["initial_text_filed_date"], "2026-12-08")
 
     def test_floor_is_cross_cutting_not_added(self):
         row = self.projection.query("scenario == 'LC200_baseline' and year == 2027").iloc[0]

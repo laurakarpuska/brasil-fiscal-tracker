@@ -70,6 +70,14 @@
     }
   ],
   "pec_targeted_2027_savings_official_faq_brl_bn": 21.3,
+  "pec_legislative_status": {
+    "identifier": "PEC 26/2026",
+    "initial_text_filed_date": "2026-12-08",
+    "status_at_model_vintage": "Initial Senate text filed; proposal not enacted",
+    "official_record_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
+    "article_level_mapping_rows": 18,
+    "core_model_scope": "Lagged debt trigger, FAQ-anchored R$17.3bn non-cumulative standalone cap-gap, and 50% primary-result reinvestment; other article-level measures remain outside core scenarios when not independently quantified."
+  },
   "pec_investment_fund_is_inside_ceiling_and_target": true,
   "component_allocation_note": "Unconstrained demand is by RTN account grouping; cap-adjusted mandatory/flow-controlled and discretionary outputs use discretionary-first and pro-rata accounting alternatives, not estimated realized allocations. The health and education floors remain cross-cutting.",
   "category_reconciliation_max_abs_brl_bn": 9.094947017729282e-13,
@@ -117,7 +125,8 @@
     "Health and education floors are non-additive overlays; forward denominators are revenue-growth proxies and not full RCL/net-tax projections.",
     "Mandatory/flow-controlled versus discretionary cap-adjusted paths are accounting allocations, not estimated or observed execution; component incidence and floor attribution remain unidentified.",
     "Debt projection is a consolidated DBGG identity with a historical central-to-public primary balance bridge; future stock-flow adjustments are zero by assumption.",
-    "The PEC remains a government-announced proposal; no filed legislative text was available at the model cutoff. The central non-cumulative interpretation follows the official FAQ's non-incorporation-in-base description.",
+    "PEC 26/2026's initial Senate text was filed on 2026-12-08 and remains a proposal, not enacted law. The central scenario uses the official FAQ's R$17.3bn standalone 2027 gap as an operational input and does not carry the temporary adjustment into the LC 200 base; the text itself specifies below-1.8% real growth and non-incorporation into the base, not a statutory R$17.3bn annual amount.",
+    "The PEC's administrative, amendment, tax-expenditure, party/electoral-fund, tax-credit-offset, Fundeb, precatório, benefit-management and digital-services provisions are mapped in pec26_legal_mapping.csv; several are not separately quantified in core paths because eligible baselines, cash schedules, legal scope or tax bases are not yet reconciled.",
     "The official FAQ places the PEC investment fund inside the spending ceiling and primary target. The 2027 constraint plus half-reinvestment identity requires R$13.3bn in additional unallocated gross cuts beyond the R$21.3bn amendment/admin estimate; this residual is displayed, not assigned to components or treated as an estimated saving.",
     "Other announced PEC spending and revenue measures are catalogued separately; they are not added to core scenarios where budgetary/cash/target overlaps or annualization remain unresolved."
   ]

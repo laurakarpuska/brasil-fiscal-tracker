@@ -12,6 +12,7 @@ Updated 9 December 2026. Branch: `expenditure-simulator`.
 - [x] Reconcile PLOA budgetary and cash expenditure, Table 14/15 ceiling exclusions, primary-target exclusions and IFI/Treasury effective vs target-adjusted balances.
 - [x] Add AEPS count × unit-value backtest gate. BPC passes both validation and holdout; RGPS fails the holdout comparison and remains on the direct cash-series method.
 - [x] Implement LC 200, conditional LC 239, non-cumulative PEC central interpretation, cumulative 1.8% counterfactual and combined PEC + LC 239 scenarios with lagged debt triggers.
+- [x] Verify PEC 26/2026's initial Senate text filed 8 Dec 2026; publish an article-level map that separates the FAQ-based central scenario input from measures not yet quantified in core paths.
 - [x] Correct PEC fund accounting: investment is inside the ceiling and target. Surface the R$13.3bn unallocated additional gross-cut requirement in 2027.
 - [x] Model health and education floors as non-additive cross-cutting overlays; calculate effective and target-adjusted primary balance and DBGG scenario paths.
 - [x] Generate publication-style figures, standalone interactive dashboard, annual tables, machine-readable run report and unit/accounting tests.
@@ -36,12 +37,13 @@ Updated 9 December 2026. Branch: `expenditure-simulator`.
 - [ ] Extend and audit historical legal ceiling exclusions and health/education statutory denominators; replace the fixed outside-ceiling share and revenue-growth floor proxy.
 - [ ] Complete a vintage-consistent consolidated-primary and debt stock-flow adjustment bridge; current debt model sets future SFA to zero.
 - [ ] Re-estimate forecast rules when longer out-of-sample data accrue; test structural breaks and alternative training/holdout windows without reusing the holdout for tuning.
-- [ ] Verify the filed PEC text and then replace announcement-based assumptions with article-level legal mapping. The central non-cumulative interpretation remains provisional until text is available.
+- [ ] Track PEC 26/2026 committee action, amendments and substitute text; revise the legal map and scenario inputs when an official text changes.
 - [ ] Refresh PLOA/IFI/Treasury/PLDO vintages as they are revised; keep the old vintages for forecast evaluation.
 
 ## Last local verification
 
-- `python expenditure_simulator/run_model.py` — completed; refreshed category paths, figures, compact self-contained dashboard and machine-readable report.
-- `python -m unittest discover -s expenditure_simulator/tests -v` — passed (8 tests), including all 150 scenario/allocation/year rows and exact expenditure reconciliation.
+- `python expenditure_simulator/run_model.py` — completed; refreshed category paths, PEC 26/2026 legal mapping, figures, compact self-contained dashboard and machine-readable report.
+- `python -m unittest discover -s expenditure_simulator/tests -v` — passed (9 tests), including all 150 scenario/allocation/year rows, PEC legal-mapping checks and exact expenditure reconciliation.
 - `node --check` on the generated dashboard JavaScript — passed.
+- PEC 26/2026 legal mapping — 18 provisions, distinguishing core inputs from measures without independent quantification.
 - Maximum absolute category-to-total reconciliation error — below R$0.000001bn (floating-point residual only).

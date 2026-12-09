@@ -39,8 +39,8 @@ SCENARIO_REGISTRY = [
      "includes": [], "color": "#15324b", "additivity_note": "Reference path; zero savings by construction."},
     {"scenario": "LC239_conditional", "label": "LC 239", "classification": "standalone_policy",
      "includes": ["LC239"], "color": "#6c8e7b", "additivity_note": "Standalone comparison against the LC 200 baseline."},
-    {"scenario": "PEC_non_cumulative", "label": "PEC — non-cumulative (central)", "classification": "standalone_policy",
-     "includes": ["PEC_non_cumulative"], "color": "#db6b38", "additivity_note": "Central PEC interpretation; compare as a standalone path."},
+    {"scenario": "PEC_non_cumulative", "label": "PEC 26/2026 — non-cumulative (central)", "classification": "standalone_policy",
+     "includes": ["PEC_non_cumulative"], "color": "#db6b38", "additivity_note": "PEC 26/2026 as-filed central mapping, anchored to the FAQ's 2027 gap; not a full line-item implementation."},
     {"scenario": "PEC_cumulative_1.8", "label": "PEC — cumulative 1.8% (counterfactual)", "classification": "counterfactual",
      "includes": ["PEC_cumulative_1.8"], "color": "#a23b47", "additivity_note": "Counterfactual path; not the central legal interpretation."},
     {"scenario": "PEC_plus_LC239", "label": "PEC + LC 239", "classification": "combined",
@@ -70,7 +70,7 @@ PLOA_CEILING = 2576.5446
 PLOA_BASE_2026 = 2392.5740
 PLOA_IPCA_FACTOR = 1.0464
 PLOA_CEILING_ADJUSTMENT = 10.3655
-PEC_2027_ANNOUNCED_SAVING = 17.3
+PEC_2027_ANNOUNCED_SAVING = 17.3  # Official FAQ scenario input; not an amount in the filed constitutional text.
 PEC_TARGETED_SAVING = 21.3  # official FAQ 2027 table: R$17.2bn amendments + R$4.1bn administrative expenditure
 PLOA_FLOOR = {"health": 272.16, "education": 138.8}
 PLOA_FLOOR_PLAN = {"health": 272.2, "education": 141.2}
@@ -613,7 +613,7 @@ def _make_exclusions() -> None:
         ("Political and electoral funds", "PEC spending measure", 0.5, 5.3, "gross spending reduction", "Not separately modeled in bottom-up budget composition", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
         ("Benefit-management programme", "PEC spending measure", 16.0, 67.7, "gross spending reduction / administrative efficiency", "Not separately modeled; no independently estimated benefit-count or unit-cost response", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
         ("Judicial benefit awards", "PEC spending measure", 5.9, 24.8, "gross spending reduction", "Not separately modeled; no matching Treasury cash series or verified counterfactual", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
-        ("PNAE/PNAT financing through Fundeb", "PEC spending measure", 7.5, 32.3, "budgetary reclassification / substitution", "Not counted as consolidated expenditure savings; protect against double counting with Fundeb and education floors", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
+        ("PNAE/PNATE financing through Fundeb", "PEC spending measure", 7.5, 32.3, "budgetary reclassification / substitution", "Not counted as consolidated expenditure savings; protect against double counting with Fundeb and education floors", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
         ("Precatórios", "PEC spending measure", 15.0, 63.5, "cash-payment reduction / timing / negotiation", "Not in the core model; budgetary, cash, ceiling and target perimeters are not yet mapped to a verified same-vintage payment schedule", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
         ("Additional adjustment for below-1.8% rule plus LC 239", "PEC spending measure", 12.3, 12.3, "incremental adjustment after overlap", "Core cap scenario models the limit; do not add this FAQ amount to the standalone R$17.3bn cap-gap estimate", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
         ("Official PEC expenditure-measure total", "PEC spending measure", 78.4, 297.8, "official aggregate; line items rounded", "Benchmark only; does not equal a sum of core-model levers", "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf"),
@@ -647,6 +647,91 @@ def _make_component_map() -> None:
     frame["included_in_historical_total_once"] = True
     frame["full_historical_ceiling_status_identified"] = False
     frame.to_csv(OUT / "component_classification_map.csv", index=False)
+
+
+def _write_pec26_legal_mapping() -> pd.DataFrame:
+    """Map the filed PEC 26/2026 text to core-model treatment and open data needs."""
+    rows = [
+        ("Debt-growth trigger", "CF art. 166, §§21 and 23",
+         "Activates when BCB-reported DBGG/GDP increases in the exercise before PLOA preparation; effective from the 2027 budget.",
+         "Implemented as an annual lagged comparison of debt ratios (t−2 against t−3).",
+         "Mechanically modeled; this is a filed proposal, not enacted law."),
+        ("Administrative expenditure ceiling", "CF art. 166, §21(I), §22",
+         "Limits eligible administrative expenditure to 70% of the 2026 appropriation, IPCA-corrected; excludes health and education actions.",
+         "Only the FAQ's R$4.1bn 2027 estimate is included in the aggregate targeted-cut input. Eligible 2026 budget lines are not separately mapped.",
+         "Partially represented in an aggregate scenario; no category-level estimate."),
+        ("Parliamentary amendments", "CF art. 166, §21(II)",
+         "Limits specified amendments and other non-mandatory amendments to 70% of their global amount.",
+         "Only the FAQ's R$17.2bn 2027 estimate is included in the aggregate targeted-cut input; amendment types are not separately mapped.",
+         "Partially represented in an aggregate scenario; no amendment-level execution series."),
+        ("Tax expenditures", "CF art. 166, §21(III)",
+         "Limits the total in the tax-expenditure schedule to 80% of the stated amount when the trigger applies.",
+         "Not added to the expenditure path or revenue forecast; the eligible tax-benefit baseline and exclusions are not yet reconciled.",
+         "Catalogued as a legal measure; effect not quantified in the core model."),
+        ("Political and electoral funds", "CF art. 166, §21(IV)",
+         "Limits the two funds to 70% of their 2026 appropriations, IPCA-corrected.",
+         "The FAQ reports R$0.5bn for 2027; it is not separately assigned in the component forecast.",
+         "Not separately modeled."),
+        ("Social-contribution credit offsets", "CF art. 166, §21(V)",
+         "Bars specified social-contribution liabilities from being offset with credits from other federal taxes.",
+         "No net cash-revenue estimate or taxpayer-level offset series is available in the model.",
+         "Not quantified in the core revenue path."),
+        ("Temporary below-1.8% spending growth", "PEC art. 2, §5",
+         "When triggered, growth of Executive expenditure subject to the federal primary-spending limit must be below 1.8% real; the temporary reduction is not incorporated into the limit's calculation base.",
+         "The central scenario uses the FAQ's R$17.3bn 2027 standalone gap, indexed by the deflator and kept off the following year's base. This is a FAQ-anchored operationalization; R$17.3bn is not stated as a statutory amount. The cumulative 1.8% path remains a counterfactual.",
+         "Scenario modeled; exact annual statutory effect remains uncertain."),
+        ("Primary-balance / investment-fund split", "PEC arts. 1–2; CF art. 165-A; PEC art. 2, §§1–3",
+         "At least half of total primary-expenditure savings goes to the primary result until debt stabilizes; savings from capped expenditure may support the primary result or the structural-investment fund.",
+         "The model directs half of PEC gross cuts to the primary result and half to the fund. The projected debt ratio rises through 2036, so the 50% minimum remains active throughout this horizon. Fund treatment follows the official FAQ perimeter.",
+         "Aggregate allocation modeled; program-level uses are not identified."),
+        ("LC 239 interaction", "PEC art. 2, §8; LC 239/2026, art. 6-F",
+         "Allows PEC reductions allocated to the primary result to substitute, up to the corresponding amount, for the specified LC 239 adjustment.",
+         "PEC + LC 239 is simulated as a combined path; the dashboard reports marginal savings and overlap rather than adding standalone estimates.",
+         "Modeled as a scenario interaction; exact line-item substitution is not assigned."),
+        ("Fundeb allocation changes", "CF art. 212-A, XV–XVI, as amended",
+         "From 2027, directs at least 8% of Fundeb resources to full-time basic-education enrollment and permits up to 10% of the specified federal complement for school meals and transport while retaining Fundeb classification.",
+         "No consolidated savings are recorded; spending substitution across Fundeb, PNAE/PNATE and education floors is not separately identified.",
+         "Legal allocation is catalogued; no incremental savings estimated."),
+        ("Prohibition on new earmarks and minimum spending floors", "PEC art. 4",
+         "Until FY2030, prohibits legislation that creates or expands revenue earmarks or minimum primary-expenditure levels.",
+         "No current floor is removed in the model. Health and education floors remain cross-cutting; future proposals to add floors are outside the forecast.",
+         "Institutional constraint mapped; no direct baseline saving estimated."),
+        ("Ceiling on federal transfers to subnational governments", "PEC art. 5",
+         "Until FY2030, caps FPE/FPM transfers and the specified federal Fundeb complement at the respective amounts appropriated in the published annual budget.",
+         "Not separately projected: the net-revenue path does not decompose these transfers by statutory formula and appropriation vintage.",
+         "Potential fiscal effect not quantified in the core path."),
+        ("Precatório conciliation and payment rules", "CF art. 100, as amended; PEC art. 3",
+         "Creates a conciliation route for high-value precatórios and related payment procedures.",
+         "The FAQ's R$15bn headline is not incorporated because budgetary, ceiling, target and cash-payment schedules are not reconciled on a same-vintage basis.",
+         "Not in the core model; requires a payment-vintage bridge."),
+        ("Benefit-management and eligibility procedures", "CF art. 195, §§20–26, as amended",
+         "Changes the start date of benefit payments after administrative requests, review stages, medical-evaluation standards and related judicial procedures.",
+         "No eligibility, caseload or unit-cost response is estimated; the FAQ's benefit-management and judicial-award values remain outside core scenarios.",
+         "Not quantified; needs administrative microdata and a verified counterfactual."),
+        ("Digital-services CIDE", "CF art. 153, as amended",
+         "Provides for a federal contribution on large digital-services providers, with implementation details to be set in legislation.",
+         "No tax base, rate or collection path is available; not included in core revenue.",
+         "Revenue measure catalogued; not quantified in the core path."),
+        ("PAYGO and fiscal governance", "CF art. 164-B, as added; new fiscal-governance provisions",
+         "Requires multi-year impact estimates and compensation for specified new mandatory spending and tax expenditures; creates fiscal-governance and transparency mechanisms.",
+         "These procedural and institutional provisions have no separately identified 2027–36 cash effect in the model.",
+         "Not quantified; monitor implementation and subsequent regulation."),
+        ("Shared administrative services", "CF art. 37, §17, as added",
+         "Authorizes shared service centers across government entities and branches to seek scale economies and administrative efficiency.",
+         "No administrative baseline or efficiency response is estimated separately from the FAQ's aggregate targeted-cut input.",
+         "Potential efficiency effect not quantified."),
+        ("Tax-transition provisions", "PEC arts. 6–7; ADCT arts. 126 and 126-A, as amended",
+         "Changes transition treatment for specified IPI and Selective Tax products, including products associated with the Manaus Free Trade Zone.",
+         "Not included in the expenditure model or the core net-revenue path; no same-vintage revenue estimate is available here.",
+         "Outside the core expenditure scope; requires separate tax-revenue mapping."),
+    ]
+    frame = pd.DataFrame(rows, columns=[
+        "measure", "filed_text_reference", "as_filed_mechanism", "core_model_treatment", "model_status"
+    ])
+    frame["proposal"] = "PEC 26/2026, initial Senate text filed 2026-12-08"
+    frame["source_url"] = "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820"
+    frame.to_csv(OUT / "pec26_legal_mapping.csv", index=False)
+    return frame
 
 
 def _split_2027_cash(split: pd.DataFrame) -> dict[str, float]:
@@ -1313,6 +1398,7 @@ def main() -> None:
     build_admin_diagnostics(annual, split)
     official_benchmark = _unanchored_official_comparison(annual, rates, split)
     _make_exclusions()
+    pec_legal_mapping = _write_pec26_legal_mapping()
     _make_component_map()
     _write_floor_overlay()
     bridge, interest, _ = _historical_debt_parameters()
@@ -1380,6 +1466,14 @@ def main() -> None:
         "ui_bonus_split_2024_share_ui": _split_2027_cash(split)["ui_share_2024"],
         "administrative_driver_extension_decisions": admin_driver_scores.to_dict(orient="records"),
         "pec_targeted_2027_savings_official_faq_brl_bn": PEC_TARGETED_SAVING,
+        "pec_legislative_status": {
+            "identifier": "PEC 26/2026",
+            "initial_text_filed_date": "2026-12-08",
+            "status_at_model_vintage": "Initial Senate text filed; proposal not enacted",
+            "official_record_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
+            "article_level_mapping_rows": len(pec_legal_mapping),
+            "core_model_scope": "Lagged debt trigger, FAQ-anchored R$17.3bn non-cumulative standalone cap-gap, and 50% primary-result reinvestment; other article-level measures remain outside core scenarios when not independently quantified.",
+        },
         "pec_investment_fund_is_inside_ceiling_and_target": True,
         "component_allocation_note": (
             "Unconstrained demand is by RTN account grouping; cap-adjusted mandatory/flow-controlled and "
@@ -1412,7 +1506,8 @@ def main() -> None:
             "Health and education floors are non-additive overlays; forward denominators are revenue-growth proxies and not full RCL/net-tax projections.",
             "Mandatory/flow-controlled versus discretionary cap-adjusted paths are accounting allocations, not estimated or observed execution; component incidence and floor attribution remain unidentified.",
             "Debt projection is a consolidated DBGG identity with a historical central-to-public primary balance bridge; future stock-flow adjustments are zero by assumption.",
-            "The PEC remains a government-announced proposal; no filed legislative text was available at the model cutoff. The central non-cumulative interpretation follows the official FAQ's non-incorporation-in-base description.",
+            "PEC 26/2026's initial Senate text was filed on 2026-12-08 and remains a proposal, not enacted law. The central scenario uses the official FAQ's R$17.3bn standalone 2027 gap as an operational input and does not carry the temporary adjustment into the LC 200 base; the text itself specifies below-1.8% real growth and non-incorporation into the base, not a statutory R$17.3bn annual amount.",
+            "The PEC's administrative, amendment, tax-expenditure, party/electoral-fund, tax-credit-offset, Fundeb, precatório, benefit-management and digital-services provisions are mapped in pec26_legal_mapping.csv; several are not separately quantified in core paths because eligible baselines, cash schedules, legal scope or tax bases are not yet reconciled.",
             "The official FAQ places the PEC investment fund inside the spending ceiling and primary target. The 2027 constraint plus half-reinvestment identity requires R$13.3bn in additional unallocated gross cuts beyond the R$21.3bn amendment/admin estimate; this residual is displayed, not assigned to components or treated as an estimated saving.",
             "Other announced PEC spending and revenue measures are catalogued separately; they are not added to core scenarios where budgetary/cash/target overlaps or annualization remain unresolved.",
         ],

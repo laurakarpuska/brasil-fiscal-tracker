@@ -66,11 +66,11 @@ The PLOA/IFI source CSV is `../governo_central/projecoes_2027_ploa_ifi.csv`. Ful
 
 - **LC 200 baseline:** expenditure-ceiling real growth is 70% of net revenue real growth after a prior target hit and 50% after a miss, bounded at 0.6%–2.5%; the nominal deflator is then applied.
 - **LC 239 conditional:** when the prior target is missed, the scenario assumes contingency adoption and limits the ceiling growth rate to 2.0% real or the LC 200 rule, whichever is lower. For 2027 the ceiling is reconstructed from the 2026 base, IPCA, statutory 2% increment and adjustment shown in the source law. The adoption of contingency measures is a scenario, not an estimated political response.
-- **PEC central interpretation:** the 7 Dec 2026 government announcement/FAQ had no filed legislative text at the model cutoff. The central scenario holds the LC 200 base path and subtracts the announced R$17.3bn 2027 standalone gap in each trigger year, indexed by the deflator; this annual gap is not rolled into the next cap base. The trigger compares DBGG at *t−2* with *t−3*. This is the requested non-cumulative interpretation, pending verification against filed text.
+- **PEC central interpretation:** the initial text of PEC 26/2026 was filed in the Senate on 8 Dec 2026. It triggers when DBGG/GDP rises in the year before PLOA preparation and says the temporary limit on real expenditure growth must be below 1.8%, without incorporating that reduction into the limit's base. The model maps the trigger to DBGG at *t−2* versus *t−3*, holds the LC 200 path as the base, and uses the official FAQ's R$17.3bn 2027 standalone gap in each trigger year, indexed by the deflator. The R$17.3bn annual amount is an FAQ-based scenario input, not an amount in the constitutional text; its exact future-year legal equivalent remains uncertain.
 - **PEC cumulative 1.8% counterfactual:** only this separate counterfactual compounds 1.8% real annual expenditure growth after the trigger. It is not the central interpretation.
 - **PEC + LC 239:** combines the cap restrictions in a separate scenario.
 
-The official FAQ classifies the investment fund as inside the expenditure limit and primary target. Since reinvesting half of gross cuts leaves only half as net cap relief, the 2027 standalone R$17.3bn net gap requires R$34.6bn gross cuts. Identified amendment and administrative cuts total R$21.3bn, so the model displays R$13.3bn of additional **unallocated required gross cuts**. It does not assign this residual to programs or treat it as estimated savings. The FAQ's R$78.4bn headline expenditure package is catalogued in `results/pec_announced_measures.csv`; overlapping precatório, benefit-management, judicial award and Fundeb substitutions are not added to the core model. Announced revenue measures are listed separately.
+The filed text requires at least half of total primary-expenditure savings to contribute to the primary result until debt stabilizes; the model sends half of gross cuts to the primary result and half to the investment fund. Its projected debt ratio rises through 2036, so the minimum remains active in the modeled horizon. Since reinvesting half of gross cuts leaves only half as net cap relief, the FAQ's 2027 standalone R$17.3bn net gap requires R$34.6bn gross cuts. Identified amendment and administrative cuts total R$21.3bn, so the model displays R$13.3bn of additional **unallocated required gross cuts**. It does not assign this residual to programs or treat it as estimated savings. The FAQ's R$78.4bn headline expenditure package is catalogued in `results/pec_announced_measures.csv`; article-by-article mechanisms and current model treatment are in `results/pec26_legal_mapping.csv`. Administrative and amendment cuts enter only as an aggregate target; tax-expenditure, party-fund, credit-offset, Fundeb, precatório and benefit-management effects are not separately quantified in core paths. The proposed digital-services CIDE and other revenue measures remain separate from spending savings and outside the revenue path until their bases, rates and implementation are specified.
 
 ### Savings by plan and interaction accounting
 
@@ -107,6 +107,7 @@ The engine reports effective primary balance as net primary revenue less total c
 - `results/dashboard.html`: self-contained interactive dashboard with all scenarios on shared savings, debt, mandatory / flow-controlled and discretionary charts; the allocation selector changes the category split, and the year selector updates the savings, interaction and category accounting tables. No external JavaScript or service dependencies.
 - `results/plan_savings_comparison.csv`, `results/plan_interactions.csv`, `results/policy_scenario_registry.csv`: auditable net-savings, marginal and overlap accounting for policy combinations.
 - `results/component_group_scenario_paths.csv`: unconstrained component demand and both cap-adjusted category accounting allocations for every plan, with scenario totals and reconciliation errors.
+- `results/pec26_legal_mapping.csv`: article-level mapping of the initial PEC 26/2026 text to modeled, partially modeled and unquantified policy measures.
 - `results/figures/`: publication-style PNGs for historical/composition, ceiling scenarios, all-plan savings, mandatory / flow-controlled and discretionary paths, primary balance, debt, rolling forecast errors and sensitivity.
 - `results/backtest_scores.csv`, `results/benchmark_backtests.csv`, `results/model_vs_official_benchmarks.csv`, `results/sensitivity_grid.csv`: model diagnostics.
 - `results/projection_reconciliation.csv`, `results/ceiling_exclusions.csv`, `results/primary_target_exclusions.csv`, `results/component_classification_map.csv`, `results/pec_announced_measures.csv`: source/accounting maps.
@@ -123,7 +124,7 @@ Repository layout is now explicit: imported inputs in `data/`, data-import scrip
 5. Floor denominators use net-revenue growth proxies; spending composition within health and education is not separately modeled.
 6. 2028–30 target exclusions are PLDO aggregates; target and outside-precatório extensions for 2031–36 are scenario paths with older-vintage information. Targets are not treated as observed data.
 7. The DBGG bridge, interest proxy and zero future stock-flow adjustment do not substitute for a full Treasury–BCB flow-of-funds reconciliation.
-8. The PEC legal text was not filed at the cutoff. Headline measures are not equivalent to net realized savings; benefit, judicial, precatório and Fundeb effects need measure-by-measure budget, cash, ceiling and target mapping.
+8. PEC 26/2026 is a filed proposal, not enacted law. The central annual R$17.3bn cap-gap is an FAQ-based operationalization of the text's temporary below-1.8% rule, not a statutory amount. Headline measures are not equivalent to net realized savings; benefit, judicial, precatório, tax expenditure, tax-credit-offset and Fundeb effects need measure-by-measure budget, cash, ceiling, target and revenue mapping. The Senate may amend the filed text.
 9. Component forecast rates are empirical reduced-form selections, not structural causal estimates. The model is suitable for transparent scenario comparison and ongoing research, not as a stand-alone official fiscal forecast.
 10. The mandatory / flow-controlled versus discretionary allocation under a binding ceiling is not empirically identified. The two dashboard splits are accounting alternatives; component-level adjustment incidence, floor attribution and legal classification require better administrative and budget execution data.
 
@@ -142,7 +143,7 @@ python expenditure_simulator/run_model.py
 python -m unittest discover -s expenditure_simulator/tests -v
 ```
 
-The importers fetch public-source vintages and may need network access. For strict replication, retain the output manifests and source archive hashes. The test suite checks component accounting, official 2027 anchors, ceiling/fund/primary-balance identities, statutory scenario paths, non-additive floors, backtest artifacts and dashboard generation.
+The importers fetch public-source vintages and may need network access. For strict replication, retain the output manifests and source archive hashes. The test suite checks component accounting, official 2027 anchors, ceiling/fund/primary-balance identities, statutory scenario paths, PEC 26/2026 legal-mapping coverage, category reconciliation, non-additive floors, backtest artifacts and dashboard generation.
 
 ## Primary source links
 
@@ -154,4 +155,5 @@ The importers fetch public-source vintages and may need network access. For stri
 - [IFI fiscal projections](https://www12.senado.leg.br/ifi)
 - [Government PEC announcement (7 Dec 2026)](https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos)
 - [Official PEC FAQ](https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/arquivos/faq_plano.pdf)
+- [PEC 26/2026 — initial text and Senate status](https://www25.senado.leg.br/web/atividade/materias/-/materia/176820)
 - [LC 239/2026](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp239.htm)
