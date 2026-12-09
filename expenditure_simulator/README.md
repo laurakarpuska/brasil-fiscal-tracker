@@ -112,7 +112,7 @@ The engine reports effective primary balance as net primary revenue less total c
 - `results/projection_reconciliation.csv`, `results/ceiling_exclusions.csv`, `results/primary_target_exclusions.csv`, `results/component_classification_map.csv`, `results/pec_announced_measures.csv`: source/accounting maps.
 - `results/run_report.json`: key results, assumptions and limitations.
 
-Repository layout is now explicit: imported inputs in `data/`, data-import scripts in `scripts/`, the dashboard source in `templates/`, generated tables/figures in `results/`, and regression tests in `tests/`. The superseded `benchmark_2027.csv`, unreferenced raw MTE workbook copy and Python bytecode caches were removed; the MTE importer fetches and fingerprints the official workbook on replication.
+Repository layout is now explicit: imported inputs in `data/`, data-import scripts in `scripts/`, the dashboard source in `templates/`, generated tables/figures in `results/`, and regression tests in `tests/`. `run_model.py` is the canonical entry point; `simulate.py` and `structural.py` are compatibility aliases that invoke the same model. The superseded `benchmark_2027.csv`, unreferenced raw MTE workbook copy and Python bytecode caches were removed; the MTE importer fetches and fingerprints the official workbook on replication.
 
 ## Limitations and next research steps
 
