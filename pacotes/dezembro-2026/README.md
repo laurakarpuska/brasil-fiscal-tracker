@@ -16,3 +16,6 @@ Pendências: recuperar textos oficiais completos, reconciliar emendas e destaque
 ## FPCM PEC 26/2026 — atualização às 12h44 BRT (10/12/2026)
 
 O substitutivo foi aprovado em primeiro turno por 68–7 às 12h40; o segundo turno começou às 12h42 e seguia sem resultado oficial visível às 12h44. O pacote agora contém matriz provision-level, ponte fiscal por ano, eventos, atributos, codebook, sensibilidade D19 e tarefas. Não tratar aprovação em primeiro turno como promulgação ou execução. D19 mede preservação de parâmetros, não economia realizada.
+
+## Consolidated outstanding work
+[Release reconciliation and acceptance criteria](release_reconciliation.md) — authoritative open-items register; historical pending statements above are snapshots.
