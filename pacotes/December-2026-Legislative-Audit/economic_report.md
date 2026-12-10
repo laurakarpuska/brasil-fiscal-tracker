@@ -44,7 +44,7 @@ The initial PEC text introduces multiple distinct constitutional changes: public
 
 The original PEC's own summary describes at least R$ 78.4 billion annual expenditure reduction, but the underlying baseline, measures and horizon must be reconciled against each provision before it can enter the independent fiscal bridge. A portion of the debt-triggered spending constraints is conditional and depends on debt data, baseline denominators and implementation; the investment fund can reallocate fiscal space from primary balance to capital uses. The fiscal council's governance and enforcement effects are distinct from immediate cash savings. The precatório process may defer cash, lower claim settlement through voluntary discounts or improve error correction; each channel has different debt and legal effects.
 
-The Senate record lists three amendments, two plenary reports and 17 linked requests at capture. The provision-level PEC redline and vote-outcome reconciliation are not complete, so this section provides a mechanism taxonomy only and does not assign a net fiscal direction or amount to each change.
+The Senate record lists three amendments, two plenary reports and 17 linked requests at capture. The latest captured Senate session page is suspended and does not report a PEC vote outcome. The provision-level PEC redline and vote-outcome reconciliation are not complete, so this section provides a mechanism taxonomy only and does not assign a net fiscal direction or amount to each change.
 
 ## Current conclusion
 

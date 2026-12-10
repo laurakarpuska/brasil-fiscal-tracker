@@ -67,7 +67,7 @@ def make_xlsx(amendments, sources):
     q=wb.create_sheet("Reconciliation")
     q.append(["Check","Official count / status","Archived / entered","Current result"])
     q.append(["PL 6155/2026 floor amendments",41,sum(1 for r in amendments if r["amendment_id"].startswith("PL6155-EMP-")),"Count reconciled; exact-text and disposition-level redline pending"])
-    q.append(["PEC 26/2026 records linked on Senate matter page",26,sum(1 for r in sources if r["chamber"]=="senado"),"Document count reconciled to retrieved page snapshot; voting/procedural decision mapping pending"])
+    q.append(["PEC 26/2026 documents linked on Senate matter page",26,sum(1 for r in sources if r["document_id"].startswith("PEC26_")),"Linked records reconciled; matter/session pages archived separately; decision mapping pending"])
     q.append(["All records in source manifest",len(sources),sum(1 for r in sources if r.get("sha256")),"Hashes computed for every downloaded record"])
     q.append(["Amendments with disposition confirmed from plenary transcript",2,2,"EMP 11 and EMP 31 explicitly rejected; other amendment dispositions need reconciliation"])
     q.append(["Approved text versus final redline", "1 approved PL text + PEC pending plenary",0,"Not complete; no fiscal bridge or impact totals published"])

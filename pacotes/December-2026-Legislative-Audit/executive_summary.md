@@ -1,6 +1,6 @@
 # Executive summary — first documentary pass
 
-**Snapshot:** official records captured through 10 December 2026. This is not the final audit. PEC 26/2026 was listed by the Senate matter page as ready for plenary consideration; PL 6.155/2026 had been approved by the Chamber and sent to the Senate as PL 6.155-A/2026.
+**Snapshot:** official records captured through 10 December 2026. This is not the final audit. PEC 26/2026 was listed as ready for plenary consideration; the 10 December Senate session page is marked suspended and shows the first-turn PEC discussion scheduled, without a decision result. PL 6.155/2026 had been approved by the Chamber and sent to the Senate as PL 6.155-A/2026.
 
 ## What the document record shows so far
 
@@ -11,7 +11,7 @@
 - The approved text broadens the bill with Imposto Seletivo, securities and transition provisions. Their revenue effects may be positive, negative or intertemporal; a higher nominal rate is not sufficient evidence of an improvement in fiscal sustainability or efficiency.
 - The relator's substitute contained a provision authorizing sale of vaping products under rules to be issued by the Executive. The official plenary record reports suppression of the highlighted art. 40. It is therefore a proposed unrelated regulatory provision that did not survive into the approved text; it must remain in the historical change database, not in the enacted fiscal bridge.
 - The official PL amendment index lists 41 floor amendments; the report recommends rejection of all. That recommendation must not be confused with the actual vote disposition. The plenary transcript confirms separate rejection of EMP 11 and EMP 31, retention of the highlighted Chapter II, art. 35 and a section of Chapter V, and suppression of the highlighted art. 40. Individual outcomes for all remaining amendments are still being reconciled.
-- The Senate page lists three PEC amendments and 17 requerimentos. There are multiple relator reports and a replacement report, so a single original-to-current comparison would omit legislative stages. The 26 linked Senate records are now hashed and archived; the complete action and voting chain remains open.
+- The Senate page lists three PEC amendments and 17 requerimentos. There are multiple relator reports and a replacement report, so a single original-to-current comparison would omit legislative stages. The 26 linked Senate records plus separately captured matter, session and voting pages are hashed and archived; the complete action and voting chain remains open.
 
 ## Fiscal conclusions withheld
 

@@ -5,7 +5,7 @@
     "PL 6.155/2026"
   ],
   "source_policy": "Official Câmara dos Deputados and Senado Federal endpoints only",
-  "document_count": 85,
+  "document_count": 88,
   "documents": [
     {
       "document_id": "PEC26_6aebea91-9b5a-4fda-b34d-5ebd1ff7724f",
@@ -1013,7 +1013,7 @@
       "content_type": "application/pdf",
       "bytes": 133537,
       "sha256": "422ceafc439df1c7e8439bdc7a829f4713a96730b2b4e5bb4c5dd44c27718a7d",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3211371.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3211371.pdf"
     },
     {
       "document_id": "PL6155_codteor_3211584",
@@ -1027,7 +1027,7 @@
       "content_type": "application/pdf",
       "bytes": 151177,
       "sha256": "8d140caf8cdc767826092788fab978f1f5693f885105d7e40c662a54a6642e64",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3211584.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3211584.pdf"
     },
     {
       "document_id": "PL6155_codteor_3211621",
@@ -1041,7 +1041,7 @@
       "content_type": "application/pdf",
       "bytes": 41962,
       "sha256": "a5af734bbc69aaecf99971a69237042033e03c8a1f504080ea3b32f7280e2e3e",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3211621.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3211621.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213486",
@@ -1055,7 +1055,7 @@
       "content_type": "application/pdf",
       "bytes": 361222,
       "sha256": "809677a335d87907eb04189371da104a140d9f5556b30a04af3c40663eb3a207",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213486.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213486.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213489",
@@ -1069,7 +1069,7 @@
       "content_type": "application/pdf",
       "bytes": 353487,
       "sha256": "d70dfac69377570c58d08fbef26e9c4e6aef7e0d3a25e0eea64abcda84b8baa7",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213489.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213489.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213539",
@@ -1083,7 +1083,7 @@
       "content_type": "application/pdf",
       "bytes": 351746,
       "sha256": "b2e80174b63e7c935a7e58129ad75be36899ea9335efbe5b04206ab35868992c",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213539.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213539.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213713",
@@ -1097,7 +1097,7 @@
       "content_type": "application/pdf",
       "bytes": 351387,
       "sha256": "2a6d4fd40ee936888fe4498a3c8a3e1b797a5de258b53efc26e51db830d6d602",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213713.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213713.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213876",
@@ -1111,7 +1111,7 @@
       "content_type": "application/pdf",
       "bytes": 125269,
       "sha256": "2f244c66bea59f9d8275b118f4d1b561283adee9918b5abe3ddbbaa63521aab5",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213876.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213876.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213885",
@@ -1125,7 +1125,7 @@
       "content_type": "application/pdf",
       "bytes": 133196,
       "sha256": "caf0c35f181a04d7e3083337718a5706c3adf8aea9576d69a51febe13c6a8cd7",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213885.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213885.pdf"
     },
     {
       "document_id": "PL6155_codteor_3213887",
@@ -1139,7 +1139,7 @@
       "content_type": "application/pdf",
       "bytes": 268472,
       "sha256": "e9564df2d6d4116af810419fee9a5b050b1087846c2786b423b2be825e3cee05",
-      "local_path": "legislative_audit/sources/camara/PL6155_codteor_3213887.pdf"
+      "local_path": "sources/camara/PL6155_codteor_3213887.pdf"
     },
     {
       "document_id": "PL6155_amendment_list",
@@ -1153,7 +1153,7 @@
       "content_type": "text/html",
       "bytes": 85795,
       "sha256": "fc8c96e9eaf0f7c3fef3078584f22a5aa164879584c0a1bf9c8634b414f04e58",
-      "local_path": "legislative_audit/sources/camara/PL6155_amendment_list.html"
+      "local_path": "sources/camara/PL6155_amendment_list.html"
     },
     {
       "document_id": "PL6155_highlights",
@@ -1167,7 +1167,7 @@
       "content_type": "text/html",
       "bytes": 48356,
       "sha256": "006c6959fb566fa82d89213a5ca8866c9c4107812cc24b76b47e92d7b3302b07",
-      "local_path": "legislative_audit/sources/camara/PL6155_highlights.html"
+      "local_path": "sources/camara/PL6155_highlights.html"
     },
     {
       "document_id": "PL6155_voting_api",
@@ -1181,7 +1181,7 @@
       "content_type": "application/json",
       "bytes": 8572,
       "sha256": "a0b5f04c81d05a4ce8ff52f5bcc687c2158398c1a2458bffdf7610a2264a2d05",
-      "local_path": "legislative_audit/sources/camara/PL6155_voting_api.json"
+      "local_path": "sources/camara/PL6155_voting_api.json"
     },
     {
       "document_id": "PL6155_transition_api",
@@ -1195,7 +1195,49 @@
       "content_type": "application/json",
       "bytes": 45441,
       "sha256": "3dbaf4c6ad7c899dfa4e644f52c84c2a458510cd95027d77728a1da09f892957",
-      "local_path": "legislative_audit/sources/camara/PL6155_transition_api.json"
+      "local_path": "sources/camara/PL6155_transition_api.json"
+    },
+    {
+      "document_id": "PEC26_current_matter_page",
+      "title": "official matter page",
+      "instrument": "PEC 26/2026",
+      "chamber": "senado",
+      "legislative_stage": "official matter/session/voting snapshot",
+      "official_url": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176820",
+      "resolved_url": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176820",
+      "retrieved_at_utc": "2026-12-10T13:22:11+00:00",
+      "content_type": "text/html",
+      "bytes": 141156,
+      "sha256": "66829ffaa09266e542000b4c0cdb76b62a00c7301157284a255ca4e07286c3e3",
+      "local_path": "sources/senado/PEC26_current_matter_page.html"
+    },
+    {
+      "document_id": "PEC26_session_170",
+      "title": "official 170th plenary session page",
+      "instrument": "PEC 26/2026",
+      "chamber": "senado",
+      "legislative_stage": "official matter/session/voting snapshot",
+      "official_url": "https://www25.senado.leg.br/web/atividade/sessao-plenaria/-/pauta/608446",
+      "resolved_url": "https://www25.senado.leg.br/web/atividade/sessao-plenaria/-/pauta/608446",
+      "retrieved_at_utc": "2026-12-10T13:22:15+00:00",
+      "content_type": "text/html",
+      "bytes": 59875,
+      "sha256": "2189426b91c91026d0d148c0fce43157865e9c50a687e648449d2455dc0b2f7f",
+      "local_path": "sources/senado/PEC26_session_170.html"
+    },
+    {
+      "document_id": "PEC26_votes_page",
+      "title": "official voting register",
+      "instrument": "PEC 26/2026",
+      "chamber": "senado",
+      "legislative_stage": "official matter/session/voting snapshot",
+      "official_url": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176820/votacoes",
+      "resolved_url": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176820/votacoes",
+      "retrieved_at_utc": "2026-12-10T13:22:19+00:00",
+      "content_type": "text/html",
+      "bytes": 58272,
+      "sha256": "bff5dc4721a99ca8b924352cb9730867714e7f4652dc54324fa9b2c757929f3e",
+      "local_path": "sources/senado/PEC26_votes_page.html"
     }
   ]
 }

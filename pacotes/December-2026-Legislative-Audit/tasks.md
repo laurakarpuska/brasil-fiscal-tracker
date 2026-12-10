@@ -5,13 +5,13 @@ Snapshot: 10 December 2026 (America/Sao_Paulo). Status values reflect work actua
 ## Completed in this capture
 
 - [x] Create `december-2026-legislative-audit` branch in both requested repositories; no main branch changes.
-- [x] Capture official Senate matter records for PEC 26/2026: 26 linked records, including initial text, two reports, plenary opinion, three amendments and linked procedural requests.
+- [x] Capture official Senate matter records for PEC 26/2026: 26 linked records, including initial text, two reports, plenary opinion, three amendments and linked procedural requests; separately hash the current matter page, session page and voting register.
 - [x] Capture official Câmara amendment index and all 41 EMP PDFs for PL 6.155/2026.
 - [x] Capture PL timeline and vote events via Câmara Open Data API.
 - [x] Capture PL original, PRLP 1–4, PRLE 1, final approved/transmitted text and the official transmission record.
 - [x] Compute SHA256 for each downloaded source record.
 - [x] Build first-pass searchable register and article-level original-to-approved comparison for the PL.
-- [x] Confirm from official Senate matter page that PEC was marked ready for plenary consideration at the captured state; confirm from Câmara timeline that PL was sent to Senate as PL 6.155-A/2026.
+- [x] Confirm from the official Senate matter page that PEC was marked ready for plenary consideration. The latest captured 10 Dec session page is suspended and shows first-turn PEC discussion, but no decision; confirm from Câmara timeline that PL was sent to Senate as PL 6.155-A/2026.
 
 ## Open — required before calling the audit complete
 
@@ -35,7 +35,7 @@ Snapshot: 10 December 2026 (America/Sao_Paulo). Status values reflect work actua
 
 ## Current documented gaps
 
-1. The Senate matter page is a live page and now reports the PEC ready for plenary; the 26 linked documents are the captured snapshot, not proof that no later files exist. A fresh Senate refresh is required before any present-tense status claim.
+1. The Senate matter page is live; the 26 linked documents and three separate page snapshots are a 10 Dec capture, not proof that no later files exist. At this capture the 10 Dec session page is suspended and shows no PEC vote result. Refresh before any later present-tense status claim.
 2. The 41 amendment PDFs are archived, but the current workbook has amendment-level records, not 41 legally resolved paragraph-level changes. The relator's recommendation to reject is not itself the floor disposition.
 3. The PL article redline uses extracted PDF text and similarity matching across numbering. Low-score rows and all newly added articles need manual statutory reconciliation; it is not the requested final clause-by-clause redline.
 4. We have not calculated fiscal impacts. No amount has been set to zero to fill a gap.
