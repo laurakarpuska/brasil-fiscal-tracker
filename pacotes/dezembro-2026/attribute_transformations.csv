@@ -1,0 +1,18 @@
+attribute,direction,measure_id,transformation,evidence_status,source_url
+coverage,increase,P01,1.8% cap extended from Executive to all Powers,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+coverage,increase,P02,personnel brought under debt trigger in each Power,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+coverage,decrease,P05,Party Fund removed from 30% cut,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+coverage,decrease,P06,30% cut applies to Electoral Fund only,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+coverage,decrease,P08,Fundeb allocation requirements removed from substitute,first-turn substitute approved,https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira
+rigidity,increase,P01,cap applies to all Powers,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+rigidity,increase,P02,personnel spending can rise only with inflation under trigger,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+rigidity,increase,P03,previous reductions carried into post-trigger spending base,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+rigidity,decrease,P04,amendment cut reduced from 30% to 10%,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+rigidity,decrease,P05,Party Fund exempted from cut,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+rigidity,decrease,P08,Fundeb clauses withdrawn from substitute,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+discretion,increase,P04,smaller proportional cut leaves more budget discretion,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+discretion,increase,P05,Party Fund remains outside the proposed cut,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+discretion,increase,P08,Fundeb allocation restrictions removed from this PEC,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+discretion,increase,P09,committees may propose priority investments to the fund,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+flexibility,increase,P10,report allows savings to fund additional priority expenditures subject to 50% primary-balance floor,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446
+governance,increase,P11,PGR and federal public defender added to fiscal council,first-turn substitute approved,https://www25.senado.leg.br/pt_BR/web/atividade/sessao-plenaria/-/pauta/608446

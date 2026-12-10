@@ -1,0 +1,12 @@
+scenario,estimate,coverage,interpretation
+P04 amendments D19,33.3%,1/1,Parameter preservation; 30% cut to 10%
+P05 Party Fund D19,0%,1/1,Parameter preservation; proposed cut removed
+P06 Electoral Fund D19,100%,1/1,30% parameter retained; Party Fund coverage is separate
+P07 administrative cost D19,100%,1/1,30% parameter retained; exceptions require separate scope coding
+Four-component simple mean,58.3%,4/4,Equal-component sensitivity only; no monetary interpretation
+Four-component budget-base weighting,NA,0/4,No compatible budgets/weights verified
+Missing component with fixed equal weights,33.3%,3/4,Known weighted sum retained; no renormalization to full coverage
+Nonzero-base denominator example D19,60%,1/1,15 to 20 to 18: 100*(18-15)/(20-15)
+Nonzero-base level ratio example,90%,1/1,18/20; answers a different question than D19
+Component split with fixed parent weight,50%,3/3,Illustrative test: parent weight split across child rows without increasing total weight
+Naive component-row equal weighting,33.3%,3/3,Illustrative test: splitting one component changes mean if each child gets a new equal weight

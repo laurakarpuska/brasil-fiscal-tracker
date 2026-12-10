@@ -1,0 +1,5 @@
+index,estimand,status,reason
+Fiscal Activism,Unique official fiscal events per fixed corpus,NOT COMPUTED,Official event universe and denominator incomplete
+Fiscal Consolidation Effort,Component-level normative preservation plus proposed primary-balance magnitude and mobilization,PARTIAL D19 ONLY,Four percentage-cut parameters coded; no base weights/full universe/primary-balance amounts/mobilization corpus
+Fiscal Resistance,Formal opposition/mobilization separated from outcomes,PARTIAL OBSERVED PROCESS,First-turn substitute passed 68-7 and highlights disposition recorded; not a resistance index without complete actor/event corpus
+Fiscal Delivery,Proposal to passage enactment effectiveness implementation realization,First turn approved; second-turn vote underway; no enactment verified,Downstream effectiveness/implementation/realization remain NA

@@ -1,0 +1,12 @@
+event_id,date,type,actor,stage,description,source,status
+EV001,2026-12-08,Proposal filing,Jaques Wagner et al.,Senate,PEC 26/2026 filed,D001,official
+EV002,2026-12-09,Amendment filing,Flavio Arns et al.,Plenary,Fundeb-protection amendment filed,D005,official
+EV003,2026-12-09,Amendment filing,Rogerio Marinho et al.,Plenary,Emendas 2 and 3 filed; Emenda 3 addresses debt trigger/personnel,D006-D007,official
+EV004,2026-12-09,Calendar vote,Senate plenary,Procedure,52-23 special calendar; not merits vote,D009,official
+EV005,2026-12-09/10,Negotiation,Senate leaders/relator,Substitute,Fundeb provisions removed from report after negotiation,D004,officially reported
+EV006,2026-12-10,Report presented,Camilo Santana,Plenary,P.S. 271/2026 presented,D004,official
+EV007,2026-12-10 11:44 BRT,Status,Senate plenary,Pending,Merits and highlight outcomes not verified as complete,Official matter page,pending
+EV008,2026-12-10 12:23,Highlight withdrawals,Senate leadership,First-turn consideration,RQS 859 and 875 withdrawn before substitute vote,Official session 608446,official
+EV009,2026-12-10 12:40,First-turn merits vote,Senate plenary,First turn,Emenda 4 substitute approved 68-7; original proposal and other amendments prejudiced,Official session 608446,official
+EV010,2026-12-10 12:42,Second-turn voting opened,Senate plenary,Second turn,Nominal second-turn vote began; result not yet shown in official capture,Official session 608446,pending
+EV011,2026-12-10 01:03,Highlight dispositions,Senate leadership,First session,Fundeb highlights prejudiced and tax-credit highlight withdrawn; two fund highlights remained then later withdrawn,Official session 594192,official

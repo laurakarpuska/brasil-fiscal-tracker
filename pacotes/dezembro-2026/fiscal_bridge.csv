@@ -1,22 +1,117 @@
-"measure_id","year","original_brl_bn","current_brl_bn","delta_brl_bn","status"
-"PL_TOTAL","2027","18","NA","NA","estimativa original; liquido nao reconciliado"
-"P01","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P02","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P03","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P04","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P05","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P06","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P07","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P08","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P09","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P10","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P11","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P12","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P13","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"P14","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"R01","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"R02","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"R03","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"R04","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"R05","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
-"R06","2027","NA","NA","NA","pendente de validacao documental e quantitativa"
+measure_id,year,revenue_brl_bn,expenditure_brl_bn,primary_balance_brl_bn,present_value_brl_bn,gross_debt_brl_bn,contingent_liabilities_brl_bn,counterfactual,status
+P01,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P01,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P01,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P01,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P02,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P02,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P02,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P02,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P03,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P03,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P03,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P03,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P04,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P04,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P04,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P04,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P05,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P05,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P05,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P05,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P06,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P06,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P06,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P06,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P07,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P07,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P07,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P07,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P08,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P08,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P08,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P08,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P09,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P09,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P09,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P09,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P10,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P10,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P10,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P10,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P11,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P11,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P11,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P11,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P12,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P12,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P12,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P12,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P13,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P13,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P13,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P13,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P14,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P14,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P14,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P14,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P15,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P15,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P15,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P15,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P16,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P16,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P16,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P16,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P17,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P17,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P17,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P17,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P18,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P18,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P18,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P18,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P19,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P19,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P19,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P19,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P20,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P20,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P20,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P20,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P21,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P21,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P21,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P21,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P22,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P22,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P22,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P22,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P23,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P23,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P23,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P23,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P24,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P24,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P24,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P24,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P25,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P25,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P25,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P25,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P26,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P26,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P26,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P26,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P27,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P27,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P27,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P27,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P28,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P28,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P28,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P28,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P29,2027,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P29,2028,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P29,2029,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero
+P29,2030,NA,NA,NA,NA,NA,NA,not constructed,No official comparable annual costing verified; NA is not zero

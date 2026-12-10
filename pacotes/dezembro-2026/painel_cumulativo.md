@@ -36,3 +36,8 @@ Estimativa original PL: R$18 bi em 2027 (Agência Câmara). Estimativa atual lí
 - https://infoleg-autenticidade-assinatura.camara.leg.br/3213887 (referência a recuperar)
 ## Pendências
 Recuperar versões integrais e destaques; reconciliar artigo a artigo; validar autógrafos e votação em andamento; quantificar impactos anuais e contrafactual bancário. As linhas acima são triagem baseada em registros e notícias institucionais, não auditoria jurídica concluída. Atualizações devem manter IDs e histórico, sem sobrescrever eventos.
+
+
+## PEC 26/2026 — atualização às 12h44 BRT (10/12/2026)
+
+O substitutivo passou em primeiro turno por 68–7 às 12h40; os destaques RQS 859/875 foram retirados às 12h23; o segundo turno começou às 12h42. A sessão não mostrava resultado de segundo turno às 12h44. D19 para os quatro parâmetros de cortes: emendas 33,3%; Fundo Partidário 0%; Fundo Eleitoral 100%; custeio administrativo 100% (exceções e escopo ficam separados). A média simples de 58,3% é sensibilidade de pesos iguais, não economia fiscal nem índice final. Consulte matriz, ponte e eventos nos arquivos deste pacote.

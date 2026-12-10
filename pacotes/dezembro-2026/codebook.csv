@@ -1,0 +1,13 @@
+field,layer,definition,unit/rule,missing handling
+Fiscal amount,A,Revenue expenditure primary balance debt and contingent liabilities,BRL bn per year and common perimeter,NA not zero
+PV,A,Discounted annual fiscal flows with stated horizon/rate,Common discount assumptions,NA if any essential flow missing
+Persistence,A/B,Duration or condition of effect,temporary recurring permanent conditional unknown,Unknown distinct
+Intensity,B,Strength of constraint/obligation,Provision-specific; no cross-dimension score,Unknown distinct
+Coverage,B,Actors/governments/programs covered,Text-coded scope,Unknown distinct
+Rigidity,B,Effect on legal/administrative discretion,Attribute-specific direction,Unknown distinct
+Enforcement,B,Monitoring sanctions trigger remedies,Descriptive plus evidence,Unknown distinct
+Discretion/flexibility,B,Authorized choice in allocation/implementation,Attribute-specific direction,Unknown distinct
+Exceptions,B,Exemptions thresholds escape clauses,Text and direction,Unknown distinct
+Governance,B,Decision rights oversight reporting and coordination,Text and direction,Unknown distinct
+Process,C,Authorship initiatives amendments negotiation conflict votes stages,Unique official event ID,No inference from text changes alone
+D19,Derived,100*(x-b)/(p-b) for the same comparable parameter,No clipping; denominator nonzero,NA if missing/zero denominator
