@@ -5,7 +5,7 @@ This is an in-progress bottom-up audit of PEC 26/2026 and PL 6.155/2026. The rep
 ## Current status
 
 - 88 official records captured in the source manifest; each downloaded record has a SHA256 hash.
-- Câmara amendment list reconciles to 41 floor amendments; all 41 original PDFs are in `sources/camara/`.
+- Câmara amendment list reconciles to 41 floor amendments; all 41 original PDFs are included in the separate `official_source_archive.zip` deliverable.
 - Senado matter page yields 26 linked records for PEC 26/2026 at capture; this includes the initial text, reports, three amendments and requests. The live matter page, plenary session page and voting register are separately archived as three additional snapshots.
 - Câmara Open Data API provides the PL's full procedural timeline and recorded votes; reports PRLP 1–4, the report on floor amendments, final Chamber text and transmission record are archived.
 - Article-level text comparison for the initial PL against the Chamber-approved text is generated in `article_redline.csv` and `article_redline.md`. Article matching after renumbering is only a first-pass lexical match, not a legal conclusion.
