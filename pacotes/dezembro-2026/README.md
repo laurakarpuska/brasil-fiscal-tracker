@@ -1,3 +1,9 @@
+# Current release — Senate endpoint
+
+[Dashboard HTML](dashboard.html) · [Verified partial redline](redline_senado_verificado.md) · [Endpoint CSV](redline_endpoints.csv)
+
+The endpoint release supersedes the earlier 12h44 snapshot where inconsistent. Senate-approved text is not enacted law. Net incremental fiscal costing and exhaustive intermediate redline remain incomplete. Older candidate registers remain historical, not current verified evidence.
+
 # Auditoria legislativa — dezembro 2026
 
 [Painel cumulativo](painel_cumulativo.md) · [Medidas](measures.csv) · [Eventos](legislative_changes.csv) · [Ponte fiscal](fiscal_bridge.csv)
