@@ -1,0 +1,241 @@
+{
+  "observed_at_utc": "2026-12-16T22:16:46.428680+00:00",
+  "local_date": "2026-12-16",
+  "run": "49918731896-1",
+  "status": "acquisition_only_no_forecast",
+  "source_results": [
+    {
+      "id": "expense_202611",
+      "requested_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202611_Despesas.zip",
+      "period": "2026-11",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+      "role": "Monthly execution snapshot",
+      "started_at_utc": "2026-12-16T22:16:46.429443+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202611_Despesas.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "8216520",
+        "Last-Modified": "Wed, 16 Dec 2026 18:09:59 GMT",
+        "ETag": "\"f1c0cde025f7ead7fce99bd5ab7e57ac\""
+      },
+      "bytes": 8216520,
+      "schema": {
+        "members": [
+          {
+            "name": "202611_Despesas.csv",
+            "bytes": 64437273,
+            "compressed_bytes": 8216348
+          }
+        ],
+        "csv_headers": [
+          {
+            "member": "202611_Despesas.csv",
+            "encoding_header_only": "latin-1",
+            "delimiter": ";",
+            "columns": [
+              "Ano e mês do lançamento",
+              "Código Órgão Superior",
+              "Nome Órgão Superior",
+              "Código Órgão Subordinado",
+              "Nome Órgão Subordinado",
+              "Código Unidade Gestora",
+              "Nome Unidade Gestora",
+              "Código Gestão",
+              "Nome Gestão",
+              "Código Unidade Orçamentária",
+              "Nome Unidade Orçamentária",
+              "Código Função",
+              "Nome Função",
+              "Código Subfução",
+              "Nome Subfunção",
+              "Código Programa Orçamentário",
+              "Nome Programa Orçamentário",
+              "Código Ação",
+              "Nome Ação",
+              "Código Plano Orçamentário",
+              "Plano Orçamentário",
+              "Código Programa Governo",
+              "Nome Programa Governo",
+              "UF",
+              "Município",
+              "Código Subtítulo",
+              "Nome Subtítulo",
+              "Código Localizador",
+              "Nome Localizador",
+              "Sigla Localizador",
+              "Descrição Complementar Localizador",
+              "Código Autor Emenda",
+              "Nome Autor Emenda",
+              "Código Categoria Econômica",
+              "Nome Categoria Econômica",
+              "Código Grupo de Despesa",
+              "Nome Grupo de Despesa",
+              "Código Elemento de Despesa",
+              "Nome Elemento de Despesa",
+              "Código Modalidade da Despesa",
+              "Modalidade da Despesa",
+              "Valor Empenhado (R$)",
+              "Valor Liquidado (R$)",
+              "Valor Pago (R$)",
+              "Valor Restos a Pagar Inscritos (R$)",
+              "Valor Restos a Pagar Cancelado (R$)",
+              "Valor Restos a Pagar Pagos (R$)"
+            ]
+          }
+        ]
+      },
+      "sha256": "f15c436768ff0a9ee1e0ce2c1d2f5af73083fc4086522288b0c905aca40a23a4",
+      "file": "expense_202611.zip",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-12-16T22:16:48.697925+00:00",
+      "object": "objects/f1/f15c436768ff0a9ee1e0ce2c1d2f5af73083fc4086522288b0c905aca40a23a4.zip"
+    },
+    {
+      "id": "expense_202612",
+      "requested_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "period": "2026-12",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao",
+      "role": "Monthly execution snapshot",
+      "started_at_utc": "2026-12-16T22:16:48.700332+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "6086475",
+        "Last-Modified": "Wed, 16 Dec 2026 18:09:59 GMT",
+        "ETag": "\"042eb4240615a2cd359f7ac2aaf61196\""
+      },
+      "bytes": 6086475,
+      "schema": {
+        "members": [
+          {
+            "name": "202612_Despesas.csv",
+            "bytes": 48567760,
+            "compressed_bytes": 6086303
+          }
+        ],
+        "csv_headers": [
+          {
+            "member": "202612_Despesas.csv",
+            "encoding_header_only": "latin-1",
+            "delimiter": ";",
+            "columns": [
+              "Ano e mês do lançamento",
+              "Código Órgão Superior",
+              "Nome Órgão Superior",
+              "Código Órgão Subordinado",
+              "Nome Órgão Subordinado",
+              "Código Unidade Gestora",
+              "Nome Unidade Gestora",
+              "Código Gestão",
+              "Nome Gestão",
+              "Código Unidade Orçamentária",
+              "Nome Unidade Orçamentária",
+              "Código Função",
+              "Nome Função",
+              "Código Subfução",
+              "Nome Subfunção",
+              "Código Programa Orçamentário",
+              "Nome Programa Orçamentário",
+              "Código Ação",
+              "Nome Ação",
+              "Código Plano Orçamentário",
+              "Plano Orçamentário",
+              "Código Programa Governo",
+              "Nome Programa Governo",
+              "UF",
+              "Município",
+              "Código Subtítulo",
+              "Nome Subtítulo",
+              "Código Localizador",
+              "Nome Localizador",
+              "Sigla Localizador",
+              "Descrição Complementar Localizador",
+              "Código Autor Emenda",
+              "Nome Autor Emenda",
+              "Código Categoria Econômica",
+              "Nome Categoria Econômica",
+              "Código Grupo de Despesa",
+              "Nome Grupo de Despesa",
+              "Código Elemento de Despesa",
+              "Nome Elemento de Despesa",
+              "Código Modalidade da Despesa",
+              "Modalidade da Despesa",
+              "Valor Empenhado (R$)",
+              "Valor Liquidado (R$)",
+              "Valor Pago (R$)",
+              "Valor Restos a Pagar Inscritos (R$)",
+              "Valor Restos a Pagar Cancelado (R$)",
+              "Valor Restos a Pagar Pagos (R$)"
+            ]
+          }
+        ]
+      },
+      "sha256": "400c3a9e0b20cf8af6d9d07924e6bbe97f209f8bc63f178411334cd9dad07edf",
+      "file": "expense_202612.zip",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-12-16T22:16:49.469768+00:00",
+      "object": "objects/40/400c3a9e0b20cf8af6d9d07924e6bbe97f209f8bc63f178411334cd9dad07edf.zip"
+    },
+    {
+      "id": "revenue_2026",
+      "requested_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "period": "2026",
+      "catalog": "https://portaldatransparencia.gov.br/download-de-dados/receitas",
+      "role": "Annual revenue snapshot",
+      "started_at_utc": "2026-12-16T22:16:49.471665+00:00",
+      "transport": "direct_official_https",
+      "http_status": 200,
+      "resolved_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "headers": {
+        "Content-Type": "application/x-zip-compressed",
+        "Content-Length": "1806767",
+        "Last-Modified": "Wed, 16 Dec 2026 11:11:14 GMT",
+        "ETag": "\"3368a845b1fa8bc17c5ac075f10baf79\""
+      },
+      "bytes": 1806767,
+      "schema": {
+        "members": [
+          {
+            "name": "2026_Receitas.csv",
+            "bytes": 51884228,
+            "compressed_bytes": 1806599
+          }
+        ],
+        "csv_headers": [
+          {
+            "member": "2026_Receitas.csv",
+            "encoding_header_only": "latin-1",
+            "delimiter": ";",
+            "columns": [
+              "CÓDIGO ÓRGÃO SUPERIOR",
+              "NOME ÓRGÃO SUPERIOR",
+              "CÓDIGO ÓRGÃO",
+              "NOME ÓRGÃO",
+              "CÓDIGO UNIDADE GESTORA",
+              "NOME UNIDADE GESTORA",
+              "CATEGORIA ECONÔMICA",
+              "ORIGEM RECEITA",
+              "ESPÉCIE RECEITA",
+              "DETALHAMENTO",
+              "VALOR PREVISTO ATUALIZADO",
+              "VALOR LANÇADO",
+              "VALOR REALIZADO",
+              "PERCENTUAL REALIZADO",
+              "DATA LANÇAMENTO",
+              "ANO EXERCÍCIO"
+            ]
+          }
+        ]
+      },
+      "sha256": "e8b97c0edbf15f8e249bff40369f7000529578fa61254f1de85e18de0c3b6ffc",
+      "file": "revenue_2026.zip",
+      "status": "downloaded_schema_inspected_not_reconciled",
+      "finished_at_utc": "2026-12-16T22:16:49.757390+00:00",
+      "object": "objects/e8/e8b97c0edbf15f8e249bff40369f7000529578fa61254f1de85e18de0c3b6ffc.zip"
+    }
+  ]
+}
