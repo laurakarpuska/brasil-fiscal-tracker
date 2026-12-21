@@ -1,0 +1,16 @@
+{
+  "retrieved_at_utc": "2026-12-21T13:59:31.322380+00:00",
+  "series": {
+    "20604": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20604/dados?formato=json",
+      "sha256": "85a59cde309dc386ed610e2eb60c76bd795e98f65e92f626763dc5ab263b1049"
+    },
+    "20694": {
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20694/dados?formato=json",
+      "sha256": "1fb1c19668e59e0bbb61baca4937ff2ef4f10643fa0c66fc47734d81b110c7ad"
+    }
+  },
+  "nominal_gdp_vintage": "archived repository snapshot",
+  "status": "credit only; no automatic update to fiscal balances or GDP",
+  "hash_basis": "Archived CSV serialization; official observations unchanged by serialization"
+}

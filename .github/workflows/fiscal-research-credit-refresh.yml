@@ -1,0 +1,29 @@
+name: Refresh fiscal credit monitor
+on:
+  workflow_dispatch:
+  push:
+    branches: [fiscal-research-2027]
+    paths:
+      - 'fiscal_research/scripts/refresh_credit.py'
+      - '.github/workflows/fiscal-research-credit-refresh.yml'
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy matplotlib scipy pandas openpyxl
+      - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/refresh_credit.py
+      - run: python -m unittest discover -s fiscal_research/tests -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fiscal-credit-refresh
+          path: |
+            fiscal_research/results/
+            fiscal_impulse/data/bcb_sgs_*.csv
+            fiscal_impulse/results/parafiscal_credit_monitor_annual.csv
+            fiscal_impulse/figures/parafiscal_credit_monitor.svg

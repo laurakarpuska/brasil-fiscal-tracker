@@ -1,0 +1,148 @@
+{
+  "retrieved_at_utc": "2026-12-21T14:01:28.026214+00:00",
+  "rtn": {
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+    "http_status": 200,
+    "observation_end": "2026-10",
+    "identities": [
+      {
+        "name": "gross_revenue - revenue_sharing = net_revenue",
+        "status": "passed",
+        "checked_months": 358,
+        "max_abs_gap_brl_mn": "4.864E-9"
+      },
+      {
+        "name": "net_revenue - primary_expenditure = primary_balance_above_line",
+        "status": "passed",
+        "checked_months": 358,
+        "max_abs_gap_brl_mn": "9.2E-12"
+      },
+      {
+        "name": "above + methodological_adjustments + discrepancy = below",
+        "status": "passed",
+        "checked_months": 357,
+        "max_abs_gap_brl_mn": "6.79E-12"
+      },
+      {
+        "name": "below + signed_interest = nominal",
+        "status": "passed",
+        "checked_months": 357,
+        "max_abs_gap_brl_mn": "1.3E-11"
+      },
+      {
+        "name": "methodological_components = methodological_total",
+        "status": "passed",
+        "checked_months": 357,
+        "max_abs_gap_brl_mn": "8.49E-13"
+      }
+    ]
+  },
+  "bcb": {
+    "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.",
+    "series_manifest": [
+      {
+        "code": 4573,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4573/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "f8f9bcd75366b29d9566ff308a3d72a76bee35aeaeb82ae14bdaec65277a45ef",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 4606,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4606/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "ff5ff08936f693354ac02d00482571fa46887f1e12af0cfa42773f791179c819",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 4639,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4639/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "032437cf2bfddbd373090e74262fd925f4697c59e9272dde444828b0ac49d989",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 4583,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4583/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "923ea395dbb4d54e27418160f0cce1b281cf497de77805a4026ad2cb3d0cbad4",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 4616,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4616/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "8da887500cf84b877b4ac39cb365e5bd0d1acabbd7414ab983632e61a67c1d2e",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 4649,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4649/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "920ea99c1c74438e6ca294204f6e342796a7c863bd3e070db42372ff5475fc45",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 5717,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5717/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "ad0fcc56b3242cddb8a48b646204a395875e2ff171dcaaa9446e6f5c31fa147a",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 5750,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5750/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "506bb1ffbf9198490cafc4cc5eecd92c7945e197b934a982d61a900e1530cf0e",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 5783,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5783/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "420228e850fd75047e55654d9a148c16112f38d6e6d61b0d32228a4bc7ba941f",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 5727,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5727/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "c373d82313d98b50299fbc844ffb46c3a15991e1055620080d4a11efaef94d3d",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 5760,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5760/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "68871d82e075ffddee4b9ca54c29d524cf492cfa6e4443c43c54f4377e230a3a",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 5793,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "4f187c30d23db7f3708764adcd8e3ae79d5564dd936e5885dcd52832e955a931",
+        "last_month": "2026-10",
+        "http_status": 200
+      },
+      {
+        "code": 4380,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4380/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "91b6e294af53767af9aeee7503ded04e2157b8fdb0944c2aef265964140631de",
+        "last_month": "2026-11",
+        "http_status": 200
+      },
+      {
+        "code": 4382,
+        "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataFinal=21%2F12%2F2026",
+        "sha256": "ec62efc4e691a6a54a44658b4d9cba9eeca91572367def5646edb068663115b9",
+        "last_month": "2026-11",
+        "http_status": 200
+      }
+    ],
+    "validation_status": "identity_check_failed",
+    "note": "Original downloader flags historical rounding differences. Modern central-government balances are used; inspect source for old differences."
+  },
+  "derived_sha256": "5735894351e9dfea9cb92b04e29e4f18614ad04483b5ab481c3f5f1b11da39d2",
+  "method": "Matched RTN and BCB months with observed nominal GDP; source workbook and raw BCB responses can be retrieved with refresh_monthly.py"
+}

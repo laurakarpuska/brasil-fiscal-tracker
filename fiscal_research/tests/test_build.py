@@ -60,10 +60,28 @@ class FiscalResearchTests(unittest.TestCase):
 
     def test_credit_is_separate_and_partial_year_excluded(self):
         rows = b.credit_sensitivity()
-        self.assertEqual(max(r["year"] for r in rows), 2025)
+        self.assertIn(2025, {r["year"] for r in rows})
+        self.assertTrue(all(r["year"] <= 2025 for r in rows))  # GDP vintage ends in 2025
         self.assertTrue(all(r["illustrative_demand_change_pp"] == 0 for r in rows
             if r["assumed_additionality"] == 0))
         self.assertEqual(len(b.measures_inventory()), 55)
+
+    def test_rolling_year_matches_annual_and_quarterly_contributions(self):
+        rolling = b.quarterly_rolling()
+        annual = {r["year"]: r for r in b.historical()}
+        self.assertEqual(rolling[-1]["quarter"], "2026Q3")
+        for r in rolling:
+            self.assertAlmostEqual(r["rtn_impulse_yoy_pp"],
+                r["spending_contribution_pp"]+r["revenue_contribution_pp"])
+            year = int(r["quarter"][:4])
+            if r["quarter"].endswith("Q4") and year in annual:
+                self.assertAlmostEqual(r["bcb_impulse_yoy_pp"], annual[year]["raw_impulse_pp"], places=7)
+
+    def test_forecast_cycle_is_conditional(self):
+        rows = b.forecast_cycle_scenarios()
+        self.assertEqual(len(rows), 27)
+        zero = next(r for r in rows if r["gap_2026_log_pct"] == 0 and r["gap_change_2027_pp"] == 0)
+        self.assertAlmostEqual(zero["conditional_capb_impulse_pp"], zero["raw_impulse_pp"])
 
 
 if __name__ == "__main__":

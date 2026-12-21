@@ -11,14 +11,22 @@ From the repository root
     python -m unittest discover -s fiscal_research/tests -v
     python -m unittest discover -s fiscal_impulse/tests -v
 
-Open [the dashboard](results/dashboard.html). The validation workflow rebuilds the archived vintage on changes or manual dispatch. Official source collection remains in the existing fiscal_impulse and siga_short_term workflows and scripts. Updating a source requires rebuilding the upstream annual bridge and validating the new vintage before replacing a snapshot.
+Open [the dashboard](results/dashboard.html). The validation workflow rebuilds the archived vintage on changes or manual dispatch. The official monthly refresh can be run with
+
+    python fiscal_research/scripts/refresh_monthly.py --out /tmp/fiscal-vintage
+    FISCAL_MONTHLY_FILE=/tmp/fiscal-vintage/official_monthly.csv OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/build.py
+    python fiscal_research/scripts/refresh_credit.py
+
+The monthly refresh writes a new directory and preserves source hashes. The credit refresh modifies local snapshots, so run it in a separate checkout. The refresh workflow produces downloadable artifacts without committing or changing main. The archived October vintage remains the default for reproducibility.
 
 ## Outputs
 
+- [Recent monthly rolling impulse](results/recent_monthly.csv), [quarter-end rolling impulse](results/quarterly_rolling.csv) and [conditional forecast cycle scenarios](results/forecast_cycle_scenarios.csv) extend the historical analysis through October 2026.
 - [Historical balances and impulse](results/historical.csv) cover 1997–2025. [Sensitivity](results/cycle_sensitivity.csv) varies the output-gap filter and revenue elasticity.
 - [Credit scenarios](results/credit_sensitivity.csv) show the effect of explicit additionality and demand-coefficient assumptions for one narrow BNDES channel. Partial years are excluded.
 - [Measures inventory](results/measures_inventory.csv) preserves 55 existing measures. Empty numeric fields are unverified. [Package register](results/package_register.csv) records original estimates separately from unverified revised and realized values.
 - [2027 bridge](results/bridge_2027.csv), [budget comparison](results/budget_comparison.csv), [risk scenarios](results/budget_risks.csv) and [internal impulse](results/internal_impulse.csv) distinguish the approved congressional text, proposal, IFI and internal draft.
+- [Analytical note](ANALYTICAL_NOTE.md) summarizes the current evidence.
 - [Validation](results/validation.json) records accounting checks. [Methodology](METHODOLOGY.md) defines the estimands and remaining limitations.
 
 ## Findings at the archived vintage
@@ -27,7 +35,7 @@ The internal November central-government baseline moves from -0.30% of GDP in 20
 
 Congress approved the 2027 budget on 17 December with an integral primary surplus of R$43.8bn and R$108.5bn for target compliance. The internal draft is R$116.467bn below the integral figure. The budget's detailed revenue and spending bridge is still unverified. The November internal draft predates the congressional vote and is not a reforecast of the final text.
 
-The BCB raw central-government balance-change impulse in 2025 is +0.076 pp. The independent HP-based cyclical proxy gives a different result and is sensitive to the output-gap assumption. The SPE structural measure is separately reported in its own potential-GDP units. Credit support estimates remain separate from the headline impulse.
+The BCB raw central-government balance-change impulse in 2025 is +0.073 pp in the October-data vintage. Through October 2026 the rolling-year impulse is -0.044 pp. The independent HP-based cyclical proxy gives a different result and is sensitive to the output-gap assumption. The SPE structural measure is separately reported in its own potential-GDP units. Credit support estimates remain separate from the headline impulse.
 
 ## Open work
 

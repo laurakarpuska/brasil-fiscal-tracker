@@ -2,7 +2,7 @@
   "years": 29,
   "first": 1997,
   "last": 2025,
-  "max_rtn_impulse_identity_error": 3.4017233474514796e-13,
+  "max_rtn_impulse_identity_error": 5.773159728050814e-15,
   "forecast_bridge_rows": 5,
   "structural_years": [
     2023,

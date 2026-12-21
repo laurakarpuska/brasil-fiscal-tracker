@@ -4,7 +4,7 @@
 
 A surplus is positive. For a balance B and nominal GDP Y, the raw impulse is -100 times the annual change in B/Y. A positive value indicates expansion in this accounting convention. BCB central-government below-the-line results and RTN above-the-line flows are reported separately. Their difference is retained. The RTN decomposition is the change in the expenditure share minus the change in the net revenue share. It closes to the RTN balance change, not necessarily to the BCB change.
 
-The historical inputs are the archived RTN monthly flows, BCB annual bridge and IBGE seasonally adjusted quarterly real GDP index. The nominal denominator is the BCB GDP vintage in the bridge. The latest complete common year is 2025. The monthly 12-month benchmark and SPE spending-weighted IEG remain in fiscal_impulse. SPE multipliers are model-dependent and do not identify the effect of a current package.
+The historical inputs are the October 2026 RTN and BCB monthly vintage and the archived IBGE seasonally adjusted quarterly real GDP index. The RTN–BCB monthly source is joined on month and uses the BCB rolling nominal GDP at December for annual denominators. Source hashes and validation are in data/monthly_2026-10/manifest.json. The nominal denominator is the BCB GDP vintage in the bridge. The latest complete common year is 2025. The monthly 12-month benchmark and SPE spending-weighted IEG remain in fiscal_impulse. SPE multipliers are model-dependent and do not identify the effect of a current package.
 
 ## Cycle and structural position
 
@@ -36,3 +36,13 @@ Original package estimates are from the Executive's 7 December presentation. EC 
 - [Executive package FAQ](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos/faq-2013-plano-do-equilibrio-das-contas-crescimento-economico-e-incentivo-ao-investimento.pdf/@@download/file)
 - [EC 143 promulgation](https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos)
 - [PL 6155 legislative record](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639)
+
+## Rolling and forecast measures
+
+Monthly rolling impulses compare the last 12 months with the preceding 12 months. Quarter-end series sample the same windows at quarter end. These measures overlap and cannot be summed across quarters. The October 2026 reading therefore differs from the September quarter-end reading.
+
+Forecast cycle scenarios use the archived November internal revenue and spending baseline with hypothetical 2026 output gaps of -1%, 0% and 1%, and changes of -1, 0 and 1 pp. They apply the same revenue elasticity formula as the historical proxy. No forecast gap is asserted and no one-offs are forecast. The forecast vintage is independent of the updated historical data.
+
+## Data refresh
+
+The BCB source downloader reports historical identity discrepancies before 2010, including small amounts in old nominal currency series and rounded percentage series. The refresh retains the original source values, requires no failures from 2010 onward, and records the original validation status. RTN identities are separately checked by its extractor. The refreshed data are written to a new directory and can be selected with FISCAL_MONTHLY_FILE.

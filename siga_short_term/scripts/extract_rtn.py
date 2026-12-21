@@ -201,7 +201,7 @@ def run(args):
     digest = sha256(source)
     if provenance.get("sha256") != digest or provenance.get("http_status") != 200:
         raise ValueError("Source SHA-256 or successful acquisition provenance is not confirmed")
-    if "tesouro.gov.br/" not in provenance.get("resolved_url", ""):
+    if not provenance.get("resolved_url", "").startswith(("https://www.tesourotransparente.gov.br/", "https://cdn.tesouro.gov.br/")):
         raise ValueError("Provenance must identify the official Tesouro source")
     book = Workbook(source)
     core, core_info = monthly_sheet(book, "1.1", CORE)

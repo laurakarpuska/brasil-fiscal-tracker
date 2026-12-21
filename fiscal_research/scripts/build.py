@@ -4,6 +4,7 @@ from __future__ import annotations
 import csv
 import json
 import math
+import os
 from collections import defaultdict
 from pathlib import Path
 
@@ -39,35 +40,40 @@ def hp_trend(log_output, penalty):
     return np.linalg.solve(np.eye(n) + penalty * d.T @ d, log_output)
 
 
+MONTHLY = Path(os.environ.get("FISCAL_MONTHLY_FILE", HERE / "data/monthly_2026-10/official_monthly.csv"))
+
+
 def annual_inputs():
     quarters = sorted(read(GDP), key=lambda r: r["quarter"])
     keys = [r["quarter"] for r in quarters]
     if len(set(keys)) != len(keys):
         raise ValueError("Duplicate GDP quarters")
     real = np.log([float(r["gdp_volume_sa_index_1995_100"]) for r in quarters])
-    rtn = defaultdict(list)
-    for r in read(RTN):
-        rtn[int(r["month"][:4])].append(r)
+    monthly = defaultdict(list)
+    for r in read(MONTHLY):
+        monthly[int(r["month"][:4])].append(r)
+    published = {int(r["year"]): r for r in read(BRIDGE)}
     result = []
-    for b in read(BRIDGE):
-        year = int(b["year"])
+    for year, months in sorted(monthly.items()):
         ix = [i for i, q in enumerate(keys) if int(q[:4]) == year]
-        if len(ix) != 4 or len(rtn[year]) != 12:
+        if len(ix) != 4 or len(months) != 12:
             continue
-        gdp = float(b["gdp_brl_mn"])
+        if [r["month"] for r in months] != [f"{year}-{m:02d}" for m in range(1,13)]:
+            raise ValueError("Incomplete monthly calendar")
+        gdp = float(months[-1]["gdp_12m_brl_mn"])
         if gdp <= 0:
             raise ValueError("Nonpositive nominal GDP")
-        rev = sum(float(r["net_revenue_brl_mn"]) for r in rtn[year])
-        exp = sum(float(r["primary_expenditure_brl_mn"]) for r in rtn[year])
-        above = float(b["rtn_above_brl_mn"])
-        if abs(rev - exp - above) > 0.1:
+        total = lambda key: sum(float(r[key]) for r in months)
+        rev, exp, above = (total(k) for k in ("net_revenue_brl_mn", "primary_expenditure_brl_mn", "primary_above_brl_mn"))
+        if abs(rev-exp-above) > 0.1:
             raise ValueError(f"RTN annual mismatch {year}")
+        b = published.get(year, {})
         result.append(dict(year=year, indices=ix, gdp=gdp, revenue=rev, expenditure=exp,
-                           above=above, below=float(b["bcb_below_brl_mn"]),
+                           above=above, below=total("bcb_primary_brl_mn"),
                            spe_nonrec=float(b["spe_net_nonrecurring_pp_actual_gdp"])
-                           if b["spe_net_nonrecurring_pp_actual_gdp"] else None,
+                           if b.get("spe_net_nonrecurring_pp_actual_gdp") else None,
                            spe_struct=float(b["spe_structural_pct_potential_gdp"])
-                           if b["spe_structural_pct_potential_gdp"] else None))
+                           if b.get("spe_structural_pct_potential_gdp") else None))
     return real, result
 
 
@@ -203,7 +209,7 @@ def measures_inventory():
                          latest_recorded_event=dates[-1] if dates else "",
                          original_description=r["proposta_original"],
                          recorded_status=r["resultado_politico_ou_regra"],
-                         announcement_date=package["Data"], expected_implementation_date="",
+                         announcement_date="", expected_implementation_date="",
                          legal_regulatory_status=r["resultado_politico_ou_regra"],
                          original_impact_brl_bn="", revised_impact_brl_bn="",
                          realized_impact_brl_bn="", implementation_date="",
@@ -300,6 +306,73 @@ def budget_risks():
             for shortfall in (0, 20, 40, 60, 80)]
 
 
+def quarterly_rolling():
+    """Quarter-end rolling-year changes, using matched 12-month windows."""
+    data = {r["month"]: r for r in read(MONTHLY)}
+    def window(year, quarter):
+        end = year*12 + quarter*3 - 1
+        return [f"{i//12:04d}-{i%12+1:02d}" for i in range(end-11, end+1)]
+    def values(months):
+        if any(m not in data for m in months):
+            return None
+        y = float(data[months[-1]]["gdp_12m_brl_mn"])
+        r, g, b = (sum(float(data[m][key]) for m in months) for key in
+                    ("net_revenue_brl_mn", "primary_expenditure_brl_mn", "bcb_primary_brl_mn"))
+        if y <= 0:
+            return None
+        return 100*r/y, 100*g/y, 100*b/y
+    rows = []
+    for year in range(2010, max(int(m[:4]) for m in data)+1):
+        for quarter in range(1, 5):
+            now = values(window(year, quarter))
+            before = values(window(year-1, quarter))
+            if now is None or before is None:
+                continue
+            r, g, b = now
+            pr, pg, pb = before
+            rows.append(dict(quarter=f"{year}Q{quarter}", rtn_balance_12m_pct=r-g,
+                bcb_balance_12m_pct=b, rtn_impulse_yoy_pp=(g-pg)+(pr-r),
+                bcb_impulse_yoy_pp=pb-b, spending_contribution_pp=g-pg,
+                revenue_contribution_pp=pr-r,
+                status="rolling 12 months versus previous 12 months; not quarterly flow"))
+    return rows
+
+
+def forecast_cycle_scenarios():
+    """Conditional CAPB impulse, with hypothetical gaps and no one-off adjustment."""
+    r0, r1 = forecast_impulse()
+    rows = []
+    for gap0 in (-.01, 0, .01):
+        for change in (-.01, 0, .01):
+            for elasticity in (.8, 1, 1.2):
+                cyc0 = r0["net_revenue_pct"]*(1-math.exp(-elasticity*gap0))
+                cyc1 = r1["net_revenue_pct"]*(1-math.exp(-elasticity*(gap0+change)))
+                rows.append(dict(gap_2026_log_pct=100*gap0, gap_change_2027_pp=100*change,
+                    revenue_elasticity=elasticity, raw_impulse_pp=r1["raw_impulse_pp"],
+                    conditional_capb_impulse_pp=r1["raw_impulse_pp"] + cyc1-cyc0,
+                    status="illustrative gap assumptions; no spending cyclicality or one-offs"))
+    return rows
+
+
+def recent_monthly():
+    data = {r["month"]: r for r in read(MONTHLY)}
+    keys = sorted(data)
+    def window(months):
+        y = float(data[months[-1]]["gdp_12m_brl_mn"])
+        return [100*sum(float(data[m][key]) for m in months)/y for key in
+                ("net_revenue_brl_mn", "primary_expenditure_brl_mn", "bcb_primary_brl_mn")]
+    rows = []
+    for i in range(23, len(keys)):
+        if keys[i] < "2023-01":
+            continue
+        r,g,b = window(keys[i-11:i+1])
+        pr,pg,pb = window(keys[i-23:i-11])
+        rows.append(dict(month=keys[i], rtn_balance_12m_pct=r-g, bcb_balance_12m_pct=b,
+            rtn_impulse_yoy_pp=g-pg+pr-r, bcb_impulse_yoy_pp=pb-b,
+            spending_contribution_pp=g-pg, revenue_contribution_pp=pr-r))
+    return rows
+
+
 def main():
     hist = historical()
     write(HERE / "results/historical.csv", hist)
@@ -314,6 +387,9 @@ def main():
     write(HERE / "results/cycle_sensitivity.csv", sensitivity)
     write(HERE / "results/bridge_2027.csv", bridge_2027())
     write(HERE / "results/internal_impulse.csv", forecast_impulse())
+    write(HERE / "results/quarterly_rolling.csv", quarterly_rolling())
+    write(HERE / "results/recent_monthly.csv", recent_monthly())
+    write(HERE / "results/forecast_cycle_scenarios.csv", forecast_cycle_scenarios())
     write(HERE / "results/credit_sensitivity.csv", credit_sensitivity())
     write(HERE / "results/measures_inventory.csv", measures_inventory())
     write(HERE / "results/package_register.csv", read(HERE / "data/package_measures.csv"))
