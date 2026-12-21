@@ -1,0 +1,17 @@
+[
+  {
+    "path": "literature/barboza_vasconcelos_2019_author_manuscript.pdf",
+    "url": "https://www.researchgate.net/profile/Gabriel-Vasconcelos-6/publication/327859536_Measuring_the_Aggregate_Effects_of_the_Brazilian_Development_Bank_on_Investment/links/5ba9b755a6fdccd3cb70b9f2/Measuring-the-Aggregate-Effects-of-the-Brazilian-Development-Bank-on-Investment.pdf",
+    "sha256": "18736f2b8ee418b4ac55731f4d8c73423ddb76bf54bfa9e252e98dd297e024e7"
+  },
+  {
+    "path": "literature/barboza_santanna_furtado_2024_anpec_preprint.pdf",
+    "url": "https://www.anpec.org.br/encontro/2024/submissao/files_I/i6-b8e7cb47665e386d637047b791fdd953.pdf",
+    "sha256": "9797f0662387c8fac3b88dfd82aab2cf8370c6103a18a5ab4b00324ac3338a0b"
+  },
+  {
+    "path": "literature/grimaldi_ornelas_2024_bcb_wp599.pdf",
+    "url": "https://www.bcb.gov.br/content/publicacoes/WorkingPaperSeries/WP599v2.pdf",
+    "sha256": "94dc5a00f1eb1e92aa946662f37caecf5b1dee3701f9cc12fcc72ec2602b0c7e"
+  }
+]

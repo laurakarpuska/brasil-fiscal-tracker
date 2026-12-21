@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Literatura sobre crédito](literature/README.md) e [piloto macro](MACRO_CREDIT.md) documentam a estimação trimestral e suas limitações.
+
 [Histórico dos cenários](HISTORICAL_SCENARIOS.md) reúne as séries e documenta as mudanças de metodologia. Use duas casas decimais na apresentação e preserve a precisão dos dados.
 
 [Agregado parafiscal em cenários](PARAFISCAL_AGGREGATE.md) reconcilia o OSU por programa e explicita as hipóteses de transmissão.

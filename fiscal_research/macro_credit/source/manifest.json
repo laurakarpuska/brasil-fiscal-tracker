@@ -1,0 +1,42 @@
+{
+  "snapshot_date": "2026-12-21",
+  "ibge_vintage": "2026Q3",
+  "last_common_quarter": "2026Q2",
+  "files": [
+    {
+      "path": "literature/barboza_vasconcelos_2019_author_manuscript.pdf",
+      "url": "https://www.researchgate.net/profile/Gabriel-Vasconcelos-6/publication/327859536_Measuring_the_Aggregate_Effects_of_the_Brazilian_Development_Bank_on_Investment/links/5ba9b755a6fdccd3cb70b9f2/Measuring-the-Aggregate-Effects-of-the-Brazilian-Development-Bank-on-Investment.pdf",
+      "sha256": "18736f2b8ee418b4ac55731f4d8c73423ddb76bf54bfa9e252e98dd297e024e7"
+    },
+    {
+      "path": "literature/barboza_santanna_furtado_2024_anpec_preprint.pdf",
+      "url": "https://www.anpec.org.br/encontro/2024/submissao/files_I/i6-b8e7cb47665e386d637047b791fdd953.pdf",
+      "sha256": "9797f0662387c8fac3b88dfd82aab2cf8370c6103a18a5ab4b00324ac3338a0b"
+    },
+    {
+      "path": "literature/grimaldi_ornelas_2024_bcb_wp599.pdf",
+      "url": "https://www.bcb.gov.br/content/publicacoes/WorkingPaperSeries/WP599v2.pdf",
+      "sha256": "94dc5a00f1eb1e92aa946662f37caecf5b1dee3701f9cc12fcc72ec2602b0c7e"
+    },
+    {
+      "path": "macro_credit/source/ibge_cnt_3t2026.zip",
+      "url": "https://ftp.ibge.gov.br/Contas_Nacionais/Contas_Nacionais_Trimestrais/Tabelas_Completas/Tab_Compl_CNT.zip",
+      "sha256": "0ea2f2ce7733a079a34d1abbceb3f559aee0fd895b17bc186c948f46788831fa"
+    },
+    {
+      "path": "macro_credit/source/bcb_sgs7415.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7415/dados?formato=json",
+      "sha256": "dc3b610213e04b14b497aaef3ce066056b6ed8bd96218886a31c505057fb98ae"
+    },
+    {
+      "path": "macro_credit/source/bcb_sgs433.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json",
+      "sha256": "00cec41933d7898ea895c7bbe6243013c246b7b5d21c412307ea6e3a498aece2"
+    },
+    {
+      "path": "macro_credit/source/bcb_sgs4390.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json",
+      "sha256": "a09537fbf2609ee79cc7f3c0c733285a02b70950ebe268add319fad0ed1d85ea"
+    }
+  ]
+}
