@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Revisão do impulso fiscal](IMPULSE_REVIEW.md) apresenta a medida ajustada pelo ciclo, a composição e os cenários de crédito separados.
+
 Two linked products use the existing fiscal impulse and fiscal measures infrastructure. The Fiscal Policy Index and debt sustainability model are outside this work.
 
 [Research status and remaining work](RESEARCH_STATUS.md)
