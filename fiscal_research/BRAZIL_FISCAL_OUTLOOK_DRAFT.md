@@ -30,6 +30,8 @@ Figures may differ slightly from the sum of rounded entries. The structural prox
 
 Net nonrecurring revenue fell from 0.81% of GDP in 2024 to 0.06% in 2025 in the SPE classification. Removing that decline reveals a stronger improvement in the recurring balance. The SPE’s own structural measure implies 1.15pp of tightening, measured relative to potential GDP. Its broader commodity treatment and different denominator limit direct comparisons.
 
+## 3. How much support comes from outside the budget?
+
 Public credit may have offset some of the tightening. BNDES gross disbursements rose from R$133.68bn to R$169.70bn, an increase of 0.19pp of GDP. Applying the investment response of 0.89 reais per real of credit reported by [Barboza, Sant’Anna and Furtado](https://doi.org/10.1007/s10368-026-00773-0) produces an illustrative 0.17pp contribution. Using the alternative coefficient of 0.46 produces 0.09pp.
 
 These are scenarios. The research estimates an investment response over multiple periods. Our annual calculation assumes a timing mapping and equal output transmission per unit of credit-induced investment and budget impulse. Gross disbursements include unsubsidized lending and can replace private credit. A causal aggregate demand effect remains unidentified.
@@ -37,23 +39,6 @@ These are scenarios. The research estimates an investment response over multiple
 Treasury funding, guarantees, tax expenditures and financial subsidies require separate reconciliation. Tax expenditures already affect revenue, and funding flows can be financial transactions. Adding gross costs to the credit scenario risks double counting. The residual subsidy scenario adds about 0.01pp under explicit assumptions and is excluded from the central presentation.
 
 [Credit scenarios](INTEGRATED_IMPULSE.md) · [Other quasi-fiscal channels](PARAFISCAL_AGGREGATE.md)
-
-## 3. How much adjustment would stabilize debt?
-
-Debt stabilization depends on the effective interest rate, nominal GDP growth and stock-flow adjustments. For a consistent general-government perimeter, let d be debt as a share of GDP, i the effective nominal interest rate, g nominal GDP growth and s the stock-flow adjustment as a share of GDP. The stabilizing primary surplus is
-
-\[
-p^* = \frac{i-g}{1+g}d_{t-1}+s.
-\]
-
-The following arithmetic illustrates sensitivity. It uses a hypothetical starting debt ratio of 90.00% of GDP and zero stock-flow adjustments. The interest rate is the effective rate on the debt stock.
-
-| Effective interest rate | Nominal growth 6.00% | 8.00% | 10.00% |
-|---|---:|---:|---:|
-| 10.00% | 3.40% | 1.67% | 0.00% |
-| 12.00% | 5.09% | 3.33% | 1.64% |
-
-Entries are required primary surpluses as a share of GDP. They are illustrative and do not constitute our debt forecast. The central-government balance in this note cannot be directly substituted for the general-government balance. A full debt projection must reconcile coverage, interest accrual and stock-flow adjustments.
 
 ## 4. What does the 2027 budget imply for the impulse?
 
