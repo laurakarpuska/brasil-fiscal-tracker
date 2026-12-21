@@ -1,0 +1,6 @@
+start,end,revenue_effect_brl_bn,spending_effect_brl_bn,unallocated_effect_brl_bn,change_primary_brl_bn,note
+PLOA,Congress,31.5,,-6.300000000000004,25.199999999999996,Net revenue revision from Senate; residual includes spending/other changes; no detailed split verified
+PLOA,IFI,-127.89999999999964,23.199999999999818,-1.7053025658242404e-13,-104.69999999999999,"IFI versus proposal; selected aggregate differences, not causal effects"
+Congress,IFI,,,-129.89999999999998,-129.89999999999998,Difference unallocated pending approved detailed revenue and expenditure tables
+PLOA,Internal,-127.89999999999964,36.63299999999981,-1.7053025658242404e-13,-91.267,Scenario totals; internal spending is residual in November vintage
+Congress,Internal,,,-116.467,-116.467,Difference unallocated pending approved detailed revenue and expenditure tables

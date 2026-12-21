@@ -1,0 +1,5 @@
+scenario,net_revenue_brl_bn,spending_brl_bn,primary_brl_bn,source,status
+PLOA,2848.7,2830.1,18.6,governo_central/projecoes_2027_ploa_ifi.csv,proposal
+Congress,,,43.8,Senado 2026-12-17,approved by Congress pending sanction at source date
+IFI,2720.8,2806.9,-86.1,governo_central/projecoes_2027_ploa_ifi.csv,IFI October vintage transcribed in repository
+Internal,2720.8,2793.467,-72.667,siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md,internal draft November

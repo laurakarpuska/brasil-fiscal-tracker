@@ -1,0 +1,12 @@
+{
+  "years": 29,
+  "first": 1997,
+  "last": 2025,
+  "max_rtn_impulse_identity_error": 3.4017233474514796e-13,
+  "forecast_bridge_rows": 5,
+  "structural_years": [
+    2023,
+    2024,
+    2025
+  ]
+}

@@ -1,0 +1,334 @@
+"""Annual fiscal accounting and conditional cyclical adjustment. No causal multiplier."""
+from __future__ import annotations
+
+import csv
+import json
+import math
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[2]
+HERE = ROOT / "fiscal_research"
+FI = ROOT / "fiscal_impulse"
+RTN = ROOT / "siga_short_term/data/rtn/2026-09/rtn_monthly.csv"
+BRIDGE = FI / "results/spe_annual_bridge.csv"
+GDP = FI / "data/ibge/ibge_gdp_volume_sa.csv"
+
+
+def read(path):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def write(path, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+
+
+def hp_trend(log_output, penalty):
+    """Two-sided HP trend minimizing squared gaps plus penalty times squared second differences."""
+    n = len(log_output)
+    if n < 4 or penalty <= 0:
+        raise ValueError("At least four observations and positive penalty required")
+    d = np.diff(np.eye(n), n=2, axis=0)
+    return np.linalg.solve(np.eye(n) + penalty * d.T @ d, log_output)
+
+
+def annual_inputs():
+    quarters = sorted(read(GDP), key=lambda r: r["quarter"])
+    keys = [r["quarter"] for r in quarters]
+    if len(set(keys)) != len(keys):
+        raise ValueError("Duplicate GDP quarters")
+    real = np.log([float(r["gdp_volume_sa_index_1995_100"]) for r in quarters])
+    rtn = defaultdict(list)
+    for r in read(RTN):
+        rtn[int(r["month"][:4])].append(r)
+    result = []
+    for b in read(BRIDGE):
+        year = int(b["year"])
+        ix = [i for i, q in enumerate(keys) if int(q[:4]) == year]
+        if len(ix) != 4 or len(rtn[year]) != 12:
+            continue
+        gdp = float(b["gdp_brl_mn"])
+        if gdp <= 0:
+            raise ValueError("Nonpositive nominal GDP")
+        rev = sum(float(r["net_revenue_brl_mn"]) for r in rtn[year])
+        exp = sum(float(r["primary_expenditure_brl_mn"]) for r in rtn[year])
+        above = float(b["rtn_above_brl_mn"])
+        if abs(rev - exp - above) > 0.1:
+            raise ValueError(f"RTN annual mismatch {year}")
+        result.append(dict(year=year, indices=ix, gdp=gdp, revenue=rev, expenditure=exp,
+                           above=above, below=float(b["bcb_below_brl_mn"]),
+                           spe_nonrec=float(b["spe_net_nonrecurring_pp_actual_gdp"])
+                           if b["spe_net_nonrecurring_pp_actual_gdp"] else None,
+                           spe_struct=float(b["spe_structural_pct_potential_gdp"])
+                           if b["spe_structural_pct_potential_gdp"] else None))
+    return real, result
+
+
+def historical(penalty=1600.0, elasticity=1.0):
+    real, inputs = annual_inputs()
+    # Restrict trend estimation to complete years. Incomplete current year is excluded.
+    end = max(max(r["indices"]) for r in inputs) + 1
+    real = real[:end]
+    trend = hp_trend(real, penalty)
+    rows = []
+    prev = None
+    for r in inputs:
+        ix = r["indices"]
+        gap = math.log(float(np.exp(real[ix]).sum() / np.exp(trend[ix]).sum()))
+        revenue = 100 * r["revenue"] / r["gdp"]
+        spending = 100 * r["expenditure"] / r["gdp"]
+        below = 100 * r["below"] / r["gdp"]
+        # R* = R (Y*/Y)^epsilon. Spending is assumed acyclic in this specification.
+        cyc_revenue = revenue * (1 - math.exp(-elasticity * gap))
+        capb = below - cyc_revenue
+        struct = None if r["spe_nonrec"] is None else capb - r["spe_nonrec"]
+        row = dict(year=r["year"], gdp_brl_bn=r["gdp"]/1000,
+                   rtn_net_revenue_pct=revenue, rtn_spending_pct=spending,
+                   rtn_primary_pct=100*r["above"]/r["gdp"], bcb_primary_pct=below,
+                   bcb_minus_rtn_pp=below-100*r["above"]/r["gdp"],
+                   hp_output_gap_log_pct=100*gap, cyc_revenue_pp=cyc_revenue,
+                   capb_proxy_pct_actual_gdp=capb, spe_nonrec_pp_actual_gdp=r["spe_nonrec"],
+                   structural_proxy_pct_actual_gdp=struct,
+                   spe_struct_pct_potential_gdp=r["spe_struct"],
+                   raw_impulse_pp=None, capb_impulse_pp=None, spending_contribution_pp=None,
+                   revenue_contribution_pp=None, structural_proxy_impulse_pp=None)
+        if prev is not None and prev["year"] == row["year"] - 1:
+            row.update(raw_impulse_pp=prev["bcb_primary_pct"]-below,
+                       capb_impulse_pp=prev["capb_proxy_pct_actual_gdp"]-capb,
+                       spending_contribution_pp=spending-prev["rtn_spending_pct"],
+                       revenue_contribution_pp=prev["rtn_net_revenue_pct"]-revenue)
+            if struct is not None and prev["structural_proxy_pct_actual_gdp"] is not None:
+                row["structural_proxy_impulse_pp"] = prev["structural_proxy_pct_actual_gdp"]-struct
+        rows.append(row)
+        prev = row
+    return rows
+
+
+def bridge_2027():
+    """Scenario differences in R$ bn. Approved revenue/spending split remains partly unidentified."""
+    inputs = {r["scenario"]: r for r in read(HERE / "data/scenarios_2027.csv")}
+    def val(name, col):
+        return float(inputs[name][col]) if inputs[name][col] else None
+    rows = []
+    def add(start, end, revenue, spending_effect, other, total, note):
+        if abs(sum(v for v in (revenue, spending_effect, other) if v is not None) - total) > 1e-7:
+            raise ValueError("Bridge does not close")
+        rows.append(dict(start=start, end=end, revenue_effect_brl_bn=revenue,
+                         spending_effect_brl_bn=spending_effect, unallocated_effect_brl_bn=other,
+                         change_primary_brl_bn=total, note=note))
+    p = val("PLOA", "primary_brl_bn")
+    approved = val("Congress", "primary_brl_bn")
+    # Net revenue revision reported by Senate; remainder cannot be assigned to spending alone.
+    net = 31.5
+    add("PLOA", "Congress", net, None, approved-p-net, approved-p,
+        "Net revenue revision from Senate; residual includes spending/other changes; no detailed split verified")
+    for scenario in ("IFI", "Internal"):
+        target = val(scenario, "primary_brl_bn")
+        rev = val(scenario, "net_revenue_brl_bn") - val("PLOA", "net_revenue_brl_bn")
+        exp = val("PLOA", "spending_brl_bn") - val(scenario, "spending_brl_bn")
+        add("PLOA", scenario, rev, exp, target-p-rev-exp, target-p,
+            "Scenario totals; internal spending is residual in November vintage" if scenario == "Internal" else "IFI versus proposal; selected aggregate differences, not causal effects")
+        add("Congress", scenario, None, None, target-approved, target-approved,
+            "Difference unallocated pending approved detailed revenue and expenditure tables")
+    return rows
+
+
+def forecast_impulse():
+    rows = []
+    for r in read(HERE / "data/internal_baseline.csv"):
+        y = float(r["gdp_brl_bn"])
+        revenue = float(r["net_revenue_brl_bn"])
+        expenditure = float(r["spending_brl_bn"])
+        balance = float(r["primary_brl_bn"])
+        if abs(revenue - expenditure - balance) > 1e-6:
+            raise ValueError("Internal baseline does not close")
+        row = dict(year=int(r["year"]), gdp_brl_bn=y, net_revenue_pct=100*revenue/y,
+                   spending_pct=100*expenditure/y, primary_pct=100*balance/y,
+                   raw_impulse_pp=None, expenditure_contribution_pp=None, revenue_contribution_pp=None)
+        if rows:
+            p = rows[-1]
+            row.update(raw_impulse_pp=p["primary_pct"]-row["primary_pct"],
+                       expenditure_contribution_pp=row["spending_pct"]-p["spending_pct"],
+                       revenue_contribution_pp=p["net_revenue_pct"]-row["net_revenue_pct"])
+        rows.append(row)
+    return rows
+
+
+def credit_sensitivity():
+    """Illustrative demand exposure to changes in a narrow credit flow, separate from fiscal totals."""
+    flow = defaultdict(dict)
+    for r in read(FI / "data/bcb_sgs_20694_concessions.csv"):
+        year, month = map(int, r["date"][:7].split("-"))
+        if month in flow[year]:
+            raise ValueError("Duplicate credit month")
+        flow[year][month] = float(r["value_brl_mn"])
+    nominal = {int(r["year"]): float(r["gdp_brl_mn"]) for r in read(BRIDGE)}
+    rows = []
+    for year in sorted(flow):
+        if set(flow[year]) != set(range(1, 13)) or year not in nominal:
+            continue
+        if set(flow.get(year-1, {})) != set(range(1, 13)) or year-1 not in nominal:
+            continue
+        current = 100*sum(flow[year].values())/nominal[year]
+        previous = 100*sum(flow[year-1].values())/nominal[year-1]
+        for additionality in (0, 0.25, 0.5, 1):
+            for multiplier in (0, 0.5, 1):
+                rows.append(dict(year=year, credit_flow_pct_gdp=current,
+                    change_flow_share_pp=current-previous,
+                    assumed_additionality=additionality, assumed_demand_coefficient=multiplier,
+                    illustrative_demand_change_pp=(current-previous)*additionality*multiplier,
+                    status="assumption only; contracted BNDES investment credit, not disbursements"))
+    return rows
+
+
+def measures_inventory():
+    """Preserve source text and leave unverified quantitative fields empty."""
+    packages = {r["ID"]: r for r in read_semicolon(ROOT / "tracker/pacotes.csv")}
+    events = defaultdict(list)
+    for r in read_semicolon(ROOT / "tracker/historico.csv"):
+        events[r["id_medida"]].append(r["data"])
+    rows = []
+    for r in read_semicolon(ROOT / "tracker/medidas.csv"):
+        package = packages[r["id_pacote"]]
+        dates = sorted(events[r["id_medida"]])
+        rows.append(dict(measure_id=r["id_medida"], package_id=r["id_pacote"],
+                         measure=r["medida"], package_date=package["Data"],
+                         latest_recorded_event=dates[-1] if dates else "",
+                         original_description=r["proposta_original"],
+                         recorded_status=r["resultado_politico_ou_regra"],
+                         announcement_date=package["Data"], expected_implementation_date="",
+                         legal_regulatory_status=r["resultado_politico_ou_regra"],
+                         original_impact_brl_bn="", revised_impact_brl_bn="",
+                         realized_impact_brl_bn="", implementation_date="",
+                         recurrence="unverified", structural_impact_brl_bn="", demand_impact="unverified",
+                         estimate_method="", implementation_risks="unverified", source=f"tracker/medidas.csv#{r['id_medida']}",
+                         accounting_treatment="unverified; do not aggregate"))
+    return rows
+
+
+def read_semicolon(path):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f, delimiter=";"))
+
+
+def budget_comparison():
+    baseline = read(HERE / "data/internal_baseline.csv")
+    prior = float(baseline[0]["primary_brl_bn"])/float(baseline[0]["gdp_brl_bn"])*100
+    # Common denominator for comparison only, not the official budget's GDP vintage.
+    y = float(baseline[1]["gdp_brl_bn"])
+    return [dict(scenario=r["scenario"], primary_brl_bn=float(r["primary_brl_bn"]),
+                 common_gdp_brl_bn=y, primary_pct_common_gdp=100*float(r["primary_brl_bn"])/y,
+                 raw_impulse_vs_internal_2026_pp=prior-100*float(r["primary_brl_bn"])/y,
+                 status=r["status"]) for r in read(HERE / "data/scenarios_2027.csv")]
+
+
+def dashboard(hist):
+    import html
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    out = HERE / "results"
+    plt.rcParams["svg.hashsalt"] = "brazil-fiscal-research"
+    fig, ax = plt.subplots(figsize=(9, 4.5))
+    ax.plot([r["year"] for r in hist], [r["bcb_primary_pct"] for r in hist],
+            label="Primary balance (BCB)", color="#234c72")
+    ax.plot([r["year"] for r in hist], [r["capb_proxy_pct_actual_gdp"] for r in hist],
+            label="Cycle-adjusted proxy", color="#bf592b")
+    ax.axhline(0, color="grey", linewidth=0.7)
+    ax.set(ylabel="% of actual GDP", title="Central government primary balance")
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(out / "primary_balance.svg", metadata={"Date": None})
+    plt.close(fig)
+    recent = [r for r in hist if r["year"] >= 2010 and r["raw_impulse_pp"] is not None]
+    fig, ax = plt.subplots(figsize=(9, 4.5))
+    x = np.arange(len(recent))
+    ax.bar(x-0.25, [r["raw_impulse_pp"] for r in recent], width=.25, label="BCB raw")
+    ax.bar(x, [r["capb_impulse_pp"] for r in recent], width=.25, label="Cycle-adjusted proxy")
+    ax.bar(x+0.25, [r["spending_contribution_pp"]+r["revenue_contribution_pp"] for r in recent],
+           width=.25, label="RTN raw")
+    ax.set_xticks(x, [str(r["year"]) for r in recent], rotation=45)
+    ax.axhline(0, color="grey", linewidth=.7)
+    ax.set(ylabel="pp of GDP, positive = expansion", title="Annual balance-change impulse")
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(out / "impulse.svg", metadata={"Date": None})
+    plt.close(fig)
+    def table(rows, columns):
+        header = "".join("<th>"+html.escape(label)+"</th>" for _,label in columns)
+        body = ""
+        for r in rows:
+            cells = []
+            for key,_ in columns:
+                v = r[key]
+                cells.append("<td>"+(f"{v:.2f}" if isinstance(v,float) else html.escape(str(v) if v is not None else "—"))+"</td>")
+            body += "<tr>"+"".join(cells)+"</tr>"
+        return "<table><thead><tr>"+header+"</tr></thead><tbody>"+body+"</tbody></table>"
+    page = """<!doctype html><html lang="en"><meta charset="utf-8"><title>Brazil fiscal research</title>
+<style>body{font:16px system-ui;max-width:980px;margin:2rem auto;padding:0 1rem;color:#203246}img{width:100%}table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:.5rem;border-bottom:1px solid #ddd}th:first-child,td:first-child{text-align:left}p{line-height:1.5}</style>
+<h1>Brazil fiscal research</h1><p>Annual accounting through 2025. Positive impulse indicates a widening deficit or narrowing surplus. The HP-based adjustment is a conditional proxy.</p>
+<h2>Underlying position</h2><img src="primary_balance.svg" alt="Primary balance and cycle-adjusted proxy">
+<h2>Fiscal impulse</h2><img src="impulse.svg" alt="Annual impulse benchmarks">
+<h2>2027 scenarios</h2><p>Common GDP denominator uses the November internal vintage. Congress figures are the approved text as reported on 17 December, subject to sanction at that date.</p>"""
+    page += table(budget_comparison(), [("scenario","Scenario"),("primary_brl_bn","Primary R$bn"),
+                    ("primary_pct_common_gdp","% common GDP"),("raw_impulse_vs_internal_2026_pp","Raw impulse pp")])
+    page += "<h2>Recent historical estimates</h2>"
+    page += table(hist[-5:], [("year","Year"),("bcb_primary_pct","Primary %"),
+                    ("capb_proxy_pct_actual_gdp","Cycle-adjusted %"),("raw_impulse_pp","Raw impulse"),
+                    ("capb_impulse_pp","Adjusted impulse")])
+    page += "<p>Credit sensitivity and structural proxies are separate from these impulse measures. See the methodology and CSV outputs for scope and assumptions.</p></html>"
+    (out / "dashboard.html").write_text(page, encoding="utf-8")
+
+
+def budget_risks():
+    """Mechanical revenue shortfalls against congressional budget, with exclusions fixed."""
+    congress = next(r for r in read(HERE / "data/scenarios_2027.csv") if r["scenario"] == "Congress")
+    primary = float(congress["primary_brl_bn"])
+    exclusions, target, tolerance = 64.7, 73.22, 36.61
+    return [dict(revenue_shortfall_brl_bn=shortfall, integral_primary_brl_bn=primary-shortfall,
+                 assumed_exclusions_brl_bn=exclusions, target_primary_brl_bn=primary-shortfall+exclusions,
+                 margin_vs_target_center_brl_bn=primary-shortfall+exclusions-target,
+                 margin_vs_lower_band_brl_bn=primary-shortfall+exclusions-(target-tolerance),
+                 status="illustrative; fixed spending and exclusions; no behavioral response")
+            for shortfall in (0, 20, 40, 60, 80)]
+
+
+def main():
+    hist = historical()
+    write(HERE / "results/historical.csv", hist)
+    sensitivity = []
+    for penalty in (400, 1600, 6400):
+        for elasticity in (0.8, 1.0, 1.2):
+            for r in historical(penalty, elasticity):
+                sensitivity.append(dict(penalty=penalty, revenue_elasticity=elasticity,
+                                        year=r["year"], gap_log_pct=r["hp_output_gap_log_pct"],
+                                        capb_pct=r["capb_proxy_pct_actual_gdp"],
+                                        capb_impulse_pp=r["capb_impulse_pp"]))
+    write(HERE / "results/cycle_sensitivity.csv", sensitivity)
+    write(HERE / "results/bridge_2027.csv", bridge_2027())
+    write(HERE / "results/internal_impulse.csv", forecast_impulse())
+    write(HERE / "results/credit_sensitivity.csv", credit_sensitivity())
+    write(HERE / "results/measures_inventory.csv", measures_inventory())
+    write(HERE / "results/package_register.csv", read(HERE / "data/package_measures.csv"))
+    write(HERE / "results/budget_comparison.csv", budget_comparison())
+    write(HERE / "results/budget_risks.csv", budget_risks())
+    dashboard(hist)
+    checks = dict(years=len(hist), first=hist[0]["year"], last=hist[-1]["year"],
+                  max_rtn_impulse_identity_error=max(abs(
+                      (hist[i-1]["rtn_primary_pct"]-r["rtn_primary_pct"]) -
+                      (r["spending_contribution_pp"]+r["revenue_contribution_pp"]))
+                      for i,r in enumerate(hist) if i),
+                  forecast_bridge_rows=len(bridge_2027()),
+                  structural_years=[r["year"] for r in hist if r["structural_proxy_pct_actual_gdp"] is not None])
+    (HERE / "results/validation.json").write_text(json.dumps(checks, indent=2)+"\n")
+
+
+if __name__ == "__main__":
+    main()

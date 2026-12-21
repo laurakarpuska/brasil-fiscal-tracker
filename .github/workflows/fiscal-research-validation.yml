@@ -1,0 +1,26 @@
+name: Fiscal research validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [fiscal-research-2027]
+    paths:
+      - 'fiscal_research/**'
+      - 'fiscal_impulse/**'
+      - 'tracker/*.csv'
+      - 'siga_short_term/data/rtn/**'
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy matplotlib scipy pandas openpyxl
+      - run: python -m unittest discover -s fiscal_impulse/tests -v
+      - run: python -m unittest discover -s fiscal_research/tests -v
+      - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fiscal-research-results
+          path: fiscal_research/results/
