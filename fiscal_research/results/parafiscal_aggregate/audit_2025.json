@@ -1,0 +1,18 @@
+{
+  "source": "https://www.gov.br/planejamento/pt-br/assuntos/avaliacao-de-politicas-publicas/orcamento-de-subsidios-da-uniao/relatorioosu_2025.pdf/@@display-file/file",
+  "source_page": 14,
+  "note": "CME attributions approximate and partial; unallocated is not an identified policy shock.",
+  "gdp_vintage": "October 2026 fiscal bridge",
+  "totals": {
+    "published_2024_brl_mn": 50497.633354230005,
+    "published_2025_brl_mn": 79647.67966805,
+    "published_change_brl_mn": 29150.046313819996,
+    "method_bridge_brl_mn": -4990.534000000001,
+    "unallocated_after_known_attributions_brl_mn": 14040.580313819997,
+    "published_change_pp_gdp": 0.2274232203172014,
+    "denominator_effect_pp_gdp": -0.03472677166185457,
+    "reported_cme_attribution_brl_mn": 20100,
+    "unallocated_pp_current_gdp": 0.10954198685363241,
+    "published_change_ratio_pp": 0.19269644865534685
+  }
+}

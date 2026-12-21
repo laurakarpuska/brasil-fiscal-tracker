@@ -1,0 +1,28 @@
+program,source_tab_row,published_2024_brl_mn,published_2025_brl_mn,published_change_brl_mn,method_bridge_brl_mn,reported_cme_attribution_brl_mn,unallocated_after_known_attributions_brl_mn,published_change_pp_gdp,denominator_effect_pp_gdp,primary_overlap_status,attribution_status
+"Fundos Constitucionais de Financiamento - FNE, FNO e FCO",39,23667.72851078,32058.62618268,8390.897671899998,0.0,6000,2390.8976718999984,0.06546421742701967,-0.016276085613421615,partial; amount unknown,MPO approximate CME attribution
+Fundo de Financiamento ao Estudante do Ensino Superior - FIES,40,20672.77563794,2692.94109874,-17979.8345392,-11782.945,,-6196.889539200001,-0.14027531303566762,-0.014216483258920025,partial; amount unknown,CME attribution unavailable
+Empréstimos da União ao BNDES,41,1045.55142063,1361.92574963,316.374329,0.0,,316.374329,0.0024682934617761467,-0.0007190163782577391,not individually identified,CME attribution unavailable
+FNDCT (Financiamento),42,2695.38238522,5305.63964419,2610.25725897,0.0,,2610.25725897,0.020364739915005484,-0.0018535904044516803,not individually identified,CME attribution unavailable
+FDA (Financiamento),43,1678.60515957,410.26598911,-1268.33917046,-1572.021,,303.68182953999985,-0.009895345465153084,-0.0011543617832124678,not individually identified,CME attribution unavailable
+FDNE (Financiamento),44,1824.78828304,115.72342792,-1709.06485512,-819.063,,-890.00185512,-0.013333804992895278,-0.0012548906122359796,not individually identified,CME attribution unavailable
+Programa Emergencial de Suporte a Empregos - PESE,45,-68.4954208,399.14609173,467.64151253,0.0,,467.64151253,0.0036484517927903915,4.710368942082303e-05,not individually identified,CME attribution unavailable
+Fundo de Terras e da Reforma Agrária - Banco da Terra,46,304.27584259,613.17120022,308.8953576299999,123.27,,185.62535762999994,0.0024099439231402794,-0.00020924778065774867,not individually identified,CME attribution unavailable
+Fundo Geral do Turismo - FUNGETUR,47,162.27015745,291.30166636,129.03150891,-15.873,,144.90450891,0.0010066797480451192,-0.00011159173868149814,not individually identified,CME attribution unavailable
+Fundo de Garantia à Exportação - FGE,48,64.30930954,2341.49909493,2277.18978539,0.0,1100,1177.18978539,0.017766209655087295,-4.4224938077024434e-05,not individually identified,MPO approximate CME attribution
+PRONAF (Financiamento),49,145.30411693,270.22550467,124.92138774000003,0.0,,124.92138774000003,0.0009746133498544535,-9.992434407290586e-05,partial; amount unknown,CME attribution unavailable
+Programa Emergencial de Acesso ao Crédito Garantia de Recebíveis - Peac-Maquininhas,50,58.66229607,423.85873482,365.19643874999997,0.0,,365.19643874999997,0.0028491944491190304,-4.0341537324983436e-05,not individually identified,CME attribution unavailable
+Fundo para o Desenvolvimento Regional com Recursos da Desestatização - FRD,51,-32.25384345,33.55481756,65.80866101,0.0,,65.80866101,0.0005134268896362506,2.218068020828404e-05,not individually identified,CME attribution unavailable
+Recuperação da Lavoura Cacaueira (Financiamento),52,14.46215802,0.0,-14.46215802,0.0,,-14.46215802,-0.00011283105742735361,-9.945496965673724e-06,not individually identified,CME attribution unavailable
+Fundo Nacional de Desenvolvimento - FND,53,0.0,0.0,0.0,0.0,,0.0,0.0,-0.0,not individually identified,CME attribution unavailable
+PESA (Implícito),54,0.0,0.0,0.0,0.0,,0.0,0.0,-0.0,not individually identified,CME attribution unavailable
+Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP (Financiamento),55,0.0,0.0,0.0,0.0,,0.0,0.0,-0.0,not individually identified,CME attribution unavailable
+Securitização Agrícola (implícito),56,0.0,0.0,0.0,0.0,,0.0,0.0,-0.0,not individually identified,CME attribution unavailable
+PROEX (Financiamento),57,627.38298006,228.89770104,-398.48527902,0.0,,-398.48527902,-0.003108907767352735,-0.0004314456746962075,partial; amount unknown,CME attribution unavailable
+FDCO (Financiamento),58,563.03180552,213.45916214,-349.57264338000004,-465.452,,115.87935661999995,-0.0027273005139132472,-0.00038719194643241486,not individually identified,CME attribution unavailable
+Fundo de Garantia para a Promoção da Competitividade - FGPC,59,-15.03505808,-1.1080156,13.92704248,0.0,,13.92704248,0.00010865618586665624,1.0339475222617448e-05,not individually identified,CME attribution unavailable
+FUNCAFÉ (Financiamento),60,-332.32503213,-485.56162875,-153.23659662,0.0,,-153.23659662,-0.0011955233243401832,0.00022853695790736063,not individually identified,CME attribution unavailable
+Programa de Estímulo à Reestruturação e ao Sistema Financeiro Nacional - PROER,61,-7.2290323,0.0,7.2290323,0.0,,7.2290323,5.6399560664286956e-05,4.971340978640983e-06,not individually identified,CME attribution unavailable
+Fundo da Marinha Mercante - FMM,62,-10928.33739938,4577.09920348,15505.43660286,9541.55,1000,4963.8866028600005,0.12097052219690013,0.007515320071533312,not individually identified,MPO approximate CME attribution
+Fundo de Amparo ao Trabalhador - FAT,63,7696.71655767,26681.58143477,18984.8648771,0.0,12000,6984.864877100001,0.14811637213729037,-0.005292963267591077,not individually identified,MPO approximate CME attribution
+Fundo Nacional sobre Mudança do Clima - FNMC,64,-113.72148066,-349.26644356,-235.54496290000003,0.0,,-235.54496290000003,-0.0018376778347284149,7.820524705039512e-05,not individually identified,CME attribution unavailable
+Programa Emergencial para o Rio Grande do Sul,65,773.784,2464.69905197,1690.9150519699997,0.0,,1690.9150519699997,0.013192203616483761,-0.0005321243491769617,not individually identified,CME attribution unavailable

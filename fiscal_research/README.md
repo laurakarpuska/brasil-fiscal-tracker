@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Agregado parafiscal em cenários](PARAFISCAL_AGGREGATE.md) reconcilia o OSU por programa e explicita as hipóteses de transmissão.
+
 [Revisão do impulso fiscal](IMPULSE_REVIEW.md) apresenta a medida ajustada pelo ciclo, a composição e os cenários de crédito separados.
 
 Two linked products use the existing fiscal impulse and fiscal measures infrastructure. The Fiscal Policy Index and debt sustainability model are outside this work.
