@@ -21,6 +21,7 @@ The monthly refresh writes a new directory and preserves source hashes. The cred
 
 ## Outputs
 
+- [Published SPE structural balances](results/spe_published.csv) preserve annual and quarterly vintages. The archived official workbook and source hash are in data/spe_2024/.
 - [Recent monthly rolling impulse](results/recent_monthly.csv), [quarter-end rolling impulse](results/quarterly_rolling.csv) and [conditional forecast cycle scenarios](results/forecast_cycle_scenarios.csv) extend the historical analysis through October 2026.
 - [Historical balances and impulse](results/historical.csv) cover 1997–2025. [Sensitivity](results/cycle_sensitivity.csv) varies the output-gap filter and revenue elasticity.
 - [Credit scenarios](results/credit_sensitivity.csv) show the effect of explicit additionality and demand-coefficient assumptions for one narrow BNDES channel. Partial years are excluded.

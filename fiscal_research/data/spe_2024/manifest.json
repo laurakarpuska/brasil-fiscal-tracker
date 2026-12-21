@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+  "sha256": "f402451f527dd49de0296a46202d933f7a37be308f3d16e9040c7c1f56d82d8a",
+  "edition": "SPE historical workbook 2024 edition",
+  "source_sheets": [
+    "Resumo_ANUAL",
+    "Resumo_TRIMESTRAL"
+  ],
+  "note": "Published vintage; annual ends 2024, quarterly ends 2025Q2. Preserve separately from 2025 bulletin."
+}

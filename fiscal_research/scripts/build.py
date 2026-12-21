@@ -53,6 +53,7 @@ def annual_inputs():
     for r in read(MONTHLY):
         monthly[int(r["month"][:4])].append(r)
     published = {int(r["year"]): r for r in read(BRIDGE)}
+    spe_legacy = {int(r["period"]): r for r in read(HERE / "data/spe_2024/annual.csv")}
     result = []
     for year, months in sorted(monthly.items()):
         ix = [i for i, q in enumerate(keys) if int(q[:4]) == year]
@@ -68,12 +69,21 @@ def annual_inputs():
         if abs(rev-exp-above) > 0.1:
             raise ValueError(f"RTN annual mismatch {year}")
         b = published.get(year, {})
+        legacy = spe_legacy.get(year)
+        if b.get("spe_net_nonrecurring_pp_actual_gdp"):
+            nonrec = float(b["spe_net_nonrecurring_pp_actual_gdp"])
+            structural = float(b["spe_structural_pct_potential_gdp"])
+            vintage = "SPE 2025 bulletin"
+        elif legacy:
+            nonrec = float(legacy["union_observed_pct_actual_gdp"])-float(legacy["union_recurring_pct_actual_gdp"])
+            structural = float(legacy["union_structural_pct_potential_gdp"])
+            vintage = "SPE 2024 workbook"
+        else:
+            nonrec = structural = None
+            vintage = ""
         result.append(dict(year=year, indices=ix, gdp=gdp, revenue=rev, expenditure=exp,
                            above=above, below=total("bcb_primary_brl_mn"),
-                           spe_nonrec=float(b["spe_net_nonrecurring_pp_actual_gdp"])
-                           if b.get("spe_net_nonrecurring_pp_actual_gdp") else None,
-                           spe_struct=float(b["spe_structural_pct_potential_gdp"])
-                           if b.get("spe_structural_pct_potential_gdp") else None))
+                           spe_nonrec=nonrec, spe_struct=structural, spe_vintage=vintage))
     return real, result
 
 
@@ -102,7 +112,7 @@ def historical(penalty=1600.0, elasticity=1.0):
                    hp_output_gap_log_pct=100*gap, cyc_revenue_pp=cyc_revenue,
                    capb_proxy_pct_actual_gdp=capb, spe_nonrec_pp_actual_gdp=r["spe_nonrec"],
                    structural_proxy_pct_actual_gdp=struct,
-                   spe_struct_pct_potential_gdp=r["spe_struct"],
+                   spe_struct_pct_potential_gdp=r["spe_struct"], spe_vintage=r["spe_vintage"],
                    raw_impulse_pp=None, capb_impulse_pp=None, spending_contribution_pp=None,
                    revenue_contribution_pp=None, structural_proxy_impulse_pp=None)
         if prev is not None and prev["year"] == row["year"] - 1:
@@ -110,7 +120,7 @@ def historical(penalty=1600.0, elasticity=1.0):
                        capb_impulse_pp=prev["capb_proxy_pct_actual_gdp"]-capb,
                        spending_contribution_pp=spending-prev["rtn_spending_pct"],
                        revenue_contribution_pp=prev["rtn_net_revenue_pct"]-revenue)
-            if struct is not None and prev["structural_proxy_pct_actual_gdp"] is not None:
+            if struct is not None and prev["structural_proxy_pct_actual_gdp"] is not None and prev["spe_vintage"] == row["spe_vintage"]:
                 row["structural_proxy_impulse_pp"] = prev["structural_proxy_pct_actual_gdp"]-struct
         rows.append(row)
         prev = row
@@ -132,7 +142,7 @@ def bridge_2027():
     p = val("PLOA", "primary_brl_bn")
     approved = val("Congress", "primary_brl_bn")
     # Net revenue revision reported by Senate; remainder cannot be assigned to spending alone.
-    net = 31.5
+    net = budget_anchors()["net_revenue_revision_vs_ploa"]
     add("PLOA", "Congress", net, None, approved-p-net, approved-p,
         "Net revenue revision from Senate; residual includes spending/other changes; no detailed split verified")
     for scenario in ("IFI", "Internal"):
@@ -253,6 +263,17 @@ def dashboard(hist):
     fig.tight_layout()
     fig.savefig(out / "primary_balance.svg", metadata={"Date": None})
     plt.close(fig)
+    fig, ax = plt.subplots(figsize=(9, 4.5))
+    for vintage in ("SPE 2024 workbook", "SPE 2025 bulletin"):
+        subset = [r for r in published_spe() if r["frequency"] == "annual" and r["vintage"] == vintage]
+        ax.plot([int(r["period"]) for r in subset], [r["structural_pct_potential_gdp"] for r in subset],
+                marker=".", label=vintage)
+    ax.axhline(0, color="grey", linewidth=0.7)
+    ax.set(ylabel="% of potential GDP", title="Published SPE structural primary balance")
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(out / "spe_structural.svg", metadata={"Date": None})
+    plt.close(fig)
     recent = [r for r in hist if r["year"] >= 2010 and r["raw_impulse_pp"] is not None]
     fig, ax = plt.subplots(figsize=(9, 4.5))
     x = np.arange(len(recent))
@@ -281,6 +302,7 @@ def dashboard(hist):
 <style>body{font:16px system-ui;max-width:980px;margin:2rem auto;padding:0 1rem;color:#203246}img{width:100%}table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:.5rem;border-bottom:1px solid #ddd}th:first-child,td:first-child{text-align:left}p{line-height:1.5}</style>
 <h1>Brazil fiscal research</h1><p>Annual accounting through 2025. Positive impulse indicates a widening deficit or narrowing surplus. The HP-based adjustment is a conditional proxy.</p>
 <h2>Underlying position</h2><img src="primary_balance.svg" alt="Primary balance and cycle-adjusted proxy">
+<h2>Published structural balance</h2><img src="spe_structural.svg" alt="SPE structural balance by vintage">
 <h2>Fiscal impulse</h2><img src="impulse.svg" alt="Annual impulse benchmarks">
 <h2>2027 scenarios</h2><p>Common GDP denominator uses the November internal vintage. Congress figures are the approved text as reported on 17 December, subject to sanction at that date.</p>"""
     page += table(budget_comparison(), [("scenario","Scenario"),("primary_brl_bn","Primary R$bn"),
@@ -293,11 +315,16 @@ def dashboard(hist):
     (out / "dashboard.html").write_text(page, encoding="utf-8")
 
 
+def budget_anchors():
+    return {r["item"]: float(r["brl_bn"]) for r in read(HERE / "data/budget_2027_anchors.csv")}
+
+
 def budget_risks():
     """Mechanical revenue shortfalls against congressional budget, with exclusions fixed."""
     congress = next(r for r in read(HERE / "data/scenarios_2027.csv") if r["scenario"] == "Congress")
     primary = float(congress["primary_brl_bn"])
-    exclusions, target, tolerance = 64.7, 73.22, 36.61
+    anchors = budget_anchors()
+    exclusions, target, tolerance = (anchors[k] for k in ("total_exclusions", "target_center", "tolerance"))
     return [dict(revenue_shortfall_brl_bn=shortfall, integral_primary_brl_bn=primary-shortfall,
                  assumed_exclusions_brl_bn=exclusions, target_primary_brl_bn=primary-shortfall+exclusions,
                  margin_vs_target_center_brl_bn=primary-shortfall+exclusions-target,
@@ -373,9 +400,39 @@ def recent_monthly():
     return rows
 
 
+def published_spe():
+    """Published union measures with separate vintages and within-vintage changes."""
+    result = []
+    for frequency in ("annual", "quarterly"):
+        data = read(HERE / f"data/spe_2024/{frequency}.csv")
+        lookup = {r["period"]: r for r in data}
+        for r in data:
+            period = r["period"]
+            prior = str(int(period)-1) if frequency == "annual" else str(int(period[:4])-1)+period[4:]
+            p = lookup.get(prior)
+            observed = float(r["union_observed_pct_actual_gdp"])
+            recurring = float(r["union_recurring_pct_actual_gdp"])
+            structural = float(r["union_structural_pct_potential_gdp"])
+            result.append(dict(vintage="SPE 2024 workbook", frequency=frequency, period=period,
+                observed_pct_actual_gdp=observed, recurring_pct_actual_gdp=recurring,
+                structural_pct_potential_gdp=structural, nonrec_pp_actual_gdp=observed-recurring,
+                structural_change_yoy_pp_potential_gdp=structural-float(p["union_structural_pct_potential_gdp"]) if p else None))
+    recent = read(FI / "data/spe/2026-11/spe_published_recent.csv")
+    for i,r in enumerate(recent):
+        structural = float(r["structural_pct_potential_gdp"])
+        result.append(dict(vintage="SPE 2025 bulletin", frequency="annual", period=r["year"],
+            observed_pct_actual_gdp=float(r["observed_pct_actual_gdp"]),
+            recurring_pct_actual_gdp=float(r["recurring_pct_actual_gdp"]),
+            structural_pct_potential_gdp=structural,
+            nonrec_pp_actual_gdp=float(r["observed_pct_actual_gdp"])-float(r["recurring_pct_actual_gdp"]),
+            structural_change_yoy_pp_potential_gdp=structural-float(recent[i-1]["structural_pct_potential_gdp"]) if i else None))
+    return result
+
+
 def main():
     hist = historical()
     write(HERE / "results/historical.csv", hist)
+    write(HERE / "results/spe_published.csv", published_spe())
     sensitivity = []
     for penalty in (400, 1600, 6400):
         for elasticity in (0.8, 1.0, 1.2):

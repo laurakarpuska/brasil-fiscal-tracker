@@ -29,7 +29,9 @@ class FiscalResearchTests(unittest.TestCase):
 
     def test_structural_proxy_requires_nonrecurring_data(self):
         rows = b.historical()
-        self.assertIsNone(rows[-4]["structural_proxy_pct_actual_gdp"])
+        self.assertEqual(rows[0]["spe_vintage"], "SPE 2024 workbook")
+        boundary = next(r for r in rows if r["year"] == 2023)
+        self.assertIsNone(boundary["structural_proxy_impulse_pp"])
         for row in rows[-3:]:
             self.assertAlmostEqual(row["structural_proxy_pct_actual_gdp"],
                 row["capb_proxy_pct_actual_gdp"]-row["spe_nonrec_pp_actual_gdp"])
@@ -82,6 +84,19 @@ class FiscalResearchTests(unittest.TestCase):
         self.assertEqual(len(rows), 27)
         zero = next(r for r in rows if r["gap_2026_log_pct"] == 0 and r["gap_change_2027_pp"] == 0)
         self.assertAlmostEqual(zero["conditional_capb_impulse_pp"], zero["raw_impulse_pp"])
+
+    def test_spe_vintages_and_workbook_hash(self):
+        import hashlib
+        import json
+        directory = b.HERE / "data/spe_2024"
+        manifest = json.loads((directory / "manifest.json").read_text())
+        source = directory / "series_historicas_rfe_2025_2024.xlsx"
+        self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(), manifest["sha256"])
+        rows = b.published_spe()
+        annual = [r for r in rows if r["frequency"] == "annual" and r["period"] == "2024"]
+        self.assertEqual(len(annual), 2)
+        self.assertNotEqual(annual[0]["structural_pct_potential_gdp"], annual[1]["structural_pct_potential_gdp"])
+        self.assertEqual(max(r["period"] for r in rows if r["frequency"] == "quarterly"), "2025Q2")
 
 
 if __name__ == "__main__":

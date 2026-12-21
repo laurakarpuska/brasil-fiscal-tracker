@@ -12,7 +12,7 @@ The annual BCB raw impulse was +2.96 pp in 2023, -2.03 pp in 2024 and +0.07 pp i
 
 SPE reports a 1.15 pp improvement in its structural balance in 2025, measured against potential GDP. Its recurring balance improved by 0.68 pp of actual GDP while the observed balance deteriorated by 0.07 pp in the SPE vintage. The fall in net nonrecurring support accounts for the difference. The revised BCB vintage in our historical panel differs slightly from SPE's published ratios.
 
-Our hybrid structural proxy subtracts SPE nonrecurring items from the independent cyclical proxy. It is available for 2023–2025. It does not independently estimate commodity effects or replicate SPE's potential output.
+Our hybrid structural proxy subtracts SPE nonrecurring items from the independent cyclical proxy. The historical SPE workbook provides published structural and recurring balances from 1997, with quarterly observations through 2025Q2. Our hybrid proxy uses the older workbook through 2022 and the newer bulletin thereafter, leaving the 2023 change blank. It does not independently estimate commodity effects or replicate SPE's potential output.
 
 ## Quasi-fiscal support
 
@@ -22,7 +22,7 @@ The October 2026 outstanding corporate credit stock with BNDES resources was R$5
 
 ## The 2027 starting point
 
-Congress approved a primary surplus of R$43.8bn in the budget text on 17 December. The target-compliance result was R$108.5bn after R$64.7bn of implied exclusions. The text was sent for sanction at the source date.
+Congress approved a primary surplus of R$43.8bn in the budget text on 17 December. The target-compliance result was R$108.5bn after R$64.7bn of implied exclusions. The text was sent for sanction at the source date. The report identifies R$59.2bn of court-ordered payments and RPVs, R$5.0bn of strategic defense projects and R$0.6bn of temporary health spending financed by the Social Fund. Components are rounded.
 
 The internal November draft projects a R$72.7bn central-government deficit in 2027, R$116.5bn below the integral congressional figure. It predates approval. The budget-to-internal gap remains unallocated pending detailed approved annexes. The original PLOA-to-Congress improvement of R$25.2bn includes R$31.5bn of net revenue revisions and a -R$6.3bn residual.
 

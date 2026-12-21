@@ -12,7 +12,7 @@ The baseline applies a two-sided HP filter with penalty 1,600 to log quarterly r
 
 For net revenue R and elasticity e, estimated cyclical revenue in actual-GDP percentage points is 100(R/Y)[1-exp(-e gap)]. Baseline e is one. The expenditure elasticity is zero. Subtract this cyclical revenue from the BCB primary ratio to obtain a conditional CAPB proxy. This uses RTN net revenue as a proxy for the BCB perimeter. The sensitivity grid uses penalties 400, 1,600 and 6,400 and elasticities 0.8, 1.0 and 1.2. These are assumptions, not confidence intervals.
 
-The structural proxy subtracts SPE's published net nonrecurring component, in actual-GDP units, from the CAPB proxy. It is available for 2023–2025 only. This combines two methodologies and does not independently reproduce SPE's commodity, tax-base or potential-output adjustments. SPE structural balances use potential GDP and are kept in a separate column. Missing one-offs remain missing.
+The structural proxy subtracts SPE's published net nonrecurring component, in actual-GDP units, from the CAPB proxy. The 2024 workbook supplies 1997–2022 and the 2025 bulletin supplies 2023–2025. The change in the hybrid proxy is left blank in 2023 because the SPE vintage changes. The older workbook and newer bulletin are also reported separately in spe_published.csv. The workbook contains quarterly observations through 2025Q2 and annual observations through 2024. This combines two methodologies and does not independently reproduce SPE's commodity, tax-base or potential-output adjustments. SPE structural balances use potential GDP and are kept in a separate column. Missing one-offs remain missing.
 
 ## Credit and quasi-fiscal channels
 
@@ -46,3 +46,7 @@ Forecast cycle scenarios use the archived November internal revenue and spending
 ## Data refresh
 
 The BCB source downloader reports historical identity discrepancies before 2010, including small amounts in old nominal currency series and rounded percentage series. The refresh retains the original source values, requires no failures from 2010 onward, and records the original validation status. RTN identities are separately checked by its extractor. The refreshed data are written to a new directory and can be selected with FISCAL_MONTHLY_FILE.
+
+The SPE workbook is archived at data/spe_2024/series_historicas_rfe_2025_2024.xlsx with its SHA-256 and source URL in the adjacent manifest. Extract it with python fiscal_research/scripts/extract_spe.py. The workbook's quarterly ratios are used as published. Year-on-year changes are calculated within vintage. The newer bulletin's figures are rounded to 0.01 pp.
+
+The congressional final report, section 1.4, identifies the exclusion components. Its URL and PDF hash are recorded in data/budget_report_manifest.json. The reported total is used in risk calculations because rounded components need not sum exactly.

@@ -1,0 +1,10 @@
+item,brl_bn,status
+target_center,73.22,LDO approved
+tolerance,36.61,LDO approved
+target_balance,108.5,Congress report
+total_exclusions,64.7,Congress report rounded
+court_orders_rpv,59.2,Congress report rounded
+defense_projects,5.0,Congress report rounded
+temporary_health_social_fund,0.6,Congress report rounded
+net_revenue_revision_vs_ploa,31.5,Congress report
+gross_revenue_revision_vs_ploa,52.2,Senate summary
