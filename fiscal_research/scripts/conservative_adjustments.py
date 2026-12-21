@@ -45,7 +45,7 @@ def calculate():
     hist = {r["year"]: r for r in base.historical()}
     ext = {r["year"]: r for r in extended.calculate()}
     rows = []
-    for year in range(2015, 2026):
+    for year in range(2010, 2026):
         if year not in hist or year-1 not in hist or year not in oil or year-1 not in oil:
             continue
         def terms(y, horizon, elasticity):

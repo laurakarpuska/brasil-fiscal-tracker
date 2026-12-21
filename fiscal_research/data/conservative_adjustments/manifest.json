@@ -47,6 +47,26 @@
     "2014": {
       "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2014.csv/@@download/file",
       "sha256": "e78961f4796d45414d4ff194ce14a5d146c367c18004a719eab3483d447a3690"
+    },
+    "2013": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2013.csv/@@download/file",
+      "sha256": "e4a8d414825f1596cdeffac688d5457769caedf00030f43fce0683fea08c2417"
+    },
+    "2012": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2012.csv/@@download/file",
+      "sha256": "bf07cc8128996149ff07b93f205c39ec01b3a233302df4ce58064ce39aa53288"
+    },
+    "2011": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2011.csv/@@download/file",
+      "sha256": "074819699e69d22dbe16d3e4fd1fca7c8d4bd3c34cb42be132416fa15b8f09e4"
+    },
+    "2010": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2010.csv/@@download/file",
+      "sha256": "477306bc35204ae180ca09def18b25f1043910ab960525d85f46656ada1c58e4"
+    },
+    "2009": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2009.csv/@@download/file",
+      "sha256": "a6a2eb62b5d79768e9af62d23b0782a7240a443f48f4001ca3a7d9a569b39202"
     }
   },
   "eia": {
@@ -60,5 +80,10 @@
     "sha256": "3b46118bfabdb123e69ac7b0b2d2ebd8cc12cee851860416453d06b59259e740",
     "pdf_url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/53646_1785739/RMGH%20-%202025_12.pdf"
   },
-  "note": "ANP files are distribution data, not a reconciliation to BCB primary balance."
+  "note": "ANP files are distribution data, not a reconciliation to BCB primary balance.",
+  "guarantees_2020": {
+    "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/36529_1156571/RMGH%20-%202020.12.pdf",
+    "page": "https://www.tesourotransparente.gov.br/publicacoes/relatorio-mensal-de-garantias-honradas-rmgh/2020/12",
+    "sha256": "0348d82c6dbb98489ee19baa9d222b58c0d54243c80ca63efc95f0b0c82a87f8"
+  }
 }

@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Gráficos históricos em barras](HISTORICAL_BARS.md) mostram a composição fiscal e os cenários de crédito.
+
 [Ajustes conservadores](CONSERVATIVE_ADJUSTMENTS.md) detalham petróleo, não recorrentes e garantias.
 
 [Impulso fiscal ampliado](EXTENDED_IMPULSE.md) reúne o orçamento, o ajuste estrutural e cenários de crédito e subsídios, com as lacunas quase fiscais explícitas.

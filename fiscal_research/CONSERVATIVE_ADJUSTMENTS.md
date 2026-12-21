@@ -44,4 +44,4 @@ Mantemos o acréscimo autônomo de garantias em **zero no cenário conservador**
 - [Resultados de petróleo](results/conservative_adjustments/oil_sensitivity.csv) e [garantias](results/conservative_adjustments/guarantees.csv).
 - [Fontes arquivadas e hashes](data/conservative_adjustments/manifest.json).
 
-Execute `OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/conservative_adjustments.py` na raiz. A tabela de garantias transcreve os totais das tabelas 2 e 4 do RMGH. A série de petróleo cobre 2015–2025. Os resultados anteriores permanecem disponíveis em [Impulso ampliado](EXTENDED_IMPULSE.md).
+Execute `OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/conservative_adjustments.py` na raiz. A tabela de garantias transcreve os totais das tabelas 2 e 4 do RMGH. A série de petróleo cobre 2010–2025. Os resultados anteriores permanecem disponíveis em [Impulso ampliado](EXTENDED_IMPULSE.md).
