@@ -2,6 +2,8 @@
 
 Two linked products use the existing fiscal impulse and fiscal measures infrastructure. The Fiscal Policy Index and debt sustainability model are outside this work.
 
+[Research status and remaining work](RESEARCH_STATUS.md)
+
 ## Reproduce
 
 From the repository root
@@ -25,6 +27,7 @@ The monthly refresh writes a new directory and preserves source hashes. The cred
 - [Recent monthly rolling impulse](results/recent_monthly.csv), [quarter-end rolling impulse](results/quarterly_rolling.csv) and [conditional forecast cycle scenarios](results/forecast_cycle_scenarios.csv) extend the historical analysis through October 2026.
 - [Historical balances and impulse](results/historical.csv) cover 1997–2025. [Sensitivity](results/cycle_sensitivity.csv) varies the output-gap filter and revenue elasticity.
 - [Credit scenarios](results/credit_sensitivity.csv) show the effect of explicit additionality and demand-coefficient assumptions for one narrow BNDES channel. Partial years are excluded.
+- [Measure estimates](results/measure_estimates.csv) extract amounts explicitly stated in the inherited register, with type, horizon and source. These amounts are unverified and cannot be summed.
 - [Measures inventory](results/measures_inventory.csv) preserves 55 existing measures. Empty numeric fields are unverified. [Package register](results/package_register.csv) records original estimates separately from unverified revised and realized values.
 - [2027 bridge](results/bridge_2027.csv), [budget comparison](results/budget_comparison.csv), [risk scenarios](results/budget_risks.csv) and [internal impulse](results/internal_impulse.csv) distinguish the approved congressional text, proposal, IFI and internal draft.
 - [Analytical note](ANALYTICAL_NOTE.md) summarizes the current evidence.

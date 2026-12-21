@@ -210,6 +210,11 @@ def measures_inventory():
     events = defaultdict(list)
     for r in read_semicolon(ROOT / "tracker/historico.csv"):
         events[r["id_medida"]].append(r["data"])
+    current_status = {
+        "M044": ("LDO approved by Congress; sent for sanction as of 17 Dec", "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"),
+        **{k: ("PLP 299 converted into LC 239/2026; provision-level impact requires verification",
+               "https://www12.senado.leg.br/orcamento/documentos/outros/ni_pec_ajuste_fiscal") for k in ("M050","M051","M052","M053")}
+    }
     rows = []
     for r in read_semicolon(ROOT / "tracker/medidas.csv"):
         package = packages[r["id_pacote"]]
@@ -220,7 +225,8 @@ def measures_inventory():
                          original_description=r["proposta_original"],
                          recorded_status=r["resultado_politico_ou_regra"],
                          announcement_date="", expected_implementation_date="",
-                         legal_regulatory_status=r["resultado_politico_ou_regra"],
+                         legal_regulatory_status=current_status.get(r["id_medida"], ("unverified since tracker cutoff", ""))[0],
+                         legal_status_source=current_status.get(r["id_medida"], ("", ""))[1],
                          original_impact_brl_bn="", revised_impact_brl_bn="",
                          realized_impact_brl_bn="", implementation_date="",
                          recurrence="unverified", structural_impact_brl_bn="", demand_impact="unverified",
@@ -400,6 +406,18 @@ def recent_monthly():
     return rows
 
 
+def measure_estimates():
+    """Extracted amounts retain their original type and horizon. No aggregate is implied."""
+    inventory = {r["measure_id"] for r in measures_inventory()}
+    rows = read(HERE / "data/measure_estimates.csv")
+    for r in rows:
+        if r["measure_id"] not in inventory:
+            raise ValueError("Unknown measure ID")
+        if float(r["magnitude_brl_bn"]) < 0:
+            raise ValueError("Magnitude must be nonnegative; direction is encoded in impact_type")
+    return rows
+
+
 def published_spe():
     """Published union measures with separate vintages and within-vintage changes."""
     result = []
@@ -449,6 +467,7 @@ def main():
     write(HERE / "results/forecast_cycle_scenarios.csv", forecast_cycle_scenarios())
     write(HERE / "results/credit_sensitivity.csv", credit_sensitivity())
     write(HERE / "results/measures_inventory.csv", measures_inventory())
+    write(HERE / "results/measure_estimates.csv", measure_estimates())
     write(HERE / "results/package_register.csv", read(HERE / "data/package_measures.csv"))
     write(HERE / "results/budget_comparison.csv", budget_comparison())
     write(HERE / "results/budget_risks.csv", budget_risks())

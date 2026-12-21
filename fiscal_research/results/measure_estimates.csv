@@ -1,0 +1,25 @@
+measure_id,year,magnitude_brl_bn,impact_type,estimate_status,note,source
+M001,2023,145,fiscal_space,announced,"Space under ceiling, not primary saving",tracker/medidas.csv#M001
+M003,,50,spending_saving,announced,Execution attributable not isolated,tracker/medidas.csv#M003
+M017,2024,50.9,package_authorization,announced,Flood package; do not sum with exclusions,tracker/medidas.csv#M017
+M017,2024,31.8,target_exclusion,reported,Exclusion from target,tracker/medidas.csv#M017
+M018,2024,11.2,appropriation_block,July,Revised later,tracker/medidas.csv#M018
+M019,2024,3.8,contingency,July,Reversible execution restriction,tracker/medidas.csv#M019
+M020,2025,2.2,spending_saving,ex_ante,Minimum wage rule,tracker/medidas.csv#M020
+M020,2026,9.7,spending_saving,ex_ante,Minimum wage rule,tracker/medidas.csv#M020
+M027,2025,25.9,spending_saving,announced,PLOA25; separate from November announcement,tracker/medidas.csv#M027
+M028,,25.8,revenue_cost,estimated,Income tax exemption; horizon not specified in source field,tracker/medidas.csv#M028
+M029,,34.1,revenue_gain,estimated,High-income taxation; horizon not specified in source field,tracker/medidas.csv#M029
+M037,2026,20.9,revenue_gain,expired_proposal,MP lost effect,tracker/medidas.csv#M037
+M038,2026,10.6,spending_saving,expired_proposal,MP lost effect,tracker/medidas.csv#M038
+M040,annual,20,revenue_gain,approximate,10% reduction in tax benefits,tracker/medidas.csv#M040
+M041,,10,subsidy_ceiling,upper_bound,Diesel subsidy; ceiling,tracker/medidas.csv#M041
+M042,,21,revenue_cost,projected,Diesel PIS/Cofins relief,tracker/medidas.csv#M042
+M043,,15.6,revenue_gain,projected,Oil export tax,tracker/medidas.csv#M043
+M045,,5,guarantee_ceiling,upper_bound,Guarantees are contingent exposure,tracker/medidas.csv#M045
+M046,2026,23.7,appropriation_block,May,Revised to 17.9 in July,tracker/medidas.csv#M046
+M046,2026,17.9,appropriation_block,July_revision,"Revised block, not additive",tracker/medidas.csv#M046
+M047,2026,13.6,contingency,September,Reversible execution restriction,tracker/medidas.csv#M047
+M049,2026,5.8,spending_increase,announced,Bolsa Família adjustment,tracker/medidas.csv#M049
+M049,2027,22,spending_increase,announced,Bolsa Família adjustment,tracker/medidas.csv#M049
+M050,2027,15,revenue_gain,original_estimate,PLP 299 estimate predates final reconciliation,tracker/medidas.csv#M050
