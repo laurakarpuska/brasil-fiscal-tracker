@@ -92,11 +92,33 @@ With spending and exclusions held fixed, a R$40.00bn net revenue shortfall would
 
 ## 5. What financing can the market expect?
 
-The Treasury’s 2027 annual financing plan puts federal financing needs at R$2.17tn, including R$2.05tn of domestic market maturities. It projects federal debt of R$10.90tn–R$11.50tn at end-2027. The liquidity reserve covers 6.60 months of obligations under the Treasury’s definition.
+The central challenge in 2027 is the concentration of maturities in Selic-linked debt. The Treasury can use the rollover to reduce its exposure to floating rates, provided investors are willing to absorb more fixed-rate and inflation-linked duration. The outcome depends on market conditions as much as on the primary balance.
 
-The concentration of Selic-linked maturities gives the Treasury room to alter the debt mix through fixed-rate and inflation-linked issuance. Its cash reserve also provides flexibility over issuance timing. The primary balance will influence funding needs, while maturities and cash management will shape the supply the market absorbs.
+The 2027 financing plan estimates net financing needs of R$2,171.20bn. The Treasury’s definition includes debt service and other budget financing flows, and deducts resources available without new debt issuance.
 
-[2027 annual financing plan](https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114)
+| PAF 2027 financing bridge | R$bn |
+|---|---:|
+| Domestic market maturities | 2,047.00 |
+| External debt maturities | 27.60 |
+| Charges on the central bank’s portfolio | 131.30 |
+| Other budget expenses financed by debt | 415.60 |
+| Guarantee payments | 2.00 |
+| Less non-issuance resources | −452.30 |
+| **Net financing need** | **2,171.20** |
+
+This figure does not determine how much the Treasury will sell to the market. The plan is based on the budget proposal, and actual issuance will depend on execution and use of the liquidity reserve. The reserve stood at R$1,216.90bn on 11 December, covering 6.60 months of domestic market maturities and central-bank portfolio charges under the Treasury’s definition.
+
+The budget also identifies R$414.10bn of the R$415.60bn in other expenses as conditional on supplementary authorization under the golden rule. These flows are distinct from the primary deficit and should not be added to it again.
+
+The composition of redemptions matters for the yield curve. Of R$2,074.60bn in market maturities, R$1,176.90bn, or 56.70%, is floating-rate debt. The Treasury estimates that R$519.60bn of total market maturities represents accrued interest. Refinancing these payments creates an opportunity to change the indexation of the debt while also requiring investors to reinvest a large volume of proceeds.
+
+The plan envisages a decline in the floating-rate share from an estimated 51.30% at end-2026 to 47.00–51.00% at end-2027. The reference ranges for fixed-rate and inflation-linked debt are both 22.00–26.00%. Replacing Selic-linked paper with longer-duration securities can reduce the government’s sensitivity to future policy-rate increases. It also places more interest-rate risk with investors and may require a higher term premium at auction.
+
+Fiscal execution adds a separate source of uncertainty. Our November primary-balance forecast is R$116.47bn below the congressional budget. Holding other financing flows and cash management fixed, that gap would increase the funding requirement by the same amount relative to the congressional scenario. It is equivalent to 5.36% of the PAF’s financing need. The comparison is a sensitivity exercise, since the PAF and the approved budget use different vintages.
+
+The Treasury projects an end-2027 federal debt stock of R$10.90tn–R$11.50tn, compared with R$9.90tn at end-2026. The stock also reflects accrued interest and indexation, so the change cannot be read as net market issuance. The key indicators to track are auction absorption by instrument, the maturity profile and the liquidity reserve alongside the primary balance.
+
+[2027 annual financing plan](https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114) · [PAF 2027, section 1.2 and tables 1–2](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56587_1792888/PAF%202027.pdf)
 
 ## Scope
 
