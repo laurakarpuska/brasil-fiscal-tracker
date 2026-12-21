@@ -1,0 +1,64 @@
+{
+  "anp": {
+    "2025": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2025.csv/@@download/file",
+      "sha256": "57af172bc9ce326e6c710fa3fb82b74a8b69ac6dd471dfaeba197a128b223924"
+    },
+    "2024": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2024.csv/@@download/file",
+      "sha256": "6eb3f39c527bb491d7bc053c3d98fc9dec8e49f45ee3eaa0cbb630dd9f74c3cf"
+    },
+    "2023": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2023.csv/@@download/file",
+      "sha256": "cc30e6a6b5197a5f3ec05b4a8e1e1896bd0ae9f170b1974430ee1d7414a49cd9"
+    },
+    "2022": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2022.csv/@@download/file",
+      "sha256": "db0cfcca8d4ba7df236318acbf1ccbc3b123572e3c91e7caedbf8fa549fc502a"
+    },
+    "2021": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2021.csv/@@download/file",
+      "sha256": "9eec241f753dbb30746f01fa05c91d4e16b0ea6a710eb59f58eceda5dd9e4777"
+    },
+    "2020": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/2020/royalties-uniao-2020.csv/@@download/file",
+      "sha256": "d0b4995448771d32e586e0e39a0fff7f7002cc274cd7360b4b970a796d21ba47"
+    },
+    "2019": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2019.csv/@@download/file",
+      "sha256": "0b169c0eef6101f8406c00499c50c5b5ab366e45613d3bf19446505cf2ca91b5"
+    },
+    "2018": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2018.csv/@@download/file",
+      "sha256": "fe48bdbefa2d1a5b9a745f92ae5065dbed35c98f59791b540bdd99a522842078"
+    },
+    "2017": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2017.csv/@@download/file",
+      "sha256": "be4576f1f25d3431d755d3ce2cf6e8c1a37ca60a8434cc39fa3fbb31845179aa"
+    },
+    "2016": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2016.csv/@@download/file",
+      "sha256": "be552d3d64779fa72ddb35536e65354ba3536dff36da5e4539ceb258bf736040"
+    },
+    "2015": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2015.csv/@@download/file",
+      "sha256": "bb5b216260857f32fd1ef6b0d68fea4ae372ae669730cf97b3ce60234fe7d0d5"
+    },
+    "2014": {
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties_uniao_2014.csv/@@download/file",
+      "sha256": "e78961f4796d45414d4ff194ce14a5d146c367c18004a719eab3483d447a3690"
+    }
+  },
+  "eia": {
+    "url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEa.xls",
+    "series": "Europe Brent Spot Price FOB, USD/barrel, annual",
+    "sha256": "deea0d2b8ccffa90ffc82877ebc0cd180ca7696357773c3f1096a19e416f6afa"
+  },
+  "guarantees": {
+    "url": "https://thot-arquivos.tesouro.gov.br/publicacao/53646",
+    "page": "https://www.tesourotransparente.gov.br/publicacoes/relatorio-mensal-de-garantias-honradas-rmgh/2025/12",
+    "sha256": "3b46118bfabdb123e69ac7b0b2d2ebd8cc12cee851860416453d06b59259e740",
+    "pdf_url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/53646_1785739/RMGH%20-%202025_12.pdf"
+  },
+  "note": "ANP files are distribution data, not a reconciliation to BCB primary balance."
+}
