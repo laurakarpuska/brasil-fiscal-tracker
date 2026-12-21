@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Working outlook draft](BRAZIL_FISCAL_OUTLOOK_DRAFT.md) · [Methodology review](NOTE_METHODOLOGY_REVIEW.md)
+
 [Gráficos históricos em barras](HISTORICAL_BARS.md) mostram a composição fiscal e os cenários de crédito.
 
 [Ajustes conservadores](CONSERVATIVE_ADJUSTMENTS.md) detalham petróleo, não recorrentes e garantias.

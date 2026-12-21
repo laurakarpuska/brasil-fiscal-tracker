@@ -28,6 +28,7 @@ jobs:
       - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/extended_impulse.py
       - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/conservative_adjustments.py
       - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/historical_bars.py
+      - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/note_audit.py
       - uses: actions/upload-artifact@v4
         with:
           name: fiscal-research-results
