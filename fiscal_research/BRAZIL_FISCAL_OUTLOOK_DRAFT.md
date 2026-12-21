@@ -42,6 +42,8 @@ Treasury funding, guarantees, tax expenditures and financial subsidies require s
 
 ## 4. What does the 2027 budget imply for the impulse?
 
+The approved budget combines the consumption-tax transition with the November and December fiscal packages. [The first detailed budget read](BUDGET_2027_FIRST_READ.md) maps the measures to revenue and spending lines, separates the compliance balance from the integral balance, and discusses the proposed tax-transition delay.
+
 Congress approved a R$43.80bn primary surplus on 17 December. The target-compliance measure rises to R$108.50bn after authorized exclusions. Our November internal forecast, prepared before the final congressional text, showed a R$72.67bn deficit. The integral balance gap is R$116.47bn.
 
 Using the same 2026 starting balance of −0.30% of GDP and the same 2027 GDP denominator gives the following comparisons.
