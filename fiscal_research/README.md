@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Impulso fiscal e crédito](INTEGRATED_IMPULSE.md) reúne o gráfico, os parâmetros e as hipóteses de transmissão.
+
 [Literatura sobre crédito](literature/README.md) e [piloto macro](MACRO_CREDIT.md) documentam a estimação trimestral e suas limitações.
 
 [Histórico dos cenários](HISTORICAL_SCENARIOS.md) reúne as séries e documenta as mudanças de metodologia. Use duas casas decimais na apresentação e preserve a precisão dos dados.
