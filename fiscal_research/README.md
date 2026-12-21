@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Impulso fiscal ampliado](EXTENDED_IMPULSE.md) reúne o orçamento, o ajuste estrutural e cenários de crédito e subsídios, com as lacunas quase fiscais explícitas.
+
 [Impulso fiscal e crédito](INTEGRATED_IMPULSE.md) reúne o gráfico, os parâmetros e as hipóteses de transmissão.
 
 [Literatura sobre crédito](literature/README.md) e [piloto macro](MACRO_CREDIT.md) documentam a estimação trimestral e suas limitações.
