@@ -1,5 +1,7 @@
 # Brazil fiscal research — 2027
 
+[Histórico dos cenários](HISTORICAL_SCENARIOS.md) reúne as séries e documenta as mudanças de metodologia. Use duas casas decimais na apresentação e preserve a precisão dos dados.
+
 [Agregado parafiscal em cenários](PARAFISCAL_AGGREGATE.md) reconcilia o OSU por programa e explicita as hipóteses de transmissão.
 
 [Revisão do impulso fiscal](IMPULSE_REVIEW.md) apresenta a medida ajustada pelo ciclo, a composição e os cenários de crédito separados.

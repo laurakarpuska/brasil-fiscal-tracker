@@ -12,7 +12,7 @@ O [OSU 2025, p. 14](https://www.gov.br/planejamento/pt-br/assuntos/avaliacao-de-
 |---|---:|
 | OSU publicado, 2025 menos 2024 | +29,15 |
 | Mudança de método no comparador de 2024 | −4,99 |
-| CME atribuído pelo MPO, aproximadamente | +20,10 |
+| CME atribuído pelo MPO, aproximadamente | +20,10,00 |
 | Saldo após atribuições conhecidas | +14,04 |
 
 A soma das três parcelas reconcilia a variação publicada. O saldo contém efeitos de carteira, câmbio, perdas, taxas não atribuídas e possíveis decisões de política. As atribuições são aproximadas e não identificam um choque de política. A decomposição usa valores nominais e a variação dos dois níveis relativos ao PIB inclui também o efeito do denominador. A [ponte por programa](results/parafiscal_aggregate/osu_programme_bridge_2025.csv) preserva valores negativos e deixa atribuições de CME ausentes quando desconhecidas.
@@ -32,10 +32,12 @@ Todos os termos monetários são expressos em pontos percentuais do PIB. Os par�
 
 | Cenário 2025 | Orçamento | Crédito | Subsídio residual | Agregado |
 |---|---:|---:|---:|---:|
-| Somente orçamento | 0,016 | 0 | 0 | 0,016 |
-| Crédito sem subsídio adicional | 0,016 | 0,042 | 0 | 0,058 |
-| Ilustrativo | 0,016 | 0,042 | 0,007 | 0,065 |
-| Maior transmissão | 0,016 | 0,168 | 0,110 | 0,294 |
+| Somente orçamento | 0,02 | 0,00 | 0,00 | 0,02 |
+| Crédito sem subsídio adicional | 0,02 | 0,04 | 0,00 | 0,06 |
+| Ilustrativo | 0,02 | 0,04 | 0,01 | 0,07 |
+| Maior transmissão | 0,02 | 0,17 | 0,11 | 0,29 |
+
+Os totais usam valores antes do arredondamento.
 
 No cenário ilustrativo, α=β=θ=γ=q=k=0,5. O cenário de maior transmissão assume todos os coeficientes de transmissão iguais a um e as sobreposições iguais a zero. Esses valores servem para mostrar a dependência das hipóteses.
 

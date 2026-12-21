@@ -22,6 +22,7 @@ jobs:
       - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/build.py
       - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/revised_impulse.py
       - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/parafiscal_aggregate.py
+      - run: OPENBLAS_NUM_THREADS=1 python fiscal_research/scripts/plot_historical_scenarios.py
       - uses: actions/upload-artifact@v4
         with:
           name: fiscal-research-results
