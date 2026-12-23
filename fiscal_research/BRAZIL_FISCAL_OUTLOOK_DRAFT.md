@@ -2,7 +2,7 @@
 
 *23 December 2026 | Working draft*
 
-Brazil’s domestic demand is slowing as restrictive monetary conditions weigh on activity. How much support can the economy still expect from fiscal policy? The answer is difficult to read from the primary balance alone. In 2025, the headline fiscal impulse was close to zero, even as the underlying budget position tightened considerably. Public credit may have offset part of that restraint. Looking into 2027, the gap between the adjustment envisaged in the budget and our own forecast raises a further question about how much fiscal policy will contribute to the slowdown.
+Brazil’s domestic demand is slowing as restrictive monetary conditions weigh on activity. How much support can the economy still expect from fiscal policy? The answer is difficult to read from the primary balance alone. In 2025, the headline fiscal impulse was close to zero, even as the underlying budget position tightened considerably. Public credit may have offset part of that restraint. Preliminary data through October suggest a similarly neutral headline impulse in 2026, although stronger revenues, partly supported by temporary receipts, have offset rising spending. Looking into 2027, the gap between the adjustment envisaged in the budget and our own forecast raises a further question about how much fiscal policy will contribute to the slowdown.
 
 ## 1. What has been the fiscal impulse so far?
 
