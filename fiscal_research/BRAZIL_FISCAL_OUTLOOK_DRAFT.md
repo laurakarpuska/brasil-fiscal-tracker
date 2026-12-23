@@ -68,4 +68,4 @@ The internal primary forecast would raise financing needs by R$116.47bn relative
 
 The historical impulse uses the BCB central-government balance, RTN components and SPE nonrecurring classifications. The 2027 comparisons are conditional changes in observed primary balances. A structural 2027 forecast requires separate cycle, commodity and one-off assumptions. Credit scenarios are expressed in budget-equivalent units and do not forecast GDP growth.
 
-[Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026 precatórios audit](audits/2026_precatorios_cancelados.md) · [2027 budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [Financing plan](https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114)
+[Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026–27 bridge audit](BRIDGE_AUDIT_20261223.md) · [2027 budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [Financing plan](https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114)
