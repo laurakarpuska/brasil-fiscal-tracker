@@ -1,44 +1,60 @@
-# Brazil: How much fiscal tightening is in the 2027 budget?
+# Brazil: Five Questions on the Fiscal Outlook
 
 *23 December 2026 | Working draft*
 
-- Congress approved a 2027 primary surplus of BRL 43.8bn. Our November forecast of a BRL 72.7bn deficit implied a modest fiscal easing, against sizable tightening in the congressional budget.
-- The headline balance gives a similarly incomplete picture of 2025. The fiscal impulse was close to zero, but the decline in nonrecurring revenue masked a tightening of around 0.75% of GDP in our partial structural measure.
-- Through October 2026, the observed impulse remained close to zero. The return of cancelled court-ordered payments supported revenue and could change the sign of the impulse once removed.
-- The outlook now hinges on how much of the budgeted revenue and spending restraint materializes. The gap between our forecast and the congressional balance is equivalent to 0.80% of GDP.
+Brazil’s domestic demand is slowing as restrictive monetary conditions weigh on activity. How much support can the economy still expect from fiscal policy? The answer is difficult to read from the primary balance alone. In 2025, the headline fiscal impulse was close to zero, even as the underlying budget position tightened considerably. Public credit may have offset part of that restraint. Looking into 2027, the gap between the adjustment envisaged in the budget and our own forecast raises a further question about how much fiscal policy will contribute to the slowdown.
 
-Congress’s 2027 budget implies a fiscal tightening of 0.60pp of GDP, compared with a 0.20% easing in our November forecast. Congress raised its revenue estimate relative to the proposal, while the spending savings in the recent fiscal packages depend in part on implementation. Our forecast predates the final budget vote and the BRL 116.5bn gap still needs to be reconciled against the approved revenue and spending schedules.
+## 1. What has been the fiscal impulse so far?
 
-## A closer look at the fiscal impulse
+Brazil’s central-government primary balance changed little in 2025. The BCB measure implies an easing of just 0.07pp of GDP. But the composition of revenue changed considerably. Net nonrecurring receipts, as classified by the SPE, fell from 0.81% of GDP in 2024 to 0.06% in 2025. The government thus recorded a similar balance despite losing a substantial source of temporary revenue.
 
-Brazil’s central-government primary balance changed little in 2025. On the BCB’s measure, the deterioration amounted to 0.07% of GDP. Yet the government collected substantially less in nonrecurring revenue than in 2024. Net nonrecurring receipts, as classified by the SPE, fell from 0.81% to 0.06% of GDP. That decline alone obscures much of the improvement in the recurring balance.
+Adjusting for the cycle, nonrecurring items and selected oil royalties, we estimate a partial structural tightening of 0.75pp of GDP in 2025. The activity correction subtracts 0.06pp and the additional oil correction for about 0.01pp. The fall in nonrecurring revenue explains most of the difference from the headline measure. Across the activity assumptions we test, the partial structural impulse ranges from −0.76pp to −0.65pp. The SPE’s broader estimate shows a tightening of 1.15pp of potential GDP.
 
-After adjusting for activity and selected oil royalties, we estimate a partial structural tightening of 0.75% of GDP in 2025. The activity adjustment subtracts 0.06pp from the observed impulse, and the additional oil correction subtracts about 0.01pp. The largest contribution remains the 0.75pp decline in net nonrecurring revenue. Across the tested activity assumptions, the partial structural impulse ranges from −0.76pp to −0.65pp. The SPE’s broader measure shows 1.15pp of tightening relative to potential GDP, including adjustments for a wider set of commodity revenues. Figure 1 compares the recent budget and credit contributions.
+[Figure 1. Recent fiscal impulse and credit scenarios](results/historical_bars/recent_2022_2025.png)
 
-The composition has shifted again in 2026. Through October, spending added 0.40pp to the rolling-year impulse, while net revenue subtracted 0.48pp. A 0.04pp reconciliation between the Treasury and BCB measures leaves the BCB impulse at −0.04pp. September’s revenue included BRL 12.8bn returned to the Treasury after courts cancelled previously issued payment orders. Removing that receipt from the latest 12-month window would bring the impulse to about +0.05pp, assuming it was fully reflected in the BCB balance. The Treasury’s fifth-bimester report puts the restitution at around BRL 13.6bn. We are still reconciling the two figures and their treatment in the structural series.
+The picture looks different through October 2026. Relative to the preceding 12 months, spending added 0.40pp to the observed impulse and net revenue subtracted 0.48pp. After reconciling the Treasury and BCB measures, the net impulse was −0.04pp. These rolling figures offer a preliminary view of 2026 and do not yet capture the full-year cyclical adjustment.
 
-[Figure 1: Recent fiscal impulse and credit scenarios](results/historical_bars/recent_2022_2025.png)
+September’s receipts included BRL 12.8bn returned to the Treasury after courts cancelled previously issued payment orders. If the full amount entered the BCB balance and there was no corresponding receipt in the comparison window, removing it would bring the rolling impulse to about +0.05pp. The fifth-bimester report cites approximately BRL 13.6bn of restitution. We are still reconciling the amounts and their treatment in the nonrecurring series. The distinction matters when assessing how much of the revenue support will carry into 2027.
 
-## Public credit may offset part of the tightening
+## 2. How much has public credit offset the budgetary restraint?
 
-BNDES disbursements rose from BRL 133.7bn in 2024 to BRL 169.7bn in 2025. The increase was equivalent to 0.19% of GDP. Applying the investment responses of 0.46 and 0.89 reais per real of credit reported in the literature gives illustrative additions of 0.09pp and 0.17pp to the budget impulse. Under the higher response, the partial structural impulse moves from −0.75pp to −0.58pp.
+Total BNDES disbursements rose from BRL 133.7bn in 2024 to BRL 169.7bn in 2025. The increase in the flow relative to GDP was 0.19pp. This channel extends beyond the budget, although the amount disbursed is a poor guide on its own to the additional investment it finances.
 
-The investment estimates accumulate over several periods. Applying them to annual disbursements assumes a timing profile and equal transmission to output for investment and the budget. Gross disbursements may also replace private lending. A separate scenario for residual credit subsidies adds around 0.01pp, with assumptions about policy changes and overlap with lending and budget spending. We keep that contribution outside the main estimate.
+Studies report investment responses of BRL 0.46 and BRL 0.89 per real of credit over several periods. Applying these responses to the annual change in disbursements, and assuming equal output transmission per unit of investment and budget impulse, gives illustrative offsets of 0.09pp and 0.17pp. Under the higher response, the partial structural impulse moves from −0.75pp to −0.58pp. The timing assumption is important, and some public lending may substitute for private credit.
 
-## What drives the 2027 gap?
+The cost of credit subsidies provides another view of public support. It also varies with funding costs and the composition of outstanding loans. Our illustrative residual-subsidy scenario adds about 0.01pp after assumed overlaps with the budget and lending. We keep it separate from the main estimate until the program-level cash flows and policy changes can be reconciled.
 
-The congressional primary surplus of BRL 43.8bn rises to BRL 108.5bn for target compliance after BRL 64.7bn of exclusions. These expenditures still require financing. Using our November forecast of a BRL 41.0bn deficit in 2026 and a common 2027 GDP forecast, the congressional balance implies a 0.60pp tightening. Our November forecast implies 0.20pp of easing, and the IFI’s October forecast implies 0.29pp.
+## 3. What fiscal impulse does the 2027 budget imply?
 
-Congress raised net revenue by BRL 31.5bn relative to the original proposal. Spending and other changes offset BRL 6.3bn of that increase. In our November forecast, the net revenue share falls by 0.57pp of GDP from 2026 to 2027, while the spending share falls by 0.37pp. The resulting 0.20pp easing reflects the balance of those two changes.
+Congress approved a primary surplus of BRL 43.8bn before exclusions. For target compliance, the balance rises to BRL 108.5bn after BRL 64.7bn of exclusions, mainly court-ordered payments. Those expenditures still require financing.
 
-The transition to the new consumption taxes is one source of uncertainty. CBS replaces much of PIS and Cofins, and a delay would preserve some of the existing receipts. Credits, refunds and transfers will determine the net revenue effect. On spending, benefit reviews and reductions in parliamentary amendments depend on execution. Reallocations and the investment fund can also reduce the amount of gross restraint that reaches the primary balance.
+Using our November estimate of a BRL 41.0bn deficit in 2026 and a common 2027 GDP denominator, the congressional balance implies a tightening of 0.60pp of GDP. Our November forecast of a BRL 72.7bn deficit instead implies an easing of 0.20pp. The IFI’s October forecast implies an easing of 0.29pp. These forecasts predate the final congressional vote.
 
-With spending and exclusions unchanged, a BRL 40bn net revenue shortfall would bring the compliance balance to BRL 68.5bn. A BRL 80bn shortfall would bring it to BRL 28.5bn, below the BRL 36.6bn lower tolerance bound. The budget’s structural impulse will also depend on the cycle and on the timing of nonrecurring receipts. Those adjustments remain open.
+| 2027 scenario | Primary balance, BRL bn | Observed impulse, pp of GDP |
+|---|---:|---:|
+| Original proposal | +18.6 | −0.43 |
+| Congress, before exclusions | +43.8 | −0.60 |
+| Internal November forecast | −72.7 | +0.20 |
+| IFI October forecast | −86.1 | +0.29 |
 
-## Financing implications
+Congress raised net revenue by BRL 31.5bn relative to the proposal. Spending and other changes offset BRL 6.3bn of that increase. In our November forecast, net revenue falls by 0.57pp as a share of GDP from 2026 to 2027, while spending falls by 0.37pp. The resulting gap with Congress is BRL 116.5bn. Its allocation across individual revenue and spending lines remains open pending a reconciliation with the approved annexes.
 
-The Treasury’s 2027 financing plan puts net financing needs at BRL 2.17tn. Of BRL 2.07tn in market maturities, BRL 1.18tn is floating-rate debt. The plan envisages a 47–51% floating-rate share at year-end.
+## 4. How does slower growth affect delivery of the adjustment?
 
-Holding other financing flows and cash management fixed, our November primary forecast would raise financing needs by BRL 116.5bn relative to the congressional balance. The financing plan and approved budget use different vintages. Auction absorption by instrument and the Treasury’s liquidity reserve will help show how much room it has to shift the debt mix as maturities come due.
+Weaker domestic demand poses a challenge to revenue collection just as the consumption-tax transition changes the composition of receipts. CBS replaces much of PIS and Cofins. A delay in collection would preserve some receipts from the old taxes, so the net effect depends on credits, refunds, transfers and payment lags. The gross CBS estimate gives little guidance to the revenue at risk.
 
-[Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026–27 bridge audit](BRIDGE_AUDIT_20261223.md) · [Budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [Financing plan](https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114)
+The spending side offers limited immediate flexibility. The recent packages rely in part on benefit reviews and reductions in parliamentary amendments. Their contribution depends on when the measures take effect and on how much of the savings is reallocated, including to the investment fund. Slower revenue growth could also require additional spending restrictions to meet the target.
+
+A simple sensitivity illustrates the scale. Our November forecast puts 2027 net revenue at BRL 2,720.8bn. With unit elasticity and unchanged tax policy, a 1% shortfall in the nominal revenue base would reduce receipts by about BRL 27.2bn, before any spending response. The relevant bases can diverge substantially from nominal GDP, particularly during the tax transition.
+
+The budget has some room to absorb a shortfall. With spending and exclusions fixed, a BRL 40bn net revenue shortfall would reduce the compliance balance to BRL 68.5bn, below the target center of BRL 73.2bn. A BRL 80bn shortfall would bring it to BRL 28.5bn, below the BRL 36.6bn lower bound. These sensitivities show the room available under the target. They do not estimate the revenue loss from a given GDP slowdown. That requires a forecast of the relevant tax bases and the spending response.
+
+## 5. What does this mean for the monetary outlook?
+
+The distinction matters for the pace of disinflation. If the budget delivers the projected restraint, fiscal policy would reinforce the effect of restrictive monetary conditions on domestic demand. If the primary balance evolves in line with our November forecast, the accounting impulse would instead turn mildly expansionary. The effect on demand would depend on which taxes and expenditures drive the difference and on the evolution of public credit.
+
+There is also a financing channel. A shortfall that markets expect to persist could raise risk premia and put pressure on the real, complicating the inflation outlook even as domestic demand slows. Conversely, durable measures that improve the fiscal path could ease those pressures. The BCB has kept the Selic at 13.75% amid weakening activity and elevated inflation expectations.
+
+Our fiscal estimates do not identify a corresponding change in the Selic path. The key questions for that assessment are how much of the budget adjustment reaches domestic demand and whether investors see the improvement in the primary balance as lasting. The structural impulse for 2027 remains to be estimated as the revenue and spending profiles become clearer.
+
+[Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026–27 bridge audit](BRIDGE_AUDIT_20261223.md) · [Budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [BCB December monetary policy report](https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf)
