@@ -55,6 +55,8 @@ The distinction matters for the pace of disinflation. If the budget delivers the
 
 There is also a financing channel. A shortfall that markets expect to persist could raise risk premia and put pressure on the real, complicating the inflation outlook even as domestic demand slows. Conversely, durable measures that improve the fiscal path could ease those pressures. The BCB has kept the Selic at 13.75% amid weakening activity and elevated inflation expectations.
 
+Debt composition also shapes who bears interest rate risk. Selic-linked debt reprices quickly for the Treasury, while longer-duration bonds expose their holders to changes in market yields. The 2027 financing plan points to concentrated LFT maturities and scope for a gradual shift in issuance. The effect on bank lending depends on the duration banks retain after hedging and on whether capital constraints bind. We have not estimated this channel for Brazil. [Research background and measurement plan](DEBT_DURATION_TRANSMISSION.md).
+
 Our fiscal estimates do not identify a corresponding change in the Selic path. The key questions for that assessment are how much of the budget adjustment reaches domestic demand and whether investors see the improvement in the primary balance as lasting. The structural impulse for 2027 remains to be estimated as the revenue and spending profiles become clearer.
 
 [Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026–27 bridge audit](BRIDGE_AUDIT_20261223.md) · [Budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [BCB December monetary policy report](https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf)
