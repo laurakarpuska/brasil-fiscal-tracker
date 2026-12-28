@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="360" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
+<title id="title">Fiscal impulse decomposition, 2023–25</title>
+<desc id="desc">Diverging stacked bars show the observed impulse and three adjustments. Diamonds show their sum.</desc>
+<rect width="940" height="360" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#223344">
+<text x="24" y="29" font-size="19" font-weight="bold">Fiscal impulse and its components</text>
+<text x="24" y="50" font-size="13">Central government, percentage points of GDP</text>
+<line x1="187.86" y1="69" x2="187.86" y2="261" stroke="#e1e7ec" stroke-width="1"/>
+<text x="187.86" y="279" text-anchor="middle" font-size="12">-3</text>
+<line x1="273.57" y1="69" x2="273.57" y2="261" stroke="#e1e7ec" stroke-width="1"/>
+<text x="273.57" y="279" text-anchor="middle" font-size="12">-2</text>
+<line x1="359.29" y1="69" x2="359.29" y2="261" stroke="#e1e7ec" stroke-width="1"/>
+<text x="359.29" y="279" text-anchor="middle" font-size="12">-1</text>
+<line x1="445.00" y1="69" x2="445.00" y2="261" stroke="#536575" stroke-width="2"/>
+<text x="445.00" y="279" text-anchor="middle" font-size="12">+0</text>
+<line x1="530.71" y1="69" x2="530.71" y2="261" stroke="#e1e7ec" stroke-width="1"/>
+<text x="530.71" y="279" text-anchor="middle" font-size="12">+1</text>
+<line x1="616.43" y1="69" x2="616.43" y2="261" stroke="#e1e7ec" stroke-width="1"/>
+<text x="616.43" y="279" text-anchor="middle" font-size="12">+2</text>
+<line x1="702.14" y1="69" x2="702.14" y2="261" stroke="#e1e7ec" stroke-width="1"/>
+<text x="702.14" y="279" text-anchor="middle" font-size="12">+3</text>
+<text x="822" y="76" font-size="12" font-weight="bold">Partial total</text>
+<text x="25" y="110" font-size="16" font-weight="bold">2023</text>
+<rect x="445.00" y="92" width="253.92" height="26" fill="#306c9e"/>
+<rect x="698.92" y="92" width="4.50" height="26" fill="#51a58a"/>
+<rect x="442.75" y="92" width="2.25" height="26" fill="#c88b39"/>
+<rect x="329.55" y="92" width="113.19" height="26" fill="#9169aa"/>
+<path d="M 587.98 97 l 8 8 -8 8 -8 -8 Z" fill="#172c40" stroke="white" stroke-width="1.5"/>
+<text x="822" y="110" font-size="15" font-weight="bold">+1.67</text>
+<text x="25" y="175" font-size="16" font-weight="bold">2024</text>
+<rect x="270.81" y="157" width="174.19" height="26" fill="#306c9e"/>
+<rect x="269.91" y="157" width="0.91" height="26" fill="#51a58a"/>
+<rect x="269.57" y="157" width="0.33" height="26" fill="#c88b39"/>
+<rect x="445.00" y="157" width="108.00" height="26" fill="#9169aa"/>
+<path d="M 377.57 162 l 8 8 -8 8 -8 -8 Z" fill="#172c40" stroke="white" stroke-width="1.5"/>
+<text x="822" y="175" font-size="15" font-weight="bold">-0.79</text>
+<text x="25" y="240" font-size="16" font-weight="bold">2025</text>
+<rect x="445.00" y="222" width="6.24" height="26" fill="#306c9e"/>
+<rect x="440.17" y="222" width="4.83" height="26" fill="#51a58a"/>
+<rect x="439.19" y="222" width="0.99" height="26" fill="#c88b39"/>
+<rect x="374.90" y="222" width="64.29" height="26" fill="#9169aa"/>
+<path d="M 381.14 227 l 8 8 -8 8 -8 -8 Z" fill="#172c40" stroke="white" stroke-width="1.5"/>
+<text x="822" y="240" font-size="15" font-weight="bold">-0.75</text>
+<rect x="25" y="306" width="14" height="14" fill="#306c9e"/><text x="45" y="318" font-size="13">Observed</text>
+<rect x="215" y="306" width="14" height="14" fill="#51a58a"/><text x="235" y="318" font-size="13">Activity</text>
+<rect x="405" y="306" width="14" height="14" fill="#c88b39"/><text x="425" y="318" font-size="13">Selected oil</text>
+<rect x="595" y="306" width="14" height="14" fill="#9169aa"/><text x="615" y="318" font-size="13">Nonrecurring</text>
+<path d="M 786 305 l 7 7 -7 7 -7 -7 Z" fill="#172c40"/><text x="801" y="318" font-size="13">Total</text>
+<text x="25" y="346" font-size="11">Positive values indicate easing. Components use actual GDP and may be small at this scale.</text></g></svg>

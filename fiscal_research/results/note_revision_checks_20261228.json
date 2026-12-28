@@ -1,0 +1,15 @@
+{
+  "stabilizing_primary_pct_gdp": [
+    5.072887084827966,
+    5.298201276939934
+  ],
+  "gap_to_projected_primary_pp": [
+    5.672887084827965,
+    5.8982012769399335
+  ],
+  "sensitivity_range_pct_gdp": [
+    3.4604855803791725,
+    6.9433554273528975
+  ],
+  "historical_bridges_checked": 3
+}

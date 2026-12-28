@@ -1,0 +1,12 @@
+{
+  "opening_debt_ratio": 0.84,
+  "consolidated_primary_ratio": -0.006,
+  "other_debt_flows_ratio": 0,
+  "cost_shift": 0.01,
+  "growth_shift": 0.01,
+  "sources": {
+    "baseline": "siga_short_term/data/annual_forecasts/2026-11-30/bcb_survey.md",
+    "model": "primario_e_divida/data/inputs/assumptions.csv, 2027 row",
+    "ipea": "https://www.ipea.gov.br/cartadeconjuntura/index.php/2026/12/estimativa-preliminar-do-resultado-primario-do-governo-central-em-novembro-de-2026/"
+  }
+}
