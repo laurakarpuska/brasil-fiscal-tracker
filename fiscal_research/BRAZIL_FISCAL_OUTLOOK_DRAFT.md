@@ -1,6 +1,6 @@
 # Brazil: Five Questions on the Fiscal Outlook
 
-*23 December 2026 | Working draft*
+*28 December 2026 | Working draft*
 
 Brazil’s domestic demand is slowing as restrictive monetary conditions weigh on activity. How much support can the economy still expect from fiscal policy? The answer is difficult to read from the primary balance alone. In 2025, the headline fiscal impulse was close to zero, even as the underlying budget position tightened considerably. Public credit may have offset part of that restraint. Preliminary data through October suggest a similarly neutral headline impulse in 2026, although stronger revenues, partly supported by temporary receipts, have offset rising spending. Looking into 2027, the gap between the adjustment envisaged in the budget and our own forecast raises a further question about how much fiscal policy will contribute to the slowdown.
 
@@ -24,22 +24,26 @@ Studies report investment responses of BRL 0.46 and BRL 0.89 per real of credit 
 
 The cost of credit subsidies provides another view of public support. It also varies with funding costs and the composition of outstanding loans. Our illustrative residual-subsidy scenario adds about 0.01pp after assumed overlaps with the budget and lending. We keep it separate from the main estimate until the program-level cash flows and policy changes can be reconciled.
 
-## 3. What fiscal impulse does the 2027 budget imply?
+## 3. How much adjustment would stabilize debt?
 
-Congress approved a primary surplus of BRL 43.8bn before exclusions. For target compliance, the balance rises to BRL 108.5bn after BRL 64.7bn of exclusions, mainly court-ordered payments. Those expenditures still require financing.
+In the archived debt exercises, stabilizing the debt ratio in 2027 requires a primary surplus of 4.98–5.20% of GDP. The calculations start from projected end-2026 gross debt of 82.5% of GDP and assume nominal GDP growth of 6.34%. The effective nominal funding cost is 12.76% in the curve-based model and 13.05% in the constant-cost model. Other debt-creating flows are set to zero.
 
-Using our November estimate of a BRL 41.0bn deficit in 2026 and a common 2027 GDP denominator, the congressional balance implies a tightening of 0.60pp of GDP. Our November forecast of a BRL 72.7bn deficit instead implies an easing of 0.20pp. The IFI’s October forecast implies an easing of 0.29pp. These forecasts predate the final congressional vote.
+A one-percentage-point change in either growth or financing costs materially changes the required surplus. Across the combined sensitivity grid, the stabilizing primary ranges from 3.40% to 6.82% of GDP. A constant primary surplus sufficient to return debt to 82.5% of GDP by 2030 is 5.39% in the constant-cost model and 5.70% in the curve model. These exercises use a broader public-sector primary bridge and older assumptions. They provide a benchmark for the budget comparison.
+
+## 4. How much adjustment does the 2027 budget deliver?
+
+The congressional autógrafo reports a primary surplus of BRL 40.6bn and a balance of BRL 108.5bn for target compliance after BRL 67.9bn of exclusions. The previous working figures were BRL 43.8bn and BRL 64.7bn. Excluded spending still requires financing.
+
+Using our November estimate of a BRL 41.0bn deficit in 2026 and a common 2027 GDP denominator, the congressional balance implies a tightening of 0.58pp of GDP. Our November forecast of a BRL 72.7bn deficit instead implies an easing of 0.20pp. The IFI’s October forecast implies an easing of 0.29pp. These forecasts predate the final congressional vote.
 
 | 2027 scenario | Primary balance, BRL bn | Observed impulse, pp of GDP |
 |---|---:|---:|
 | Original proposal | +18.6 | −0.43 |
-| Congress, before exclusions | +43.8 | −0.60 |
+| Congress autógrafo, integral | +40.6 | −0.58 |
 | Internal November forecast | −72.7 | +0.20 |
 | IFI October forecast | −86.1 | +0.29 |
 
-Congress raised net revenue by BRL 31.5bn relative to the proposal. Spending and other changes offset BRL 6.3bn of that increase. In our November forecast, net revenue falls by 0.57pp as a share of GDP from 2026 to 2027, while spending falls by 0.37pp. The resulting gap with Congress is BRL 116.5bn. Its allocation across individual revenue and spending lines remains open pending a reconciliation with the approved annexes.
-
-## 4. How does slower growth affect delivery of the adjustment?
+The autógrafo reports net primary revenue of BRL 2,898.8bn and net primary spending of BRL 2,835.6bn, with BRL 22.6bn in other adjustments. Relative to our November figures, the aggregate differences are +BRL 178.0bn in revenue, −BRL 42.1bn from spending and −BRL 22.6bn in other adjustments. They sum to the BRL 113.3bn gap in the primary balance. This arithmetic comparison remains provisional because our spending estimate is residual and the cash and accrual treatment needs reconciliation. In our forecast, net revenue falls by 0.57pp as a share of GDP from 2026 to 2027, while spending falls by 0.37pp.
 
 Weaker domestic demand poses a challenge to revenue collection just as the consumption-tax transition changes the composition of receipts. CBS replaces much of PIS and Cofins. A delay in collection would preserve some receipts from the old taxes, so the net effect depends on credits, refunds, transfers and payment lags. The gross CBS estimate gives little guidance to the revenue at risk.
 
@@ -49,14 +53,14 @@ A simple sensitivity illustrates the scale. Our November forecast puts 2027 net 
 
 The budget has some room to absorb a shortfall. With spending and exclusions fixed, a BRL 40bn net revenue shortfall would reduce the compliance balance to BRL 68.5bn, below the target center of BRL 73.2bn. A BRL 80bn shortfall would bring it to BRL 28.5bn, below the BRL 36.6bn lower bound. These sensitivities show the room available under the target. They do not estimate the revenue loss from a given GDP slowdown. That requires a forecast of the relevant tax bases and the spending response.
 
-## 5. What does this mean for the monetary outlook?
+## 5. What does this imply for market financing?
 
 The distinction matters for the pace of disinflation. If the budget delivers the projected restraint, fiscal policy would reinforce the effect of restrictive monetary conditions on domestic demand. If the primary balance evolves in line with our November forecast, the accounting impulse would instead turn mildly expansionary. The effect on demand would depend on which taxes and expenditures drive the difference and on the evolution of public credit.
 
 There is also a financing channel. A shortfall that markets expect to persist could raise risk premia and put pressure on the real, complicating the inflation outlook even as domestic demand slows. Conversely, durable measures that improve the fiscal path could ease those pressures. The BCB has kept the Selic at 13.75% amid weakening activity and elevated inflation expectations.
 
-Debt composition also shapes who bears interest rate risk. Selic-linked debt reprices quickly for the Treasury, while longer-duration bonds expose their holders to changes in market yields. The 2027 financing plan points to concentrated LFT maturities and scope for a gradual shift in issuance. The effect on bank lending depends on the duration banks retain after hedging and on whether capital constraints bind. We have not estimated this channel for Brazil. [Research background and measurement plan](DEBT_DURATION_TRANSMISSION.md).
+The Treasury’s 2027 financing plan puts net financing needs at about BRL 2.17tn. Around BRL 1.18tn of LFTs mature during the year, creating scope to shift issuance toward fixed-rate and inflation-linked bonds. The plan targets a 47–51% floating-rate share and reports 6.6 months of liquidity coverage. Holding other flows fixed, our November primary forecast adds BRL 113.3bn to financing needs relative to the autógrafo. The primary balance embedded in the PAF remains unverified, so this difference does not establish a revised official financing total. Debt composition also shapes who bears interest rate risk. Selic-linked debt reprices quickly for the Treasury, while longer-duration bonds expose their holders to changes in market yields. The effect on bank lending depends on the duration banks retain after hedging and on whether capital constraints bind. We have not estimated this channel for Brazil. [Research background and measurement plan](DEBT_DURATION_TRANSMISSION.md).
 
 Our fiscal estimates do not identify a corresponding change in the Selic path. The key questions for that assessment are how much of the budget adjustment reaches domestic demand and whether investors see the improvement in the primary balance as lasting. The structural impulse for 2027 remains to be estimated as the revenue and spending profiles become clearer.
 
-[Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026–27 bridge audit](BRIDGE_AUDIT_20261223.md) · [Budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [BCB December monetary policy report](https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf)
+[Numerical audit](NOTE_CALCULATIONS_20261228.md) · [Methodology](NOTE_METHODOLOGY_REVIEW.md) · [2026–27 bridge audit](BRIDGE_AUDIT_20261223.md) · [Budget detail](BUDGET_2027_FIRST_READ.md) · [Credit scenarios](INTEGRATED_IMPULSE.md) · [BCB December monetary policy report](https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf)

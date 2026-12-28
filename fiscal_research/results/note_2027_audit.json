@@ -1,0 +1,439 @@
+{
+  "units": "BRL bn, percent of GDP, or percentage points as named",
+  "q1": {
+    "observed_2026_oct_rolling_pp": -0.04410679454343444,
+    "court_return_sensitivity": [
+      {
+        "returned_brl_bn": 12.8,
+        "conditional_impulse_pp": 0.0504885338840078
+      },
+      {
+        "returned_brl_bn": 13.6,
+        "conditional_impulse_pp": 0.05640074191072293
+      }
+    ]
+  },
+  "q2": {
+    "observed_2025_pp": 0.07274519801624851,
+    "cycle_adjusted_2025_pp": 0.016432298744932017,
+    "partial_structural_2025_pp": -0.7450888167716343,
+    "credit_addons_pp": [
+      0.08695178002962904,
+      0.1682327917964562
+    ],
+    "partial_structural_plus_credit_pp": [
+      -0.6581370367420053,
+      -0.5768560249751781
+    ],
+    "residual_subsidy_scenario_pp": 0.0068463741783520255,
+    "conditional_2027_cycle_grid": [
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": -0.01,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.05297909590647082
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": -0.01,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.015659473686620323
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": -0.01,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": -0.021887809101263894
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": 0,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.20455566445117307
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": 0,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.20569973503078592
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": 0,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": 0.20684609604122547
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": 0.01,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.3549244579890051
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": 0.01,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.39384906418022214
+      },
+      {
+        "gap_2026_log": -0.01,
+        "gap_change": 0.01,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": 0.43285159748496543
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": -0.01,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.049633401514519976
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": -0.01,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.011852865902915843
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": -0.01,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": -0.026003306391387926
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": 0,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.20000219505235203
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": 0,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.20000219505235203
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": 0,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": 0.20000219505235203
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": 0.01,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.34917283723742476
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": 0.01,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.38627940709676983
+      },
+      {
+        "gap_2026_log": 0,
+        "gap_change": 0.01,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": 0.4233118379800871
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": -0.01,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.046314365900414906
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": -0.01,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.008084134499506485
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": -0.01,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": -0.030069712848116686
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": 0,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.19548500808548763
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": 0,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.19436134654392428
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": 0,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": 0.19323993007961837
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": 0.01,
+        "elasticity": 0.8,
+        "conditional_capb_impulse_pp": 0.34346704588982
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": 0.01,
+        "elasticity": 1,
+        "conditional_capb_impulse_pp": 0.37878506935976153
+      },
+      {
+        "gap_2026_log": 0.01,
+        "gap_change": 0.01,
+        "elasticity": 1.2,
+        "conditional_capb_impulse_pp": 0.41388587146581124
+      }
+    ],
+    "structural_2026_2027": null
+  },
+  "q3": {
+    "opening_debt_pct": 82.5,
+    "stabilization_grid": [
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1204576043392689,
+        "nominal_growth": 0.053385795084546,
+        "stabilizing_primary_pct": 5.252989255537205
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1204576043392689,
+        "nominal_growth": 0.063385795084546,
+        "stabilizing_primary_pct": 4.427766747759025
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1204576043392689,
+        "nominal_growth": 0.073385795084546,
+        "stabilizing_primary_pct": 3.617920305353727
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1304576043392689,
+        "nominal_growth": 0.053385795084546,
+        "stabilizing_primary_pct": 6.036178096557962
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1304576043392689,
+        "nominal_growth": 0.063385795084546,
+        "stabilizing_primary_pct": 5.203590539851721
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1304576043392689,
+        "nominal_growth": 0.073385795084546,
+        "stabilizing_primary_pct": 4.386516278747443
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1404576043392689,
+        "nominal_growth": 0.053385795084546,
+        "stabilizing_primary_pct": 6.819366937578739
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1404576043392689,
+        "nominal_growth": 0.063385795084546,
+        "stabilizing_primary_pct": 5.979414331944416
+      },
+      {
+        "model": "constant_cost",
+        "nominal_cost": 0.1404576043392689,
+        "nominal_growth": 0.073385795084546,
+        "stabilizing_primary_pct": 5.155112252141177
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.11760527206161638,
+        "nominal_growth": 0.053385795084546,
+        "stabilizing_primary_pct": 5.029597774463132
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.11760527206161638,
+        "nominal_growth": 0.063385795084546,
+        "stabilizing_primary_pct": 4.206476023363342
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.11760527206161638,
+        "nominal_growth": 0.073385795084546,
+        "stabilizing_primary_pct": 3.3986911950152585
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.12760527206161637,
+        "nominal_growth": 0.053385795084546,
+        "stabilizing_primary_pct": 5.812786615483889
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.12760527206161637,
+        "nominal_growth": 0.063385795084546,
+        "stabilizing_primary_pct": 4.982299815456037
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.12760527206161637,
+        "nominal_growth": 0.073385795084546,
+        "stabilizing_primary_pct": 4.167287168408975
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.13760527206161638,
+        "nominal_growth": 0.053385795084546,
+        "stabilizing_primary_pct": 6.595975456504647
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.13760527206161638,
+        "nominal_growth": 0.063385795084546,
+        "stabilizing_primary_pct": 5.758123607548733
+      },
+      {
+        "model": "curve",
+        "nominal_cost": 0.13760527206161638,
+        "nominal_growth": 0.073385795084546,
+        "stabilizing_primary_pct": 4.935883141802709
+      }
+    ],
+    "constant_primary_to_2030_opening_ratio": [
+      {
+        "model": "constant_cost",
+        "primary_pct": 5.386505294362923
+      },
+      {
+        "model": "curve_maturities",
+        "primary_pct": 5.696166191677535
+      },
+      {
+        "model": "stochastic",
+        "primary_pct": 5.7785622062682345
+      }
+    ]
+  },
+  "q4": {
+    "internal_raw_impulse_pp": 0.20000219505235203,
+    "internal_revenue_contribution_pp": 0.5669099757962454,
+    "internal_spending_contribution_pp": -0.3669077807438942,
+    "scenarios": [
+      {
+        "scenario": "PLOA",
+        "primary_brl_bn": 18.6,
+        "primary_pct_common_gdp": 0.12798106430704448,
+        "raw_impulse_pp": -0.4279788692546924,
+        "gap_to_autografo_brl_bn": -22.0
+      },
+      {
+        "scenario": "IFI",
+        "primary_brl_bn": -86.1,
+        "primary_pct_common_gdp": -0.5924284750987381,
+        "raw_impulse_pp": 0.29243067015109014,
+        "gap_to_autografo_brl_bn": -126.69999999999999
+      },
+      {
+        "scenario": "Internal",
+        "primary_brl_bn": -72.667,
+        "primary_pct_common_gdp": -0.5,
+        "raw_impulse_pp": 0.20000219505235203,
+        "gap_to_autografo_brl_bn": -113.267
+      },
+      {
+        "scenario": "Congress_previous",
+        "primary_brl_bn": 43.8,
+        "primary_pct_common_gdp": 0.3013747643359434,
+        "raw_impulse_pp": -0.6013725692835914,
+        "gap_to_autografo_brl_bn": 3.1999999999999957
+      },
+      {
+        "scenario": "Autografo",
+        "primary_brl_bn": 40.6,
+        "primary_pct_common_gdp": 0.2793565167132261,
+        "raw_impulse_pp": -0.5793543216608741,
+        "gap_to_autografo_brl_bn": 0.0
+      }
+    ],
+    "provisional_aggregate_bridge_autografo_minus_internal": {
+      "net_revenue_difference_brl_bn": 178.0,
+      "spending_difference_brl_bn": -42.13299999999981,
+      "autografo_other_adjustments_brl_bn": -22.6,
+      "status": "Arithmetic comparison only; internal spending is residual and cash/accrual mapping is unverified."
+    },
+    "revenue_shortfalls_fixed_spending_exclusions": [
+      {
+        "revenue_shortfall_brl_bn": 0,
+        "integral_primary_brl_bn": 40.6,
+        "compliance_primary_brl_bn": 108.5,
+        "margin_to_center_brl_bn": 35.28,
+        "margin_to_lower_band_brl_bn": 71.89
+      },
+      {
+        "revenue_shortfall_brl_bn": 20,
+        "integral_primary_brl_bn": 20.6,
+        "compliance_primary_brl_bn": 88.5,
+        "margin_to_center_brl_bn": 15.280000000000001,
+        "margin_to_lower_band_brl_bn": 51.89
+      },
+      {
+        "revenue_shortfall_brl_bn": 40,
+        "integral_primary_brl_bn": 0.6000000000000014,
+        "compliance_primary_brl_bn": 68.5,
+        "margin_to_center_brl_bn": -4.719999999999999,
+        "margin_to_lower_band_brl_bn": 31.89
+      },
+      {
+        "revenue_shortfall_brl_bn": 60,
+        "integral_primary_brl_bn": -19.4,
+        "compliance_primary_brl_bn": 48.5,
+        "margin_to_center_brl_bn": -24.72,
+        "margin_to_lower_band_brl_bn": 11.89
+      },
+      {
+        "revenue_shortfall_brl_bn": 80,
+        "integral_primary_brl_bn": -39.4,
+        "compliance_primary_brl_bn": 28.5,
+        "margin_to_center_brl_bn": -44.72,
+        "margin_to_lower_band_brl_bn": -8.11
+      }
+    ],
+    "autografo_minus_internal_brl_bn": 113.267
+  },
+  "q5": {
+    "official_net_financing_rounded_brl_bn": 2171,
+    "official_primary_anchor": null,
+    "conditional_financing": [
+      {
+        "scenario": "PLOA",
+        "primary_brl_bn": 18.6,
+        "extra_need_vs_autografo_brl_bn": 22.0,
+        "illustrative_need_if_paf_uses_autografo_brl_bn": 2193.0
+      },
+      {
+        "scenario": "IFI",
+        "primary_brl_bn": -86.1,
+        "extra_need_vs_autografo_brl_bn": 126.69999999999999,
+        "illustrative_need_if_paf_uses_autografo_brl_bn": 2297.7
+      },
+      {
+        "scenario": "Internal",
+        "primary_brl_bn": -72.667,
+        "extra_need_vs_autografo_brl_bn": 113.267,
+        "illustrative_need_if_paf_uses_autografo_brl_bn": 2284.267
+      },
+      {
+        "scenario": "Autografo",
+        "primary_brl_bn": 40.6,
+        "extra_need_vs_autografo_brl_bn": 0.0,
+        "illustrative_need_if_paf_uses_autografo_brl_bn": 2171.0
+      }
+    ],
+    "actual_market_issuance_forecast": null
+  }
+}

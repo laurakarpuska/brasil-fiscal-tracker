@@ -1,0 +1,71 @@
+{
+  "autografo": {
+    "primary": 40.6,
+    "exclusions": 67.9,
+    "compliance_primary": 108.5,
+    "target": 73.22,
+    "tolerance": 36.61,
+    "net_revenue": 2898.8,
+    "net_spending": 2835.6,
+    "budget_primary": 63.1,
+    "other_adjustments": 22.6,
+    "source": "https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/Raio_X_do_Orcamento_2027__Autgrafo_final.pdf",
+    "location": "Page 1, Resultado Fiscal do Governo Central, December 2026 autografo"
+  },
+  "previous_congress": {
+    "primary": 43.8,
+    "exclusions": 64.7,
+    "compliance_primary": 108.5,
+    "source": "fiscal_research/data/budget_2027_anchors.csv and scenarios_2027.csv",
+    "location": "Previous working vintage, retained for reconciliation"
+  },
+  "paf_2027": {
+    "net_financing_rounded": 2171,
+    "domestic_market_maturities_rounded": 2047,
+    "lft_maturities_approx": 1177,
+    "floating_share_low_pct": 47,
+    "floating_share_high_pct": 51,
+    "liquidity_months": 6.6,
+    "source": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027",
+    "publication": "2026-12-18",
+    "document": "https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114",
+    "primary_assumption": null,
+    "note": "Press release rounds financing and domestic maturities. LFT amount and share targets are approximate working figures from the December 2026 financing discussion. The primary balance implicit in PAF is unverified.",
+    "share_source": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/18/tesouro-preve-que-divida-publica-federal-crescera-a-ate-r115-tri-em-2027.htm"
+  },
+  "debt_opening_ratio": 0.825,
+  "debt_opening_source": "primario_e_divida/docs/metodologia.md, archived IFI projection, not observed end-2026 debt",
+  "debt_other_flows": 0,
+  "sensitivity_cost_shift": [
+    -0.01,
+    0,
+    0.01
+  ],
+  "sensitivity_growth_shift": [
+    -0.01,
+    0,
+    0.01
+  ],
+  "cycle_gap_2026_log": [
+    -0.01,
+    0,
+    0.01
+  ],
+  "cycle_gap_change": [
+    -0.01,
+    0,
+    0.01
+  ],
+  "revenue_elasticities": [
+    0.8,
+    1,
+    1.2
+  ],
+  "shortfalls_brl_bn": [
+    0,
+    20,
+    40,
+    60,
+    80
+  ]
+}
