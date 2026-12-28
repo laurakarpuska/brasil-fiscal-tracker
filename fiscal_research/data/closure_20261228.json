@@ -1,0 +1,41 @@
+{
+  "history_2025": {
+    "gdp": 12817.533,
+    "net_revenue_pct": 18.198161076952076,
+    "primary_pct": -0.45786587793454475,
+    "gap_log_pct": 0.22384308889742474,
+    "nonrec_pct": 0.06,
+    "selected_royalties_bn": 7.30147953569,
+    "brent": 69.14,
+    "brent_reference": 75.352
+  },
+  "gap_2026_quarters_pct": [0.5, 0.4, 0.4, 0.1],
+  "gap_endpoint_2028q2_pct": -0.6,
+  "brent_history": [70.86, 100.93, 82.49, 80.52, 69.14],
+  "brent_scenarios": {"year_ahead_illustration": [89, 63], "flat_2025": [69.14, 69.14]},
+  "court_return_bn": [0, 12.8, 13.6],
+  "gap_shift_2026_pp": [-0.25, 0, 0.25],
+  "gap_change_shift_2027_pp": [-0.5, 0, 0.5],
+  "elasticities": [0.8, 1, 1.2],
+  "sources": {
+    "history": "fiscal_research/results/historical.csv and results/conservative_adjustments/oil_sensitivity.csv, 2025 row, 5-year reference and unit elasticity",
+    "gaps_2026q1_q2": "https://bcb.gov.br/content/ri/relatorioinflacao/202606/rpm202606p.pdf",
+    "gaps_2026q3_q4_2028q2": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+    "brent_history": "https://www.eia.gov/dnav/pet/hist/leafhandler.ashx?f=a&n=pet&s=rbrte",
+    "brent_scenario": "Approximate Year Ahead discussion values, used as illustrative assumptions with fixed exchange rate and volumes",
+    "court_return": "NOTE_CALCULATIONS_20261228.md, Q1, Treasury disclosures; BCB treatment unverified",
+    "budget_ploa": "https://legis.senado.gov.br/sdleg-getter/documento/download/da015235-6761-4f5b-8756-7cad94ef61f2?disposition=inline&ts=1793979116479",
+    "budget_autografo": "https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/Raio_X_do_Orcamento_2027__Autgrafo_final.pdf",
+    "revenue_revision": "https://www25.senado.leg.br/documents/150599582/159576996/Relat%C3%93rio%2Bda%2Batualiza%C3%87%C3%83o%2Bda%2BReceita.pdf/904314d8-26db-49c1-bc76-755c963430e5",
+    "paf": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56587_1792888/PAF%202027.pdf"
+  },
+  "ploa": {"revenue": 2866.9, "spending": 2826.0, "adjustments": 22.2, "primary": 18.6, "rgps": 1218.7, "personnel": 475.2, "other_mandatory": 848.9, "discretionary": 283.2},
+  "autografo": {"revenue": 2898.8, "spending": 2835.6, "adjustments": 22.6, "primary": 40.6, "rgps": 1198.4, "personnel": 473.7, "other_mandatory": 863.1, "discretionary": 300.5},
+  "revenue_revisions": {
+    "first_gross": 37.1368, "first_net": 17.6914,
+    "first_royalties_gross": 38.4718,
+    "second_gross": 15.075, "second_transfers": 1.25, "second_net": 13.825,
+    "second_ir": 2.5, "second_csll": 4.0, "second_other_administered": 8.575
+  },
+  "paf": {"debt_maturities": 2205.9, "guarantees": 2.0, "other_expenses": 415.6, "resources": 452.3, "net_need": 2171.2, "domestic_market": 2047.0, "external": 27.6, "bcb_charges": 131.3, "floating_maturities": 1176.9}
+}

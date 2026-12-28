@@ -1,5 +1,7 @@
 # Five Questions — numerical audit
 
+This is the earlier audit vintage. The [closure exercises](FISCAL_CLOSURE_20261228.md) supersede its 2026–27 structural scenarios and PAF financing sensitivities. The original outputs remain available for comparison.
+
 As of 28 December 2026. Amounts are R$bn unless noted. A positive impulse denotes expansion. Results and scenario grids are in [the machine-readable output](results/note_2027_audit.json). The script uses archived inputs and the separately recorded [source anchors](data/note_2027_audit_inputs.json).
 
 ## Q1 — Observed impulse
