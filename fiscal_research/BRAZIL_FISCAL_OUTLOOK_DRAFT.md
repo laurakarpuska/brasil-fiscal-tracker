@@ -8,7 +8,11 @@ Brazil’s domestic demand is slowing as restrictive monetary conditions weigh o
 
 Brazil’s central-government primary balance changed little in 2025. The BCB measure implies an easing of just 0.07pp of GDP. But the composition of revenue changed considerably. Net nonrecurring receipts, as classified by the SPE, fell from 0.81% of GDP in 2024 to 0.06% in 2025. The government thus recorded a similar balance despite losing a substantial source of temporary revenue.
 
-Adjusting for the cycle, nonrecurring items and selected oil royalties, we estimate a partial structural tightening of 0.75pp of GDP in 2025. The activity correction subtracts 0.06pp and the additional oil correction for about 0.01pp. The fall in nonrecurring revenue explains most of the difference from the headline measure. Across the activity assumptions we test, the partial structural impulse ranges from −0.76pp to −0.65pp. The SPE’s broader estimate shows a tightening of 1.15pp of potential GDP.
+To distinguish the fiscal stance from movements in the economy, we first adjust the primary balance for the business cycle. We estimate how much revenue is above or below its normal level using the output gap and an assumed revenue elasticity. Spending is treated as acyclical. This adjustment reduces the 2025 impulse by about 0.06pp, leaving a near-neutral impulse of +0.02pp. It still includes temporary receipts that do not arise from the ordinary business cycle.
+
+Our partial structural measure also removes net nonrecurring receipts, using the SPE’s classification, and adjusts selected federal oil royalties for deviations from a reference Brent price. The oil adjustment covers only part of Brazil’s commodity exposure. The decline in net nonrecurring receipts from 0.81% to 0.06% of GDP accounts for roughly 0.75pp of tightening. In other words, the government maintained a similar headline balance even as temporary revenue faded.
+
+Starting from the observed impulse of +0.07pp, the cycle correction contributes about −0.06pp, the selected oil correction about −0.01pp and the change in nonrecurring receipts −0.75pp. Using unrounded inputs, the partial structural impulse is −0.75pp. A negative impulse means the adjusted primary balance improved as a share of GDP. Across the activity assumptions we test, the estimate ranges from −0.76pp to −0.65pp. The SPE’s broader structural estimate shows a tightening of 1.15pp of potential GDP.
 
 [Figure 1. Recent fiscal impulse and credit scenarios](results/historical_bars/recent_2022_2025.png)
 
