@@ -1,0 +1,5 @@
+item,annual_conditional_proxy_brl_bn,observed_through_cutoff_brl_bn,difference_brl_bn,status,scope_note
+Dividends/JCP,32.2,54.368427,22.168427,observed_partial_CGU,IFIs proxy in annual model; total dividend/JCP bookings; not mechanical forecast revision
+Export duty,22.4,22.558599,0.158599,observed_partial_CGU,Includes all CGU export duty receipts; mostly oil; compare to oil tax proxy
+Extraordinary expenditure,55.2,62.5,7.3,reported_minimum,Jan-Nov + Dec fuel; 27 Dec Santander data; annual IFI proxy
+Other atypical taxes,11.0,22.0,,different_definition_RFB_JanNov,"RFB gross corporate atypicals, real Nov prices; prior IFI net tax classification differs; no mechanical substitution"
