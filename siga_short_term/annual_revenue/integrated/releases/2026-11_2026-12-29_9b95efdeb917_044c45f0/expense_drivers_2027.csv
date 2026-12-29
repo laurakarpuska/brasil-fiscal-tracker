@@ -1,0 +1,29 @@
+rubric,base_2026,amount_before_explicit_policy,explicit_policy_or_reallocation,forecast_2027,method
+rgps,1111.501582,1193.70528,0,1193.70528,Ordinary excl judicial and Comprev x weighted min wage/INPC x caseload; judicial calendar ratio; Comprev capped
+personnel,436.857898,457.175181,0,457.175181,Regular payroll inflation x real 0.6%; separate judicial cash
+bpc,139.249018,153.341318,0,153.341318,Minimum wage x observed assistance count proxy; judicial separately
+abono,96.296713,103.544213,0,103.544213,"Min wage; flat eligible payment volume, update schedules"
+extraordinary,66.269958,10.65,0,10.65,2026 fuel-specific scenario subtracted from IFI conditional lifetime expenditure; no extension or other new extraordinary credits
+fundeb,68.085679,72.401344,0,72.401344,23% complement unchanged; nominal GDP as tax-base proxy
+fcdf,5.913177,6.206638,0,6.206638,"RCL growth proxied by net primary receipts, use exact statutory value when available"
+leg_jud,21.803065,22.814727,0,22.814727,Nonpayroll legislative/judicial nominal inflation
+kandir,4.013597,2,0,2,Statutory cap LC239
+judicial_occ,40.622395,33.851996,0,33.851996,10/12 calendar proxy; conditional Fundef advance only if verified and not already in cash calendar
+ordinary_subsidies,23.635987,24.732697,0,24.732697,"Ordinary equalization indexed; Proex ceiling applied as total-action proxy, verify interest-equalization-only perimeter"
+ipi_is_compensation,0.0,31.5,0,31.5,New statutory item; IFI reference explicitly retained pending independent calculation
+other_mandatory,12.880811,13.478481,-5.191973,8.286508,Residual statutory cash less 2026 election-funding nonrecurrence; inflation proxy; validate unusual one-offs individually
+bolsa_familia,160.814993,177.154368,0,177.154368,Annualize post-Oct benefit increase; no second 15.04% increase
+flow_staff,24.144434,25.264735,0,25.264735,Net revenue proxy for health / GDP for education / inflation elsewhere; isolated Desenrola on other
+flow_health,180.561908,189.522883,0,189.522883,Net revenue proxy for health / GDP for education / inflation elsewhere; isolated Desenrola on other
+flow_education,10.068321,10.706509,0,10.706509,Net revenue proxy for health / GDP for education / inflation elsewhere; isolated Desenrola on other
+flow_other,11.335781,11.861762,5,16.861762,Net revenue proxy for health / GDP for education / inflation elsewhere; isolated Desenrola on other
+disc_health,67.099366,70.429391,0,70.429391,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_education,42.401681,45.089346,0,45.089346,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_defense,14.057609,14.709882,0.174688,14.88457,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_transport,15.828377,16.562814,0.196693,16.759507,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_admin,9.382599,9.817952,-1.983406,7.834546,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_science,11.319096,11.844302,0.140658,11.984959,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_security,4.35266,4.554624,0.054089,4.608713,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_assistance,12.004943,12.561972,0.149181,12.711153,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+disc_other,53.749732,56.243719,0.667926,56.911645,Inflation / health revenue / education GDP; explicit cap reoccupation and PEC gross savings allocated as proxy
+unallocated,-1e-06,0,0,0,2026 preliminary data reconciliation not an economic recurring cost

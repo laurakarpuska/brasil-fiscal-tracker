@@ -1,4 +1,7 @@
 # Unified central-government monthly fiscal tracker: 2026–27
+
+**Latest ingestion:** [November 2026 official RTN release](releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/summary.csv) | [Monthly plan](releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/monthly_plan.csv) | [Revision bridge](releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/annual_revision_bridge.csv) | [Analyst-facing wide workbook: build and refresh instructions](presentation/README.md). The frozen pre-release vintage is retained below.
+
 **Vintage 29 Dec 2026. Above-the-line RTN cash, nominal BRL bn.** This is a granular working scenario, not a change to the approved house primary balance. The house reference was -0.6% GDP for 2027 before the latest PEC and -0.4% after it (user confirmation). Neither number is a balancing plug. For 2026 only the numerical earlier tracker reference is archived in the original assumptions; no new house call is inferred.
 
 ## Read the tables

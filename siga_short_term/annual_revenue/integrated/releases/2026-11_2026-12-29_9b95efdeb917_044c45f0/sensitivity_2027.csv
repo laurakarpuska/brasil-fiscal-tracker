@@ -1,0 +1,7 @@
+scenario,net_revenue,expense,primary,primary_pct_gdp,expense_delta_vs_model,note
+bottom_up_working,2733.637358,2780.933988,-47.29663,-0.325434,0.0,Independent working parameters
+IFI_discretionary_cash,2733.637358,2797.520159,-63.882801,-0.439559,16.586171,Replace our discretionary estimate only; no double count of cap measures
+IFI_BPC_cash,2733.637358,2786.09267,-52.455312,-0.360929,5.158682,Replace only BPC
+IFI_RGPS_cash,2733.637358,2784.428709,-50.79135,-0.34948,3.49472,Replace only pensions
+full_ceiling_proxy,2733.637358,2794.78592,-61.148561,-0.420745,13.851931,"Approximate legal cap plus RPF excluded spending; diagnostic, not proof of cash availability"
+house_reference,2733.637358,2791.770958,-58.1336,-0.4,10.83697,"Expense consistent with house call, not model input"

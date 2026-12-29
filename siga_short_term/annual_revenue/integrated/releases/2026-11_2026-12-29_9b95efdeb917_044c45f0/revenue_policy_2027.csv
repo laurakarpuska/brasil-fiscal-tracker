@@ -1,0 +1,15 @@
+measure,target,amount_brl_bn,first_month,last_month,notes
+Temporary oil export duty carryover,other_rfb,3,1,1,IFI Dec; December 2026 exports
+Temporary oil export duty extension,other_rfb,6,2,3,60-day GECEX extension; IFI scenario estimate
+Higher CSLL financial institutions,csll,5,4,12,IFI gross proxy; starts April
+CIDE Digital,other_rfb,2.5,4,12,IFI estimate; litigation risk
+Sistema S collection fee,other_rfb,1.2,1,12,IFI estimate; classified provisionally
+Previously exempt securities,irrf_capital,0.7,1,12,IFI gross estimate; phased ramp not independently modeled
+LC 239 benefit reduction,other_rfb,7.5,1,12,IFI gross; temporary allocation to other RFB until exact tax incidence established
+REIDI limitation,cbs,4.5,2,12,IFI estimate; assumed not included in neutral basket baseline
+Judicial fees,other_nonrfb,3.3,1,12,IFI estimate; litigation and classification risk
+Sports betting prohibition,other_rfb,-4,1,12,IFI scenario; MP expiry risk
+MEI and fertilizer measures,other_rfb,-4.4,1,12,IFI aggregate proxy; allocation provisional
+Revenue sharing of LC239,other_transfer,1.9,1,12,IFI reported amount; positive is deduction
+Revenue sharing of securities,other_transfer,0.3,1,12,IFI gross 0.7 vs net 0.4; positive deduction
+IPI transition transfer reclassification,fpe_fpm_ipi,-38.3,2,12,IFI estimate; separate compensation spending already in prior expense scenario
