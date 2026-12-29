@@ -63,7 +63,9 @@ def prepare(ss, evidence, project, m, feeds, cfg, test, manifest, args):
         p=evidence/name
         a,b=sha(ss/name),sha(p); refresh.append([name,a,b,a==b])
         test('Re-fetch source '+name,a==b,a,b,name,args.as_of,'critical','Identical vintage; if revised, explicit normalization and reconciliation required')
-    rt=sum(feeds['rtn']['AP'][k] for k in feeds['rtn']['AP'] if k.startswith('2026'))/1000
+    official=bool(args.rtn_release)
+    rt=sum(feeds['rtn']['AP'][k] for k in feeds['rtn']['AP'] if k.startswith('2026') and k<='2026-10')/1000
+    nov_div=feeds['rtn']['AP'].get('2026-11',2500)/1000
     cg=read_csv(project/'siga_short_term/data/runs/2026-12-29-december-preliminary/observed_execution.csv')
     get=lambda item,period:next(float(r['amount_brl_bn']) for r in cg if r['item']==item and r['period']==period)
     jan_nov=get('Dividend and JCP','2026 Jan-Nov'); dec=get('Dividend and JCP','2026 Dec through 23'); all_cgu=get('Dividend and JCP','2026 year through Dec 23'); direct=get('Dividend and JCP direct Union lines','2026 year through Dec 23')
@@ -77,18 +79,18 @@ def prepare(ss, evidence, project, m, feeds, cfg, test, manifest, args):
     test('IPEA November primary identity',near(191.9-201.4,-9.5,.11),-9.5,191.9-201.4,meta['ipea_nov.pdf']['url'],'2026-11')
     test('IPEA November spending identity',near(85.1+34.5+30.8+32.1+18.8,201.4,.11),201.4,85.1+34.5+30.8+32.1+18.8,meta['ipea_nov.pdf']['url'],'2026-11')
     test('IPEA detailed estimate versus later RTN published headline',True,-9.06,-9.5,meta['ipea_nov.pdf']['url'],'2026-11','warning','Rounded BRL bn; IPEA earlier estimate does not equal RTN. Revenue 191.9 vs 193.3; expense 201.4 vs 202.4. Do not combine line items without bridge.')
-    mixed=rt+2.5+dec
+    mixed=rt+nov_div+dec
     test('CGU Jan-Nov plus December through 23',near(jan_nov+dec,all_cgu,1e-6),all_cgu,jan_nov+dec,'Pinned CGU extract','2026-12-23')
-    test('Dividend coverage residual threshold',abs(all_cgu-mixed)<.2,0,all_cgu-mixed,'RTN + IPEA + CGU vs all CGU','2026-12-23','warning','BRL bn; 0.2bn tolerance for mixed scope and rounding; not final full-year RTN')
+    test('Dividend coverage residual threshold',abs(all_cgu-mixed)<.2,0,all_cgu-mixed,'RTN + CGU (IPEA only if RTN missing) vs all CGU','2026-12-23','warning','BRL bn; 0.2bn tolerance for mixed scope and rounding; not final full-year RTN')
     own=cfg['scenarios']['2026E Own']; anchor=own['div']-own['divdev']
     extra=15.6*.2902; regular=17.376*.2902 # total second-quarter payout; split into two instalments
     # This is scheduled gross direct Union entitlement, not verified per-payer cash.
     ordinary_dec=regular/2
     bridge=[
       ['RTN Jan–Oct',rt,'Official cash','RTN historical workbook AP'],
-      ['IPEA November',2.5,'Preliminary estimate',meta['ipea_nov.pdf']['url']],
+      ['RTN November' if official else 'IPEA November',nov_div,'Official actual' if official else 'Preliminary estimate','RTN official series' if official else meta['ipea_nov.pdf']['url']],
       ['CGU December through 23',dec,'Observed execution, selected scope','Pinned CGU ledger'],
-      ['Mixed-perimeter proxy through 23 Dec',mixed,'Not definitive full-year RTN','RTN + IPEA + CGU'],
+      ['Mixed-perimeter proxy through 23 Dec',mixed,'Not definitive full-year RTN','RTN + CGU' if official else 'RTN + IPEA + CGU'],
       ['CGU all selected through 23 Dec',all_cgu,'Observed execution','Pinned CGU ledger'],
       ['CGU direct Union lines through 23 Dec',direct,'Observed narrower scope','Pinned CGU ledger'],
       ['All CGU less mixed proxy',all_cgu-mixed,'Coverage/rounding residual','Scope reconciliation'],
@@ -104,7 +106,7 @@ def prepare(ss, evidence, project, m, feeds, cfg, test, manifest, args):
       ['Net structural dividend deviation at fixed reference',mixed-anchor,'Conditional structural deviation; NOT identified extraordinary cash','Mixed proxy minus inherited recurring reference'],
     ]
     test('Issuer distribution arithmetic',near(extra,4.52712),4.52712,extra,PETRO,'2026-12-23','warning','Direct Union gross entitlement; no payer-level cash verification')
-    test('Dividend payer-level extraordinary classification',False,'All material cash payments classified','RTN payer-level detail through October; December pooled postings require identification','CGU, RTN, issuer disclosures',args.as_of,'critical','Do not label residual or entire forecast miss extraordinary. See closeout issuer/date matches. Demand measure removes all dividends, not only one-offs.')
+    test('Dividend payer-level extraordinary classification',False,'All material cash payments classified','RTN payer-level detail through November; December pooled postings require identification' if official else 'RTN payer-level detail through October; December pooled postings require identification','CGU, RTN, issuer disclosures',args.as_of,'critical','Do not label residual or entire forecast miss extraordinary. See closeout issuer/date matches. Demand measure removes all dividends, not only one-offs.')
     # Pinned revenue workstream; tie 2026 and 2027 to the same source vintage.
     rv=project/'siga_short_term/annual_revenue/vintages/2026-12-29'
     summary=read_csv(rv/'summary.csv'); monthly=read_csv(rv/'monthly_plan.csv')
@@ -143,7 +145,7 @@ def prepare(ss, evidence, project, m, feeds, cfg, test, manifest, args):
     test('SPE prior vintage 2024 net difference',near(sr[2]-sr[3],.6604214117005919),.6604214117005919,sr[2]-sr[3],meta['spe2024.xlsx']['url'],'2024-12','critical','Old observed and recurring ratio, not the revised 2025 bulletin')
     test('SPE revised 2024 ledger vs published ratios',abs(implied-itemized)<1.2,0,implied-itemized,'https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf','2024-12','warning','External SPE benchmark, never used as model input or forced plug. See vintage forensic reconciliation; source confirmation still required.')
     return dict(ipea_rows=ipea_rows,spe_bridge=spe_bridge,anp=anp,ytd=ytd,selected=selected,bridge=bridge,coverage=coverage,actual_updates=actual_updates,summary=summary,monthly_revenue=monthly,anchor=anchor,mixed=mixed,extra=extra,refresh=refresh)
-def revised_rolling(w,m,rolling,follow,cfg,test):
+def revised_rolling(w,m,rolling,follow,cfg,test,rr=None):
     # Independently recompute changed 12m oil and credit; every other adjustment is unchanged.
     raw={r[1].strftime('%Y-%m'):r for r in w['Rolling 12m'].values if len(r)>1 and isinstance(r[1],dt.datetime)}
     previous={r[0]:list(r) for r in rolling}; changes=[]
@@ -156,10 +158,17 @@ def revised_rolling(w,m,rolling,follow,cfg,test):
         credit_delta=(ytd[k]-m[k][13]) if k in ytd and end>=7 else sep_delta if end>=10 else 0
         oil_delta=100*roy_delta/r[11]*(math.exp(-cfg['revenue_elasticity']*r[4])-(r[7]/r[6])**cfg['oil_elasticity'])
         credit_adjustment=100*cfg['beta']*credit_delta/r[11]
-        row[2]-=oil_delta;row[3]-=oil_delta+credit_adjustment
-        row[5]+=oil_delta;row[6]+=oil_delta+credit_adjustment
+        cycle_delta=above_delta=0
+        if rr:
+            # The original rolling cyclical adjustment uses rolling net revenue and gap.
+            window=sorted(p for p in m if p<=k)[-12:]
+            rev_delta=sum(rr['E'].get(p,m[p][4])-m[p][4] for p in window)
+            above_delta=100*sum(rr['AX'].get(p,m[p][49])-m[p][49] for p in window)/r[11]
+            cycle_delta=100*rev_delta/r[11]*(1-math.exp(-cfg['revenue_elasticity']*r[4]))
+        row[2]-=oil_delta+cycle_delta;row[3]-=oil_delta+credit_adjustment+cycle_delta-above_delta
+        row[5]+=oil_delta+cycle_delta;row[6]+=oil_delta+credit_adjustment+cycle_delta-above_delta
         changes.append([k,roy_delta,credit_delta,oil_delta,credit_adjustment,previous[k][2],row[2],previous[k][3],row[3],previous[k][5],row[5],previous[k][6],row[6]])
-        test('Revised actual impulse decomposition '+k,near(row[6]-previous[k][6],oil_delta+credit_adjustment),oil_delta+credit_adjustment,row[6]-previous[k][6],'Independent ANP and BNDES delta calculation',k)
+        test('Revised actual impulse decomposition '+k,near(row[6]-previous[k][6],oil_delta+credit_adjustment+cycle_delta-above_delta),oil_delta+credit_adjustment+cycle_delta-above_delta,row[6]-previous[k][6],'Independent ANP and BNDES delta calculation',k)
     follow['rolling_revision']=changes
 def conditional(follow,scenarios,cfg,metrics,test):
     prev26,prev27=scenarios[2:4]; old_anchor=follow['anchor']; out=[]; decomposition=[]; scenarios_monthly=[]

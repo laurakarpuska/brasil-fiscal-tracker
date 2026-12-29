@@ -41,7 +41,9 @@ def raw_cgu(snapshot,meta):
     a=a[a['Código Ação'].isin(['00YN','00YO','00YY'])].copy()
     for c in ['Valor Pago (R$)','Valor Restos a Pagar Pagos (R$)']:a[c]=a[c].map(number)
     a.groupby(['Código Ação','Nome Ação'],as_index=False).sum().to_csv(snapshot/'cgu_fuel_actions.csv',index=False)
-def prepare(ss,evidence,m,follow,cfg,test,manifest):
+def prepare(ss,evidence,m,follow,cfg,test,manifest,rtnpath=None):
+    rtnpath=rtnpath or ss/'rtn.xlsx'
+    official=bool(follow.get('rtn_release'))
     s=DIR; meta=json.loads((s/'retrieval.json').read_text())
     for name in ['camara_nov.pdf','camara_nov.txt','spe2024.pdf','spe2024.txt','spe2025.pdf','spe2025.txt','bndes_ri.html','rtn_meta.json','cgu_dividend_records.csv','cgu_fuel_actions.csv','bcb_fx_daily.json','petro_plan.pdf','petro_plan.txt','petro_ordinary.pdf','petro_ordinary.txt','petro_extra.html']:
         p=s/name; matched=p.is_file() and sha(p)==meta[name]['sha256']
@@ -62,8 +64,8 @@ def prepare(ss,evidence,m,follow,cfg,test,manifest):
     test('November headline reconciliation with rounded reported components',abs(rounding)<=.1,0,rounding,'RTN press reporting vs CONOF','2026-11','critical','Rounding only. No allocation to individual rubrics.')
     metadata=json.loads((s/'rtn_meta.json').read_text())
     resources=[r.get('url','') for r in metadata['result']['resources']]
-    test('RTN detailed November alternative retrieval',False,'November detailed official RTN',next((u for u in resources if 'seriehistoricaout26' in u),'October detail not linked'),meta['rtn_meta.json']['url'],'2026-11','warning','Both November publication URLs 404 and ARIA 403. CONOF A1 provides detailed provisional coverage, not definitive actual.')
-    w=load_workbook(ss/'rtn.xlsx',read_only=True,data_only=True);r=list(w['1.2'].values); ix=[i for i,x in enumerate(r[4]) if isinstance(x,dt.datetime) and x.year==2026]
+    test('RTN detailed November alternative retrieval',official,'November detailed official RTN','Verified user-provided official original' if official else next((u for u in resources if 'seriehistoricaout26' in u),'October detail not linked'),meta['rtn_meta.json']['url'],'2026-11','warning','Official supplied series verified against target month and identities; retain CONOF only for reconciliation.' if official else 'Both November publication URLs 404 and ARIA 403. CONOF A1 provides detailed provisional coverage, not definitive actual.')
+    w=load_workbook(rtnpath,read_only=True,data_only=True);r=list(w['1.2'].values); ix=[i for i,x in enumerate(r[4]) if isinstance(x,dt.datetime) and x.year==2026]
     payer=[]
     for i in ix:
         for j in range(36,45):
@@ -71,8 +73,14 @@ def prepare(ss,evidence,m,follow,cfg,test,manifest):
     for i in ix:
         v=sum(r[j][i] for j in range(36,45))/1000
         test('RTN issuer subtotal '+r[4][i].strftime('%Y-%m'),abs(v-r[35][i]/1000)<1e-8,r[35][i]/1000,v,'RTN 1.2 rows 36–45',r[4][i].strftime('%Y-%m'))
-    jan_oct=sum(r[154][i] for i in ix)/1000; w.close()
-    bridge.append(['Jan-Nov primary: October vintage + released November',jan_oct-9.06,-47.04,-47.04-(jan_oct-9.06),'Reported YTD vintage/price basis must be confirmed; do not splice'])
+    jan_oct=sum(r[154][i] for i in ix)/1000
+    if official:
+        from run import rtn
+        rr=rtn(rtnpath)
+        for b,col in zip(bridge,('E','AW','AX')):
+            b[2]=rr[col]['2026-11']/1000;b[3]=b[2]-b[1];b[4]='Exact official RTN; preliminary difference'
+    w.close()
+    bridge.append(['Jan-Nov primary official revised series',ci['V'][3],jan_oct,jan_oct-ci['V'][3],'Full nominal YTD RTN, no splice'] if official else ['Jan-Nov primary: October vintage + released November',jan_oct-9.06,-47.04,-47.04-(jan_oct-9.06),'Reported YTD vintage/price basis must be confirmed; do not splice'])
     rec=list(csv.DictReader((s/'cgu_dividend_records.csv').open()))
     amt=lambda q:sum(float(x['amount']) for x in rec if q(x))/1e9
     direct=lambda x: x['DETALHAMENTO'].startswith(('DIVIDENDOS-UNIAO','JUROS SOBRE O CAPITAL PROPRIO'))
@@ -95,7 +103,7 @@ def prepare(ss,evidence,m,follow,cfg,test,manifest):
     dividend_events=[
       ['2026-05-08','BNDES',day('2026-05-08'),'RTN + issuer + CGU match','Minimum ordinary distribution, 2025 earnings'],
       ['2026-08-25','BNDES',day('2026-08-25'),'RTN + issuer + CGU match','Complementary ordinary distribution within 60% of 2025 adjusted earnings; not an extraordinary distribution merely because complementary'],
-      ['2026-11-23','Petrobras',day('2026-11-23'),'Daily amount matches issuer schedule','Ordinary; inferred payer, not direct payer field'],
+      ['2026-11-23','Petrobras',day('2026-11-23'),'Daily amount matches issuer schedule and RTN November payer total' if official else 'Daily amount matches issuer schedule','Ordinary; RTN confirms monthly issuer cash' if official else 'Ordinary; inferred payer, not direct payer field'],
       ['2026-12-21','Petrobras',day('2026-12-21'),'Daily amount matches issuer schedule','Ordinary; inferred payer, not direct payer field'],
       ['2026-12-23','Direct Union aggregate',p23,'Observed CGU daily pooled posting','Includes dividend and JCP; no payer identifier'],
       ['2026-12-23','Petrobras',extra,'Announced extraordinary; implied direct entitlement','Issuer classification; subset of pooled posting, NOT additive; structural SPE threshold is distinct'],
@@ -107,12 +115,12 @@ def prepare(ss,evidence,m,follow,cfg,test,manifest):
     test('2026 FX daily coverage and unique dates',len(dates)==len(set(dates)) and max(dates)==dt.date(2026,12,29),str(dt.date(2026,12,29)),str(max(dates)),meta['bcb_fx_daily.json']['url'],'2026-12-29')
     rate=sum(float(x['valor']) for x in fx)/len(fx)
     petro_rtn=sum(x[2] for x in payer if 'Petrobras' in x[1])
-    petro_proxy=petro_rtn+day('2026-11-23')+day('2026-12-21')+extra
+    petro_proxy=petro_rtn+(0 if official else day('2026-11-23'))+day('2026-12-21')+extra
     cap_petro=50/5*.2902*rate
     test('Petrobras plan upper ordinary range', 'US$ 45 bilhões e US$ 50' in (s/'petro_plan.txt').read_text(),50,50 if 'US$ 45 bilhões e US$ 50' in (s/'petro_plan.txt').read_text() else None,meta['petro_plan.pdf']['url'],'2026')
     test('Petrobras 2Q distribution disclosed', '17.376' in (s/'petro_ordinary.txt').read_text() and '23 de novembro de 2026 e 21 de dezembro de 2026' in (s/'petro_ordinary.txt').read_text(),17.376,17.376 if '17.376' in (s/'petro_ordinary.txt').read_text() else None,meta['petro_ordinary.pdf']['url'],'2026')
     follow['bridge'] += [
-      ['Petrobras RTN Jan-Oct official issuer cash',petro_rtn,'RTN exact cash through Oct','RTN 1.2'],
+      ['Petrobras RTN Jan-Nov official issuer cash' if official else 'Petrobras RTN Jan-Oct official issuer cash',petro_rtn,'RTN exact issuer cash','RTN 1.2'],
       ['Petrobras annual proxy through Dec 23 incl announced extra',petro_proxy,'Conditional: includes inferred ordinary matches and announced extra, not certified full-year payer cash',meta['petro_ordinary.pdf']['url']],
       ['Petrobras 2026 average FX through 29 Dec (BRL/USD)',rate,'BCB daily series 1; year not complete',meta['bcb_fx_daily.json']['url']],
       ['Petrobras SPE-style recurring cap, conditional',cap_petro,'USD50bn / 5 years × 29.02% direct Union × as-of average FX',meta['petro_plan.pdf']['url']],
@@ -142,8 +150,8 @@ def prepare(ss,evidence,m,follow,cfg,test,manifest):
     test('SPE old 2021 discrepancy fingerprint',abs(forensic[2][6]-10.304)<.001,10.304,forensic[2][6],meta['spe2024.pdf']['url'],'2021','critical','Numerical match to Petrobras extra dividend; other vintages differ.')
     test('SPE new 2024 Petrobras fingerprint fits rounded ratios',lo<=new+12.131<=hi,[lo,hi],new+12.131,meta['spe2025.pdf']['url'],'2024','critical','Hypothesis consistent with rounded headline, not confirmed. Model does not insert a residual.')
     follow['spe_bridge'] += [['Old itemized adjustment (BRL bn)',prev[4]],['Old ratio-implied adjustment (BRL bn)',prev[5]],['Old unexplained residual (BRL bn)',prev[6]],['Old residual minus Petrobras and PSI Caixa (BRL bn)',prev[6]-12.131-.228],['New ratio-implied lower bound (BRL bn)',lo],['New ratio-implied upper bound (BRL bn)',hi],['New itemized plus Petrobras (hypothesis only, BRL bn)',new+12.131],['Itemized ledger revision (BRL bn)',new-prev[4]],['Implied adjustment revision (BRL bn)',im-prev[5]],['Residual revision (BRL bn)',gap-prev[6]],['Recurring balance using revised itemized ledger, rounded published headline (% GDP)',-.39-new/g*100]]
-    follow['coverage'][0][3]='Official detailed file October. CONOF 9 Dec preliminary A1 November mapped; no official upsert.'
-    follow['coverage'][7][3]='RTN issuer detail through Oct, CGU through Dec 23, BNDES matched, Petrobras ordinary date/amount matches, pooled Dec 23 remains unallocated'
+    if not official:follow['coverage'][0][3]='Official detailed file October. CONOF 9 Dec preliminary A1 November mapped; no official upsert.'
+    follow['coverage'][7][3]='RTN issuer detail through '+('Nov' if official else 'Oct')+', CGU through Dec 23, BNDES matched, Petrobras ordinary date/amount matches, pooled Dec 23 remains unallocated'
     follow['coverage'][9][3]='Historical discrepancy isolated numerically; source confirmation pending; no plug in model'
     follow.update(camara=ct,november_bridge=bridge,dividend_payer=payer,dividend_events=dividend_events,fuel_evidence=fuel_evidence,spe_forensic=forensic)
     return follow

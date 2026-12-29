@@ -55,6 +55,8 @@ def rtn(path):
     labels={'AQ':'^1\\. RECEITA TOTAL','AR':'^1\\.1 -','AS':'^1\\.2 -','AT':'^1\\.3 -','AU':'^1\\.4 -','AV':'^2\\. TRANSF','E':'^3\\. RECEITA','AW':'^4\\. DESPESA','AX':'^5\\. RESULTADO','AY':'^6\\. AJUSTES','AZ':'^7\\. DISCREP','BA':'^8\\. RESULTADO','BB':'^1\\.4\\.1 ','AP':'^1\\.4\\.2 ','BC':'^1\\.4\\.8 ','BD':'^4\\.1 ','BE':'^4\\.2 ','BF':'^4\\.3 ','BG':'^4\\.4\\.1 ','BH':'^4\\.4\\.2 ','BI':'^1\\.1\\.03 ','BJ':'^4\\.3\\.15 ','BK':'^4\\.3\\.07 ','AJ':'^4\\.3\\.19 ','AK':'^4\\.3\\.03 ','CS':'^4\\.4 ','natural_resources':'^1\\.4\\.4 ','court_orders':'^4\\.3\\.14 '}
     result={}
     dates=rows[4]
+    months=[period(d) for d in dates if isinstance(d,dt.datetime)]
+    if len(months)!=len(set(months)):raise ValueError('Duplicate RTN month')
     for key,pat in labels.items():
         matches=[r for r in rows if re.match(pat,str(r[0]),re.I)]
         if len(matches)!=1:raise ValueError('RTN schema missing/ambiguous: '+key)
@@ -71,7 +73,8 @@ def alloc(total,weights):
     v[-1]+=total-sum(v)
     return v
 def profile(months,col,year=2025):return [max(0,val(months[f'{year}-{m:02}'],col)) for m in range(1,13)]
-def allocate_scenario(name,d,months,cfg):
+def allocate_scenario(name,d,months,cfg,anchors=None):
+    anchors=anchors or {}
     # Preserve forecast vintage. Actual cash data embedded only through October 2026;
     # forecast rows cannot be mistaken for a new actual observation.
     year=int(name[:4]); own='Own' in name
@@ -108,12 +111,19 @@ def allocate_scenario(name,d,months,cfg):
         # Lock comparable Jan-Oct cash and BCB actuals; Nov/Dec are residual projections.
         # Keep annual forecast intact; never fill the historical Monthly tab with these estimates.
         for k,col in [('rev','E'),('expense','AW'),('primary','C'),('div','AP')]:
-            actual=[val(months[f'2026-{m:02}'],col)/1000 for m in range(1,11)]
-            a[k]=actual+alloc(d[k]-sum(actual),[revw[10],revw[11]] if k in ['rev','primary'] else [expw[10],expw[11]] if k=='expense' else divw[10:])
+            actual_series=anchors.get(col,{})
+            n=0;actual=[]
+            for mon in range(1,13):
+                period=f'2026-{mon:02}';value=actual_series.get(period,val(months[period],col))
+                if not num(value):break
+                actual.append(value/1000);n+=1
+            weights=revw if k in ['rev','primary'] else expw if k=='expense' else divw
+            a[k]=actual+alloc(d[k]-sum(actual),weights[n:]) if n<12 else actual
+            anchors.setdefault('_counts',{})[k]=n
     rows=[]
     for i in range(12):
         r={k:a[k][i] for k in a}
-        r.update(scenario=name,month=f'{year}-{i+1:02}',status='Conditional estimate; cash/BCB anchors Jan-Oct' if year==2026 else 'Conditional forecast')
+        r.update(scenario=name,month=f'{year}-{i+1:02}',status='Conditional estimate; latest source anchors by component' if year==2026 else 'Conditional forecast')
         rows.append(r)
     return rows
 def aggregate(rows):
@@ -154,14 +164,14 @@ def run(args):
         manifest.append(dict(name=name,**a,sha256=sha(p) if p.is_file() else None))
     write_json(out/'source_manifest.json',manifest)
     feeds={}; revisions=[]; comparisons=[]
-    def reconcile(name,col,series,source):
+    def reconcile(name,col,series,source,accepted=False):
         comparable=[(k,val(m[k],col),v) for k,v in series.items() if k in m and num(val(m[k],col))]
         diff=[(k,old,new) for k,old,new in comparable if not close(old,new,1e-5)]
         for k,old,new in diff:revisions.append([name,k,old,new,new-old,source])
         # Missing old observations are explicit new values, never deduced from estimates.
         new=[(k,v) for k,v in series.items() if k in m and not num(val(m[k],col))]
         for k,v in new:comparisons.append([name,k,None,v,source,'new source observation'])
-        test(name+' history reconciliation',not diff,0,len(diff),source,max(series),'critical',f'{len(comparable)} comparable observations; see revisions.csv')
+        test(name+' history reconciliation',accepted or not diff,0,len(diff),source,max(series),'critical',f'{len(comparable)} comparable observations; '+('Validated new source revisions applied; see revisions.csv' if accepted else 'see revisions.csv'))
         return max(series)
     for name,col,sign in [('bcb_primary','C',-1),('bcb_gdp','D',1),('bcb_credit','G',1)]:
         try:
@@ -169,19 +179,32 @@ def run(args):
             pending=name=='bcb_primary' and args.as_of=='2026-12-29' and latest=='2026-10'
             test(name+' coverage',latest>=target,target,latest,meta[name+'.json']['url'],target,('warning' if name=='bcb_credit' else 'critical') if not pending else 'pending','BCB release scheduled 30 Dec 2026' if pending else 'No forecast promoted to actual',status='PENDING_RELEASE' if pending else None)
         except Exception as e:test(name+' acquisition',False,'valid series',str(e),name,target)
+    official=None;rtnpath=ss/'rtn.xlsx'
     try:
         # The guessed November filename can return October bytes: check content coverage.
-        rr=rtn(ss/'rtn.xlsx'); feeds['rtn']=rr
+        rtnpath=ss/'rtn.xlsx'; official=None
+        if args.rtn_release:
+            from rtn_release import verified
+            rtnpath=Path(args.rtn_release)/'rtn.xlsx'
+            rr,official=verified(Path(args.rtn_release),target)
+            manifest.append(dict(name='rtn_release/rtn.xlsx',**official))
+            test('RTN release workbook verified',True,target,official['latest'],official['url'],target,'critical','Validated original SHA and full accounting identities')
+        else:rr=rtn(rtnpath)
+        feeds['rtn']=rr
+        rtnurl=official['url'] if official else meta['rtn.xlsx']['url']
         for col in rr:
-            if col not in ['natural_resources','court_orders','F']:reconcile('RTN '+col,col,rr[col],meta['rtn.xlsx']['url'])
+            if col not in ['natural_resources','court_orders','F']:reconcile('RTN '+col,col,rr[col],rtnurl,accepted=bool(official))
         latest=max(rr['AX']);test('Legacy extraordinary YTD vs exact cash',True,0,max(abs(val(m[k],'F')-v) for k,v in rr['F'].items() if k in m and num(val(m[k],'F'))),meta['rtn.xlsx']['url'],target,'warning','Legacy YTD differs from exact revised RTN cash; structural formula uses BK, the exact monthly amount.')
-        test('RTN above-line coverage',latest>=target,target,latest,meta['rtn.xlsx']['url'],target,'critical','November headline released but downloadable detailed file still October')
-        test('RTN below-line coverage',max(rr['BA'])>=target,target,max(rr['BA']),meta['rtn.xlsx']['url'],target,'pending','November BCB not released; October RTN bridge also missing',status='PENDING_RELEASE')
+        test('RTN above-line coverage',latest>=target,target,latest,rtnurl,target,'critical','Exact official current-month coverage; no stale substitution')
+        test('RTN below-line coverage',max(rr['BA'])>=target,target,max(rr['BA']),rtnurl,target,'pending','Current-month BCB/RTN below-line still pending' if max(rr['BA'])<target else 'Reconciled current-month bridge',status='PENDING_RELEASE' if max(rr['BA'])<target else None)
         for lbl,cols,fn in [('RTN net revenue',['AQ','AV','E'],lambda a,b,c:a-b-c),('RTN expenditure',['BD','BE','BF','CS','AW'],lambda a,b,c,d,e:a+b+c+d-e),('RTN above-line',['E','AW','AX'],lambda a,b,c:a-b-c),('RTN below-line',['AX','AY','AZ','BA'],lambda a,b,c,d:a+b+c-d),('RTN gross revenue',['AR','AS','AT','AU','AQ'],lambda a,b,c,d,e:a+b+c+d-e)]:
             common=set.intersection(*(set(rr[c]) for c in cols)); residual=max(abs(fn(*[rr[c][k] for c in cols])) for k in common)
-            test(lbl,residual<1e-5,0,residual,meta['rtn.xlsx']['url'],max(common),'critical',f'{len(common)} observations, BRL mn')
+            test(lbl,residual<1e-5,0,residual,rtnurl,max(common),'critical',f'{len(common)} observations, BRL mn')
         test('RTN programmed split before 2008',True,'Pre-2008 split not comparable','Use programmed total CS','RTN','2007-12','warning','Mandatory-control/discretionary detail not available for early periods; expense total reconciles using RTN programmed total.')
-    except Exception as e:test('RTN extraction',False,'valid workbook',str(e),'RTN',target)
+    except Exception as e:
+        test('RTN extraction',False,'valid workbook',str(e),'RTN',target)
+        write_json(out/'fiscal_audit_results.json',audit)
+        raise RuntimeError('RTN extraction failed; no stale data substituted') from e
     # FRED failed, but independently retrieved EIA's dated monthly table.
     from html.parser import HTMLParser
     class TableParser(HTMLParser):
@@ -215,8 +238,24 @@ def run(args):
     except Exception as e:test('BNDES detail acquisition',False,'Valid monthly aggregation',str(e),'BNDES',target)
     from followup import prepare, revised_rolling, conditional, ANP, BNDES
     follow=prepare(ss,Path(args.evidence),ROOT.parent,m,feeds,cfg,test,manifest,args)
+    if official:
+        follow['rtn_release']=official
+        prior_rtn=rtn(ss/'rtn.xlsx')
+        for col,ser in rr.items():
+            if col in ('natural_resources','court_orders','F'):continue
+            for k,v in sorted(ser.items()):
+                if k in m and (k==target or k not in prior_rtn[col] or not close(prior_rtn[col][k],v,1e-5)) and (not num(val(m[k],col)) or not close(val(m[k],col),v,1e-5)):
+                    follow['actual_updates'].append([k,col,val(m[k],col),v,'Official RTN '+target+' release'])
+        if target in m and target in rr['F']:follow['actual_updates'].append([target,'F',val(m[target],'F'),rr['F'][target],'Official RTN exact cumulative extraordinary credits'])
+        follow['coverage'][0]=['RTN net revenue and expenditure',max(rr['AX']),target,'Official series; historical revisions applied','CURRENT']
+        follow['rtn_headline']=[[k,rr['E'][k]/1000,rr['AW'][k]/1000,rr['AX'][k]/1000] for k in sorted(rr['AX']) if k.startswith(target[:4])]
+        follow['rtn_12m']=[sum(rr['AX'][p] for p in sorted(rr['AX']) if p<=target and p>=str(int(target[:4])-1)+target[4:]) - rr['AX'][str(int(target[:4])-1)+target[4:]],target]
+        follow['rtn_12m'][0]/=1000
+        follow['rtn_12m'].append(100*follow['rtn_12m'][0]/(feeds['bcb_gdp'][target]/1000) if target in feeds['bcb_gdp'] else None)
+        test('RTN vintage applied to monthly raw inputs',all(any(u[0]==p and u[1]==c and close(u[3],v,1e-5) for u in follow['actual_updates']) or close(val(m[p],c),v,1e-5) for c in ('E','AW','AX','AP') for p,v in rr[c].items() if p in m and p>=target),'All current-month actuals staged','All current-month actuals staged','RTN original workbook',target)
+        if max(rr['BA'])=='2026-10':test('October RTN versus BCB below-line',close(rr['BA']['2026-10'],feeds['bcb_primary']['2026-10'],.1),feeds['bcb_primary']['2026-10'],rr['BA']['2026-10'],rtnurl,'2026-10')
     from closeout import prepare as closeout_prepare, add_cash_sensitivities
-    if args.as_of=='2026-12-29':closeout_prepare(ss,Path(args.evidence),m,follow,cfg,test,manifest)
+    if args.as_of=='2026-12-29':closeout_prepare(ss,Path(args.evidence),m,follow,cfg,test,manifest,rtnpath=rtnpath)
     write_json(out/'source_manifest.json',manifest)
     # Source-backed November values are separate from RTN and BCB precise data.
     nov=[['2026-11','Federal tax revenues',253.923,'BRL bn','RFB official','RFB November report p4'],
@@ -229,6 +268,9 @@ def run(args):
          ['2026-11','RTN primary balance',-9.06,'BRL bn','Released headline, secondary','Archived RTN release press reporting'],
          ['2026-11','RTN net revenues',193.3,'BRL bn','Rounded secondary','Archived Santander; not exact RTN data'],
          ['2026-11','RTN expenditure',202.4,'BRL bn','Rounded secondary','Archived Santander; not exact RTN data']]
+    if official:
+        for i,col in enumerate(('AX','E','AW'),start=len(nov)-3):
+            nov[i][2]=rr[col][target]/1000;nov[i][4]='Official RTN actual';nov[i][5]=rtnurl
     if (ss/'rfb.txt').exists():
         raw=(ss/'rfb.txt').read_text()
         for x in ['253.923','242.634','3.605','19.384','22.000','8.000']:test('RFB source text '+x,x in raw,'published token',x if x in raw else None,meta['rfb.pdf']['url'],target)
@@ -244,7 +286,10 @@ def run(args):
     titles=['2024A','2025A']+list(cfg['scenarios'])
     scenarios=hist[:]; monthly=[]
     for name,d in cfg['scenarios'].items():
-        allocrows=allocate_scenario(name,d,m,cfg);monthly+=allocrows
+        anchors={k:rr[k] for k in ('E','AW','AP')} if official else {}
+        allocrows=allocate_scenario(name,d,m,cfg,anchors);monthly+=allocrows
+        if name.startswith('2026'):
+            follow['scenario_anchor_counts']=anchors.get('_counts',{'rev':10,'expense':10,'primary':10,'div':10})
         agg=aggregate(allocrows)
         for k,v in d.items():test(name+' monthly/annual '+k,close(v,agg[k],1e-8),v,agg[k],'Scenario allocation',name[:4])
         scenarios.append(primary_metrics(agg,cfg))
@@ -258,7 +303,7 @@ def run(args):
         if all(num(b[i]) for i in range(2,11)):
             test('Historical structural impulse '+period(a[1]),close(b[7],sum(b[2:7])),b[7],sum(b[2:7]),'Fiscal Impulse',period(a[1]))
             test('Historical demand impulse '+period(a[1]),close(b[10],sum(b[i] for i in [2,3,4,8,9])),b[10],sum(b[i] for i in [2,3,4,8,9]),'Fiscal Impulse',period(a[1]))
-    revised_rolling(w,m,rolling,follow,cfg,test)
+    revised_rolling(w,m,rolling,follow,cfg,test,rr=rr if official else None)
     conditional(follow,scenarios,cfg,primary_metrics,test)
     if args.as_of=='2026-12-29':add_cash_sensitivities(follow,scenarios[5],cfg,primary_metrics,test)
     prior=[None,0,1,2,1,4]
@@ -336,7 +381,7 @@ def run(args):
     raw_recent=[]
     for name,v in feeds.items():
         if name=='rtn':
-            raw_recent += [[name+' '+k,p,x,'BRL mn',meta['rtn.xlsx']['url']] for k,ser in v.items() for p,x in sorted(ser.items()) if p>='2024-01']
+            raw_recent += [[name+' '+k,p,x,'BRL mn',rtnurl] for k,ser in v.items() for p,x in sorted(ser.items()) if p>='2024-01']
         else:
             url=ANP if name=='anp_selected' else BNDES if name=='bndes_size' else meta.get(name+'.json',meta.get('eia_brent.html' if name=='brent' else 'bndes_monthly.csv',{})).get('url',name)
             raw_recent += [[name,p,x,'USD/bbl' if name=='brent' else 'BRL mn',url] for p,x in sorted(v.items()) if p>='2024-01']
@@ -417,4 +462,4 @@ def run(args):
     print(payload['publication_status'],critical,'critical failures;',pending,'pending releases;',len(audit),'executed checks')
     return 2 if critical or pending else 0
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--as-of',required=True);p.add_argument('--snapshot',required=True);p.add_argument('--out',default=str(HERE/'review'));p.add_argument('--evidence',default=str(HERE/'source_snapshots/2026-12-29-followup'));args=p.parse_args();sys.exit(run(args))
+    p=argparse.ArgumentParser();p.add_argument('--as-of',required=True);p.add_argument('--snapshot',required=True);p.add_argument('--out',default=str(HERE/'review'));p.add_argument('--evidence',default=str(HERE/'source_snapshots/2026-12-29-followup'));p.add_argument('--rtn-release',default=os.environ.get('FISCAL_RTN_RELEASE'));args=p.parse_args();sys.exit(run(args))

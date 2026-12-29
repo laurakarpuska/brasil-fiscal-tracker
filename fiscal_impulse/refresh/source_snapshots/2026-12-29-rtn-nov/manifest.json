@@ -1,0 +1,32 @@
+{
+  "target": "2026-11",
+  "status": "VERIFIED",
+  "attempts": [],
+  "latest": "2026-11",
+  "url": "User-provided official RTN original: serie_historica_nov26.xlsx",
+  "sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+  "bytes": 4355723,
+  "identity_residuals_brl_mn": {
+    "Net revenues": 4.86397766508162e-09,
+    "Primary expenditure": 5.093170329928398e-11,
+    "Primary balance": 1.4551915228366852e-11,
+    "Gross revenues": 3.452527153058327e-11,
+    "Below-line bridge": 4.547473508864641e-13
+  },
+  "detail_rows": 82193,
+  "previous_sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+  "pdfs": [
+    {
+      "name": "boletim_nov26.pdf",
+      "sha256": "bd797a753b5ce89e9e79e8d89d91619e6944857b8dbf19029d51ed724a2af3bd",
+      "bytes": 1017608,
+      "source": "User-provided official RTN original"
+    },
+    {
+      "name": "sumario_executivo_nov26.pdf",
+      "sha256": "022cfcc14894b549decca8704c48d280d26aaaa6763e568b0d1a0b21414f0818",
+      "bytes": 415273,
+      "source": "User-provided official RTN original"
+    }
+  ]
+}

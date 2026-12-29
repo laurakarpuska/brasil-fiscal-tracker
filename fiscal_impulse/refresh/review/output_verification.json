@@ -636,6 +636,366 @@
     "observed": 135903.65116529
   },
   {
+    "test": "Actual upsert 2026-11 AQ",
+    "status": "PASS",
+    "expected": 254852.72535707,
+    "observed": 254852.72535707
+  },
+  {
+    "test": "Actual upsert 2026-11 AR",
+    "status": "PASS",
+    "expected": 159667.16782979004,
+    "observed": 159667.16782979004
+  },
+  {
+    "test": "Actual upsert 2026-11 AS",
+    "status": "PASS",
+    "expected": -1.0155647,
+    "observed": -1.0155647
+  },
+  {
+    "test": "Actual upsert 2026-11 AT",
+    "status": "PASS",
+    "expected": 63406.465868390005,
+    "observed": 63406.465868390005
+  },
+  {
+    "test": "Actual upsert 2026-11 AU",
+    "status": "PASS",
+    "expected": 31780.10722359,
+    "observed": 31780.10722359
+  },
+  {
+    "test": "Actual upsert 2026-09 AV",
+    "status": "PASS",
+    "expected": 50820.43249755063,
+    "observed": 50820.43249755063
+  },
+  {
+    "test": "Actual upsert 2026-10 AV",
+    "status": "PASS",
+    "expected": 43833.666273205214,
+    "observed": 43833.666273205214
+  },
+  {
+    "test": "Actual upsert 2026-11 AV",
+    "status": "PASS",
+    "expected": 61531.33063216695,
+    "observed": 61531.33063216695
+  },
+  {
+    "test": "Actual upsert 2026-09 E",
+    "status": "PASS",
+    "expected": 204840.57102091942,
+    "observed": 204840.57102091942
+  },
+  {
+    "test": "Actual upsert 2026-10 E",
+    "status": "PASS",
+    "expected": 253153.57151769477,
+    "observed": 253153.57151769477
+  },
+  {
+    "test": "Actual upsert 2026-11 E",
+    "status": "PASS",
+    "expected": 193321.39472490305,
+    "observed": 193321.39472490305
+  },
+  {
+    "test": "Actual upsert 2026-05 AW",
+    "status": "PASS",
+    "expected": 251288.02906390556,
+    "observed": 251288.02906390556
+  },
+  {
+    "test": "Actual upsert 2026-06 AW",
+    "status": "PASS",
+    "expected": 243375.96196897558,
+    "observed": 243375.96196897558
+  },
+  {
+    "test": "Actual upsert 2026-07 AW",
+    "status": "PASS",
+    "expected": 215568.06108406553,
+    "observed": 215568.06108406553
+  },
+  {
+    "test": "Actual upsert 2026-08 AW",
+    "status": "PASS",
+    "expected": 201517.28653829556,
+    "observed": 201517.28653829556
+  },
+  {
+    "test": "Actual upsert 2026-10 AW",
+    "status": "PASS",
+    "expected": 200873.19174252555,
+    "observed": 200873.19174252555
+  },
+  {
+    "test": "Actual upsert 2026-11 AW",
+    "status": "PASS",
+    "expected": 202381.91516781558,
+    "observed": 202381.91516781558
+  },
+  {
+    "test": "Actual upsert 2026-05 AX",
+    "status": "PASS",
+    "expected": -53321.450871916226,
+    "observed": -53321.450871916226
+  },
+  {
+    "test": "Actual upsert 2026-06 AX",
+    "status": "PASS",
+    "expected": -47987.50881150915,
+    "observed": -47987.50881150915
+  },
+  {
+    "test": "Actual upsert 2026-07 AX",
+    "status": "PASS",
+    "expected": 10917.344234767603,
+    "observed": 10917.344234767603
+  },
+  {
+    "test": "Actual upsert 2026-08 AX",
+    "status": "PASS",
+    "expected": -13557.388959023054,
+    "observed": -13557.388959023054
+  },
+  {
+    "test": "Actual upsert 2026-09 AX",
+    "status": "PASS",
+    "expected": 4732.237445003877,
+    "observed": 4732.237445003877
+  },
+  {
+    "test": "Actual upsert 2026-10 AX",
+    "status": "PASS",
+    "expected": 52280.37977516922,
+    "observed": 52280.37977516922
+  },
+  {
+    "test": "Actual upsert 2026-11 AX",
+    "status": "PASS",
+    "expected": -9060.52044291253,
+    "observed": -9060.52044291253
+  },
+  {
+    "test": "Actual upsert 2026-10 AY",
+    "status": "PASS",
+    "expected": -19.62032039000002,
+    "observed": -19.62032039000002
+  },
+  {
+    "test": "Actual upsert 2026-05 AZ",
+    "status": "PASS",
+    "expected": -1798.7106290537365,
+    "observed": -1798.7106290537365
+  },
+  {
+    "test": "Actual upsert 2026-06 AZ",
+    "status": "PASS",
+    "expected": 791.8261296091329,
+    "observed": 791.8261296091329
+  },
+  {
+    "test": "Actual upsert 2026-07 AZ",
+    "status": "PASS",
+    "expected": -193.80053610758216,
+    "observed": -193.80053610758216
+  },
+  {
+    "test": "Actual upsert 2026-08 AZ",
+    "status": "PASS",
+    "expected": -1102.2747195569284,
+    "observed": -1102.2747195569284
+  },
+  {
+    "test": "Actual upsert 2026-09 AZ",
+    "status": "PASS",
+    "expected": -1232.2505119338773,
+    "observed": -1232.2505119338773
+  },
+  {
+    "test": "Actual upsert 2026-10 AZ",
+    "status": "PASS",
+    "expected": -2639.9170742792126,
+    "observed": -2639.9170742792126
+  },
+  {
+    "test": "Actual upsert 2026-10 BA",
+    "status": "PASS",
+    "expected": 49620.842380500006,
+    "observed": 49620.842380500006
+  },
+  {
+    "test": "Actual upsert 2026-11 BB",
+    "status": "PASS",
+    "expected": 721.97122365,
+    "observed": 721.97122365
+  },
+  {
+    "test": "Actual upsert 2026-11 AP",
+    "status": "PASS",
+    "expected": 2533.51194256,
+    "observed": 2533.51194256
+  },
+  {
+    "test": "Actual upsert 2026-11 BC",
+    "status": "PASS",
+    "expected": 3620.841039899997,
+    "observed": 3620.841039899997
+  },
+  {
+    "test": "Actual upsert 2026-11 BD",
+    "status": "PASS",
+    "expected": 85419.39419206,
+    "observed": 85419.39419206
+  },
+  {
+    "test": "Actual upsert 2026-10 BE",
+    "status": "PASS",
+    "expected": 33453.53017681,
+    "observed": 33453.53017681
+  },
+  {
+    "test": "Actual upsert 2026-11 BE",
+    "status": "PASS",
+    "expected": 34951.62987338,
+    "observed": 34951.62987338
+  },
+  {
+    "test": "Actual upsert 2026-10 BF",
+    "status": "PASS",
+    "expected": 31465.177632565556,
+    "observed": 31465.177632565556
+  },
+  {
+    "test": "Actual upsert 2026-11 BF",
+    "status": "PASS",
+    "expected": 30996.173084055557,
+    "observed": 30996.173084055557
+  },
+  {
+    "test": "Actual upsert 2026-10 BG",
+    "status": "PASS",
+    "expected": 34077.63639844754,
+    "observed": 34077.63639844754
+  },
+  {
+    "test": "Actual upsert 2026-11 BG",
+    "status": "PASS",
+    "expected": 32202.372824882426,
+    "observed": 32202.372824882426
+  },
+  {
+    "test": "Actual upsert 2026-05 BH",
+    "status": "PASS",
+    "expected": 29660.404216410097,
+    "observed": 29660.404216410097
+  },
+  {
+    "test": "Actual upsert 2026-06 BH",
+    "status": "PASS",
+    "expected": 22012.516630043683,
+    "observed": 22012.516630043683
+  },
+  {
+    "test": "Actual upsert 2026-07 BH",
+    "status": "PASS",
+    "expected": 17884.845319482727,
+    "observed": 17884.845319482727
+  },
+  {
+    "test": "Actual upsert 2026-08 BH",
+    "status": "PASS",
+    "expected": 14265.568768456327,
+    "observed": 14265.568768456327
+  },
+  {
+    "test": "Actual upsert 2026-10 BH",
+    "status": "PASS",
+    "expected": 16680.26046628246,
+    "observed": 16680.26046628246
+  },
+  {
+    "test": "Actual upsert 2026-11 BH",
+    "status": "PASS",
+    "expected": 18812.345193437577,
+    "observed": 18812.345193437577
+  },
+  {
+    "test": "Actual upsert 2026-11 BI",
+    "status": "PASS",
+    "expected": 70422.04570053,
+    "observed": 70422.04570053
+  },
+  {
+    "test": "Actual upsert 2026-11 BJ",
+    "status": "PASS",
+    "expected": 1668.4354494400002,
+    "observed": 1668.4354494400002
+  },
+  {
+    "test": "Actual upsert 2026-11 BK",
+    "status": "PASS",
+    "expected": 2649.41688374,
+    "observed": 2649.41688374
+  },
+  {
+    "test": "Actual upsert 2026-11 AJ",
+    "status": "PASS",
+    "expected": 0,
+    "observed": 0
+  },
+  {
+    "test": "Actual upsert 2026-11 AK",
+    "status": "PASS",
+    "expected": 4.36006036,
+    "observed": 4.36006036
+  },
+  {
+    "test": "Actual upsert 2026-05 CS",
+    "status": "PASS",
+    "expected": 60625.16282609,
+    "observed": 60625.16282609
+  },
+  {
+    "test": "Actual upsert 2026-06 CS",
+    "status": "PASS",
+    "expected": 58130.76505352,
+    "observed": 58130.76505352
+  },
+  {
+    "test": "Actual upsert 2026-07 CS",
+    "status": "PASS",
+    "expected": 49338.58451787,
+    "observed": 49338.58451787
+  },
+  {
+    "test": "Actual upsert 2026-08 CS",
+    "status": "PASS",
+    "expected": 45201.05667831,
+    "observed": 45201.05667831
+  },
+  {
+    "test": "Actual upsert 2026-10 CS",
+    "status": "PASS",
+    "expected": 50757.89686473,
+    "observed": 50757.89686473
+  },
+  {
+    "test": "Actual upsert 2026-11 CS",
+    "status": "PASS",
+    "expected": 51014.71801832,
+    "observed": 51014.71801832
+  },
+  {
+    "test": "Actual upsert 2026-11 F",
+    "status": "PASS",
+    "expected": 31083.1980843,
+    "observed": 31083.1980843
+  },
+  {
     "test": "Revised rolling level 2026-01C",
     "status": "PASS",
     "expected": -0.4232934910837171,
@@ -794,8 +1154,8 @@
   {
     "test": "Revised rolling level 2026-05K",
     "status": "PASS",
-    "expected": -1.5713903087696037,
-    "observed": -1.5713903087696035
+    "expected": -1.5713899992484675,
+    "observed": -1.5713899992484675
   },
   {
     "test": "Revised rolling impulse 2026-05C",
@@ -812,8 +1172,8 @@
   {
     "test": "Revised rolling impulse 2026-05K",
     "status": "PASS",
-    "expected": 0.8704117130067084,
-    "observed": 0.8704117130067083
+    "expected": 0.8704114034855722,
+    "observed": 0.870411403485572
   },
   {
     "test": "Revised rolling level 2026-06C",
@@ -830,8 +1190,8 @@
   {
     "test": "Revised rolling level 2026-06K",
     "status": "PASS",
-    "expected": -1.6055193332960873,
-    "observed": -1.6055193332960869
+    "expected": -1.6055189447114786,
+    "observed": -1.6055189447114784
   },
   {
     "test": "Revised rolling impulse 2026-06C",
@@ -848,8 +1208,8 @@
   {
     "test": "Revised rolling impulse 2026-06K",
     "status": "PASS",
-    "expected": 0.9107682859314586,
-    "observed": 0.9107682859314588
+    "expected": 0.91076789734685,
+    "observed": 0.91076789734685
   },
   {
     "test": "Revised rolling level 2026-07C",
@@ -866,8 +1226,8 @@
   {
     "test": "Revised rolling level 2026-07K",
     "status": "PASS",
-    "expected": -1.085583451276942,
-    "observed": -1.0855834512769422
+    "expected": -1.0855830146301453,
+    "observed": -1.0855830146301453
   },
   {
     "test": "Revised rolling impulse 2026-07C",
@@ -884,8 +1244,8 @@
   {
     "test": "Revised rolling impulse 2026-07K",
     "status": "PASS",
-    "expected": -0.012422002519163453,
-    "observed": -0.012422002519163533
+    "expected": -0.012422439165960149,
+    "observed": -0.012422439165960253
   },
   {
     "test": "Revised rolling level 2026-08C",
@@ -902,8 +1262,8 @@
   {
     "test": "Revised rolling level 2026-08K",
     "status": "PASS",
-    "expected": -1.073823798875195,
-    "observed": -1.0738237988751949
+    "expected": -1.0738212857290288,
+    "observed": -1.0738212857290286
   },
   {
     "test": "Revised rolling impulse 2026-08C",
@@ -920,8 +1280,8 @@
   {
     "test": "Revised rolling impulse 2026-08K",
     "status": "PASS",
-    "expected": -0.004839023909130421,
-    "observed": -0.004839023909130491
+    "expected": -0.00484153705529667,
+    "observed": -0.004841537055296663
   },
   {
     "test": "Revised rolling level 2026-09C",
@@ -932,14 +1292,14 @@
   {
     "test": "Revised rolling level 2026-09H",
     "status": "PASS",
-    "expected": -0.406350000329383,
-    "observed": -0.406350000329383
+    "expected": -0.4063481495344251,
+    "observed": -0.40634814953442505
   },
   {
     "test": "Revised rolling level 2026-09K",
     "status": "PASS",
-    "expected": -1.0397340939564292,
-    "observed": -1.0397340939564292
+    "expected": -1.0405230620991877,
+    "observed": -1.0405230620991877
   },
   {
     "test": "Revised rolling impulse 2026-09C",
@@ -950,14 +1310,14 @@
   {
     "test": "Revised rolling impulse 2026-09H",
     "status": "PASS",
-    "expected": -0.2979301977231038,
-    "observed": -0.2979301977231038
+    "expected": -0.2979320485180617,
+    "observed": -0.2979320485180617
   },
   {
     "test": "Revised rolling impulse 2026-09K",
     "status": "PASS",
-    "expected": -0.1060938672029699,
-    "observed": -0.10609386720296991
+    "expected": -0.10530489906021143,
+    "observed": -0.10530489906021143
   },
   {
     "test": "Revised rolling level 2026-10C",
@@ -968,14 +1328,14 @@
   {
     "test": "Revised rolling level 2026-10H",
     "status": "PASS",
-    "expected": -0.2948903725044776,
-    "observed": -0.2948903725044776
+    "expected": -0.29488835081008313,
+    "observed": -0.29488835081008313
   },
   {
     "test": "Revised rolling level 2026-10K",
     "status": "PASS",
-    "expected": -0.9357978368802855,
-    "observed": -0.9357978368802854
+    "expected": -0.9364940970389316,
+    "observed": -0.9364940970389315
   },
   {
     "test": "Revised rolling impulse 2026-10C",
@@ -986,14 +1346,14 @@
   {
     "test": "Revised rolling impulse 2026-10H",
     "status": "PASS",
-    "expected": -0.3023688740087378,
-    "observed": -0.30236887400873774
+    "expected": -0.30237089570313225,
+    "observed": -0.30237089570313225
   },
   {
     "test": "Revised rolling impulse 2026-10K",
     "status": "PASS",
-    "expected": -0.1439851145410531,
-    "observed": -0.14398511454105317
+    "expected": -0.14328885438240707,
+    "observed": -0.14328885438240718
   },
   {
     "test": "November actual BNDES not fabricated",
@@ -2708,20 +3068,20 @@
   {
     "test": "Closeout November RTN bridge 6/4",
     "status": "PASS",
-    "expected": 193.3,
-    "observed": 193.3
+    "expected": 193.32139472490306,
+    "observed": 193.32139472490306
   },
   {
     "test": "Closeout November RTN bridge 6/5",
     "status": "PASS",
-    "expected": 0.6000000000000227,
-    "observed": 0.6000000000000227
+    "expected": 0.6213947249030696,
+    "observed": 0.6213947249030696
   },
   {
     "test": "Closeout November RTN bridge 6/6",
     "status": "PASS",
-    "expected": "Unallocated revisions / rounding",
-    "observed": "Unallocated revisions / rounding"
+    "expected": "Exact official RTN; preliminary difference",
+    "observed": "Exact official RTN; preliminary difference"
   },
   {
     "test": "Closeout November RTN bridge 7/2",
@@ -2738,20 +3098,20 @@
   {
     "test": "Closeout November RTN bridge 7/4",
     "status": "PASS",
-    "expected": 202.4,
-    "observed": 202.4
+    "expected": 202.38191516781558,
+    "observed": 202.38191516781558
   },
   {
     "test": "Closeout November RTN bridge 7/5",
     "status": "PASS",
-    "expected": 0.5,
-    "observed": 0.5
+    "expected": 0.481915167815572,
+    "observed": 0.481915167815572
   },
   {
     "test": "Closeout November RTN bridge 7/6",
     "status": "PASS",
-    "expected": "Unallocated revisions / rounding",
-    "observed": "Unallocated revisions / rounding"
+    "expected": "Exact official RTN; preliminary difference",
+    "observed": "Exact official RTN; preliminary difference"
   },
   {
     "test": "Closeout November RTN bridge 8/2",
@@ -2768,50 +3128,50 @@
   {
     "test": "Closeout November RTN bridge 8/4",
     "status": "PASS",
-    "expected": -9.06,
-    "observed": -9.06
+    "expected": -9.06052044291253,
+    "observed": -9.06052044291253
   },
   {
     "test": "Closeout November RTN bridge 8/5",
     "status": "PASS",
-    "expected": 0.1399999999999988,
-    "observed": 0.1399999999999988
+    "expected": 0.13947955708746917,
+    "observed": 0.13947955708746917
   },
   {
     "test": "Closeout November RTN bridge 8/6",
     "status": "PASS",
-    "expected": "Released headline; secondary report",
-    "observed": "Released headline; secondary report"
+    "expected": "Exact official RTN; preliminary difference",
+    "observed": "Exact official RTN; preliminary difference"
   },
   {
     "test": "Closeout November RTN bridge 9/2",
     "status": "PASS",
-    "expected": "Jan-Nov primary: October vintage + released November",
-    "observed": "Jan-Nov primary: October vintage + released November"
+    "expected": "Jan-Nov primary official revised series",
+    "observed": "Jan-Nov primary official revised series"
   },
   {
     "test": "Closeout November RTN bridge 9/3",
     "status": "PASS",
-    "expected": -46.94656468652308,
-    "observed": -46.94656468652308
+    "expected": -50.4,
+    "observed": -50.4
   },
   {
     "test": "Closeout November RTN bridge 9/4",
     "status": "PASS",
-    "expected": -47.04,
-    "observed": -47.04
+    "expected": -47.0415719066106,
+    "observed": -47.0415719066106
   },
   {
     "test": "Closeout November RTN bridge 9/5",
     "status": "PASS",
-    "expected": -0.0934353134769168,
-    "observed": -0.0934353134769168
+    "expected": 3.3584280933893993,
+    "observed": 3.3584280933893993
   },
   {
     "test": "Closeout November RTN bridge 9/6",
     "status": "PASS",
-    "expected": "Reported YTD vintage/price basis must be confirmed; do not splice",
-    "observed": "Reported YTD vintage/price basis must be confirmed; do not splice"
+    "expected": "Full nominal YTD RTN, no splice",
+    "observed": "Full nominal YTD RTN, no splice"
   },
   {
     "test": "Closeout RTN dividend issuers 6/2",
@@ -5514,6 +5874,276 @@
     "observed": "Not individually classified by cash alone"
   },
   {
+    "test": "Closeout RTN dividend issuers 96/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 96/3",
+    "status": "PASS",
+    "expected": "Banco do Brasil",
+    "observed": "Banco do Brasil"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 96/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 96/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 96/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 97/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 97/3",
+    "status": "PASS",
+    "expected": "BNB",
+    "observed": "BNB"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 97/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 97/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 97/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 98/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 98/3",
+    "status": "PASS",
+    "expected": "BNDES",
+    "observed": "BNDES"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 98/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 98/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 98/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 99/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 99/3",
+    "status": "PASS",
+    "expected": "Caixa Econ\u00f4mica Federal",
+    "observed": "Caixa Econ\u00f4mica Federal"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 99/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 99/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 99/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 100/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 100/3",
+    "status": "PASS",
+    "expected": "Empresa Brasileira de Correios e Tel\u00e9grafos (Correios)",
+    "observed": "Empresa Brasileira de Correios e Tel\u00e9grafos (Correios)"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 100/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 100/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 100/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 101/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 101/3",
+    "status": "PASS",
+    "expected": "Eletrobr\u00e1s",
+    "observed": "Eletrobr\u00e1s"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 101/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 101/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 101/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 102/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 102/3",
+    "status": "PASS",
+    "expected": "IRB",
+    "observed": "IRB"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 102/4",
+    "status": "PASS",
+    "expected": 0.0,
+    "observed": 0
+  },
+  {
+    "test": "Closeout RTN dividend issuers 102/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 102/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 103/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 103/3",
+    "status": "PASS",
+    "expected": "Petrobras",
+    "observed": "Petrobras"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 103/4",
+    "status": "PASS",
+    "expected": 2.5213440595799996,
+    "observed": 2.5213440595799996
+  },
+  {
+    "test": "Closeout RTN dividend issuers 103/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 103/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 104/2",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 104/3",
+    "status": "PASS",
+    "expected": "Demais Dividendos e Participa\u00e7\u00f5es",
+    "observed": "Demais Dividendos e Participa\u00e7\u00f5es"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 104/4",
+    "status": "PASS",
+    "expected": 0.012167882980000285,
+    "observed": 0.012167882980000285
+  },
+  {
+    "test": "Closeout RTN dividend issuers 104/5",
+    "status": "PASS",
+    "expected": "RTN official payer detail",
+    "observed": "RTN official payer detail"
+  },
+  {
+    "test": "Closeout RTN dividend issuers 104/6",
+    "status": "PASS",
+    "expected": "Not individually classified by cash alone",
+    "observed": "Not individually classified by cash alone"
+  },
+  {
     "test": "Closeout Dividend event matches 6/2",
     "status": "PASS",
     "expected": "2026-05-08",
@@ -5594,14 +6224,14 @@
   {
     "test": "Closeout Dividend event matches 8/5",
     "status": "PASS",
-    "expected": "Daily amount matches issuer schedule",
-    "observed": "Daily amount matches issuer schedule"
+    "expected": "Daily amount matches issuer schedule and RTN November payer total",
+    "observed": "Daily amount matches issuer schedule and RTN November payer total"
   },
   {
     "test": "Closeout Dividend event matches 8/6",
     "status": "PASS",
-    "expected": "Ordinary; inferred payer, not direct payer field",
-    "observed": "Ordinary; inferred payer, not direct payer field"
+    "expected": "Ordinary; RTN confirms monthly issuer cash",
+    "observed": "Ordinary; RTN confirms monthly issuer cash"
   },
   {
     "test": "Closeout Dividend event matches 9/2",

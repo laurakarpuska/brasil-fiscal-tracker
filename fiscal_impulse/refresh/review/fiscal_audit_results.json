@@ -132,15 +132,26 @@
     "action": "No forecast promoted to actual"
   },
   {
+    "test": "RTN release workbook verified",
+    "status": "PASS",
+    "expected": "2026-11",
+    "observed": "2026-11",
+    "difference": null,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
+    "severity": "critical",
+    "action": "Validated original SHA and full accounting identities"
+  },
+  {
     "test": "RTN AQ history reconciliation",
     "status": "PASS",
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AR history reconciliation",
@@ -148,10 +159,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AS history reconciliation",
@@ -159,10 +170,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AT history reconciliation",
@@ -170,10 +181,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AU history reconciliation",
@@ -181,54 +192,54 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AV history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 2,
+    "difference": 2,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN E history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 2,
+    "difference": 2,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AW history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 5,
+    "difference": 5,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AX history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 6,
+    "difference": 6,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AY history reconciliation",
@@ -236,21 +247,21 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-09",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-10",
     "severity": "critical",
-    "action": "357 comparable observations; see revisions.csv"
+    "action": "357 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AZ history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-09",
+    "observed": 5,
+    "difference": 5,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-10",
     "severity": "critical",
-    "action": "357 comparable observations; see revisions.csv"
+    "action": "357 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BA history reconciliation",
@@ -258,10 +269,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-09",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-10",
     "severity": "critical",
-    "action": "357 comparable observations; see revisions.csv"
+    "action": "357 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BB history reconciliation",
@@ -269,10 +280,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AP history reconciliation",
@@ -280,10 +291,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "58 comparable observations; see revisions.csv"
+    "action": "58 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BC history reconciliation",
@@ -291,10 +302,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BD history reconciliation",
@@ -302,54 +313,54 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BE history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 1,
+    "difference": 1,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BF history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 1,
+    "difference": 1,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BG history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 1,
+    "difference": 1,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BH history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 5,
+    "difference": 5,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BI history reconciliation",
@@ -357,10 +368,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BJ history reconciliation",
@@ -368,10 +379,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN BK history reconciliation",
@@ -379,10 +390,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AJ history reconciliation",
@@ -390,10 +401,10 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "58 comparable observations; see revisions.csv"
+    "action": "58 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN AK history reconciliation",
@@ -401,28 +412,28 @@
     "expected": 0,
     "observed": 0,
     "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "58 comparable observations; see revisions.csv"
+    "action": "58 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "RTN CS history reconciliation",
     "status": "PASS",
     "expected": 0,
-    "observed": 0,
-    "difference": 0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "observed": 5,
+    "difference": 5,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 comparable observations; see revisions.csv"
+    "action": "358 comparable observations; Validated new source revisions applied; see revisions.csv"
   },
   {
     "test": "Legacy extraordinary YTD vs exact cash",
     "status": "PASS",
     "expected": 0,
-    "observed": 18.450356519999787,
-    "difference": 18.450356519999787,
+    "observed": 49.39808429999903,
+    "difference": 49.39808429999903,
     "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
     "reference_date": "2026-11",
     "severity": "warning",
@@ -430,25 +441,25 @@
   },
   {
     "test": "RTN above-line coverage",
-    "status": "FAIL",
+    "status": "PASS",
     "expected": "2026-11",
-    "observed": "2026-10",
+    "observed": "2026-11",
     "difference": null,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
     "reference_date": "2026-11",
     "severity": "critical",
-    "action": "November headline released but downloadable detailed file still October"
+    "action": "Exact official current-month coverage; no stale substitution"
   },
   {
     "test": "RTN below-line coverage",
     "status": "PENDING_RELEASE",
     "expected": "2026-11",
-    "observed": "2026-09",
+    "observed": "2026-10",
     "difference": null,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
     "reference_date": "2026-11",
     "severity": "pending",
-    "action": "November BCB not released; October RTN bridge also missing"
+    "action": "Current-month BCB/RTN below-line still pending"
   },
   {
     "test": "RTN net revenue",
@@ -456,10 +467,10 @@
     "expected": 0,
     "observed": 4.8603396862745285e-09,
     "difference": 4.8603396862745285e-09,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 observations, BRL mn"
+    "action": "359 observations, BRL mn"
   },
   {
     "test": "RTN expenditure",
@@ -467,10 +478,10 @@
     "expected": 0,
     "observed": 0.0,
     "difference": 0.0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 observations, BRL mn"
+    "action": "359 observations, BRL mn"
   },
   {
     "test": "RTN above-line",
@@ -478,10 +489,10 @@
     "expected": 0,
     "observed": 0.0,
     "difference": 0.0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 observations, BRL mn"
+    "action": "359 observations, BRL mn"
   },
   {
     "test": "RTN below-line",
@@ -489,10 +500,10 @@
     "expected": 0,
     "observed": 3.637978807091713e-12,
     "difference": 3.637978807091713e-12,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-09",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-10",
     "severity": "critical",
-    "action": "357 observations, BRL mn"
+    "action": "358 observations, BRL mn"
   },
   {
     "test": "RTN gross revenue",
@@ -500,10 +511,10 @@
     "expected": 0,
     "observed": 0.0,
     "difference": 0.0,
-    "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
-    "reference_date": "2026-10",
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-11",
     "severity": "critical",
-    "action": "358 observations, BRL mn"
+    "action": "359 observations, BRL mn"
   },
   {
     "test": "RTN programmed split before 2008",
@@ -654,7 +665,7 @@
     "expected": 0,
     "observed": 0.0,
     "difference": 0.0,
-    "source": "source_snapshots/2026-12-29/anp_2025.csv",
+    "source": "/workspace/scratch/2d587d0aad68/repo/fiscal_impulse/refresh/source_snapshots/2026-12-29/anp_2025.csv",
     "reference_date": "2025-12",
     "severity": "critical",
     "action": "2025 legacy cash amounts reproduced exactly; education/health and special participation excluded from selected measure"
@@ -806,9 +817,9 @@
     "test": "Dividend coverage residual threshold",
     "status": "PASS",
     "expected": 0,
-    "observed": 0.12679302651000057,
-    "difference": 0.12679302651000057,
-    "source": "RTN + IPEA + CGU vs all CGU",
+    "observed": 0.09328108394999646,
+    "difference": 0.09328108394999646,
+    "source": "RTN + CGU (IPEA only if RTN missing) vs all CGU",
     "reference_date": "2026-12-23",
     "severity": "warning",
     "action": "BRL bn; 0.2bn tolerance for mixed scope and rounding; not final full-year RTN"
@@ -828,7 +839,7 @@
     "test": "Dividend payer-level extraordinary classification",
     "status": "FAIL",
     "expected": "All material cash payments classified",
-    "observed": "RTN payer-level detail through October; December pooled postings require identification",
+    "observed": "RTN payer-level detail through November; December pooled postings require identification",
     "difference": null,
     "source": "CGU, RTN, issuer disclosures",
     "reference_date": "2026-12-29",
@@ -900,6 +911,28 @@
     "reference_date": "2024-12",
     "severity": "warning",
     "action": "External SPE benchmark, never used as model input or forced plug. See vintage forensic reconciliation; source confirmation still required."
+  },
+  {
+    "test": "RTN vintage applied to monthly raw inputs",
+    "status": "PASS",
+    "expected": "All current-month actuals staged",
+    "observed": "All current-month actuals staged",
+    "difference": null,
+    "source": "RTN original workbook",
+    "reference_date": "2026-11",
+    "severity": "critical",
+    "action": ""
+  },
+  {
+    "test": "October RTN versus BCB below-line",
+    "status": "PASS",
+    "expected": 49620.84,
+    "observed": 49620.842380500006,
+    "difference": 0.002380500009167008,
+    "source": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "reference_date": "2026-10",
+    "severity": "critical",
+    "action": ""
   },
   {
     "test": "Closeout source SHA camara_nov.pdf",
@@ -1162,14 +1195,14 @@
   },
   {
     "test": "RTN detailed November alternative retrieval",
-    "status": "FAIL",
+    "status": "PASS",
     "expected": "November detailed official RTN",
-    "observed": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "observed": "Verified user-provided official original",
     "difference": null,
     "source": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
     "reference_date": "2026-11",
     "severity": "warning",
-    "action": "Both November publication URLs 404 and ARIA 403. CONOF A1 provides detailed provisional coverage, not definitive actual."
+    "action": "Official supplied series verified against target month and identities; retain CONOF only for reconciliation."
   },
   {
     "test": "RTN issuer subtotal 2026-01",
@@ -1278,6 +1311,17 @@
     "difference": 0.0,
     "source": "RTN 1.2 rows 36–45",
     "reference_date": "2026-10",
+    "severity": "critical",
+    "action": ""
+  },
+  {
+    "test": "RTN issuer subtotal 2026-11",
+    "status": "PASS",
+    "expected": 2.53351194256,
+    "observed": 2.53351194256,
+    "difference": 0.0,
+    "source": "RTN 1.2 rows 36–45",
+    "reference_date": "2026-11",
     "severity": "critical",
     "action": ""
   },
@@ -2410,8 +2454,8 @@
     "test": "2026E Treasury monthly/annual div",
     "status": "PASS",
     "expected": 55.3986,
-    "observed": 55.398599999999995,
-    "difference": -7.105427357601002e-15,
+    "observed": 55.3986,
+    "difference": 0.0,
     "source": "Scenario allocation",
     "reference_date": "2026",
     "severity": "critical",
@@ -3652,9 +3696,9 @@
   {
     "test": "Revised actual impulse decomposition 2026-05",
     "status": "PASS",
-    "expected": 0.0003550634660240131,
-    "observed": 0.000355063466023986,
-    "difference": -2.710505431213761e-17,
+    "expected": 0.00035475394488778165,
+    "observed": 0.0003547539448878201,
+    "difference": 3.843496701461113e-17,
     "source": "Independent ANP and BNDES delta calculation",
     "reference_date": "2026-05",
     "severity": "critical",
@@ -3663,9 +3707,9 @@
   {
     "test": "Revised actual impulse decomposition 2026-06",
     "status": "PASS",
-    "expected": 0.0001709492176124181,
-    "observed": 0.0001709492176124039,
-    "difference": -1.4203048459560108e-17,
+    "expected": 0.0001705606330037495,
+    "observed": 0.0001705606330038023,
+    "difference": 5.2800645800044066e-17,
     "source": "Independent ANP and BNDES delta calculation",
     "reference_date": "2026-06",
     "severity": "critical",
@@ -3674,9 +3718,9 @@
   {
     "test": "Revised actual impulse decomposition 2026-07",
     "status": "PASS",
-    "expected": -0.0010711374973191056,
-    "observed": -0.0010711374973191058,
-    "difference": -2.168404344971009e-19,
+    "expected": -0.0010715741441158018,
+    "observed": -0.0010715741441158014,
+    "difference": 4.336808689942018e-19,
     "source": "Independent ANP and BNDES delta calculation",
     "reference_date": "2026-07",
     "severity": "critical",
@@ -3685,9 +3729,9 @@
   {
     "test": "Revised actual impulse decomposition 2026-08",
     "status": "PASS",
-    "expected": -0.000658140148252147,
-    "observed": -0.0006581401482521473,
-    "difference": -3.2526065174565133e-19,
+    "expected": -0.0006606532944183967,
+    "observed": -0.0006606532944183965,
+    "difference": 1.0842021724855044e-19,
     "source": "Independent ANP and BNDES delta calculation",
     "reference_date": "2026-08",
     "severity": "critical",
@@ -3696,9 +3740,9 @@
   {
     "test": "Revised actual impulse decomposition 2026-09",
     "status": "PASS",
-    "expected": -0.000576737712919578,
-    "observed": -0.0005767377129195783,
-    "difference": -3.2526065174565133e-19,
+    "expected": 0.00021223042983889212,
+    "observed": 0.0002122304298388944,
+    "difference": 2.2768245622195593e-18,
     "source": "Independent ANP and BNDES delta calculation",
     "reference_date": "2026-09",
     "severity": "critical",
@@ -3707,9 +3751,9 @@
   {
     "test": "Revised actual impulse decomposition 2026-10",
     "status": "PASS",
-    "expected": -0.0014646157920460052,
-    "observed": -0.0014646157920460146,
-    "difference": -9.324138683375338e-18,
+    "expected": -0.0007683556333999911,
+    "observed": -0.0007683556333999975,
+    "difference": -6.396792817664476e-18,
     "source": "Independent ANP and BNDES delta calculation",
     "reference_date": "2026-10",
     "severity": "critical",
@@ -3829,8 +3873,8 @@
     "test": "Demand decomposition 2026E Treasury",
     "status": "PASS",
     "expected": 0.36747669024412866,
-    "observed": 0.3674766902441288,
-    "difference": 1.6653345369377348e-16,
+    "observed": 0.3674766902441289,
+    "difference": 2.220446049250313e-16,
     "source": "Monthly-derived annual model",
     "reference_date": "2026",
     "severity": "critical",
@@ -3851,8 +3895,8 @@
     "test": "Demand decomposition 2027E Treasury",
     "status": "PASS",
     "expected": -0.8283221505624586,
-    "observed": -0.8283221505624584,
-    "difference": 2.220446049250313e-16,
+    "observed": -0.8283221505624585,
+    "difference": 1.1102230246251565e-16,
     "source": "Monthly-derived annual model",
     "reference_date": "2027",
     "severity": "critical",

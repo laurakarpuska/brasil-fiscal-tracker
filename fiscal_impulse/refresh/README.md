@@ -43,3 +43,33 @@ The RPF scenario remains the published baseline with no separately identified ex
 The external SPE 2024 discrepancy is separately tested as a warning, not a model input. The previous-vintage adjustment gap of BRL12.359693bn is numerically consistent with Petrobras BRL12.131bn plus PSI Caixa BRL0.228bn. In 2021 the gap matches Petrobras BRL10.304bn alone. The revised 2024 ratio-implied gap is BRL12.00793bn and the Petrobras fingerprint falls within the published ratio-rounding interval. These signatures are not proof of SPE's internal calculation error. Do not force the tracker to reproduce them. The source discrepancy remains open for SPE confirmation. The historical house model and original note are unchanged.
 
 The additional outputs are `november_conof.csv`, `november_rtn_bridge.csv`, `dividend_rtn_payers.csv`, `dividend_event_matches.csv`, `fuel_carryover_evidence.csv`, `spe_forensic.csv`, and the refreshed audit, Excel and HTML review copies. The gate still returns 2 until critical missing sources are resolved.
+
+### Fast RTN release intake (publication-day workflow)
+
+On publication day run the following. The first stage discovers the historical workbook from the Treasury's CKAN resource, package and publication links; candidates must contain the required month and satisfy the fiscal identities. The candidate filename is never proof of vintage.
+
+```bash
+python fiscal_impulse/refresh/rtn_release.py --as-of 2026-12-29 \
+  --out fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-new \
+  --previous fiscal_impulse/refresh/source_snapshots/2026-12-29/rtn.xlsx
+```
+
+If the RTN landing page or catalog has not yet updated, use the official original directly. There is no need to edit code, paste numbers, or wait for the catalog.
+
+```bash
+bash fiscal_impulse/refresh/refresh_rtn.sh 2026-12-29 \
+  fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-new \
+  --xlsx /path/to/serie_historica_nov26.xlsx \
+  --pdf /path/to/boletim_nov26.pdf --pdf /path/to/sumario_executivo_nov26.pdf
+```
+
+Existing validated release replay (does not download or overwrite it):
+
+```bash
+FISCAL_RTN_RELEASE=fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-nov \
+  bash fiscal_impulse/refresh/refresh.sh 2026-12-29 fiscal_impulse/refresh/source_snapshots/2026-12-29
+```
+
+The intake creates a manifest including SHA-256, source provenance, actual last month and accounting identity residuals; full nominal detail CSV (generated, not duplicated in Git), and all changed mapped historical observations. The supplied original XLSX and PDFs are preserved. A missing, stale, corrupt or internally inconsistent file fails instead of falling back to October. On repeat, use another dated output directory or replay the verified release. New actual RTN cash replaces November estimates in each relevant series; headline BCB is still unavailable for November, so the full structural and demand impulse are not promoted to actual. Annual assumptions remain unchanged; December cash residuals incorporate November exactly. The model keeps the RTN above-line 12-month balance separate. October and earlier mapped historical revisions are applied and audited individually.
+
+The fast RTN intake is calendar-driven and reusable for later months. The **full** review still has dated non-RTN source evidence, forecasts and individual adjustment classifications; it deliberately refuses to auto-certify a later vintage until those inputs are refreshed. This is not a scheduled or unattended release to main.

@@ -41,7 +41,7 @@ const a=Object.fromEntries(d.annual_rows.map(x=>[x.row,x]));
 const annual=d.annual_titles;
 const results=d.rolling.filter(r=>r[0]>='2024-01');
 const chartwb=Workbook.create();
-tab(chartwb,'Read me','Brazil Fiscal Outlook | 29 December 2026',['Status','Detail'],[['Publication',d.publication_status],['Reference','Revised through October; selected ANP royalties through December and BNDES actuals through September'],['Annual','Conditional estimates; original house and Treasury headline forecasts unchanged'],['Debt','RPF Tables 26, 28 and 32; conditional own path is not a house forecast'],['Source','Shared review_results.json; data originate in workbook and official sources']],25).getRange('C:C').format.columnWidth=95;
+tab(chartwb,'Read me','Brazil Fiscal Outlook | 29 December 2026',['Status','Detail'],[['Publication',d.publication_status],['Reference','RTN cash through November; full impulse through October; selected ANP royalties through December and BNDES actuals through September'],['Annual','Conditional estimates; original house and Treasury headline forecasts unchanged'],['Debt','RPF Tables 26, 28 and 32; conditional own path is not a house forecast'],['Source','Shared review_results.json; data originate in workbook and official sources']],25).getRange('C:C').format.columnWidth=95;
 plot(chartwb,'01 Rolling impulse','Figure 1. Underlying fiscal effort versus demand support (pp GDP)',['Month','Headline','Structural','Demand incl. BNDES'],results.map(r=>[r[0],r[4],r[5],r[6]]));
 plot(chartwb,'02 Balances','Primary and adjusted balances (% GDP)',['Month','Headline','Structural','Demand-equivalent'],results.map(r=>r.slice(0,4)));
 plot(chartwb,'03 Annual impulse','Annual comparison (pp GDP)',['Scenario','Headline','Structural','Demand'],annual.slice(1).map((x,i)=>[x,a[13].values[i+1],a[32].values[i+1],a[51].values[i+1]]),'bar');
@@ -85,7 +85,7 @@ for(const [period,col,previous,value,source] of d.followup.actual_updates){
  ms.getRange(col+r).values=[[value]];
  if(col==='G')ms.getRange('X'+r).values=[['BNDES detail']];
 }
-let status=tab(wb,'Review status','Monthly refresh | publication gate',['Measure','Status'],[['Publication',d.publication_status],['Critical failures',d.critical_failures],['Pending releases',d.pending_releases],['Reference date',d.as_of],['Historical master','Previous model preserved; ANP and BNDES verified raw inputs updated; November not marked complete'],['New forecast','Conditional 2026/27 allocations; edit Scenario inputs and refresh Python JSON/HTML'],['Debt','RPF complete annual series; conditional simulation explicitly separate'],['Conditional rolling','Python-generated conditional monthly rolling outputs; rerun pipeline after editing drivers'],['Central method','Beta, elasticity and reference linked from existing Methodology tab']],32);status.getRange('C:C').format.columnWidth=100;
+let status=tab(wb,'Review status','Monthly refresh | publication gate',['Measure','Status'],[['Publication',d.publication_status],['Critical failures',d.critical_failures],['Pending releases',d.pending_releases],['Reference date',d.as_of],['Historical master','Previous model preserved; official RTN November and historical revisions applied; full November impulse awaits BCB and other inputs'],['New forecast','Conditional 2026/27 allocations; edit Scenario inputs and refresh Python JSON/HTML'],['Debt','RPF complete annual series; conditional simulation explicitly separate'],['Conditional rolling','Python-generated conditional monthly rolling outputs; rerun pipeline after editing drivers'],['Central method','Beta, elasticity and reference linked from existing Methodology tab']],32);status.getRange('C:C').format.columnWidth=100;
 let keys=Object.keys(d.assumptions.scenarios[Object.keys(d.assumptions.scenarios)[0]]);
 let names=Object.keys(d.assumptions.scenarios);
 let ins=tab(wb,'Scenario inputs','Centralized annual scenario assumptions',['Driver',...names,'Unit','Source','Date'],keys.map(k=>[k,...names.map(n=>d.assumptions.scenarios[n][k]),d.assumptions.metadata[k].unit,d.assumptions.metadata[k].source,d.as_of]),24);
@@ -94,6 +94,7 @@ const common=[['BNDES beta',d.assumptions.beta],['Credit benchmark (fraction GDP
 ins.getRange('B40:C43').values=common;ins.getRange('C40:C43').formulas=[['=Methodology!C7'],['=Methodology!C17'],['=Methodology!C9'],['=Methodology!C10']];ins.getRange('C40:C43').setNumberFormat('0.000000');
 const idx=Object.fromEntries(keys.map((k,i)=>[k,i+6]));
 const mt=tab(wb,'Monthly projection','Monthly conditional scenario allocation (BRL bn except gap and Brent)',['Scenario','Month','Status',...keys],d.monthly.map(r=>[r.scenario,r.month,r.status,...keys.map(k=>r[k])]),28);mt.getRange('D:D').format.columnWidth=48;
+if(d.followup.rtn_headline){tab(wb,'RTN cash actuals','Official RTN monthly above-line cash (BRL bn)',['Month','Net revenues','Expenditure','Primary balance'],d.followup.rtn_headline,24);}
 const fixed=new Set(['rev','expense','primary','div']);
 // Formula-driven proportional allocation from editable assumptions. Timing weights from calibrated base; 2026 observed anchors retain their own values.
 for(let ni=0;ni<names.length;ni++){
@@ -103,11 +104,12 @@ for(let ni=0;ni<names.length;ni++){
   for(let j=0;j<keys.length;j++){
    const k=keys[j],col=letter(5+j),anchor="'Scenario inputs'!"+ac+idx[k],baseVal=ds[k];let f;
    if(['gap','price','ref'].includes(k))f='='+anchor+(Math.abs(r[k]-baseVal)>1e-10?(r[k]-baseVal>=0?'+':'')+(r[k]-baseVal):'');
-   else if(year===2026&&fixed.has(k)&&i<10)continue;
+   else if(year===2026&&fixed.has(k)&&i<(d.followup.scenario_anchor_counts?.[k]??10))continue;
    else if(year===2026&&fixed.has(k)){
-    const sum=d.monthly.slice(ni*12,ni*12+10).reduce((s,x)=>s+x[k],0);
-    const rem=baseVal-sum;let weight=Math.abs(rem)>1e-10?r[k]/rem:.5;
-    f='=('+anchor+'-SUM('+col+(ni*12+6)+':'+col+(ni*12+15)+'))*'+weight;
+    const count=d.followup.scenario_anchor_counts?.[k]??10;
+    const sum=d.monthly.slice(ni*12,ni*12+count).reduce((s,x)=>s+x[k],0);
+    const rem=baseVal-sum;let weight=Math.abs(rem)>1e-10?r[k]/rem:1/(12-count);
+    f='=('+anchor+'-SUM('+col+(ni*12+6)+':'+col+(ni*12+5+count)+'))*'+weight;
    }else if(baseVal!==0)f='='+anchor+'*'+(r[k]/baseVal);
    else if(k==='extra'&&year===2027)f='='+anchor+'*'+(i===0?1:0);
    else if(k==='export'&&year===2027)f='='+anchor+'*'+(i===0?1:0);
@@ -169,7 +171,7 @@ if(fu.camara){
  const sourceTabs=[
  ['CONOF preliminary','November primary balance, preliminary CONOF (BRL bn)',['Code','Rubric','November','Jan-Nov','Status'],fu.camara,14,[['C',57],['F',55]]],
  ['November RTN bridge','November preliminary to reported RTN (BRL bn)',['Rubric','CONOF / reconstructed','Reported RTN','Difference','Treatment'],fu.november_bridge,57,[['F',90]]],
- ['RTN dividend issuers','Official cash dividend detail through October (BRL bn)',['Month','Issuer','Cash','Evidence','Classification'],fu.dividend_payer,18,[['C',62],['E',45],['F',65]]],
+ ['RTN dividend issuers','Official cash dividend detail through latest RTN (BRL bn)',['Month','Issuer','Cash','Evidence','Classification'],fu.dividend_payer,18,[['C',62],['E',45],['F',65]]],
  ['Dividend event matches','Issuer evidence and aggregated CGU postings (BRL bn)',['Date','Issuer / scope','Cash','Evidence','Treatment'],fu.dividend_events,18,[['C',36],['E',60],['F',120]]],
  ['Fuel evidence','Fuel subsidies by source and accounting treatment (BRL bn)',['Item','Cash / estimate','Evidence'],fu.fuel_evidence,70,[['D',95]]],
  ['SPE forensic','SPE published ledger and ratio discrepancies (BRL bn)',['Year','GDP','Revenue','Expense','Ledger net','Ratio-implied','Residual','Petrobras extra','Residual ex Petrobras'],fu.spe_forensic,16,[]]

@@ -1,7 +1,7 @@
 Date,Issuer / scope,BRL bn,Evidence,Treatment
 2026-05-08,BNDES,0.20215962125,RTN + issuer + CGU match,"Minimum ordinary distribution, 2025 earnings"
 2026-08-25,BNDES,7.40496936258,RTN + issuer + CGU match,Complementary ordinary distribution within 60% of 2025 adjusted earnings; not an extraordinary distribution merely because complementary
-2026-11-23,Petrobras,2.52134405958,Daily amount matches issuer schedule,"Ordinary; inferred payer, not direct payer field"
+2026-11-23,Petrobras,2.52134405958,Daily amount matches issuer schedule and RTN November payer total,Ordinary; RTN confirms monthly issuer cash
 2026-12-21,Petrobras,2.52134405958,Daily amount matches issuer schedule,"Ordinary; inferred payer, not direct payer field"
 2026-12-23,Direct Union aggregate,26.510809716670003,Observed CGU daily pooled posting,Includes dividend and JCP; no payer identifier
 2026-12-23,Petrobras,4.52712,Announced extraordinary; implied direct entitlement,"Issuer classification; subset of pooled posting, NOT additive; structural SPE threshold is distinct"

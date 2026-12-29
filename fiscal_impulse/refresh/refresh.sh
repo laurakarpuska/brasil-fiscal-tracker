@@ -10,6 +10,11 @@ if [[ "${3:-}" == "--live" ]]; then
   python "$here/acquire.py" --as-of "$asof" --snapshot "$snapshot"
   python "$here/acquire_followup.py" --snapshot "$evidence"
 fi
+# Dated replay defaults to the latest verified original. Live acquisition never
+# silently substitutes the archived original.
+if [[ "${3:-}" != "--live" && "$asof" == "2026-12-29" && -z "${FISCAL_RTN_RELEASE:-}" && -f "$here/source_snapshots/2026-12-29-rtn-nov/manifest.json" ]]; then
+  export FISCAL_RTN_RELEASE="$here/source_snapshots/2026-12-29-rtn-nov"
+fi
 out="$here/review"
 mkdir -p "$out"
 set +e
