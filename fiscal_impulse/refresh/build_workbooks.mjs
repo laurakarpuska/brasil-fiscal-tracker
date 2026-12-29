@@ -165,6 +165,20 @@ tab(wb,'Revenue revised scenarios','Conditional revenue revision; prior house sc
 tab(wb,'Revenue model components','Revenue revision decomposition (BRL bn)',['Treatment','Year','Measure','Old','New','Revision'],fu.decomposition,48);
 tab(wb,'Revenue monthly inputs','Pinned line-by-line revenue model (BRL bn)',['Treatment','Month','Status','Net revenue','Dividends'],fu.monthly_revenue_view,48);
 tab(wb,'Fuel carryover','Treasury 2027 January carryover sensitivity',['Treatment','Cash BRL bn','Structural impulse delta pp','Demand impulse delta pp'],fu.carryover,80);
+if(fu.camara){
+ const sourceTabs=[
+ ['CONOF preliminary','November primary balance, preliminary CONOF (BRL bn)',['Code','Rubric','November','Jan-Nov','Status'],fu.camara,14,[['C',57],['F',55]]],
+ ['November RTN bridge','November preliminary to reported RTN (BRL bn)',['Rubric','CONOF / reconstructed','Reported RTN','Difference','Treatment'],fu.november_bridge,57,[['F',90]]],
+ ['RTN dividend issuers','Official cash dividend detail through October (BRL bn)',['Month','Issuer','Cash','Evidence','Classification'],fu.dividend_payer,18,[['C',62],['E',45],['F',65]]],
+ ['Dividend event matches','Issuer evidence and aggregated CGU postings (BRL bn)',['Date','Issuer / scope','Cash','Evidence','Treatment'],fu.dividend_events,18,[['C',36],['E',60],['F',120]]],
+ ['Fuel evidence','Fuel subsidies by source and accounting treatment (BRL bn)',['Item','Cash / estimate','Evidence'],fu.fuel_evidence,70,[['D',95]]],
+ ['SPE forensic','SPE published ledger and ratio discrepancies (BRL bn)',['Year','GDP','Revenue','Expense','Ledger net','Ratio-implied','Residual','Petrobras extra','Residual ex Petrobras'],fu.spe_forensic,16,[]]
+ ];
+ for(const [name,title,headers,rows,width,widths] of sourceTabs){
+   const sh=tab(wb,name,title,headers,rows,width);for(const [c,w] of widths)sh.getRange(c+':'+c).format.columnWidth=w;
+ }
+}
+
 let audit=tab(wb,'Audit review','Executed tests — publication blocked when critical inputs fail',['Test','Status','Severity','Expected','Observed','Difference','Source','Reference','Action'],d.audit.map(t=>[t.test,t.status,t.severity,String(t.expected??''),String(t.observed??''),t.difference,t.source,t.reference_date,t.action]),48);
 audit.getRange('H:H').format.columnWidth=60;audit.getRange('J:J').format.columnWidth=90;
 let sm=tab(wb,'Source manifest','Official source retrieval and integrity record',['File','Status','Bytes','SHA256','URL','Error'],d.source_manifest.map(s=>[s.name,s.status,s.bytes??null,s.sha256??null,s.url,s.error??null]),30);sm.getRange('E:E').format.columnWidth=70;sm.getRange('F:F').format.columnWidth=90;

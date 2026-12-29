@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-29",
   "publication_status": "BLOCKED",
-  "critical_failures": 4,
+  "critical_failures": 2,
   "pending_releases": 4,
   "assumptions": {
     "as_of": "2026-12-29",
@@ -5343,12 +5343,12 @@
       "test": "Dividend payer-level extraordinary classification",
       "status": "FAIL",
       "expected": "All material cash payments classified",
-      "observed": "Petrobras extraordinary confirmed announcement only; remainder unidentified",
+      "observed": "RTN payer-level detail through October; December pooled postings require identification",
       "difference": null,
       "source": "CGU, RTN, issuer disclosures",
       "reference_date": "2026-12-29",
       "severity": "critical",
-      "action": "Do not label residual or entire forecast miss extraordinary. Demand measure removes all dividends, not only one-offs."
+      "action": "Do not label residual or entire forecast miss extraordinary. See closeout issuer/date matches. Demand measure removes all dividends, not only one-offs."
     },
     {
       "test": "Revenue model monthly/annual net 2026",
@@ -5413,8 +5413,567 @@
       "difference": 12.00792985999999,
       "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf",
       "reference_date": "2024-12",
+      "severity": "warning",
+      "action": "External SPE benchmark, never used as model input or forced plug. See vintage forensic reconciliation; source confirmation still required."
+    },
+    {
+      "test": "Closeout source SHA camara_nov.pdf",
+      "status": "PASS",
+      "expected": "9b0130062ca5bba6a21c57346d5a432414f30726721b453d9cf3e044a4e455e6",
+      "observed": "9b0130062ca5bba6a21c57346d5a432414f30726721b453d9cf3e044a4e455e6",
+      "difference": null,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-12-29",
       "severity": "critical",
-      "action": "BRL bn; Table 1 83.866 revenue less .462 spending; 0.81pp ratio difference. Do not plug difference as extraordinary."
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA camara_nov.txt",
+      "status": "PASS",
+      "expected": "edc13b3d294925b0d3f526991bd3f9a6b69377a7159f29052c27174f040ec613",
+      "observed": "edc13b3d294925b0d3f526991bd3f9a6b69377a7159f29052c27174f040ec613",
+      "difference": null,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA spe2024.pdf",
+      "status": "PASS",
+      "expected": "14bab7504a94cba2053b0cef63b6e82c56791cc18b0f27a9e6b1f9bd666c6cb4",
+      "observed": "14bab7504a94cba2053b0cef63b6e82c56791cc18b0f27a9e6b1f9bd666c6cb4",
+      "difference": null,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA spe2024.txt",
+      "status": "PASS",
+      "expected": "447520459df0bd5c0c4f11382fe18b223942ac2ae07e188546abb3c274dbef3d",
+      "observed": "447520459df0bd5c0c4f11382fe18b223942ac2ae07e188546abb3c274dbef3d",
+      "difference": null,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA spe2025.pdf",
+      "status": "PASS",
+      "expected": "5d7ec334377a3ba7b755b38b88e7b132c5ff998200588157fe40390de188fdfa",
+      "observed": "5d7ec334377a3ba7b755b38b88e7b132c5ff998200588157fe40390de188fdfa",
+      "difference": null,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA spe2025.txt",
+      "status": "PASS",
+      "expected": "754c3688ee106f1fc79b72ab3e5cffcb610d06f5a99669d1c3097efe3e68da96",
+      "observed": "754c3688ee106f1fc79b72ab3e5cffcb610d06f5a99669d1c3097efe3e68da96",
+      "difference": null,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA bndes_ri.html",
+      "status": "PASS",
+      "expected": "58bff1b026f8cb8a0094cec41d8fe31322a5745c10e6783351d285e5953cc674",
+      "observed": "58bff1b026f8cb8a0094cec41d8fe31322a5745c10e6783351d285e5953cc674",
+      "difference": null,
+      "source": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA rtn_meta.json",
+      "status": "PASS",
+      "expected": "8a2f4e82e32ff5a2f318431ce9f640ce6b2be7cb4c5139c17eeec13d790cddb6",
+      "observed": "8a2f4e82e32ff5a2f318431ce9f640ce6b2be7cb4c5139c17eeec13d790cddb6",
+      "difference": null,
+      "source": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA cgu_dividend_records.csv",
+      "status": "PASS",
+      "expected": "7b3dfbb2d9386ba3f05a27353f2303f5be8ae7471ff57700099d2a57b146b689",
+      "observed": "7b3dfbb2d9386ba3f05a27353f2303f5be8ae7471ff57700099d2a57b146b689",
+      "difference": null,
+      "source": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA cgu_fuel_actions.csv",
+      "status": "PASS",
+      "expected": "207538f6f3b2eeae7e3d64ba1969d127c13350d926e3882afdd7d705ec7c8a98",
+      "observed": "207538f6f3b2eeae7e3d64ba1969d127c13350d926e3882afdd7d705ec7c8a98",
+      "difference": null,
+      "source": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA bcb_fx_daily.json",
+      "status": "PASS",
+      "expected": "284c5d22a427ef226f1ab6b60c8a430bb5f88f150a81b3e41be0d76f6f3c28c8",
+      "observed": "284c5d22a427ef226f1ab6b60c8a430bb5f88f150a81b3e41be0d76f6f3c28c8",
+      "difference": null,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA petro_plan.pdf",
+      "status": "PASS",
+      "expected": "1d46c97a53951f3746827f4bafed71f163bf16aa0ccdc99c049e3f84d2f99cc2",
+      "observed": "1d46c97a53951f3746827f4bafed71f163bf16aa0ccdc99c049e3f84d2f99cc2",
+      "difference": null,
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA petro_plan.txt",
+      "status": "PASS",
+      "expected": "e3d6e17ab1d4c60607b5507b1ec528314320c41524563a9005ead3623d530a7b",
+      "observed": "e3d6e17ab1d4c60607b5507b1ec528314320c41524563a9005ead3623d530a7b",
+      "difference": null,
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA petro_ordinary.pdf",
+      "status": "PASS",
+      "expected": "6e052a850ad597282b03f195c4e9aea0acc465ebfcf1ec16143e40a88e5982cb",
+      "observed": "6e052a850ad597282b03f195c4e9aea0acc465ebfcf1ec16143e40a88e5982cb",
+      "difference": null,
+      "source": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA petro_ordinary.txt",
+      "status": "PASS",
+      "expected": "6ceee1bf444f69c514e99dd9a10090519878375d4f08e22c5c737b130f0ab775",
+      "observed": "6ceee1bf444f69c514e99dd9a10090519878375d4f08e22c5c737b130f0ab775",
+      "difference": null,
+      "source": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Closeout source SHA petro_extra.html",
+      "status": "PASS",
+      "expected": "086d70108cd009002fe12b6a512eb32c68f04c1c65d828b040d2726dbe1bb7c5",
+      "observed": "086d70108cd009002fe12b6a512eb32c68f04c1c65d828b040d2726dbe1bb7c5",
+      "difference": null,
+      "source": "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "CONOF preliminary November Gross identity",
+      "status": "PASS",
+      "expected": 255.2,
+      "observed": 255.20000000000002,
+      "difference": 2.842170943040401e-14,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": "Rounded BRL bn; preliminary, no RTN upsert"
+    },
+    {
+      "test": "CONOF preliminary November Net identity",
+      "status": "PASS",
+      "expected": 192.7,
+      "observed": 192.7,
+      "difference": 0.0,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": "Rounded BRL bn; preliminary, no RTN upsert"
+    },
+    {
+      "test": "CONOF preliminary November Primary identity",
+      "status": "PASS",
+      "expected": -9.2,
+      "observed": -9.200000000000017,
+      "difference": -1.7763568394002505e-14,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": "Rounded BRL bn; preliminary, no RTN upsert"
+    },
+    {
+      "test": "CONOF preliminary November Expenditure identity",
+      "status": "PASS",
+      "expected": 201.9,
+      "observed": 201.9,
+      "difference": 0.0,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": "Rounded BRL bn; preliminary, no RTN upsert"
+    },
+    {
+      "test": "CONOF preliminary November Programmed identity",
+      "status": "PASS",
+      "expected": 51.1,
+      "observed": 51.1,
+      "difference": 0.0,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": "Rounded BRL bn; preliminary, no RTN upsert"
+    },
+    {
+      "test": "CONOF November and Jan-Nov dividend",
+      "status": "PASS",
+      "expected": [
+        2.5,
+        24.8
+      ],
+      "observed": [
+        2.5,
+        24.8
+      ],
+      "difference": null,
+      "source": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "November headline reconciliation with rounded reported components",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 0.03999999999999382,
+      "difference": 0.03999999999999382,
+      "source": "RTN press reporting vs CONOF",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": "Rounding only. No allocation to individual rubrics."
+    },
+    {
+      "test": "RTN detailed November alternative retrieval",
+      "status": "FAIL",
+      "expected": "November detailed official RTN",
+      "observed": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+      "difference": null,
+      "source": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
+      "reference_date": "2026-11",
+      "severity": "warning",
+      "action": "Both November publication URLs 404 and ARIA 403. CONOF A1 provides detailed provisional coverage, not definitive actual."
+    },
+    {
+      "test": "RTN issuer subtotal 2026-01",
+      "status": "PASS",
+      "expected": 0.0052945599799999995,
+      "observed": 0.0052945599799999995,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-01",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-02",
+      "status": "PASS",
+      "expected": 1.79738571909,
+      "observed": 1.79738571909,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-02",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-03",
+      "status": "PASS",
+      "expected": 3.22081915608,
+      "observed": 3.2208191560800006,
+      "difference": 4.440892098500626e-16,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-03",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-04",
+      "status": "PASS",
+      "expected": 0.69760110052,
+      "observed": 0.69760110052,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-04",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-05",
+      "status": "PASS",
+      "expected": 2.2680933244799997,
+      "observed": 2.2680933244799997,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-05",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-06",
+      "status": "PASS",
+      "expected": 2.3855711861,
+      "observed": 2.3855711861,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-06",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-07",
+      "status": "PASS",
+      "expected": 6.460148000000001e-05,
+      "observed": 6.460148000000001e-05,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-07",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-08",
+      "status": "PASS",
+      "expected": 8.88105775343,
+      "observed": 8.881057753430001,
+      "difference": 1.7763568394002505e-15,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-08",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-09",
+      "status": "PASS",
+      "expected": 1.71204408174,
+      "observed": 1.71204408174,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-09",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RTN issuer subtotal 2026-10",
+      "status": "PASS",
+      "expected": 1.25845749059,
+      "observed": 1.25845749059,
+      "difference": 0.0,
+      "source": "RTN 1.2 rows 36–45",
+      "reference_date": "2026-10",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "CGU exact raw-extract coverage",
+      "status": "PASS",
+      "expected": 54.368427,
+      "observed": 54.368427443150004,
+      "difference": 4.4315000735650756e-07,
+      "source": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "reference_date": "2026-12-23",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "CGU direct Union coverage",
+      "status": "PASS",
+      "expected": 54.005043,
+      "observed": 54.00504277489,
+      "difference": -2.251099999739381e-07,
+      "source": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "reference_date": "2026-12-23",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "CGU December coverage",
+      "status": "PASS",
+      "expected": 29.515245,
+      "observed": 29.51524540383,
+      "difference": 4.038300005504425e-07,
+      "source": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "reference_date": "2026-12-23",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "BNDES issuer and RTN exact cash",
+      "status": "PASS",
+      "expected": 7.60712898383,
+      "observed": 7.60712898383,
+      "difference": 0.0,
+      "source": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+      "reference_date": "2026-08-25",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "BNDES 2025 earnings payout within 60% cap",
+      "status": "PASS",
+      "expected": 15.311231999999999,
+      "observed": 13.16668,
+      "difference": -2.144551999999999,
+      "source": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+      "reference_date": "2025",
+      "severity": "critical",
+      "action": "Declared principal by earnings vintage: cash uplifts not included; August complementary 35% category not automatically extraordinary."
+    },
+    {
+      "test": "Petrobras scheduled ordinary cash match 2026-11-23",
+      "status": "PASS",
+      "expected": 2.5212576,
+      "observed": 2.52134405958,
+      "difference": 8.645957999986464e-05,
+      "source": "Petrobras 2Q26 filing and CGU",
+      "reference_date": "2026-12-21",
+      "severity": "critical",
+      "action": "Matched aggregate daily amount, not separately identified payer; within announcement rounding."
+    },
+    {
+      "test": "Petrobras scheduled ordinary cash match 2026-12-21",
+      "status": "PASS",
+      "expected": 2.5212576,
+      "observed": 2.52134405958,
+      "difference": 8.645957999986464e-05,
+      "source": "Petrobras 2Q26 filing and CGU",
+      "reference_date": "2026-12-21",
+      "severity": "critical",
+      "action": "Matched aggregate daily amount, not separately identified payer; within announcement rounding."
+    },
+    {
+      "test": "2026 FX daily coverage and unique dates",
+      "status": "PASS",
+      "expected": "2026-12-29",
+      "observed": "2026-12-29",
+      "difference": null,
+      "source": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Petrobras plan upper ordinary range",
+      "status": "PASS",
+      "expected": 50,
+      "observed": 50,
+      "difference": 0,
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+      "reference_date": "2026",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Petrobras 2Q distribution disclosed",
+      "status": "PASS",
+      "expected": 17.376,
+      "observed": 17.376,
+      "difference": 0.0,
+      "source": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+      "reference_date": "2026",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "RPF published expenditure and ordinary subsidy source",
+      "status": "PASS",
+      "expected": true,
+      "observed": true,
+      "difference": 0,
+      "source": "RPF Table 21 and Annex III",
+      "reference_date": "2027",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "IFI separate January fuel extraordinary credit",
+      "status": "PASS",
+      "expected": 21,
+      "observed": 21,
+      "difference": 0,
+      "source": "IFI RAF119 Table 11",
+      "reference_date": "2027-01",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "CGU selected fuel action cash snapshot",
+      "status": "PASS",
+      "expected": 12.198,
+      "observed": 12.198178746049999,
+      "difference": 0.00017874604999867927,
+      "source": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "reference_date": "2026-12-18",
+      "severity": "critical",
+      "action": "Exact action scope includes current payments and RAP paid; do not add to later reported 31.4."
+    },
+    {
+      "test": "SPE old 2024 discrepancy fingerprint",
+      "status": "PASS",
+      "expected": 12.359,
+      "observed": 12.359693100270434,
+      "difference": 0.0006931002704337885,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "reference_date": "2024",
+      "severity": "critical",
+      "action": "Numerical match only: Petrobras extra dividend plus PSI Caixa; not proof of SPE coding cause."
+    },
+    {
+      "test": "SPE old 2021 discrepancy fingerprint",
+      "status": "PASS",
+      "expected": 10.304,
+      "observed": 10.303998897459303,
+      "difference": -1.1025406969622509e-06,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "reference_date": "2021",
+      "severity": "critical",
+      "action": "Numerical match to Petrobras extra dividend; other vintages differ."
+    },
+    {
+      "test": "SPE new 2024 Petrobras fingerprint fits rounded ratios",
+      "status": "PASS",
+      "expected": [
+        94.23400480000001,
+        96.58985492
+      ],
+      "observed": 95.535,
+      "difference": null,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+      "reference_date": "2024",
+      "severity": "critical",
+      "action": "Hypothesis consistent with rounded headline, not confirmed. Model does not insert a residual."
     },
     {
       "test": "RFB source text 253.923",
@@ -5514,17 +6073,6 @@
       "reference_date": "2026-12-29",
       "severity": "pending",
       "action": "Coverage reconciliation passed separately; final year not yet published"
-    },
-    {
-      "test": "Treasury 2027 carryover",
-      "status": "FAIL",
-      "expected": "Cash payment allocation",
-      "observed": "Unallocated zero",
-      "difference": null,
-      "source": "RPF vs IFI RAF119",
-      "reference_date": "2026-12-29",
-      "severity": "critical",
-      "action": "IFI projects BRL21bn in January; RPF no new credits does not establish no cash payments"
     },
     {
       "test": "2026E Own monthly/annual gdp",
@@ -7683,6 +8231,39 @@
       "action": ""
     },
     {
+      "test": "Treasury incremental carryover structural neutrality IFI total less reported Dec 27 cash, conditional",
+      "status": "PASS",
+      "expected": -32.131093107425656,
+      "observed": -32.131093107425656,
+      "difference": 0.0,
+      "source": "RPF / IFI conditional cash bridge",
+      "reference_date": "2027",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Treasury incremental carryover structural neutrality IFI total less full reported authorization, conditional",
+      "status": "PASS",
+      "expected": -32.131093107425656,
+      "observed": -32.131093107425656,
+      "difference": 0.0,
+      "source": "RPF / IFI conditional cash bridge",
+      "reference_date": "2027",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Treasury published baseline preserved",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 0,
+      "difference": 0,
+      "source": "RPF Table 21",
+      "reference_date": "2027",
+      "severity": "critical",
+      "action": "No separately identified new extraordinary credit. Alternative cash scenarios above are not published Treasury forecast. Cash can settle 2026 obligations without new demand."
+    },
+    {
       "test": "Structural decomposition 2025A",
       "status": "PASS",
       "expected": -0.6394144299744138,
@@ -8467,6 +9048,194 @@
       "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/drivers_2027.csv",
       "sha256": "39ae6f06f7558c37d9cec8955282f0c75d62c5a2b87ba0ca4ff64660111345dc",
       "bytes": 2903
+    },
+    {
+      "name": "closeout/camara_nov.pdf",
+      "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "final_url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "status": "retrieved",
+      "bytes": 1148674,
+      "sha256": "9b0130062ca5bba6a21c57346d5a432414f30726721b453d9cf3e044a4e455e6",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "closeout/camara_nov.txt",
+      "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+      "status": "derived_verified",
+      "sha256": "edc13b3d294925b0d3f526991bd3f9a6b69377a7159f29052c27174f040ec613",
+      "bytes": 16422,
+      "parent_sha256": "9b0130062ca5bba6a21c57346d5a432414f30726721b453d9cf3e044a4e455e6"
+    },
+    {
+      "name": "closeout/spe2024.pdf",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "final_url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "status": "retrieved",
+      "bytes": 1027092,
+      "sha256": "14bab7504a94cba2053b0cef63b6e82c56791cc18b0f27a9e6b1f9bd666c6cb4",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "closeout/spe2024.txt",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+      "status": "derived_verified",
+      "sha256": "447520459df0bd5c0c4f11382fe18b223942ac2ae07e188546abb3c274dbef3d",
+      "bytes": 226303,
+      "parent_sha256": "14bab7504a94cba2053b0cef63b6e82c56791cc18b0f27a9e6b1f9bd666c6cb4"
+    },
+    {
+      "name": "closeout/spe2025.pdf",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+      "final_url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+      "status": "retrieved",
+      "bytes": 393184,
+      "sha256": "5d7ec334377a3ba7b755b38b88e7b132c5ff998200588157fe40390de188fdfa",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "closeout/spe2025.txt",
+      "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+      "status": "derived_verified",
+      "sha256": "754c3688ee106f1fc79b72ab3e5cffcb610d06f5a99669d1c3097efe3e68da96",
+      "bytes": 92912,
+      "parent_sha256": "5d7ec334377a3ba7b755b38b88e7b132c5ff998200588157fe40390de188fdfa"
+    },
+    {
+      "name": "closeout/bndes_ri.html",
+      "url": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+      "final_url": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+      "status": "retrieved",
+      "bytes": 74347,
+      "sha256": "58bff1b026f8cb8a0094cec41d8fe31322a5745c10e6783351d285e5953cc674",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "closeout/rtn_meta.json",
+      "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
+      "final_url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
+      "status": "retrieved",
+      "bytes": 9993,
+      "sha256": "8a2f4e82e32ff5a2f318431ce9f640ce6b2be7cb4c5139c17eeec13d790cddb6",
+      "content_type": "application/json;charset=utf-8"
+    },
+    {
+      "name": "closeout/cgu_dividend_records.csv",
+      "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "status": "derived_verified",
+      "sha256": "7b3dfbb2d9386ba3f05a27353f2303f5be8ae7471ff57700099d2a57b146b689",
+      "bytes": 24801,
+      "parent_sha256": "be1a23916da23de58e5c565132531b94b51a0a20a72507e6c80d8fdaa462392e"
+    },
+    {
+      "name": "closeout/cgu_fuel_actions.csv",
+      "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "status": "derived_verified",
+      "sha256": "207538f6f3b2eeae7e3d64ba1969d127c13350d926e3882afdd7d705ec7c8a98",
+      "bytes": 509,
+      "parent_sha256": "c0553e97a14cc563809ee0b8ee4d593fec9bb00094db219e477dd8e5281d23e6"
+    },
+    {
+      "name": "closeout/bcb_fx_daily.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026",
+      "final_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026",
+      "status": "retrieved",
+      "bytes": 9634,
+      "sha256": "284c5d22a427ef226f1ab6b60c8a430bb5f88f150a81b3e41be0d76f6f3c28c8",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "name": "closeout/petro_plan.pdf",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+      "final_url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+      "status": "retrieved",
+      "bytes": 799602,
+      "sha256": "1d46c97a53951f3746827f4bafed71f163bf16aa0ccdc99c049e3f84d2f99cc2",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "closeout/petro_plan.txt",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+      "status": "derived_verified",
+      "sha256": "e3d6e17ab1d4c60607b5507b1ec528314320c41524563a9005ead3623d530a7b",
+      "bytes": 32828,
+      "parent_sha256": "1d46c97a53951f3746827f4bafed71f163bf16aa0ccdc99c049e3f84d2f99cc2"
+    },
+    {
+      "name": "closeout/petro_ordinary.pdf",
+      "url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+      "final_url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+      "status": "retrieved",
+      "bytes": 1560422,
+      "sha256": "6e052a850ad597282b03f195c4e9aea0acc465ebfcf1ec16143e40a88e5982cb",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "closeout/petro_ordinary.txt",
+      "url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+      "status": "derived_verified",
+      "sha256": "6ceee1bf444f69c514e99dd9a10090519878375d4f08e22c5c737b130f0ab775",
+      "bytes": 373518,
+      "parent_sha256": "6e052a850ad597282b03f195c4e9aea0acc465ebfcf1ec16143e40a88e5982cb"
+    },
+    {
+      "name": "closeout/petro_extra.html",
+      "url": "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es",
+      "final_url": "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es",
+      "status": "retrieved",
+      "bytes": 658838,
+      "sha256": "086d70108cd009002fe12b6a512eb32c68f04c1c65d828b040d2726dbe1bb7c5",
+      "content_type": "text/html;charset=UTF-8"
+    },
+    {
+      "name": "closeout/2026_Receitas.zip",
+      "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "final_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+      "status": "retrieved",
+      "bytes": 1877157,
+      "sha256": "be1a23916da23de58e5c565132531b94b51a0a20a72507e6c80d8fdaa462392e",
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "closeout/202612_Despesas.zip",
+      "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "final_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+      "status": "retrieved",
+      "bytes": 7400688,
+      "sha256": "c0553e97a14cc563809ee0b8ee4d593fec9bb00094db219e477dd8e5281d23e6",
+      "content_type": "application/x-zip-compressed"
+    },
+    {
+      "name": "closeout/rtn_nov_page.html",
+      "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/11",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "closeout/rtn_english.html",
+      "url": "https://www.tesourotransparente.gov.br/publicacoes/central-government-primary-balance-rtn-english/2026/11",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "closeout/aria_docs.html",
+      "url": "https://apiapex.tesouro.gov.br/aria/v1/series-temporais/docs",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "closeout/aria_openapi.json",
+      "url": "https://apiapex.tesouro.gov.br/aria/v1/series-temporais/openapi.json",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "closeout/rtn_latest.html",
+      "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn",
+      "final_url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/10",
+      "status": "retrieved",
+      "bytes": 43963,
+      "sha256": "8642a843f8455580fde2d95655dbfa9cd7cde56bd3deef69a5353a087e2e3d86",
+      "content_type": "text/html;charset=utf-8"
     }
   ],
   "raw_recent": [
@@ -21098,6 +21867,50 @@
       [
         "Unresolved ratio less ledger (BRL bn)",
         12.00792985999999
+      ],
+      [
+        "Old itemized adjustment (BRL bn)",
+        65.433
+      ],
+      [
+        "Old ratio-implied adjustment (BRL bn)",
+        77.79269310027044
+      ],
+      [
+        "Old unexplained residual (BRL bn)",
+        12.359693100270434
+      ],
+      [
+        "Old residual minus Petrobras and PSI Caixa (BRL bn)",
+        0.0006931002704335387
+      ],
+      [
+        "New ratio-implied lower bound (BRL bn)",
+        94.23400480000001
+      ],
+      [
+        "New ratio-implied upper bound (BRL bn)",
+        96.58985492
+      ],
+      [
+        "New itemized plus Petrobras (hypothesis only, BRL bn)",
+        95.535
+      ],
+      [
+        "Itemized ledger revision (BRL bn)",
+        17.97099999999999
+      ],
+      [
+        "Implied adjustment revision (BRL bn)",
+        17.61923675972956
+      ],
+      [
+        "Residual revision (BRL bn)",
+        -0.3517632402704294
+      ],
+      [
+        "Recurring balance using revised itemized ledger, rounded published headline (% GDP)",
+        -1.098058626412108
       ]
     ],
     "anp": [
@@ -21349,6 +22162,78 @@
         6.96894831665184,
         "Conditional structural deviation; NOT identified extraordinary cash",
         "Mixed proxy minus inherited recurring reference"
+      ],
+      [
+        "CGU BNDES exact identified 2026 cash",
+        7.60712898383,
+        "RTN and issuer reconciled; ordinary payout on 2025 earnings",
+        "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/"
+      ],
+      [
+        "BNDES 2025 adjusted net income (implied)",
+        25.51872,
+        "25% minimum declared divided by 25%; declared amounts not cash",
+        "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/"
+      ],
+      [
+        "BNDES 2025 60% ordinary cap",
+        15.311231999999999,
+        "Declared-basis ceiling for 2025 earnings vintage",
+        "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/"
+      ],
+      [
+        "BNDES 2025 total disclosed declared distribution",
+        13.16668,
+        "Below 60% cap; does not classify future distributions",
+        "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/"
+      ],
+      [
+        "Dec 23 direct Union pooled booking",
+        26.510809716670003,
+        "Observed CGU; no payer field",
+        "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip"
+      ],
+      [
+        "Dec 23 residual after Petrobras extraordinary entitlement",
+        21.983689716670003,
+        "Conditional residual; unclassified, NOT additive",
+        "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip"
+      ],
+      [
+        "Petrobras RTN Jan-Oct official issuer cash",
+        8.71866949877,
+        "RTN exact cash through Oct",
+        "RTN 1.2"
+      ],
+      [
+        "Petrobras annual proxy through Dec 23 incl announced extra",
+        18.28847761793,
+        "Conditional: includes inferred ordinary matches and announced extra, not certified full-year payer cash",
+        "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4"
+      ],
+      [
+        "Petrobras 2026 average FX through 29 Dec (BRL/USD)",
+        5.2301809716599195,
+        "BCB daily series 1; year not complete",
+        "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026"
+      ],
+      [
+        "Petrobras SPE-style recurring cap, conditional",
+        15.177985179757087,
+        "USD50bn / 5 years × 29.02% direct Union × as-of average FX",
+        "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1"
+      ],
+      [
+        "Petrobras SPE-style excess, conditional",
+        3.110492438172912,
+        "Separate from issuer-announced extraordinary; not a certified actual or substituted into house benchmark",
+        "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file"
+      ],
+      [
+        "BNDES reported December proposal",
+        10.7,
+        "Board-approved reported in press, final shareholder decision pending as of 14 Dec; no payer settlement confirmed",
+        "https://www.jota.info/tributos-e-empresas/mercado/bndes-tem-dificuldade-para-pagar-dividendos-esperados-pela-uniao"
       ]
     ],
     "coverage": [
@@ -21356,7 +22241,7 @@
         "RTN net revenue and expenditure",
         "2026-10",
         "2026-11",
-        "Detailed RTN file unchanged; preliminary November separate",
+        "Official detailed file October. CONOF 9 Dec preliminary A1 November mapped; no official upsert.",
         "BLOCKED"
       ],
       [
@@ -21405,7 +22290,7 @@
         "Dividend / JCP CGU",
         "2026-12-23",
         "2026-12-23",
-        "Execution only through 23 Dec; payer cash not resolved",
+        "RTN issuer detail through Oct, CGU through Dec 23, BNDES matched, Petrobras ordinary date/amount matches, pooled Dec 23 remains unallocated",
         "PARTIAL"
       ],
       [
@@ -21419,7 +22304,7 @@
         "SPE structural benchmark",
         "2024",
         "2024",
-        "Vintage difference and remaining itemized gap; no forced reconciliation",
+        "Historical discrepancy isolated numerically; source confirmation pending; no plug in model",
         "BLOCKED"
       ],
       [
@@ -22631,6 +23516,1192 @@
         true
       ]
     ],
+    "camara": [
+      [
+        "I",
+        "RECEITA TOTAL",
+        255.2,
+        2889.5,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1",
+        "Receita administrada pela RFB",
+        159.3,
+        1876.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.1",
+        "Imposto de Importação",
+        10.2,
+        99.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.2",
+        "IPI",
+        8.8,
+        93.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.3",
+        "Imposto sobre a Renda",
+        70.4,
+        850.3,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.4",
+        "IOF",
+        8.6,
+        92.5,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.5",
+        "Cofins",
+        31.8,
+        372.2,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.6",
+        "PIS/Pasep",
+        8.4,
+        98.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.7",
+        "CSLL",
+        13.4,
+        188.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.8",
+        "Cide-Combustíveis",
+        0.1,
+        2.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.1.9",
+        "Outras administradas pela RFB",
+        7.7,
+        77.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.2",
+        "Arrecadação líquida para o RGPS",
+        63.3,
+        677.3,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3",
+        "Receitas não administradas pela RFB",
+        32.6,
+        335.3,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.1",
+        "Concessões e permissões",
+        0.7,
+        4.3,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.2",
+        "Dividendos e participações",
+        2.5,
+        24.8,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.3",
+        "Contribuição do PSS do servidor",
+        1.8,
+        17.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.4",
+        "Exploração de recursos naturais",
+        17.8,
+        169.4,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.5",
+        "Receitas próprias e de convênios",
+        1.8,
+        18.2,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.6",
+        "Contribuição do salário-educação",
+        3.3,
+        34.1,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "I.3.7",
+        "Demais receitas",
+        4.6,
+        66.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II",
+        "TRANSFERÊNCIAS POR REPARTIÇÃO DE RECEITA",
+        62.5,
+        574.9,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II.1",
+        "FPM, FPE e IPI-EE",
+        45.5,
+        441.5,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II.2",
+        "Fundos constitucionais",
+        2.9,
+        27.9,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II.3",
+        "Salário-educação",
+        1.9,
+        21.6,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II.4",
+        "Exploração de recursos naturais",
+        11.9,
+        79.2,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II.5",
+        "Cide-Combustíveis",
+        0.0,
+        1.0,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "II.6",
+        "Demais transferências",
+        0.3,
+        3.6,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "III",
+        "RECEITA LÍQUIDA (I - II)",
+        192.7,
+        2314.6,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV",
+        "DESPESA TOTAL",
+        201.9,
+        2365.0,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.1",
+        "Benefícios previdenciários",
+        85.4,
+        1024.1,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.2",
+        "Pessoal e encargos sociais",
+        34.7,
+        387.1,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3",
+        "Outras despesas obrigatórias",
+        30.7,
+        407.6,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.1",
+        "Abono e seguro-desemprego",
+        5.4,
+        91.2,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.2",
+        "Apoio financeiro a estados e municípios",
+        0.0,
+        0.3,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.3",
+        "BPC/RMV",
+        11.8,
+        127.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.4",
+        "Créditos extraordinários (exceto PAC)",
+        2.7,
+        31.1,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.5",
+        "Complementação da União ao Fundeb",
+        5.7,
+        62.5,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.6",
+        "FCDF (custeio e capital)",
+        0.5,
+        5.5,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.7",
+        "Legislativo, Judiciário, MPU e DPU",
+        1.8,
+        18.6,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.8",
+        "Lei Kandir e FEX",
+        0.3,
+        3.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.9",
+        "Sentenças judiciais e precatórios",
+        0.6,
+        39.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.10",
+        "Subsídios, subvenções e Proagro",
+        1.6,
+        19.7,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.3.11",
+        "Financiamento de campanha eleitoral",
+        0.0,
+        5.0,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.4",
+        "Despesas sujeitas à programação financeira",
+        51.1,
+        546.2,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.4.1",
+        "Obrigatórias com controle de fluxo",
+        32.2,
+        349.3,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "IV.4.2",
+        "Discricionárias",
+        18.9,
+        196.9,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ],
+      [
+        "V",
+        "RESULTADO PRIMÁRIO (III - IV)",
+        -9.2,
+        -50.4,
+        "CONOF preliminary, extracted 9 Dec; not RTN"
+      ]
+    ],
+    "november_bridge": [
+      [
+        "Net revenues",
+        192.7,
+        193.3,
+        0.6000000000000227,
+        "Unallocated revisions / rounding"
+      ],
+      [
+        "Primary expenditure",
+        201.9,
+        202.4,
+        0.5,
+        "Unallocated revisions / rounding"
+      ],
+      [
+        "Primary balance",
+        -9.2,
+        -9.06,
+        0.1399999999999988,
+        "Released headline; secondary report"
+      ],
+      [
+        "Jan-Nov primary: October vintage + released November",
+        -46.94656468652308,
+        -47.04,
+        -0.0934353134769168,
+        "Reported YTD vintage/price basis must be confirmed; do not splice"
+      ]
+    ],
+    "dividend_payer": [
+      [
+        "2026-01",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "Petrobras",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-01",
+        "Demais Dividendos e Participações",
+        0.0052945599799999995,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "Petrobras",
+        1.79738850209,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-02",
+        "Demais Dividendos e Participações",
+        -2.7829999999084974e-06,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "Banco do Brasil",
+        0.8356524457300001,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "BNB",
+        0.38341545766,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "Petrobras",
+        1.81731099771,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-03",
+        "Demais Dividendos e Participações",
+        0.1844402549800002,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "Petrobras",
+        0.00132,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-04",
+        "Demais Dividendos e Participações",
+        0.69628110052,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "BNDES",
+        0.20215962124999998,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "Caixa Econômica Federal",
+        0.58195402311,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "Eletrobrás",
+        0.08620363214,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "Petrobras",
+        1.23287627324,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-05",
+        "Demais Dividendos e Participações",
+        0.1648997747399999,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "Banco do Brasil",
+        0.40477415749,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "Petrobras",
+        1.2474414795599997,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-06",
+        "Demais Dividendos e Participações",
+        0.7333555490500002,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "Petrobras",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-07",
+        "Demais Dividendos e Participações",
+        6.460148000000001e-05,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "BNB",
+        0.16510439162,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "BNDES",
+        7.40496936258,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "Petrobras",
+        1.31098399923,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-08",
+        "Demais Dividendos e Participações",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "Banco do Brasil",
+        0.40051751536,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "BNB",
+        0.00016438601,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "Petrobras",
+        1.3113482469400002,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-09",
+        "Demais Dividendos e Participações",
+        1.3933429999724467e-05,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "Banco do Brasil",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "BNB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "BNDES",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "Caixa Econômica Federal",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "Empresa Brasileira de Correios e Telégrafos (Correios)",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "Eletrobrás",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "IRB",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "Petrobras",
+        0.0,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ],
+      [
+        "2026-10",
+        "Demais Dividendos e Participações",
+        1.25845749059,
+        "RTN official payer detail",
+        "Not individually classified by cash alone"
+      ]
+    ],
+    "dividend_events": [
+      [
+        "2026-05-08",
+        "BNDES",
+        0.20215962125,
+        "RTN + issuer + CGU match",
+        "Minimum ordinary distribution, 2025 earnings"
+      ],
+      [
+        "2026-08-25",
+        "BNDES",
+        7.40496936258,
+        "RTN + issuer + CGU match",
+        "Complementary ordinary distribution within 60% of 2025 adjusted earnings; not an extraordinary distribution merely because complementary"
+      ],
+      [
+        "2026-11-23",
+        "Petrobras",
+        2.52134405958,
+        "Daily amount matches issuer schedule",
+        "Ordinary; inferred payer, not direct payer field"
+      ],
+      [
+        "2026-12-21",
+        "Petrobras",
+        2.52134405958,
+        "Daily amount matches issuer schedule",
+        "Ordinary; inferred payer, not direct payer field"
+      ],
+      [
+        "2026-12-23",
+        "Direct Union aggregate",
+        26.510809716670003,
+        "Observed CGU daily pooled posting",
+        "Includes dividend and JCP; no payer identifier"
+      ],
+      [
+        "2026-12-23",
+        "Petrobras",
+        4.52712,
+        "Announced extraordinary; implied direct entitlement",
+        "Issuer classification; subset of pooled posting, NOT additive; structural SPE threshold is distinct"
+      ],
+      [
+        "2026-12-23",
+        "Unallocated direct Union",
+        21.983689716670003,
+        "Conditional residual after announced Petrobras entitlement",
+        "No extraordinary classification; BNDES/Caixa/other potential payments not assumed"
+      ],
+      [
+        "2026-12-23",
+        "Annual direct Union CGU",
+        54.00504277489,
+        "Observed CGU selected scope",
+        "Total (not additive to issuer lines)"
+      ]
+    ],
+    "fuel_evidence": [
+      [
+        "IFI Nov YTD cash",
+        20.8,
+        "IFI RAF119 p41"
+      ],
+      [
+        "IFI December estimate",
+        24.1,
+        "IFI RAF119 p41"
+      ],
+      [
+        "IFI January 2027 estimate",
+        21,
+        "IFI RAF119 pp44–45"
+      ],
+      [
+        "IFI implied program cash across year-end",
+        65.9,
+        "Conditional total, not authorization"
+      ],
+      [
+        "CGU selected December actions",
+        12.198178746049999,
+        "Older 18 Dec public vintage; paid plus RAP paid"
+      ],
+      [
+        "Later reported 2026 cash YTD",
+        52.1,
+        "User-supplied Santander 29 Dec, not independently verified"
+      ],
+      [
+        "Later reported 2026 authorization",
+        58.4,
+        "User-supplied Santander, not cash"
+      ],
+      [
+        "Conditional Jan cash if 52.1 paid by year end",
+        13.800000000000004,
+        "Same program scope assumed; no new extension"
+      ],
+      [
+        "Conditional Jan cash if whole 58.4 paid",
+        7.500000000000007,
+        "Same program scope assumed; no new extension"
+      ],
+      [
+        "RPF separately identified extraordinary carryover",
+        0,
+        "No separately identified amount; NOT evidence of zero future payment"
+      ],
+      [
+        "RPF ordinary subsidies",
+        36,
+        "RPF Table 21, BRL bn"
+      ],
+      [
+        "IFI ordinary subsidies",
+        24.2,
+        "IFI Table 11, separate from extraordinary credit"
+      ],
+      [
+        "PLOA ordinary subsidies",
+        35.7,
+        "IFI Table 11 original August budget"
+      ]
+    ],
+    "spe_forensic": [
+      [
+        "2019",
+        7389.131,
+        112.55,
+        60.732,
+        51.818,
+        51.81757654384399,
+        -0.0004234561560068073,
+        0,
+        -0.0004234561560068073
+      ],
+      [
+        "2020",
+        7609.597,
+        -17.998,
+        456.168,
+        -474.166,
+        -474.16631234316924,
+        -0.0003123431692415579,
+        0,
+        -0.0003123431692415579
+      ],
+      [
+        "2021",
+        9012.142,
+        75.885,
+        72.217,
+        3.6680000000000064,
+        13.97199889745931,
+        10.303998897459303,
+        10.304,
+        -1.1025406969622509e-06
+      ],
+      [
+        "2022",
+        10079.6767,
+        127.524,
+        67.073,
+        60.45100000000001,
+        88.47443520620254,
+        28.023435206202535,
+        35.717,
+        -7.693564793797464
+      ],
+      [
+        "2023",
+        10943.3447,
+        26.409,
+        68.953,
+        -42.544000000000004,
+        -48.462076332531,
+        -5.918076332530994,
+        8.689,
+        -14.607076332530994
+      ],
+      [
+        "2024",
+        11779.2506,
+        66.003,
+        0.57,
+        65.433,
+        77.79269310027044,
+        12.359693100270434,
+        12.131,
+        0.22869310027043355
+      ]
+    ],
     "rolling_revision": [
       [
         "2026-01",
@@ -23261,6 +25332,12 @@
     ],
     "carryover": [
       [
+        "Published RPF baseline (no separately identified carryover)",
+        0,
+        0,
+        0
+      ],
+      [
         "Payment included in headline; reclassify",
         21,
         -0.14334470989761092,
@@ -23271,6 +25348,18 @@
         21,
         0.0,
         0.14334470989761092
+      ],
+      [
+        "IFI total less reported Dec 27 cash, conditional",
+        13.8,
+        0.0,
+        0.09419795221843011
+      ],
+      [
+        "IFI total less full reported authorization, conditional",
+        7.5,
+        0.0,
+        0.051194539249146756
       ]
     ],
     "monthly_revenue_view": [

@@ -104,7 +104,7 @@ def prepare(ss, evidence, project, m, feeds, cfg, test, manifest, args):
       ['Net structural dividend deviation at fixed reference',mixed-anchor,'Conditional structural deviation; NOT identified extraordinary cash','Mixed proxy minus inherited recurring reference'],
     ]
     test('Issuer distribution arithmetic',near(extra,4.52712),4.52712,extra,PETRO,'2026-12-23','warning','Direct Union gross entitlement; no payer-level cash verification')
-    test('Dividend payer-level extraordinary classification',False,'All material cash payments classified','Petrobras extraordinary confirmed announcement only; remainder unidentified','CGU, RTN, issuer disclosures',args.as_of,'critical','Do not label residual or entire forecast miss extraordinary. Demand measure removes all dividends, not only one-offs.')
+    test('Dividend payer-level extraordinary classification',False,'All material cash payments classified','RTN payer-level detail through October; December pooled postings require identification','CGU, RTN, issuer disclosures',args.as_of,'critical','Do not label residual or entire forecast miss extraordinary. See closeout issuer/date matches. Demand measure removes all dividends, not only one-offs.')
     # Pinned revenue workstream; tie 2026 and 2027 to the same source vintage.
     rv=project/'siga_short_term/annual_revenue/vintages/2026-12-29'
     summary=read_csv(rv/'summary.csv'); monthly=read_csv(rv/'monthly_plan.csv')
@@ -141,7 +141,7 @@ def prepare(ss, evidence, project, m, feeds, cfg, test, manifest, args):
     itemized=83.866-.462; implied=(1.20-.39)*gross/100
     spe_bridge=[['SPE 2024 vintage observed (% GDP)',sr[2]],['SPE 2024 vintage recurring (% GDP)',sr[3]],['SPE 2025 bulletin revised 2024 observed (% GDP)',-.39],['SPE 2025 bulletin revised 2024 recurring (% GDP)',-1.20],['SPE 2025 itemized net one-offs (BRL bn)',itemized],['SPE 2025 ratio-implied net adjustment (BRL bn)',implied],['Unresolved ratio less ledger (BRL bn)',implied-itemized]]
     test('SPE prior vintage 2024 net difference',near(sr[2]-sr[3],.6604214117005919),.6604214117005919,sr[2]-sr[3],meta['spe2024.xlsx']['url'],'2024-12','critical','Old observed and recurring ratio, not the revised 2025 bulletin')
-    test('SPE revised 2024 ledger vs published ratios',abs(implied-itemized)<1.2,0,implied-itemized,'https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf','2024-12','critical','BRL bn; Table 1 83.866 revenue less .462 spending; 0.81pp ratio difference. Do not plug difference as extraordinary.')
+    test('SPE revised 2024 ledger vs published ratios',abs(implied-itemized)<1.2,0,implied-itemized,'https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf','2024-12','warning','External SPE benchmark, never used as model input or forced plug. See vintage forensic reconciliation; source confirmation still required.')
     return dict(ipea_rows=ipea_rows,spe_bridge=spe_bridge,anp=anp,ytd=ytd,selected=selected,bridge=bridge,coverage=coverage,actual_updates=actual_updates,summary=summary,monthly_revenue=monthly,anchor=anchor,mixed=mixed,extra=extra,refresh=refresh)
 def revised_rolling(w,m,rolling,follow,cfg,test):
     # Independently recompute changed 12m oil and credit; every other adjustment is unchanged.

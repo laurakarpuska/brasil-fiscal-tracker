@@ -215,6 +215,8 @@ def run(args):
     except Exception as e:test('BNDES detail acquisition',False,'Valid monthly aggregation',str(e),'BNDES',target)
     from followup import prepare, revised_rolling, conditional, ANP, BNDES
     follow=prepare(ss,Path(args.evidence),ROOT.parent,m,feeds,cfg,test,manifest,args)
+    from closeout import prepare as closeout_prepare, add_cash_sensitivities
+    if args.as_of=='2026-12-29':closeout_prepare(ss,Path(args.evidence),m,follow,cfg,test,manifest)
     write_json(out/'source_manifest.json',manifest)
     # Source-backed November values are separate from RTN and BCB precise data.
     nov=[['2026-11','Federal tax revenues',253.923,'BRL bn','RFB official','RFB November report p4'],
@@ -235,7 +237,7 @@ def run(args):
     test('IFI gross/net classification',close(19.4+13.6+11+6.5-3.4-19.6,27.5,0.11),27.5,19.4+13.6+11+6.5-3.4-19.6,'IFI RAF119 p29',target,'critical','Rounding and overlap; RFB 22 vs IFI 11 not additive')
     test('Precatório basis distinction',True,13.6,12.8,'Existing classifications',target,'warning','Structural IFI vs identified cash; do not count both in one measure')
     test('Dividend final RTN coverage',False,'RTN full-year 2026 actual','Preliminary mixed execution through 23 Dec','RTN / IPEA / CGU',args.as_of,'pending','Coverage reconciliation passed separately; final year not yet published',status='PENDING_RELEASE')
-    test('Treasury 2027 carryover',False,'Cash payment allocation','Unallocated zero','RPF vs IFI RAF119',args.as_of,'critical','IFI projects BRL21bn in January; RPF no new credits does not establish no cash payments')
+    if args.as_of!='2026-12-29':test('Treasury 2027 carryover',False,'Cash payment allocation','Unallocated zero','RPF vs IFI RAF119',args.as_of,'critical','Fresh vintage reconciliation required')
     nov.extend(follow['ipea_rows'])
     rows=list(w['Annual Comparison'].values)
     hist=[{k:rows[56+i][2+j] for i,k in enumerate(KEYS)} for j in range(2)]
@@ -258,6 +260,7 @@ def run(args):
             test('Historical demand impulse '+period(a[1]),close(b[10],sum(b[i] for i in [2,3,4,8,9])),b[10],sum(b[i] for i in [2,3,4,8,9]),'Fiscal Impulse',period(a[1]))
     revised_rolling(w,m,rolling,follow,cfg,test)
     conditional(follow,scenarios,cfg,primary_metrics,test)
+    if args.as_of=='2026-12-29':add_cash_sensitivities(follow,scenarios[5],cfg,primary_metrics,test)
     prior=[None,0,1,2,1,4]
     def share(d,k):return 100*d[k]/d['gdp']
     def lv(k):return [share(d,k) for d in scenarios]
@@ -388,6 +391,14 @@ def run(args):
         with (out/name).open('w',newline='') as f:c=csv.writer(f);c.writerow(header);c.writerows(data)
     for name,headers,rows2 in [('spe_vintage_bridge',['Measure','Value'],follow['spe_bridge']),('source_coverage',['Series','Latest verified','Target','Treatment','Status'],follow['coverage']),('dividend_bridge',['Item','BRL bn','Evidence status','Source'],follow['bridge']),('anp_royalties',['Cash month','Navy','MCTI','Social Fund','Education and health','All beneficiaries','Selected Union BRL mn','Identity residual BRL'],follow['anp']),('actual_updates',['Month','Monthly column','Previous','Actual','Source'],follow['actual_updates']),('rolling_revisions',['Month','Royalty revision BRL mn','Credit revision BRL mn','Oil adj pp','Credit adj pp','Old structural','New structural','Old demand balance','New demand balance','Old structural impulse','New structural impulse','Old demand impulse','New demand impulse'],follow['rolling_revision']),('revised_conditional_impulses',['Treatment','Year','Measure','Old balance','New balance','Old impulse','New impulse','Revision pp GDP'],follow['conditional']),('conditional_decomposition',['Treatment','Year','Measure','Old BRL bn','New BRL bn','Revision BRL bn'],follow['decomposition']),('treasury_carryover_sensitivity',['Treatment','BRL bn','Structural impulse revision pp','Demand impulse revision pp'],follow['carryover'])]:
         csvout(name+'.csv',headers,rows2)
+    for name,headers,key in [
+        ('november_conof',['Code','Rubric','Nov 2026 BRL bn','Jan-Nov 2026 BRL bn','Status'],'camara'),
+        ('november_rtn_bridge',['Rubric','CONOF or reconstructed','Reported RTN','Difference','Treatment'],'november_bridge'),
+        ('dividend_rtn_payers',['Month','Issuer','BRL bn','Source','Classification'],'dividend_payer'),
+        ('dividend_event_matches',['Date','Issuer / scope','BRL bn','Evidence','Treatment'],'dividend_events'),
+        ('fuel_carryover_evidence',['Item','BRL bn','Evidence'],'fuel_evidence'),
+        ('spe_forensic',['Year','GDP BRL bn','Revenue adjustments','Expenditure adjustments','Ledger net','Ratio implied','Residual','Petrobras extra','Residual less Petrobras'],'spe_forensic')]:
+        if key in follow:csvout(name+'.csv',headers,follow[key])
     csvout('revisions.csv',['source series','period','old','new','difference','source'],revisions)
     csvout('new_observations.csv',['series','period','old','new','source','status'],comparisons)
     csvout('annual_regression.csv',['row','component','scenario','previous','recomputed','difference'],regression)

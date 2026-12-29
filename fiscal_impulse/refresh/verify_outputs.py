@@ -55,6 +55,17 @@ ck('HTML review gate',('PUBLICATION '+d['publication_status']) in html,d['public
 ck('HTML Treasury debt plot','id="treasury-debt-chart"' in html,True,'id="treasury-debt-chart"' in html)
 for x in d['debt']:
     ck('HTML debt value '+str(x['year']),f"{x['reference']:.1f}" in html,x['reference'],f"{x['reference']:.1f}")
+if 'camara' in d['followup']:
+    fu=d['followup']
+    for sheet,key in [('CONOF preliminary','camara'),('November RTN bridge','november_bridge'),('RTN dividend issuers','dividend_payer'),('Dividend event matches','dividend_events'),('Fuel evidence','fuel_evidence'),('SPE forensic','spe_forensic')]:
+        rows=fu[key]
+        for i,r in enumerate(rows,6):
+            for j,v in enumerate(r,2):
+                obs=w[sheet].cell(i,j).value
+                ok=close(obs,v) if isinstance(v,(int,float)) else obs==v
+                ck(f'Closeout {sheet} {i}/{j}',ok,v,obs)
+    for id in ['conof-bridge','dividend-events','fuel-evidence','spe-forensic']:
+        ck('HTML closeout table '+id,('id="'+id+'"') in html,True,('id="'+id+'"') in html)
 if (out/'excel_driver_test.json').exists():
  v=json.loads((out/'excel_driver_test.json').read_text());ck('Workbook beta change and restore',v['status']=='PASS','PASS',v['status'])
 else:ck('Workbook beta change and restore',False,'PASS','not executed')
