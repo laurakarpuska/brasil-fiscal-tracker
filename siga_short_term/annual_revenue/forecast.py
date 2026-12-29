@@ -69,7 +69,7 @@ def build_2026(history,a):
  mid.update({k:wt*lo[k]+(1-wt)*hi[k] for k in LEAVES});totals(mid)
  return frozen+[nov,mid],lo,hi
 
-def build_2027(history,base,a):
+def build_2027(history,base,a,ledger=None):
  z=aggregate(base); ngdp=a['gdp_2027']/a['gdp_2026']-1
  wage=a['nominal_wage_growth'];profit=a['nominal_profit_growth'];cons=a['nominal_consumption_growth']
  amt={k:z[k]*(1+ngdp) for k in LEAVES}
@@ -115,7 +115,7 @@ def build_2027(history,base,a):
    p=[0.]+list(normalize({i:vat_prof[i] for i in range(1,12)},1).values())
   for i,d in enumerate(rows):d[k]=amt[k]*p[i]
  # Start dates explicit. Spread equally unless separate cash calendar supplied.
- ledger=read_csv(I/'policy_2027.csv');effects={k:0. for k in LEAVES}
+ ledger=read_csv(I/'policy_2027.csv') if ledger is None else ledger;effects={k:0. for k in LEAVES}
  for p in ledger:
   k=p['target'];v=float(p['amount_brl_bn']);start,end=int(p['first_month']),int(p['last_month'])
   effects[k]+=v
