@@ -1,0 +1,241 @@
+month,rubric,forecast_brl_bn,method
+2027-01,rgps,85.401743,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-02,rgps,89.378797,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-03,rgps,90.190619,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-04,rgps,97.770215,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-05,rgps,126.955001,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-06,rgps,124.523529,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-07,rgps,109.427206,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-08,rgps,91.233948,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-09,rgps,93.619356,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-10,rgps,91.317077,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-11,rgps,92.223206,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-12,rgps,105.159305,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-01,personnel,36.611014,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-02,personnel,34.068002,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-03,personnel,33.923827,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-04,personnel,34.260094,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-05,personnel,36.148297,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-06,personnel,35.299812,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-07,personnel,47.264846,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-08,personnel,35.290846,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-09,personnel,35.180684,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-10,personnel,35.271927,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-11,personnel,38.406369,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-12,personnel,56.774283,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-01,abono,5.965004,mean historical 2023-25 cash shares
+2027-02,abono,9.718433,mean historical 2023-25 cash shares
+2027-03,abono,9.771414,mean historical 2023-25 cash shares
+2027-04,abono,12.068244,mean historical 2023-25 cash shares
+2027-05,abono,12.305771,mean historical 2023-25 cash shares
+2027-06,abono,11.595857,mean historical 2023-25 cash shares
+2027-07,abono,11.737134,mean historical 2023-25 cash shares
+2027-08,abono,8.561574,mean historical 2023-25 cash shares
+2027-09,abono,5.230562,mean historical 2023-25 cash shares
+2027-10,abono,5.957576,mean historical 2023-25 cash shares
+2027-11,abono,4.78598,mean historical 2023-25 cash shares
+2027-12,abono,5.802449,mean historical 2023-25 cash shares
+2027-01,bpc,12.147877,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-02,bpc,12.47225,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-03,bpc,12.745597,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-04,bpc,13.086247,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-05,bpc,13.051639,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-06,bpc,13.182367,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-07,bpc,13.502041,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-08,bpc,13.515518,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-09,bpc,13.644562,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-10,bpc,13.624954,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-11,bpc,13.676499,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-12,bpc,13.850449,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-01,extraordinary,13.8,IFI January timing conditional
+2027-02,extraordinary,0.0,IFI January timing conditional
+2027-03,extraordinary,0.0,IFI January timing conditional
+2027-04,extraordinary,0.0,IFI January timing conditional
+2027-05,extraordinary,0.0,IFI January timing conditional
+2027-06,extraordinary,0.0,IFI January timing conditional
+2027-07,extraordinary,0.0,IFI January timing conditional
+2027-08,extraordinary,0.0,IFI January timing conditional
+2027-09,extraordinary,0.0,IFI January timing conditional
+2027-10,extraordinary,0.0,IFI January timing conditional
+2027-11,extraordinary,0.0,IFI January timing conditional
+2027-12,extraordinary,0.0,IFI January timing conditional
+2027-01,fundeb,13.387503,mean historical 2023-25 cash shares
+2027-02,fundeb,3.949847,mean historical 2023-25 cash shares
+2027-03,fundeb,4.308924,mean historical 2023-25 cash shares
+2027-04,fundeb,5.353746,mean historical 2023-25 cash shares
+2027-05,fundeb,5.197677,mean historical 2023-25 cash shares
+2027-06,fundeb,5.56257,mean historical 2023-25 cash shares
+2027-07,fundeb,5.56257,mean historical 2023-25 cash shares
+2027-08,fundeb,5.838286,mean historical 2023-25 cash shares
+2027-09,fundeb,5.818572,mean historical 2023-25 cash shares
+2027-10,fundeb,6.350867,mean historical 2023-25 cash shares
+2027-11,fundeb,6.084719,mean historical 2023-25 cash shares
+2027-12,fundeb,6.084719,mean historical 2023-25 cash shares
+2027-01,fcdf,0.306861,mean historical 2023-25 cash shares
+2027-02,fcdf,0.447161,mean historical 2023-25 cash shares
+2027-03,fcdf,0.552955,mean historical 2023-25 cash shares
+2027-04,fcdf,0.54208,mean historical 2023-25 cash shares
+2027-05,fcdf,0.574888,mean historical 2023-25 cash shares
+2027-06,fcdf,0.510549,mean historical 2023-25 cash shares
+2027-07,fcdf,0.637324,mean historical 2023-25 cash shares
+2027-08,fcdf,0.523713,mean historical 2023-25 cash shares
+2027-09,fcdf,0.567262,mean historical 2023-25 cash shares
+2027-10,fcdf,0.642182,mean historical 2023-25 cash shares
+2027-11,fcdf,0.523137,mean historical 2023-25 cash shares
+2027-12,fcdf,0.771886,mean historical 2023-25 cash shares
+2027-01,leg_jud,1.259818,mean historical 2023-25 cash shares
+2027-02,leg_jud,1.569266,mean historical 2023-25 cash shares
+2027-03,leg_jud,1.794259,mean historical 2023-25 cash shares
+2027-04,leg_jud,1.82356,mean historical 2023-25 cash shares
+2027-05,leg_jud,1.888088,mean historical 2023-25 cash shares
+2027-06,leg_jud,1.813117,mean historical 2023-25 cash shares
+2027-07,leg_jud,1.870437,mean historical 2023-25 cash shares
+2027-08,leg_jud,1.809626,mean historical 2023-25 cash shares
+2027-09,leg_jud,1.92733,mean historical 2023-25 cash shares
+2027-10,leg_jud,2.041696,mean historical 2023-25 cash shares
+2027-11,leg_jud,1.987393,mean historical 2023-25 cash shares
+2027-12,leg_jud,3.71541,mean historical 2023-25 cash shares
+2027-01,kandir,0.166658,mean historical 2023-25 cash shares
+2027-02,kandir,0.166669,mean historical 2023-25 cash shares
+2027-03,kandir,0.166681,mean historical 2023-25 cash shares
+2027-04,kandir,0.166675,mean historical 2023-25 cash shares
+2027-05,kandir,0.166662,mean historical 2023-25 cash shares
+2027-06,kandir,0.166662,mean historical 2023-25 cash shares
+2027-07,kandir,0.166666,mean historical 2023-25 cash shares
+2027-08,kandir,0.166666,mean historical 2023-25 cash shares
+2027-09,kandir,0.166666,mean historical 2023-25 cash shares
+2027-10,kandir,0.166666,mean historical 2023-25 cash shares
+2027-11,kandir,0.166666,mean historical 2023-25 cash shares
+2027-12,kandir,0.166666,mean historical 2023-25 cash shares
+2027-01,judicial_occ,0.183953,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-02,judicial_occ,9.597163,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-03,judicial_occ,0.237674,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-04,judicial_occ,0.49444,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-05,judicial_occ,2.643892,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-06,judicial_occ,0.216926,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-07,judicial_occ,9.413006,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-08,judicial_occ,0.332935,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-09,judicial_occ,0.566008,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-10,judicial_occ,0.616007,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-11,judicial_occ,0.420962,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-12,judicial_occ,8.377033,"mean historical 2023-25 cash shares; court calendar shifted under EC136, revise prospectively"
+2027-01,ordinary_subsidies,2.425789,mean historical 2023-25 cash shares
+2027-02,ordinary_subsidies,1.543512,mean historical 2023-25 cash shares
+2027-03,ordinary_subsidies,1.755512,mean historical 2023-25 cash shares
+2027-04,ordinary_subsidies,2.069815,mean historical 2023-25 cash shares
+2027-05,ordinary_subsidies,2.633709,mean historical 2023-25 cash shares
+2027-06,ordinary_subsidies,1.211975,mean historical 2023-25 cash shares
+2027-07,ordinary_subsidies,2.875775,mean historical 2023-25 cash shares
+2027-08,ordinary_subsidies,1.26716,mean historical 2023-25 cash shares
+2027-09,ordinary_subsidies,1.426907,mean historical 2023-25 cash shares
+2027-10,ordinary_subsidies,1.378839,mean historical 2023-25 cash shares
+2027-11,ordinary_subsidies,1.532935,mean historical 2023-25 cash shares
+2027-12,ordinary_subsidies,4.078071,mean historical 2023-25 cash shares
+2027-01,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-02,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-03,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-04,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-05,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-06,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-07,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-08,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-09,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-10,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-11,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-12,ipi_is_compensation,2.625,"flat placeholder: new classification, revise on release"
+2027-01,other_mandatory,0.332789,mean historical 2023-25 cash shares
+2027-02,other_mandatory,0.378261,mean historical 2023-25 cash shares
+2027-03,other_mandatory,0.413673,mean historical 2023-25 cash shares
+2027-04,other_mandatory,0.225452,mean historical 2023-25 cash shares
+2027-05,other_mandatory,0.2694,mean historical 2023-25 cash shares
+2027-06,other_mandatory,0.285682,mean historical 2023-25 cash shares
+2027-07,other_mandatory,0.575026,mean historical 2023-25 cash shares
+2027-08,other_mandatory,1.109887,mean historical 2023-25 cash shares
+2027-09,other_mandatory,0.301318,mean historical 2023-25 cash shares
+2027-10,other_mandatory,0.594978,mean historical 2023-25 cash shares
+2027-11,other_mandatory,0.895881,mean historical 2023-25 cash shares
+2027-12,other_mandatory,0.917652,mean historical 2023-25 cash shares
+2027-01,bolsa_familia,14.861695,mean historical 2023-25 cash shares
+2027-02,bolsa_familia,14.749851,mean historical 2023-25 cash shares
+2027-03,bolsa_familia,14.994249,mean historical 2023-25 cash shares
+2027-04,bolsa_familia,14.992574,mean historical 2023-25 cash shares
+2027-05,bolsa_familia,15.004006,mean historical 2023-25 cash shares
+2027-06,bolsa_familia,15.242335,mean historical 2023-25 cash shares
+2027-07,bolsa_familia,14.648164,mean historical 2023-25 cash shares
+2027-08,bolsa_familia,14.538214,mean historical 2023-25 cash shares
+2027-09,bolsa_familia,14.69787,mean historical 2023-25 cash shares
+2027-10,bolsa_familia,14.443744,mean historical 2023-25 cash shares
+2027-11,bolsa_familia,14.595029,mean historical 2023-25 cash shares
+2027-12,bolsa_familia,14.532269,mean historical 2023-25 cash shares
+2027-01,other_flow,15.731796,mean historical 2023-25 cash shares
+2027-02,other_flow,17.219125,mean historical 2023-25 cash shares
+2027-03,other_flow,18.946105,mean historical 2023-25 cash shares
+2027-04,other_flow,20.088845,mean historical 2023-25 cash shares
+2027-05,other_flow,20.429595,mean historical 2023-25 cash shares
+2027-06,other_flow,18.679038,mean historical 2023-25 cash shares
+2027-07,other_flow,20.085446,mean historical 2023-25 cash shares
+2027-08,other_flow,20.708005,mean historical 2023-25 cash shares
+2027-09,other_flow,20.700885,mean historical 2023-25 cash shares
+2027-10,other_flow,19.487787,mean historical 2023-25 cash shares
+2027-11,other_flow,21.091404,mean historical 2023-25 cash shares
+2027-12,other_flow,25.23197,mean historical 2023-25 cash shares
+2027-01,discretionary,8.850803,mean historical 2023-25 cash shares
+2027-02,discretionary,13.788132,mean historical 2023-25 cash shares
+2027-03,discretionary,14.793058,mean historical 2023-25 cash shares
+2027-04,discretionary,17.567436,mean historical 2023-25 cash shares
+2027-05,discretionary,20.677241,mean historical 2023-25 cash shares
+2027-06,discretionary,23.327507,mean historical 2023-25 cash shares
+2027-07,discretionary,24.327599,mean historical 2023-25 cash shares
+2027-08,discretionary,21.057644,mean historical 2023-25 cash shares
+2027-09,discretionary,19.690907,mean historical 2023-25 cash shares
+2027-10,discretionary,25.162505,mean historical 2023-25 cash shares
+2027-11,discretionary,22.36253,mean historical 2023-25 cash shares
+2027-12,discretionary,46.194638,mean historical 2023-25 cash shares
+2027-01,source_rounding,0.008333,rounding only
+2027-02,source_rounding,0.008333,rounding only
+2027-03,source_rounding,0.008333,rounding only
+2027-04,source_rounding,0.008333,rounding only
+2027-05,source_rounding,0.008333,rounding only
+2027-06,source_rounding,0.008333,rounding only
+2027-07,source_rounding,0.008333,rounding only
+2027-08,source_rounding,0.008333,rounding only
+2027-09,source_rounding,0.008333,rounding only
+2027-10,source_rounding,0.008333,rounding only
+2027-11,source_rounding,0.008333,rounding only
+2027-12,source_rounding,0.008333,rounding only
+2027-01,TOTAL,214.066636,sum including source rounding
+2027-01,other_mand_total,52.601252,sum of 4.3 rubrics
+2027-01,flow_total,30.593491,sum of 4.4.1 rubrics
+2027-02,TOTAL,211.679802,sum including source rounding
+2027-02,other_mand_total,42.467562,sum of 4.3 rubrics
+2027-02,flow_total,31.968976,sum of 4.4.1 rubrics
+2027-03,TOTAL,207.22788,sum including source rounding
+2027-03,other_mand_total,34.371689,sum of 4.3 rubrics
+2027-03,flow_total,33.940354,sum of 4.4.1 rubrics
+2027-04,TOTAL,223.142756,sum including source rounding
+2027-04,other_mand_total,38.455259,sum of 4.3 rubrics
+2027-04,flow_total,35.081419,sum of 4.4.1 rubrics
+2027-05,TOTAL,260.579199,sum including source rounding
+2027-05,other_mand_total,41.356726,sum of 4.3 rubrics
+2027-05,flow_total,35.433601,sum of 4.4.1 rubrics
+2027-06,TOTAL,254.251259,sum including source rounding
+2027-06,other_mand_total,37.170705,sum of 4.3 rubrics
+2027-06,flow_total,33.921373,sum of 4.4.1 rubrics
+2027-07,TOTAL,264.726573,sum including source rounding
+2027-07,other_mand_total,48.964979,sum of 4.3 rubrics
+2027-07,flow_total,34.73361,sum of 4.4.1 rubrics
+2027-08,TOTAL,218.587355,sum including source rounding
+2027-08,other_mand_total,35.750365,sum of 4.3 rubrics
+2027-08,flow_total,35.246219,sum of 4.4.1 rubrics
+2027-09,TOTAL,216.172222,sum including source rounding
+2027-09,other_mand_total,32.274187,sum of 4.3 rubrics
+2027-09,flow_total,35.398755,sum of 4.4.1 rubrics
+2027-10,TOTAL,219.690138,sum including source rounding
+2027-10,other_mand_total,33.998765,sum of 4.3 rubrics
+2027-10,flow_total,33.931531,sum of 4.4.1 rubrics
+2027-11,TOTAL,221.386043,sum including source rounding
+2027-11,other_mand_total,32.699172,sum of 4.3 rubrics
+2027-11,flow_total,35.686433,sum of 4.4.1 rubrics
+2027-12,TOTAL,294.290133,sum including source rounding
+2027-12,other_mand_total,46.389335,sum of 4.3 rubrics
+2027-12,flow_total,39.764239,sum of 4.4.1 rubrics

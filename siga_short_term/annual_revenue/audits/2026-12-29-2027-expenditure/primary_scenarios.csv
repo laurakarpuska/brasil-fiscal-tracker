@@ -1,0 +1,9 @@
+scenario,net_revenue,expense,expense_minus_ifi,primary,primary_pct_gdp,deficit_gap_vs_ifi,additional_net_revenue_to_exact_minus_0_4,note
+Prior aggregate proxy,2731.828317,2858.2,45.2,-126.371683,-0.869526,96.671683,68.238083,Not independently estimated; cash adjustment misallocated.
+IFI expenses unmodified,2731.828317,2813,0,-81.171683,-0.558518,51.471683,23.038083,Comparability benchmark.
+Dec27 fuel timing update,2731.828317,2805.8,-7.2,-73.971683,-0.508977,44.271683,15.838083,Same IFI 65.9 lifetime assumption; observed payments 52.1; 13.8 remaining.
+Full 58.4 allocation paid in 2026,2731.828317,2799.5,-13.5,-67.671683,-0.465629,37.971683,9.538083,Conditional additional 6.3 in 2026; same lifetime assumption.
+Full allocation plus Fundef advance,2731.828317,2796.5,-16.5,-64.671683,-0.444987,34.971683,6.538083,Fundef 3 proxy conditional on 2026 payment and IFI inclusion.
+Dec27 update + RPF personnel & ordinary subsidies,2731.828317,2825.1,12.1,-93.271683,-0.641775,63.571683,35.138083,"Stress, before any offsetting cap-related cuts."
+No fuel 2027 + Fundef advance,2731.828317,2789,-24,-57.171683,-0.393381,27.471683,-0.961917,"Optimistic sensitivity, NOT supported as base."
+Expense consistent with exact -0.4%,2731.828317,2789.961917,-23.038083,-58.1336,-0.4,28.4336,0.0,"Required total, not a line-by-line spending forecast."
