@@ -58,6 +58,10 @@ def read_rtn(path):
       d={k:value(k) for k in map_}; d.update({k:0. for k in ['cbs','selective'] if k not in d})
       # skip future blank columns
       if not d['gross']: continue
+      # From February 2027 the forecast explicitly separates the new taxes.
+      # If RTN still embeds them in other receipts, never score fabricated zeros.
+      if t >= datetime(2027,2,1) and any(k not in map_ for k in ('cbs','selective')):
+        raise ValueError('2027 RTN does not separately identify CBS/IS: revise mapping before scoring individual taxes.')
       # incentives are separate, admin subtotal excludes them in RTN
       for name,gap in [('admin',d['admin']-sum(d[k] for k in ADMIN if k!='incentives')),
                        ('nonadmin',d['nonadmin']-sum(d[k] for k in NON)),
