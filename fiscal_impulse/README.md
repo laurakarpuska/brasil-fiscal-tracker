@@ -6,6 +6,10 @@ Start: 2026-11-25. Scope: central government first, general government later. Pu
 
 [**Open the monthly tracker**](monthly/README.md) — workbook, one-command Python update, dashboard snapshot, non-recurring ledger and validation. First complete vintage: October 2026. The monthly workbook distinguishes the structural impulse (positive = expansion) from a cash-based demand proxy. This is the operational reference; the older research definitions and benchmarks below are retained for comparison.
 
+## Research notes
+
+- [**Brazil’s Fiscal Outlook: A Near-Neutral Impulse and a Wide Fiscal Gap (29 Dec 2026)**](notes/2026-12-29/README.md) — seven-page note, updated monthly results, source and reproducible vintage.
+
 ## Historical research framework
 
 Three complementary indicators:

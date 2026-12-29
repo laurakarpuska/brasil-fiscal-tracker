@@ -4,6 +4,8 @@ A single operational workbook for monitoring Brazil's central-government fiscal 
 
 [**Open/download the workbook**](Brasil_Impulso_Fiscal_12m.xlsx) · [Update script](update_fiscal.py) · [Methodology in the workbook](Brasil_Impulso_Fiscal_12m.xlsx) · [Validation](validate.py)
 
+[Research note, 29 December 2026](../notes/2026-12-29/README.md) — frozen analysis of this initial monthly vintage.
+
 ## Latest complete window — October 2026
 
 Initial vintage: 29 December 2026. Units: percentage points of GDP; positive = expansion.

@@ -1,0 +1,3 @@
+openpyxl>=3.1,<4
+reportlab>=4,<5
+# Optional browser print: pip install playwright; playwright install chromium
