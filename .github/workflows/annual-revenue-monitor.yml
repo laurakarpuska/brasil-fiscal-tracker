@@ -1,5 +1,16 @@
 name: Fiscal trackers — RTN release
 on:
+  # Run on changes to the refresh code, not on commits of generated outputs.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/annual-revenue-monitor.yml'
+      - 'fiscal_refresh/*.py'
+      - 'fiscal_refresh/requirements.txt'
+      - 'fiscal_impulse/monthly/*.py'
+      - 'siga_short_term/annual_revenue/*.py'
+      - 'siga_short_term/annual_revenue/integrated/*.py'
+      - 'siga_short_term/annual_revenue/integrated/presentation/*.py'
   schedule:
     # Brasília: 12:30, 15:30 and 18:30 on business days; 15:30 weekends.
     - cron: '30 15,18,21 * * 1-5'
@@ -40,7 +51,7 @@ jobs:
         run: python -m unittest discover -s fiscal_refresh -p 'test_*.py'
       - name: Refresh both trackers with one official RTN workbook
         env:
-          FORCE_REFRESH: ${{ inputs.force }}
+          FORCE_REFRESH: ${{ github.event_name == 'push' || inputs.force }}
         run: |
           if [ "$FORCE_REFRESH" = "true" ]; then
             python fiscal_refresh/run.py --force
