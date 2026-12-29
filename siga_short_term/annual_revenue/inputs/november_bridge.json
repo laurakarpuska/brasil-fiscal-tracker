@@ -1,0 +1,12 @@
+{
+ "period":"2026-11",
+ "status":"IPEA_preliminary_and_CGU_proxy",
+ "source":"Ipea Nota de Conjuntura 12, 15 Dec 2026, Table 2 (November nominal because reference month is November); https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+ "reported_net":193.3,
+ "reported_primary":-9.06,
+ "reported_expense":202.4,
+ "reported_net_source":"29 Dec release, rounded headline supplied by user; detailed official RTN workbook not yet available",
+ "ipea":{"import":10.1,"ipi":8.7,"ir_total":70.2,"iof":8.6,"cofins":31.7,"pis":8.3,"csll":13.3,"cide":0.1,"other_rfb":7.8,"incentives":0,"rgps":63.1,"concessions":0.7,"dividends":2.5,"pss":1.8,"natural_resources":17.8,"own_revenue":1.2,"salary_education":3.2,"fgts":0,"other_nonrfb":5.0,"transfers":62.3},
+ "cgu_nov_ir":{"irpf":5.695577,"irpj":22.702888,"irrf_capital":13.950826,"irrf_external":6.722725,"irrf_labor":19.071518,"irrf_other":2.277862},
+ "note":"IR sub-lines allocated by CGU November current-receipt shares to IPEA IR total; transfer detail uses prior-year profile; official net minus reconstructed IPEA leaves identified as reconciliation, not revenue in a specific rubric."
+}

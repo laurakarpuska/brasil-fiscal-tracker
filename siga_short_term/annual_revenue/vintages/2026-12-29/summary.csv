@@ -1,0 +1,3 @@
+year,net_model,prior_net_conditional,revision,cgu_endpoint_net,seasonal_endpoint_net,dividends,net_ex_dividends,expense_conditional,implied_primary_not_house_call,implied_primary_pct_gdp
+2026,2604.46536,2636.1,-31.63464,2588.738465,2620.192255,54.241634,2550.223726,2644.275547,-39.810187,-0.291285
+2027,2719.057523,2785.533,-66.475477,2702.921764,2735.19391,45.8,2673.257523,2858.2,-139.142477,-0.957398

@@ -1,0 +1,36 @@
+name: Annual revenue forecast — RTN release monitor
+on:
+  schedule:
+    - cron: '20 19 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: annual-revenue-rtn-release
+  cancel-in-progress: false
+jobs:
+  score-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install RTN workbook parser
+        run: python -m pip install openpyxl==3.1.5
+      - name: Test frozen forecast and error accounting
+        working-directory: siga_short_term/annual_revenue
+        run: python test_model.py
+      - name: Check official RTN and archive new release
+        working-directory: siga_short_term/annual_revenue
+        run: python update_release.py
+      - name: Commit only new official release evaluations
+        run: |
+          if [ ! -d siga_short_term/annual_revenue/releases ]; then exit 0; fi
+          git add siga_short_term/annual_revenue/releases/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Archive RTN revenue forecast evaluation"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
