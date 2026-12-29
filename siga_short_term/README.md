@@ -1,5 +1,7 @@
 # Siga Brasil — projeção fiscal bottom-up
 
+**Atualização 29/12/2026 — novembro:** [RTN divulgado e avaliação preliminar](data/releases/2026-12-29/forecast_evaluation.md) · [dados](data/rtn/2026-12-29/november_release.csv) · [métricas](data/rtn/2026-12-29/metrics.csv). Déficit de R$9,06 bi, em linha com a última projeção de −R$9,5 bi confirmada por Laura (+R$0,44 bi). O benchmark sazonal de 24/11 é uma vintage anterior, não a projeção final. A planilha oficial e a abertura granular aguardam conciliação.
+
 **Modelo principal (v2): granular, 39 rubricas.** [Dicionário](config/rubrics_v1.json) · [referência histórica e teste de 36 meses](data/granular_reference/2026-11-24/README.md) · [contrato de insumos](config/granular_input_contract.md). O motor granular e sua integração com nominal/dívida foram implementados; sem os exports detalhados reais, não há previsão granular certificada. A rotina agregada é benchmark.
 
 **Entrada operacional:** [METHODOLOGY.md](METHODOLOGY.md) · [rodada executável 24/11/2026](data/runs/2026-11-24/README.md). A rotina agregada reproduz outubro em R$51,92 bi e gera cenário sazonal de novembro em −R$15,75 bi; o modelo granular e o intramensal permanecem não certificados.
