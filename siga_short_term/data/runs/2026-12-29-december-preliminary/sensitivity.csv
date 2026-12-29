@@ -1,0 +1,7 @@
+scenario,dec_primary_brl_bn,full_year_primary_brl_bn,delta_to_house_annual_brl_bn,assumption
+CGU-informed base,-8.550516,-55.590516,-14.589516,Selected revenue same-cutoff bridge; fuel midpoint; ordinary spend seasonal midpoint
+No additional fuel payments,-5.400516,-52.440516,-11.439516,Dec fuel stays 31.4; other items unchanged
+Remaining fuel appropriation paid,-11.700516,-58.740516,-17.739516,Dec fuel rises to 37.7; other items unchanged
+Discretionary recent median,-0.611358,-47.651358,-6.650358,Use Aug-Oct median yoy ratio in place of midpoint
+Discretionary Jan-Oct ratio,-16.489673,-63.529673,-22.528673,Use Jan-Oct aggregate yoy ratio
+Alternative ordinary revenue seasonal,22.903272,-24.136728,16.864272,Replace selected matched ordinary receipt rows with RTN Dec25 scaled by Jan-Oct yoy ratio; dividend/export unchanged
