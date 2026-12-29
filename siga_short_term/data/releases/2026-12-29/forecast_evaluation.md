@@ -31,3 +31,11 @@ The 29 Dec annual comparison retains 2026 central primary -R$41.001bn and GDP R$
 - [Annual comparison](../../../../fiscal_impulse/annual/annual_comparison.csv), [old frozen run](../../runs/2026-11-24/forecast.csv).
 
 The primary release snapshot is updated here; the historical RTN workbook, granular 39-rubric series and BCB interest/nominal/debt remain unchanged pending the official underlying files and November BCB release. No synthetic actuals or recalibration to the result.
+
+## Additional 29 December archive
+
+- [Market blast](blast.md); [November RTN line-by-line available highlights](november_rtn_highlights.csv), identified as secondary unless specifically confirmed by RFB. Remaining official RTN granular workbook reconciliation is outstanding.
+- [RFB official November report Tables I/I-A/II/II-A, 36 rows](rfb_november_rubrics.csv) and [published nonrecurring adjustment table](rfb_adjusted_receipts.csv), distinct from RTN net receipts. RFB Nov real growth 7.97%; excluding R$8bn atypical IRPJ/CSLL (oil-sector companies) and R$3.605bn oil export duty, 2.81%. RFB reports Jan-Nov gross atypical IRPJ/CSLL R$22bn at November prices; do not substitute for IFI net tax items in fiscal impulse without reconciliation. RFB Cofins -1.21% real vs secondary RTN -15.6%; these measures have different collection/perimeter definitions and should not be silently combined.
+- RFB input: https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-nov-2026.pdf (SHA256 e1e5e0b1b897902adb7f4a6d1c70882f0c7b7c6367a5c18acf4ae568b284e6f4; `pdftotext -layout rfb_nov.pdf rfb_nov.txt; python extract_rfb.py`).
+- Fuel tax exemption: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-prorroga-ate-9-de-dezembro-a-desoneracao-da-gasolina-e-do-etanol/ (PIS/Cofins/CIDE on gasoline and PIS/Cofins on ethanol); extended through Dec 31. Crude oil 12% duty extended by 60 days starting Jan 1, 2027: https://www.in.gov.br/en/web/dou/-/resolucao-gecex-n-1.012-de-23-de-dezembro-de-2026-752630450 .
+- [December preliminary reconstruction](../../runs/2026-12-29-december-preliminary/README.md): scenario -8.55bn December, -55.59bn calendar year, against frozen -41.001bn. Low confidence; preserve annual call.
