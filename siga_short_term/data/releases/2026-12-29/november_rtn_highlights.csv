@@ -1,0 +1,24 @@
+period,rubric,level_brl_bn_nominal,real_yoy_pct,real_yoy_delta_brl_bn,scope_or_notes,source_status
+2026-11,Primary balance,-9.06,,,RTN headline,release press reporting
+2026-11,Net revenue,193.3,10.5,18.3,RTN net after transfers,secondary Santander RTN release
+2026-11,Natural resources,,108.2,9.2,PPSA sales and royalties,secondary Santander RTN release
+2026-11,Crude oil export tax,3.605,,,Temporary 12 percent duty extended 60 days into 2027,RFB published report memo item
+2026-11,Atypical IRPJ/CSLL,8.0,,,Nonrecurring monthly estimated payments by oil-sector companies,RFB published report memo item
+2026-11,Cofins,,-15.6,-5.9,RTN concept excludes or classifies items differently than RFB; weaker activity and fuel tax cuts and offsets,secondary Santander RTN release
+2026-11,IOF,,-6.3,,RTN concept,secondary Santander RTN release
+2026-11,IRRF labor,,-6.8,,RTN concept,secondary Santander RTN release
+2026-11,IRPJ,,,2.9,RTN includes atypicals; do not add 8 again,secondary Santander RTN release
+2026-11,CSLL,,,1.8,RTN includes atypicals; do not add 8 again,secondary Santander RTN release
+2026-11,Other non-administered,,,4.9,Low prior-year base court deposit refunds,secondary Santander RTN release
+2026-11,Total primary expenditure,202.4,3.2,6.3,RTN,secondary Santander RTN release
+2026-11,Pension benefits,,,2.2,RTN,secondary Santander RTN release
+2026-11,Extraordinary credits,,,2.2,RTN primarily fuel subsidies,secondary Santander RTN release
+2026-11,Unemployment and wage bonus,,,1.3,RTN,secondary Santander RTN release
+2026-11,Discretionary spending,,-1.7,-0.3,RTN,secondary Santander RTN release
+2026-01_to_11,Primary balance,-47.04,,,RTN reported,release press reporting
+2026-01_to_11,Net revenue,,6.7,,RTN,secondary Santander RTN release
+2026-01_to_11,Primary expenditure,,4.7,,RTN,secondary Santander RTN release
+2026-01_to_11,Natural resources,,,40.9,RTN,secondary Santander RTN release
+2026-01_to_11,Dividends,,,-16.6,RTN,secondary Santander RTN release
+2026-01_to_11,Extraordinary credits,31.1,,,RTN Jan-Nov total,secondary Santander RTN release
+2026-01_to_11,Fuel subsidies,20.7,,,Subset of extraordinary credits,secondary Santander RTN release
