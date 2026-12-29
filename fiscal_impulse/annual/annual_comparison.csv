@@ -1,0 +1,77 @@
+row,component,unit,2024 actual,2025 actual,2026E own,2027E own,2026E Treasury,2027E Treasury
+8,Nominal GDP (R$bn),input / R$bn unless specified,11779.2506,12817.533,13667.1,14533.4,13628,14650
+9,Primary net revenue (after transfers),% GDP,18.352505396,18.198161077,19.287925017,19.166423549,19.115057235,19.290102389
+10,Primary expenditure,% GDP,18.716906265,18.67948856,19.587922822,19.666423549,19.680070443,19.228668942
+11,Accounting / rounding bridge,% GDP,-0.020719811,0.023461605,0.0,-0.0,0.0,-0.006825939
+12,Primary balance (before target exclusions),% GDP,-0.38512068,-0.457865878,-0.299997805,-0.5,-0.565013208,0.054607509
+13,Headline fiscal impulse,pp GDP,,0.072745198,-0.157868073,0.200002195,0.10714733,-0.619620717
+14,Economic cycle,pp GDP,,-0.056312899,0.026699968,-0.103711787,0.026095989,0.12173484
+15,Oil price cycle,pp GDP,,-0.011521116,0.011350522,-0.021578773,0.013916295,-0.002030381
+16,Temporary oil export tax,pp GDP,,0.0,0.163897242,-0.101970921,0.164367479,-0.143889663
+17,Other atypical taxes (historical: net tax items),pp GDP,,-0.151902826,0.057079813,-0.080485253,0.057310733,-0.080716173
+18,Special installments,pp GDP,,0.0,0.047559468,-0.047559468,0.04769592,-0.04769592
+19,Temporary fuel tax relief,pp GDP,,0.0,-0.02487726,0.02487726,-0.024948635,0.024948635
+20,Cancelled claims: structural classification,pp GDP,,0.0,0.09950904,-0.09950904,0.099794541,-0.099794541
+21,Dividend deviation from recurring level,pp GDP,,-0.190598886,-0.167120657,0.110284447,-0.02361553,-0.033220681
+22,Judicial deposits,pp GDP,,-0.053137638,-0.024965803,0.0,-0.024965803,0.0
+23,Unclaimed balances,pp GDP,,-0.071311837,0.0,0.0,0.0,0.0
+24,Concessions,pp GDP,,-0.083656883,-0.056165254,0.0,-0.056165254,0.0
+25,Other identified temporary revenue,pp GDP,,0.0,0.0,0.0,0.0,0.0
+26,Extraordinary expenditure,pp GDP,,0.168339265,-0.354251574,0.259394883,-0.511022346,0.560660405
+27,Election expenditure,pp GDP,,0.042062746,-0.036302507,0.036302507,-0.036406663,0.036406663
+28,State financial aid,pp GDP,,-0.029022607,0.041776128,0.001948475,0.041770538,0.001954065
+29,"Other temporary spending (PSI, SOEs, rounding)",pp GDP,,-0.001284962,0.004277032,-0.0,0.004277032,-0.0
+30,Precatórios calendar normalization,pp GDP,,-0.273811986,0.0,0.058761198,0.0,0.058293515
+31,Structural primary balance,% GDP,-1.196457623,-0.557043193,-0.187641278,-0.424397002,-0.442294819,-0.219324868
+32,Structural fiscal impulse,pp GDP,,-0.63941443,-0.369401915,0.236755724,-0.114748375,-0.222969951
+33,Reconciliation check (zero),pp GDP,,0.0,-0.0,0.0,-0.0,0.0
+37,Nominal GDP (R$bn),input / R$bn unless specified,11779.2506,12817.533,13667.1,14533.4,13628,14650
+38,Primary net revenue (after transfers),% GDP,18.352505396,18.198161077,19.287925017,19.166423549,19.115057235,19.290102389
+39,Primary expenditure,% GDP,18.716906265,18.67948856,19.587922822,19.666423549,19.680070443,19.228668942
+40,Accounting / rounding bridge,% GDP,-0.020719811,0.023461605,0.0,-0.0,0.0,-0.006825939
+41,Primary balance (before target exclusions),% GDP,-0.38512068,-0.457865878,-0.299997805,-0.5,-0.565013208,0.054607509
+42,Headline fiscal impulse,pp GDP,,0.072745198,-0.157868073,0.200002195,0.10714733,-0.619620717
+43,Economic cycle,pp GDP,,-0.056312899,0.026699968,-0.103711787,0.026095989,0.12173484
+44,Oil price cycle,pp GDP,,-0.011521116,0.011350522,-0.021578773,0.013916295,-0.002030381
+45,Cash-basis reconciliation,pp GDP,,0.044181416,-0.023461605,-0.0,-0.023461605,-0.0
+46,All dividends,pp GDP,,-0.225978477,-0.152901637,0.079533883,0.018001801,-0.181249751
+47,Cancelled claims: actual cash receipts,pp GDP,,0.0,0.093655567,-0.093655567,0.093924274,-0.093924274
+48,Other financial receipts net of capitalizations,pp GDP,,-0.125241064,-0.022196159,0.0,-0.022196159,0.0
+49,BNDES (0.46 × change in disbursements/GDP),pp GDP,,0.08695178,0.151865741,-0.045353967,0.154048766,-0.053231869
+50,Demand-equivalent primary balance,% GDP,-1.306607243,-1.091432081,-1.018576405,-1.033812389,-1.458908772,-0.630586621
+51,Demand impulse,pp GDP,,-0.215175162,-0.072855676,0.015235985,0.36747669,-0.828322151
+52,Reconciliation check (zero),pp GDP,,0.0,0.0,0.0,0.0,-0.0
+57,Nominal GDP (R$bn),input / R$bn unless specified,11779.2506,12817.533,13667.1,14533.4,13628,14650
+58,Primary net revenue (after transfers),input / R$bn unless specified,2161.78760203,2332.555301431,2636.1,2785.533,2605,2826
+59,Primary expenditure,input / R$bn unless specified,2204.711293571,2394.249610412,2677.101,2858.2,2682,2817
+60,Primary balance (before target exclusions),input / R$bn unless specified,-45.36433,-58.68711,-41.001,-72.667,-77,8
+61,Economic cycle,input / R$bn unless specified,11.426187298,5.215424476,9.210222708,-5.278828845,9.101562974,27.618267424
+62,Oil price cycle,input / R$bn unless specified,0.739224487,-0.672339332,0.834384071,-2.248857197,1.181660579,0.972825683
+63,Temporary oil export tax,input / R$bn unless specified,0,0,22.4,9.0,22.4,3
+64,Other atypical taxes (historical: net tax items),input / R$bn unless specified,20.65,3.0,11.0,0,11.0,0
+65,Special installments,input / R$bn unless specified,0,0,6.5,0,6.5,0
+66,Temporary fuel tax relief,input / R$bn unless specified,0,0,-3.4,0,-3.4,0
+67,Cancelled claims: structural classification,input / R$bn unless specified,0.0,0.0,13.6,0,13.6,0
+68,Dividend deviation from recurring level,input / R$bn unless specified,29.146,7.285,-15.072685657,0,4.527314343,0
+69,Judicial deposits,input / R$bn unless specified,9.2,3.2,0.0,0.0,0.0,0.0
+70,Unclaimed balances,input / R$bn unless specified,8.4,0.0,0.0,0.0,0.0,0.0
+71,Concessions,input / R$bn unless specified,16.47,7.199,0.0,0.0,0.0,0.0
+72,Other identified temporary revenue,input / R$bn unless specified,0.0,0.0,0.0,0.0,0.0,0.0
+73,Extraordinary expenditure,input / R$bn unless specified,25.676095258,6.362374552,55.2,21,76.4068,0
+74,Election expenditure,input / R$bn unless specified,4.954676301,0.0,4.9615,0,4.9615,0
+75,State financial aid,input / R$bn unless specified,1.731785004,5.604415421,0.2663,0,0.2663,0
+76,"Other temporary spending (PSI, SOEs, rounding)",input / R$bn unless specified,0.352443437,0.548210027,0.0,0.0,0.0,0.0
+77,Precatórios calendar normalization,input / R$bn unless specified,32.253,0.0,0,8.54,0,8.54
+78,All dividends,input / R$bn unless specified,72.381421767,49.796618519,32.2,45.8,55.3986,33
+79,Cancelled claims: actual cash receipts,input / R$bn unless specified,0.0,0.0,12.8,0,12.8,0
+80,Other financial receipts net of capitalizations,input / R$bn unless specified,17.367,2.845,0.0,0.0,0.0,0.0
+81,BNDES disbursements,input / R$bn unless specified,133.684,169.696,226.06469,226.06469,226.06469,226.06469
+82,Cash-basis reconciliation,input / R$bn unless specified,2.440638459,-3.007198981,0.0,0.0,0.0,0.0
+83,Output gap (%),input / R$bn unless specified,0.529954507,0.223843089,0.35,-0.191666667,0.35,0.994117978
+84,Brent (USD/bbl),input / R$bn unless specified,80.52,69.14,89,63,92.3,95.23
+85,Reference Brent (USD/bbl),input / R$bn unless specified,72.108,75.352,80.788,84.416,80.788,85.076
+86,Oil-related revenue calibration (R$bn),input / R$bn unless specified,7.45295578,7.301479536,9.398780426,6.653069291,9.747274532,10.056695056
+87,IPI compensation reclassification (R$bn),input / R$bn unless specified,0,0,0.0,34,0.0,34
+88,Accounting / rounding bridge,input / R$bn unless specified,-2.440638459,3.007198981,0.0,-0.0,0,-1
+89,Structural primary balance,input / R$bn unless specified,-140.933741785,-71.399195144,-25.645121122,-61.679313958,-60.275937896,-32.131093107
+90,Demand-equivalent primary balance,input / R$bn unless specified,-153.908541529,-139.894667197,-139.209855838,-150.24808981,-198.82008739,-92.380939979
