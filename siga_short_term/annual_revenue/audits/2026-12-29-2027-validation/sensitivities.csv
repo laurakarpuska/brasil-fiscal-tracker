@@ -1,0 +1,12 @@
+scenario,net_revenue,delta_vs_candidate,gap_rpf,gap_ifi,implied_primary_at_conditional_expense
+correction-only candidate,2731.828317,0.0,-94.171683,-51.471683,-126.371683
+wage growth 7.5%,2745.965311,14.136994,-80.034689,-37.334689,-112.234689
+wage growth 8%,2750.677642,18.849325,-75.322358,-32.622358,-107.522358
+reonera alternative 10.3bn,2729.528317,-2.3,-96.471683,-53.771683,-128.671683
+consumption growth 7.5%,2744.557344,12.729027,-81.442656,-38.742656,-113.642656
+corporate atypicals sensitivity 11bn gross (not IFI equivalent),2739.426541,7.598224,-86.573459,-43.873459,-118.773459
+dividends RPF 33bn,2719.028317,-12.8,-106.971683,-64.271683,-139.171683
+"Brent IFI 87.7, existing oil formula",2751.607304,19.778987,-74.392696,-31.692696,-106.592696
+"Brent RPF 95.23, existing oil formula",2766.319147,34.49083,-59.680853,-16.980853,-91.880853
+add hypothetical full Sepia sale (budget only),2754.228317,22.4,-71.771683,-29.071683,-103.971683
+match RPF combined VAT+IOF receipts (not recommended),2807.159838,75.331521,-18.840162,23.859838,-51.040162

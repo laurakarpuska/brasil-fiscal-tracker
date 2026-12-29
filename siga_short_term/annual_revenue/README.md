@@ -32,3 +32,6 @@ Workflow checks daily and on demand, archives the official workbook hash and ext
 - `annual_actualization.csv`: actual-to-date + unchanged remainder, cumulative forecast errors, separate historical/preliminary revisions and new annual scenario.
 - `official_actuals.csv` and `manifest.json` for reproducibility.
 This **does not refit the remaining months or alter the house call without approval**. Investigate errors, distinguish timing shifts from lasting surprises, then save a fresh dated forecast vintage. If a future RTN redesign moves or embeds CBS/IS, the extractor fails the accounting check rather than inventing detail; update the mapping and rerun. Maintain the original comparison even after revisions.
+
+## 2027 assumption audit (29 December, after frozen baseline)
+[Full line-by-line audit and correction-only scenario](audits/2026-12-29-2027-validation/README.md). The two original vintages and official house call remain unchanged. The release monitor also scores the separate candidate for 2027 when new actuals exist, and tracks the joint VAT+IOF basket, IRPJ+CSLL and natural resources net of their transfers.

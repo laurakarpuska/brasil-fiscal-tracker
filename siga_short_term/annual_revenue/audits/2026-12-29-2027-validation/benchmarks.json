@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-29",
+  "units": "BRL bn, nominal",
+  "RPF_source": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf",
+  "IFI_source": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf",
+  "RPF_table19": {
+    "import":[107,114], "ipi":[105,9], "irpf":[88,97], "irpj":[322,344],
+    "irrf_labor":[210,215], "irrf_capital":[197,217], "irrf_external":[98,102], "irrf_other":[26,27],
+    "ir_total":[942,1003], "iof":[103,92], "cofins":[411,37], "pis":[109,35],
+    "cbs":[0,631], "selective":[0,42], "csll":[201,217], "cide":[3,4], "other_rfb":[84,52],
+    "incentives":[0,0], "vat_basket":[625,754], "admin":[2065,2236], "rgps":[778,836],
+    "concessions":[9,9], "dividends":[55,33], "pss":[21,22], "natural_resources":[186,226],
+    "own_revenue":[20,19], "salary_education":[40,43], "fgts":[0,0], "other_nonrfb":[75,64], "nonadmin":[407,416],
+    "additional_revenue":[0,-10], "gross":[3249,3478], "fpe_fpm_ipi":[499,498], "regional_funds":[23,25],
+    "salary_education_transfer":[24,25], "natural_resources_transfer":[92,98], "cide_transfer":[1,1], "other_transfer":[5,5],
+    "transfers":[644,652], "net":[2605,2826]
+  },
+  "IFI_table8_and_page33": {
+    "admin":[2069.6,2205.6], "rgps":[778.2,849.4], "nonadmin":[372,375.7], "natural_resources":[183.3,179.2],
+    "dividends":[32.2,45.8], "gross":[3219.8,3430.7], "transfers":[638.9,647.4], "net":[2581,2783.3]
+  },
+  "macro": {
+    "RPF": {"nominal_gdp_2026":13628,"nominal_gdp_2027":14650,"real_gdp_growth_2027":0.018,"nominal_wage_growth_2027":0.099,"brent_2026":92.30,"brent_2027":95.23,"avg_fx_2026":5.19,"avg_fx_2027":5.34,"ipca_end_2027":0.045,"selic_avg_2027":0.129},
+    "IFI": {"nominal_gdp_2026":13706,"nominal_gdp_2027":14621,"real_gdp_growth_2027":0.0087,"real_wage_growth_2027":0.0261,"brent_2026":96.3,"brent_2027":87.7,"ipca_end_2027":0.0514}
+  },
+  "expenses_2027":{"RPF":2817,"IFI":2813,"RPF_reported_primary":8,"IFI_reported_primary":-29.7},
+  "policy": {"sector_payroll_reonera":7.3,"municipal_payroll_reonera":5.3,"iof_insurance_rfb_jan_nov_real":10.346,"iof_total_rfb_jan_nov_real":93.095, "ifi_cbs_shortfall_vs_tcu_reference":45.5,"ifi_is_includes_jan_ipi":41.6,"cmo_sepiasale_risk":22.4, "compensation_expense_ifi":31.5, "compensation_expense_rpf":34},
+  "sources": {
+    "RFB": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-nov-2026.pdf",
+    "TCU_PLOA_audit":"https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/3308/2026/Plen%C3%A1rio",
+    "PPSA":"https://www.presalpetroleo.gov.br/noticias/producao-em-regime-de-partilha-mantem-patamar-elevado-ate-2041-aponta-estudo-da-ppsa/",
+    "PPSA_volume":"https://economia.uol.com.br/noticias/reuters/2026/12/10/producao-de-petroleo-da-uniao-deve-crescer-30-a-396-mil-barris-por-dia-em-2027-dizppsa.amp.htm",
+    "CGU":"https://portaldatransparencia.gov.br/download-de-dados/receitas",
+    "ANP":"https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/estimativa-de-royalties-e-participacao-especial",
+    "PNAD":"https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/emprego-e-renda/2026/informativo-pnad-out2026.html",
+    "IRPF":"https://www.in.gov.br/web/dou/-/lei-n-15.270-de-26-de-novembro-de-2025-671614220"
+  }
+}

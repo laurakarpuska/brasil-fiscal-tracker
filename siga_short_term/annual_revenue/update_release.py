@@ -39,7 +39,16 @@ def main():
   write(temp/'official_actuals.csv',[r for r in rows if r['month']>='2026-01'])
   write(temp/'monthly_errors.csv',[roundrow(r) for r in per])
   write(temp/'annual_actualization.csv',[roundrow(r) for r in yr])
-  (temp/'manifest.json').write_text(json.dumps({'asof':args.asof,'latest_rtn_month':last,'source':source,'source_modified':modified,'workbook_sha256':sha,'forecast_vintage':'2026-12-29'},indent=2)+'\n')
+  candidate_file=ROOT/'audits/2026-12-29-2027-validation/monthly_candidate.csv'
+  scored_candidate=False
+  if candidate_file.exists():
+   candidate=load_hist(candidate_file)
+   if set(candidate)&set(actual):
+    cp,cy=evaluate(candidate,actual,args.asof,{2026:a['gdp_2026'],2027:a['gdp_2027']},'2026-12-29-correction-candidate')
+    write(temp/'candidate_monthly_errors.csv',[roundrow(r) for r in cp])
+    write(temp/'candidate_annual_actualization.csv',[roundrow(r) for r in cy])
+    scored_candidate=True
+  (temp/'manifest.json').write_text(json.dumps({'asof':args.asof,'latest_rtn_month':last,'source':source,'source_modified':modified,'workbook_sha256':sha,'forecast_vintage':'2026-12-29','correction_candidate_scored':scored_candidate},indent=2)+'\n')
   temp.rename(dest)
  print('Archived',dest)
 if __name__=='__main__':main()
