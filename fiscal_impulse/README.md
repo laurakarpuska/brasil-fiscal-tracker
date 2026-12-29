@@ -2,6 +2,12 @@
 
 Start: 2026-11-25. Scope: central government first, general government later. Public-data research only.
 
+## Monthly tracker (operational)
+
+[**Open the monthly tracker**](monthly/README.md) — workbook, one-command Python update, dashboard snapshot, non-recurring ledger and validation. First complete vintage: October 2026. The monthly workbook distinguishes the structural impulse (positive = expansion) from a cash-based demand proxy. This is the operational reference; the older research definitions and benchmarks below are retained for comparison.
+
+## Historical research framework
+
 Three complementary indicators:
 
 | Pillar | Definition | Status |
