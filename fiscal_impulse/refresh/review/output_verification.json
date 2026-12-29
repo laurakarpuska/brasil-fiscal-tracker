@@ -546,10 +546,472 @@
     "observed": null
   },
   {
+    "test": "Actual upsert 2026-01 I",
+    "status": "PASS",
+    "expected": 474.49313872999994,
+    "observed": 474.49313872999994
+  },
+  {
+    "test": "Actual upsert 2026-02 I",
+    "status": "PASS",
+    "expected": 551.90987198,
+    "observed": 551.90987198
+  },
+  {
+    "test": "Actual upsert 2026-03 I",
+    "status": "PASS",
+    "expected": 603.81862225,
+    "observed": 603.81862225
+  },
+  {
+    "test": "Actual upsert 2026-04 I",
+    "status": "PASS",
+    "expected": 562.5051835099999,
+    "observed": 562.5051835099999
+  },
+  {
+    "test": "Actual upsert 2026-05 I",
+    "status": "PASS",
+    "expected": 888.97509045,
+    "observed": 888.97509045
+  },
+  {
+    "test": "Actual upsert 2026-06 I",
+    "status": "PASS",
+    "expected": 949.3627915200001,
+    "observed": 949.3627915200001
+  },
+  {
+    "test": "Actual upsert 2026-07 I",
+    "status": "PASS",
+    "expected": 823.4048404700001,
+    "observed": 823.4048404700001
+  },
+  {
+    "test": "Actual upsert 2026-08 I",
+    "status": "PASS",
+    "expected": 651.36485292,
+    "observed": 651.36485292
+  },
+  {
+    "test": "Actual upsert 2026-09 I",
+    "status": "PASS",
+    "expected": 607.3901156000001,
+    "observed": 607.3901156000001
+  },
+  {
+    "test": "Actual upsert 2026-10 I",
+    "status": "PASS",
+    "expected": 670.4422228999999,
+    "observed": 670.4422228999999
+  },
+  {
+    "test": "Actual upsert 2026-11 I",
+    "status": "PASS",
+    "expected": 839.98630011,
+    "observed": 839.98630011
+  },
+  {
+    "test": "Actual upsert 2026-12 I",
+    "status": "PASS",
+    "expected": 992.42812001,
+    "observed": 992.42812001
+  },
+  {
+    "test": "Actual upsert 2026-07 G",
+    "status": "PASS",
+    "expected": 93968.68877133,
+    "observed": 93968.68877133
+  },
+  {
+    "test": "Actual upsert 2026-08 G",
+    "status": "PASS",
+    "expected": 113644.67088043,
+    "observed": 113644.67088043
+  },
+  {
+    "test": "Actual upsert 2026-09 G",
+    "status": "PASS",
+    "expected": 135903.65116529,
+    "observed": 135903.65116529
+  },
+  {
+    "test": "Revised rolling level 2026-01C",
+    "status": "PASS",
+    "expected": -0.4232934910837171,
+    "observed": -0.4232934910837171
+  },
+  {
+    "test": "Revised rolling level 2026-01H",
+    "status": "PASS",
+    "expected": -0.50936340302538,
+    "observed": -0.50936340302538
+  },
+  {
+    "test": "Revised rolling level 2026-01K",
+    "status": "PASS",
+    "expected": -1.0576355753485085,
+    "observed": -1.0576355753485085
+  },
+  {
+    "test": "Revised rolling impulse 2026-01C",
+    "status": "PASS",
+    "expected": 0.05626249529108733,
+    "observed": 0.05626249529108733
+  },
+  {
+    "test": "Revised rolling impulse 2026-01H",
+    "status": "PASS",
+    "expected": -0.6492821011127887,
+    "observed": -0.6492821011127887
+  },
+  {
+    "test": "Revised rolling impulse 2026-01K",
+    "status": "PASS",
+    "expected": -0.19812281591887057,
+    "observed": -0.19812281591887057
+  },
+  {
+    "test": "Revised rolling level 2026-02C",
+    "status": "PASS",
+    "expected": -0.42909110278163143,
+    "observed": -0.42909110278163143
+  },
+  {
+    "test": "Revised rolling level 2026-02H",
+    "status": "PASS",
+    "expected": -0.5108396768398504,
+    "observed": -0.5108396768398504
+  },
+  {
+    "test": "Revised rolling level 2026-02K",
+    "status": "PASS",
+    "expected": -1.0277705538289705,
+    "observed": -1.0277705538289705
+  },
+  {
+    "test": "Revised rolling impulse 2026-02C",
+    "status": "PASS",
+    "expected": 0.31033194646743845,
+    "observed": 0.31033194646743845
+  },
+  {
+    "test": "Revised rolling impulse 2026-02H",
+    "status": "PASS",
+    "expected": -0.3677400803832826,
+    "observed": -0.3677400803832826
+  },
+  {
+    "test": "Revised rolling impulse 2026-02K",
+    "status": "PASS",
+    "expected": -0.0019825344217481093,
+    "observed": -0.0019825344217481167
+  },
+  {
+    "test": "Revised rolling level 2026-03C",
+    "status": "PASS",
+    "expected": -0.9813927683437992,
+    "observed": -0.9813927683437992
+  },
+  {
+    "test": "Revised rolling level 2026-03H",
+    "status": "PASS",
+    "expected": -0.5352621028087448,
+    "observed": -0.5352621028087448
+  },
+  {
+    "test": "Revised rolling level 2026-03K",
+    "status": "PASS",
+    "expected": -1.6080182214701781,
+    "observed": -1.6080182214701781
+  },
+  {
+    "test": "Revised rolling impulse 2026-03C",
+    "status": "PASS",
+    "expected": 0.8603549601110393,
+    "observed": 0.8603549601110393
+  },
+  {
+    "test": "Revised rolling impulse 2026-03H",
+    "status": "PASS",
+    "expected": -0.331228076019433,
+    "observed": -0.33122807601943305
+  },
+  {
+    "test": "Revised rolling impulse 2026-03K",
+    "status": "PASS",
+    "expected": 0.6250107272386813,
+    "observed": 0.6250107272386813
+  },
+  {
+    "test": "Revised rolling level 2026-04C",
+    "status": "PASS",
+    "expected": -0.9006313524476928,
+    "observed": -0.9006313524476928
+  },
+  {
+    "test": "Revised rolling level 2026-04H",
+    "status": "PASS",
+    "expected": -0.4474625477106585,
+    "observed": -0.4474625477106585
+  },
+  {
+    "test": "Revised rolling level 2026-04K",
+    "status": "PASS",
+    "expected": -1.5334873877205772,
+    "observed": -1.5334873877205775
+  },
+  {
+    "test": "Revised rolling impulse 2026-04C",
+    "status": "PASS",
+    "expected": 0.8419527268340381,
+    "observed": 0.8419527268340381
+  },
+  {
+    "test": "Revised rolling impulse 2026-04H",
+    "status": "PASS",
+    "expected": -0.3361066107603615,
+    "observed": -0.3361066107603615
+  },
+  {
+    "test": "Revised rolling impulse 2026-04K",
+    "status": "PASS",
+    "expected": 0.5893975952908365,
+    "observed": 0.5893975952908365
+  },
+  {
+    "test": "Revised rolling level 2026-05C",
+    "status": "PASS",
+    "expected": -1.0307072233226753,
+    "observed": -1.0307072233226753
+  },
+  {
+    "test": "Revised rolling level 2026-05H",
+    "status": "PASS",
+    "expected": -0.6029431468065293,
+    "observed": -0.6029431468065293
+  },
+  {
+    "test": "Revised rolling level 2026-05K",
+    "status": "PASS",
+    "expected": -1.5713903087696037,
+    "observed": -1.5713903087696035
+  },
+  {
+    "test": "Revised rolling impulse 2026-05C",
+    "status": "PASS",
+    "expected": 1.163594398835513,
+    "observed": 1.163594398835513
+  },
+  {
+    "test": "Revised rolling impulse 2026-05H",
+    "status": "PASS",
+    "expected": 0.025819768266455406,
+    "observed": 0.025819768266455267
+  },
+  {
+    "test": "Revised rolling impulse 2026-05K",
+    "status": "PASS",
+    "expected": 0.8704117130067084,
+    "observed": 0.8704117130067083
+  },
+  {
+    "test": "Revised rolling level 2026-06C",
+    "status": "PASS",
+    "expected": -1.0519748476353044,
+    "observed": -1.0519748476353044
+  },
+  {
+    "test": "Revised rolling level 2026-06H",
+    "status": "PASS",
+    "expected": -0.6438491967143263,
+    "observed": -0.6438491967143264
+  },
+  {
+    "test": "Revised rolling level 2026-06K",
+    "status": "PASS",
+    "expected": -1.6055193332960873,
+    "observed": -1.6055193332960869
+  },
+  {
+    "test": "Revised rolling impulse 2026-06C",
+    "status": "PASS",
+    "expected": 1.1569708473491853,
+    "observed": 1.1569708473491853
+  },
+  {
+    "test": "Revised rolling impulse 2026-06H",
+    "status": "PASS",
+    "expected": 0.07541018559799374,
+    "observed": 0.07541018559799384
+  },
+  {
+    "test": "Revised rolling impulse 2026-06K",
+    "status": "PASS",
+    "expected": 0.9107682859314586,
+    "observed": 0.9107682859314588
+  },
+  {
+    "test": "Revised rolling level 2026-07C",
+    "status": "PASS",
+    "expected": -0.5421829815509183,
+    "observed": -0.5421829815509183
+  },
+  {
+    "test": "Revised rolling level 2026-07H",
+    "status": "PASS",
+    "expected": -0.632752455617752,
+    "observed": -0.632752455617752
+  },
+  {
+    "test": "Revised rolling level 2026-07K",
+    "status": "PASS",
+    "expected": -1.085583451276942,
+    "observed": -1.0855834512769422
+  },
+  {
+    "test": "Revised rolling impulse 2026-07C",
+    "status": "PASS",
+    "expected": 0.2620461843429828,
+    "observed": 0.2620461843429828
+  },
+  {
+    "test": "Revised rolling impulse 2026-07H",
+    "status": "PASS",
+    "expected": -0.05007268855346312,
+    "observed": -0.05007268855346314
+  },
+  {
+    "test": "Revised rolling impulse 2026-07K",
+    "status": "PASS",
+    "expected": -0.012422002519163453,
+    "observed": -0.012422002519163533
+  },
+  {
+    "test": "Revised rolling level 2026-08C",
+    "status": "PASS",
+    "expected": -0.5302852382341581,
+    "observed": -0.5302852382341581
+  },
+  {
+    "test": "Revised rolling level 2026-08H",
+    "status": "PASS",
+    "expected": -0.509204080274023,
+    "observed": -0.5092040802740231
+  },
+  {
+    "test": "Revised rolling level 2026-08K",
+    "status": "PASS",
+    "expected": -1.073823798875195,
+    "observed": -1.0738237988751949
+  },
+  {
+    "test": "Revised rolling impulse 2026-08C",
+    "status": "PASS",
+    "expected": 0.30292210926792873,
+    "observed": 0.30292210926792873
+  },
+  {
+    "test": "Revised rolling impulse 2026-08H",
+    "status": "PASS",
+    "expected": -0.1388166599979852,
+    "observed": -0.1388166599979852
+  },
+  {
+    "test": "Revised rolling impulse 2026-08K",
+    "status": "PASS",
+    "expected": -0.004839023909130421,
+    "observed": -0.004839023909130491
+  },
+  {
+    "test": "Revised rolling level 2026-09C",
+    "status": "PASS",
+    "expected": -0.3913406498735967,
+    "observed": -0.3913406498735967
+  },
+  {
+    "test": "Revised rolling level 2026-09H",
+    "status": "PASS",
+    "expected": -0.406350000329383,
+    "observed": -0.406350000329383
+  },
+  {
+    "test": "Revised rolling level 2026-09K",
+    "status": "PASS",
+    "expected": -1.0397340939564292,
+    "observed": -1.0397340939564292
+  },
+  {
+    "test": "Revised rolling impulse 2026-09C",
+    "status": "PASS",
+    "expected": 0.07842378116374218,
+    "observed": 0.07842378116374218
+  },
+  {
+    "test": "Revised rolling impulse 2026-09H",
+    "status": "PASS",
+    "expected": -0.2979301977231038,
+    "observed": -0.2979301977231038
+  },
+  {
+    "test": "Revised rolling impulse 2026-09K",
+    "status": "PASS",
+    "expected": -0.1060938672029699,
+    "observed": -0.10609386720296991
+  },
+  {
+    "test": "Revised rolling level 2026-10C",
+    "status": "PASS",
+    "expected": -0.2904466788452239,
+    "observed": -0.2904466788452239
+  },
+  {
+    "test": "Revised rolling level 2026-10H",
+    "status": "PASS",
+    "expected": -0.2948903725044776,
+    "observed": -0.2948903725044776
+  },
+  {
+    "test": "Revised rolling level 2026-10K",
+    "status": "PASS",
+    "expected": -0.9357978368802855,
+    "observed": -0.9357978368802854
+  },
+  {
+    "test": "Revised rolling impulse 2026-10C",
+    "status": "PASS",
+    "expected": -0.044106794543434566,
+    "observed": -0.044106794543434566
+  },
+  {
+    "test": "Revised rolling impulse 2026-10H",
+    "status": "PASS",
+    "expected": -0.3023688740087378,
+    "observed": -0.30236887400873774
+  },
+  {
+    "test": "Revised rolling impulse 2026-10K",
+    "status": "PASS",
+    "expected": -0.1439851145410531,
+    "observed": -0.14398511454105317
+  },
+  {
+    "test": "November actual BNDES not fabricated",
+    "status": "PASS",
+    "expected": null,
+    "observed": null
+  },
+  {
+    "test": "Debt Treasury initial native chart",
+    "status": "PASS",
+    "expected": 1,
+    "observed": 1
+  },
+  {
     "test": "Native charts",
     "status": "PASS",
     "expected": 12,
-    "observed": 13
+    "observed": 14
   },
   {
     "test": "Chart native linked series 01 Rolling impulse",
@@ -660,6 +1122,18 @@
     "observed": "'07 Debt trajectory'!$E$6:$E$17"
   },
   {
+    "test": "Chart native linked series 07a Treasury debt only",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'07a Treasury debt only'!$C$6:$C$17"
+  },
+  {
+    "test": "Chart native linked series 07a Treasury debt only",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'07a Treasury debt only'!$D$6:$D$17"
+  },
+  {
     "test": "Chart native linked series 08 Spending",
     "status": "PASS",
     "expected": "cell range",
@@ -730,6 +1204,12 @@
     "status": "PASS",
     "expected": "BLOCKED",
     "observed": "BLOCKED"
+  },
+  {
+    "test": "HTML Treasury debt plot",
+    "status": "PASS",
+    "expected": true,
+    "observed": true
   },
   {
     "test": "HTML debt value 2025",

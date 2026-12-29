@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-29",
   "publication_status": "BLOCKED",
-  "critical_failures": 6,
-  "pending_releases": 2,
+  "critical_failures": 4,
+  "pending_releases": 4,
   "assumptions": {
     "as_of": "2026-12-29",
     "baseline_commit": "605072511e1265dfe134cbd8177a2139894e32bc",
@@ -3338,92 +3338,92 @@
     [
       "2026-01",
       -0.4232934910837171,
-      -0.5093487790135549,
-      -1.0576209513366834,
+      -0.50936340302538,
+      -1.0576355753485085,
       0.05626249529108733,
-      -0.6492967251246138,
-      -0.19813743993069563
+      -0.6492821011127887,
+      -0.19812281591887057
     ],
     [
       "2026-02",
       -0.42909110278163143,
-      -0.5106897603576529,
-      -1.0276206373467731,
+      -0.5108396768398504,
+      -1.0277705538289705,
       0.31033194646743845,
-      -0.3678899968654801,
-      -0.002132450903945593
+      -0.3677400803832826,
+      -0.0019825344217481093
     ],
     [
       "2026-03",
       -0.9813927683437992,
-      -0.5346361264332944,
-      -1.6073922450947278,
+      -0.5352621028087448,
+      -1.6080182214701781,
       0.8603549601110393,
-      -0.3318540523948834,
-      0.624384750863231
+      -0.331228076019433,
+      0.6250107272386813
     ],
     [
       "2026-04",
       -0.9006313524476928,
-      -0.44678136814941527,
-      -1.5328062081593339,
+      -0.4474625477106585,
+      -1.5334873877205772,
       0.8419527268340381,
-      -0.3367877903216048,
-      0.5887164157295932
+      -0.3361066107603615,
+      0.5893975952908365
     ],
     [
       "2026-05",
       -1.0307072233226753,
-      -0.6025880833405053,
-      -1.5710352453035796,
+      -0.6029431468065293,
+      -1.5713903087696037,
       1.163594398835513,
-      0.025464704800431393,
-      0.8700566495406844
+      0.025819768266455406,
+      0.8704117130067084
     ],
     [
       "2026-06",
       -1.0519748476353044,
-      -0.6436782474967139,
-      -1.6053483840784748,
+      -0.6438491967143263,
+      -1.6055193332960873,
       1.1569708473491853,
-      0.07523923638038132,
-      0.9105973367138462
+      0.07541018559799374,
+      0.9107682859314586
     ],
     [
       "2026-07",
       -0.5421829815509183,
-      -0.632687388608804,
-      -1.0866545887742611,
+      -0.632752455617752,
+      -1.085583451276942,
       0.2620461843429828,
-      -0.05013775556241107,
-      -0.011350865021844347
+      -0.05007268855346312,
+      -0.012422002519163453
     ],
     [
       "2026-08",
       -0.5302852382341581,
-      -0.5092935125478798,
-      -1.0744819390234472,
+      -0.509204080274023,
+      -1.073823798875195,
       0.30292210926792873,
-      -0.13872722772412843,
-      -0.004180883760878273
+      -0.1388166599979852,
+      -0.004839023909130421
     ],
     [
       "2026-09",
       -0.3913406498735967,
-      -0.40693919992971134,
-      -1.0403108316693488,
+      -0.406350000329383,
+      -1.0397340939564292,
       0.07842378116374218,
-      -0.2973409981227755,
-      -0.10551712949005032
+      -0.2979301977231038,
+      -0.1060938672029699
     ],
     [
       "2026-10",
       -0.2904466788452239,
-      -0.2963674005045459,
-      -0.9372624526723315,
+      -0.2948903725044776,
+      -0.9357978368802855,
       -0.044106794543434566,
-      -0.3008918460086695,
-      -0.14252049874900707
+      -0.3023688740087378,
+      -0.1439851145410531
     ]
   ],
   "debt": [
@@ -4359,6 +4359,158 @@
       "BRL bn",
       "Rounded secondary",
       "Archived Santander; not exact RTN data"
+    ],
+    [
+      "2026-11",
+      "Gross revenues",
+      254.2,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Transfers",
+      62.3,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Net revenues",
+      191.9,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Primary expenditure",
+      201.4,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Primary balance",
+      -9.5,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "RFB-administered revenues ex RGPS",
+      158.8,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "RGPS net revenues",
+      63.1,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Non-administered revenues",
+      32.3,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Dividends/JCP",
+      2.5,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Natural resources",
+      17.8,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Concessions",
+      0.7,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Pensions",
+      85.1,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Payroll",
+      34.5,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Other mandatory",
+      30.8,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Extraordinary credits ex PAC",
+      2.6,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Court orders",
+      0.6,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Subsidies/subventions/Proagro",
+      1.8,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Mandatory flow-controlled",
+      32.1,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+    ],
+    [
+      "2026-11",
+      "Discretionary",
+      18.8,
+      "BRL bn",
+      "IPEA SIAFI preliminary estimate (Nov prices)",
+      "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
     ]
   ],
   "audit": [
@@ -4903,14 +5055,14 @@
     },
     {
       "test": "BNDES detailed data coverage",
-      "status": "FAIL",
+      "status": "PENDING_RELEASE",
       "expected": "2026-11",
       "observed": "2026-09",
       "difference": null,
       "source": "https://dadosabertos.bndes.gov.br/dataset/102e89ec-836a-4ae0-acc7-74ac2a804c1c/resource/179950b8-b504-4cc7-b0db-9c9eed99e9ba/download/desembolsos-mensais.csv",
       "reference_date": "2026-11",
-      "severity": "critical",
-      "action": "770 MB transaction-level file aggregated by cash disbursement month. No Oct or Nov detailed data."
+      "severity": "pending",
+      "action": "Official detailed and size aggregate through September; October and November remain estimates"
     },
     {
       "test": "BNDES September YTD benchmark",
@@ -4924,15 +5076,345 @@
       "action": "Exact sum versus published rounded 135.9bn"
     },
     {
-      "test": "ANP 2026 selected Union royalty coverage",
-      "status": "FAIL",
-      "expected": "Verified target-month observation",
-      "observed": "failed",
+      "test": "Follow-up snapshot SHA anp_royalties_2026.xlsx",
+      "status": "PASS",
+      "expected": "d23d1f45d4d2fd20f321eb55633c571fb7237fb452b66840bfc2640314c27e67",
+      "observed": "d23d1f45d4d2fd20f321eb55633c571fb7237fb452b66840bfc2640314c27e67",
       "difference": null,
-      "source": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2026.csv/@@download/file",
+      "source": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Follow-up snapshot SHA rtn.xlsx",
+      "status": "PASS",
+      "expected": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+      "observed": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+      "difference": null,
+      "source": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Follow-up snapshot SHA ipea_nov.pdf",
+      "status": "PASS",
+      "expected": "970ca04ad6afad4a2b866b9b30bddb321ccc5a5ce0155fb563d9580acaf3cf58",
+      "observed": "970ca04ad6afad4a2b866b9b30bddb321ccc5a5ce0155fb563d9580acaf3cf58",
+      "difference": null,
+      "source": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Follow-up snapshot SHA spe2024.xlsx",
+      "status": "PASS",
+      "expected": "f402451f527dd49de0296a46202d933f7a37be308f3d16e9040c7c1f56d82d8a",
+      "observed": "f402451f527dd49de0296a46202d933f7a37be308f3d16e9040c7c1f56d82d8a",
+      "difference": null,
+      "source": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Follow-up snapshot SHA bndes_monthly_meta.json",
+      "status": "PASS",
+      "expected": "193e69db7d11d5c53289bdc0a01d7b8ccd0f8488dea5bed50b3ea0ae6e268b6b",
+      "observed": "193e69db7d11d5c53289bdc0a01d7b8ccd0f8488dea5bed50b3ea0ae6e268b6b",
+      "difference": null,
+      "source": "https://dadosabertos.bndes.gov.br/api/3/action/resource_show?id=179950b8-b504-4cc7-b0db-9c9eed99e9ba",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Follow-up snapshot SHA bndes_package.json",
+      "status": "PASS",
+      "expected": "9c3f529b79a0441270f488a0c648a465d1af92fb5dd94484f98114618a830413",
+      "observed": "9c3f529b79a0441270f488a0c648a465d1af92fb5dd94484f98114618a830413",
+      "difference": null,
+      "source": "https://dadosabertos.bndes.gov.br/api/3/action/package_show?id=desembolsos",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "ANP royalty reconciliation: concession + sharing",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 9.5367431640625e-07,
+      "difference": 9.5367431640625e-07,
+      "source": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+      "reference_date": "2026-12",
+      "severity": "critical",
+      "action": "BRL; total and beneficiary-level identities"
+    },
+    {
+      "test": "ANP 2026 selected Union royalty coverage",
+      "status": "PASS",
+      "expected": 12,
+      "observed": 12,
+      "difference": 0,
+      "source": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+      "reference_date": "2026-12",
+      "severity": "critical",
+      "action": "Cash distribution month; same three beneficiaries as legacy model"
+    },
+    {
+      "test": "ANP legacy beneficiary scope and cash month",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 0.0,
+      "difference": 0.0,
+      "source": "source_snapshots/2026-12-29/anp_2025.csv",
+      "reference_date": "2025-12",
+      "severity": "critical",
+      "action": "2025 legacy cash amounts reproduced exactly; education/health and special participation excluded from selected measure"
+    },
+    {
+      "test": "BNDES size aggregate versus transaction data 2026",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 1.2005330063402653e-10,
+      "difference": 1.2005330063402653e-10,
+      "source": "https://dadosabertos.bndes.gov.br/dataset/desembolsos",
+      "reference_date": "2026-09",
+      "severity": "critical",
+      "action": "BRL mn; monthly cash flow, Jan-Sep"
+    },
+    {
+      "test": "BNDES aggregate snapshot hash",
+      "status": "PASS",
+      "expected": "8759cfaf1a7f31f60b782353c31227520b43535acd33bc2f8e4987b2559005d4",
+      "observed": "8759cfaf1a7f31f60b782353c31227520b43535acd33bc2f8e4987b2559005d4",
+      "difference": null,
+      "source": "https://dadosabertos.bndes.gov.br/dataset/e8af6ed2-c028-4e63-bd28-dff6c31e42d5/resource/849cf14d-2dde-442d-9c67-3293b1833960/download/desembolsos-por-porte-de-empresa-desembolsos.csv",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Re-fetch source bcb_primary.json",
+      "status": "PASS",
+      "expected": "032437cf2bfddbd373090e74262fd925f4697c59e9272dde444828b0ac49d989",
+      "observed": "032437cf2bfddbd373090e74262fd925f4697c59e9272dde444828b0ac49d989",
+      "difference": null,
+      "source": "bcb_primary.json",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": "Identical vintage; if revised, explicit normalization and reconciliation required"
+    },
+    {
+      "test": "Re-fetch source bcb_gdp.json",
+      "status": "PASS",
+      "expected": "ec62efc4e691a6a54a44658b4d9cba9eeca91572367def5646edb068663115b9",
+      "observed": "ec62efc4e691a6a54a44658b4d9cba9eeca91572367def5646edb068663115b9",
+      "difference": null,
+      "source": "bcb_gdp.json",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": "Identical vintage; if revised, explicit normalization and reconciliation required"
+    },
+    {
+      "test": "Re-fetch source bcb_credit.json",
+      "status": "PASS",
+      "expected": "dc3b610213e04b14b497aaef3ce066056b6ed8bd96218886a31c505057fb98ae",
+      "observed": "dc3b610213e04b14b497aaef3ce066056b6ed8bd96218886a31c505057fb98ae",
+      "difference": null,
+      "source": "bcb_credit.json",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": "Identical vintage; if revised, explicit normalization and reconciliation required"
+    },
+    {
+      "test": "Re-fetch source eia_brent.html",
+      "status": "PASS",
+      "expected": "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa",
+      "observed": "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa",
+      "difference": null,
+      "source": "eia_brent.html",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": "Identical vintage; if revised, explicit normalization and reconciliation required"
+    },
+    {
+      "test": "Re-fetch source rtn.xlsx",
+      "status": "PASS",
+      "expected": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+      "observed": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+      "difference": null,
+      "source": "rtn.xlsx",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": "Identical vintage; if revised, explicit normalization and reconciliation required"
+    },
+    {
+      "test": "IPEA preliminary November dividend",
+      "status": "PASS",
+      "expected": "2.5 BRL bn",
+      "observed": "2.5 BRL bn",
+      "difference": null,
+      "source": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
       "reference_date": "2026-11",
       "severity": "critical",
-      "action": "2026 selected Union series not listed on ANP open-data page; no substitution of total royalties."
+      "action": "Preliminary source, not RTN"
+    },
+    {
+      "test": "IPEA November net revenue identity",
+      "status": "PASS",
+      "expected": 191.9,
+      "observed": 191.89999999999998,
+      "difference": -2.842170943040401e-14,
+      "source": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "IPEA November primary identity",
+      "status": "PASS",
+      "expected": -9.5,
+      "observed": -9.5,
+      "difference": 0.0,
+      "source": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "IPEA November spending identity",
+      "status": "PASS",
+      "expected": 201.4,
+      "observed": 201.3,
+      "difference": -0.09999999999999432,
+      "source": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+      "reference_date": "2026-11",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "IPEA detailed estimate versus later RTN published headline",
+      "status": "PASS",
+      "expected": -9.06,
+      "observed": -9.5,
+      "difference": -0.4399999999999995,
+      "source": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+      "reference_date": "2026-11",
+      "severity": "warning",
+      "action": "Rounded BRL bn; IPEA earlier estimate does not equal RTN. Revenue 191.9 vs 193.3; expense 201.4 vs 202.4. Do not combine line items without bridge."
+    },
+    {
+      "test": "CGU Jan-Nov plus December through 23",
+      "status": "PASS",
+      "expected": 54.368427,
+      "observed": 54.368427,
+      "difference": 0.0,
+      "source": "Pinned CGU extract",
+      "reference_date": "2026-12-23",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Dividend coverage residual threshold",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 0.12679302651000057,
+      "difference": 0.12679302651000057,
+      "source": "RTN + IPEA + CGU vs all CGU",
+      "reference_date": "2026-12-23",
+      "severity": "warning",
+      "action": "BRL bn; 0.2bn tolerance for mixed scope and rounding; not final full-year RTN"
+    },
+    {
+      "test": "Issuer distribution arithmetic",
+      "status": "PASS",
+      "expected": 4.52712,
+      "observed": 4.52712,
+      "difference": 0.0,
+      "source": "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es",
+      "reference_date": "2026-12-23",
+      "severity": "warning",
+      "action": "Direct Union gross entitlement; no payer-level cash verification"
+    },
+    {
+      "test": "Dividend payer-level extraordinary classification",
+      "status": "FAIL",
+      "expected": "All material cash payments classified",
+      "observed": "Petrobras extraordinary confirmed announcement only; remainder unidentified",
+      "difference": null,
+      "source": "CGU, RTN, issuer disclosures",
+      "reference_date": "2026-12-29",
+      "severity": "critical",
+      "action": "Do not label residual or entire forecast miss extraordinary. Demand measure removes all dividends, not only one-offs."
+    },
+    {
+      "test": "Revenue model monthly/annual net 2026",
+      "status": "PASS",
+      "expected": 2604.46536,
+      "observed": 2604.46536,
+      "difference": 0.0,
+      "source": "94f2aca0f38a531918db17779e144beef33615c8",
+      "reference_date": "2026",
+      "severity": "critical",
+      "action": "Pinned line-by-line revenue workstream"
+    },
+    {
+      "test": "Revenue model primary identity 2026",
+      "status": "PASS",
+      "expected": -39.810187,
+      "observed": -39.81018700000004,
+      "difference": -4.263256414560601e-14,
+      "source": "94f2aca0f38a531918db17779e144beef33615c8",
+      "reference_date": "2026",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revenue model monthly/annual net 2027",
+      "status": "PASS",
+      "expected": 2719.057523,
+      "observed": 2719.057525,
+      "difference": 2.000000222324161e-06,
+      "source": "94f2aca0f38a531918db17779e144beef33615c8",
+      "reference_date": "2027",
+      "severity": "critical",
+      "action": "Pinned line-by-line revenue workstream"
+    },
+    {
+      "test": "Revenue model primary identity 2027",
+      "status": "PASS",
+      "expected": -139.142477,
+      "observed": -139.14247699999987,
+      "difference": 1.4210854715202004e-13,
+      "source": "94f2aca0f38a531918db17779e144beef33615c8",
+      "reference_date": "2027",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "SPE prior vintage 2024 net difference",
+      "status": "PASS",
+      "expected": 0.6604214117005919,
+      "observed": 0.6604214117005919,
+      "difference": 0.0,
+      "source": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+      "reference_date": "2024-12",
+      "severity": "critical",
+      "action": "Old observed and recurring ratio, not the revised 2025 bulletin"
+    },
+    {
+      "test": "SPE revised 2024 ledger vs published ratios",
+      "status": "FAIL",
+      "expected": 0,
+      "observed": 12.00792985999999,
+      "difference": 12.00792985999999,
+      "source": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf",
+      "reference_date": "2024-12",
+      "severity": "critical",
+      "action": "BRL bn; Table 1 83.866 revenue less .462 spending; 0.81pp ratio difference. Do not plug difference as extraordinary."
     },
     {
       "test": "RFB source text 253.923",
@@ -5023,15 +5505,15 @@
       "action": "Structural IFI vs identified cash; do not count both in one measure"
     },
     {
-      "test": "Dividend reconciliation",
-      "status": "FAIL",
-      "expected": "RTN confirmed annual amount",
-      "observed": 54.005043,
+      "test": "Dividend final RTN coverage",
+      "status": "PENDING_RELEASE",
+      "expected": "RTN full-year 2026 actual",
+      "observed": "Preliminary mixed execution through 23 Dec",
       "difference": null,
-      "source": "CGU archive through Dec 23 versus own 32.2",
+      "source": "RTN / IPEA / CGU",
       "reference_date": "2026-12-29",
-      "severity": "critical",
-      "action": "Direct Union lines imply provisional 21.805bn above old full-year proxy; reconcile before changing house forecast"
+      "severity": "pending",
+      "action": "Coverage reconciliation passed separately; final year not yet published"
     },
     {
       "test": "Treasury 2027 carryover",
@@ -5043,17 +5525,6 @@
       "reference_date": "2026-12-29",
       "severity": "critical",
       "action": "IFI projects BRL21bn in January; RPF no new credits does not establish no cash payments"
-    },
-    {
-      "test": "Historical SPE 2024 itemized bridge",
-      "status": "FAIL",
-      "expected": 0,
-      "observed": 12.008,
-      "difference": 12.008,
-      "source": "Prior audit / SPE benchmark",
-      "reference_date": "2026-12-29",
-      "severity": "critical",
-      "action": "BRL bn unclassified aggregate vs itemized gap; preserve old results pending reconciliation"
     },
     {
       "test": "2026E Own monthly/annual gdp",
@@ -7102,6 +7573,116 @@
       "action": ""
     },
     {
+      "test": "Revised actual impulse decomposition 2026-01",
+      "status": "PASS",
+      "expected": 1.4624011825060887e-05,
+      "observed": 1.4624011825059569e-05,
+      "difference": -1.3179832659276913e-18,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-01",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-02",
+      "status": "PASS",
+      "expected": 0.00014991648219748376,
+      "observed": 0.0001499164821974837,
+      "difference": -5.421010862427522e-20,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-02",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-03",
+      "status": "PASS",
+      "expected": 0.0006259763754504051,
+      "observed": 0.0006259763754503656,
+      "difference": -3.957337929572091e-17,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-03",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-04",
+      "status": "PASS",
+      "expected": 0.0006811795612432661,
+      "observed": 0.0006811795612432503,
+      "difference": -1.5829351718288365e-17,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-04",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-05",
+      "status": "PASS",
+      "expected": 0.0003550634660240131,
+      "observed": 0.000355063466023986,
+      "difference": -2.710505431213761e-17,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-05",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-06",
+      "status": "PASS",
+      "expected": 0.0001709492176124181,
+      "observed": 0.0001709492176124039,
+      "difference": -1.4203048459560108e-17,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-06",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-07",
+      "status": "PASS",
+      "expected": -0.0010711374973191056,
+      "observed": -0.0010711374973191058,
+      "difference": -2.168404344971009e-19,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-07",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-08",
+      "status": "PASS",
+      "expected": -0.000658140148252147,
+      "observed": -0.0006581401482521473,
+      "difference": -3.2526065174565133e-19,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-08",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-09",
+      "status": "PASS",
+      "expected": -0.000576737712919578,
+      "observed": -0.0005767377129195783,
+      "difference": -3.2526065174565133e-19,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-09",
+      "severity": "critical",
+      "action": ""
+    },
+    {
+      "test": "Revised actual impulse decomposition 2026-10",
+      "status": "PASS",
+      "expected": -0.0014646157920460052,
+      "observed": -0.0014646157920460146,
+      "difference": -9.324138683375338e-18,
+      "source": "Independent ANP and BNDES delta calculation",
+      "reference_date": "2026-10",
+      "severity": "critical",
+      "action": ""
+    },
+    {
       "test": "Structural decomposition 2025A",
       "status": "PASS",
       "expected": -0.6394144299744138,
@@ -7803,6 +8384,89 @@
       "status": "retrieved",
       "bytes": 20128,
       "sha256": "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa"
+    },
+    {
+      "name": "followup/anp_royalties_2026.xlsx",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+      "status": "retrieved",
+      "bytes": 5198523,
+      "sha256": "d23d1f45d4d2fd20f321eb55633c571fb7237fb452b66840bfc2640314c27e67",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "name": "followup/rtn.xlsx",
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+      "status": "retrieved",
+      "bytes": 4341845,
+      "sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "name": "followup/ipea_nov.pdf",
+      "url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+      "status": "retrieved",
+      "bytes": 515357,
+      "sha256": "970ca04ad6afad4a2b866b9b30bddb321ccc5a5ce0155fb563d9580acaf3cf58",
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "followup/spe2024.xlsx",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+      "status": "retrieved",
+      "bytes": 54953,
+      "sha256": "f402451f527dd49de0296a46202d933f7a37be308f3d16e9040c7c1f56d82d8a",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "name": "followup/bndes_monthly_meta.json",
+      "url": "https://dadosabertos.bndes.gov.br/api/3/action/resource_show?id=179950b8-b504-4cc7-b0db-9c9eed99e9ba",
+      "status": "retrieved",
+      "bytes": 1684,
+      "sha256": "193e69db7d11d5c53289bdc0a01d7b8ccd0f8488dea5bed50b3ea0ae6e268b6b",
+      "content_type": "application/json;charset=utf-8"
+    },
+    {
+      "name": "followup/bndes_package.json",
+      "url": "https://dadosabertos.bndes.gov.br/api/3/action/package_show?id=desembolsos",
+      "status": "retrieved",
+      "bytes": 43117,
+      "sha256": "9c3f529b79a0441270f488a0c648a465d1af92fb5dd94484f98114618a830413",
+      "content_type": "application/json;charset=utf-8"
+    },
+    {
+      "name": "followup/bndes_by_size.csv",
+      "url": "https://dadosabertos.bndes.gov.br/dataset/e8af6ed2-c028-4e63-bd28-dff6c31e42d5/resource/849cf14d-2dde-442d-9c67-3293b1833960/download/desembolsos-por-porte-de-empresa-desembolsos.csv",
+      "status": "retrieved",
+      "bytes": 27469,
+      "sha256": "8759cfaf1a7f31f60b782353c31227520b43535acd33bc2f8e4987b2559005d4"
+    },
+    {
+      "name": "annual_revenue/summary.csv",
+      "status": "pinned",
+      "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/summary.csv",
+      "sha256": "986672f08a33559648b067ebe3307701671e6142e04808361da06a10763ea404",
+      "bytes": 405
+    },
+    {
+      "name": "annual_revenue/monthly_plan.csv",
+      "status": "pinned",
+      "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/monthly_plan.csv",
+      "sha256": "e2b181b34ed6c8e9b9b9498212547d885de9f732fa3709cc2938f7f359bbd93c",
+      "bytes": 8818
+    },
+    {
+      "name": "annual_revenue/annual_by_rubric.csv",
+      "status": "pinned",
+      "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/annual_by_rubric.csv",
+      "sha256": "d8fe07193561033737657054fa2c4671c078097ce4c8b6ce1d629222bd2b6516",
+      "bytes": 6026
+    },
+    {
+      "name": "annual_revenue/drivers_2027.csv",
+      "status": "pinned",
+      "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/drivers_2027.csv",
+      "sha256": "39ae6f06f7558c37d9cec8955282f0c75d62c5a2b87ba0ca4ff64660111345dc",
+      "bytes": 2903
     }
   ],
   "raw_recent": [
@@ -15855,6 +16519,321 @@
       22258.980284859997,
       "BRL mn",
       "https://dadosabertos.bndes.gov.br/dataset/102e89ec-836a-4ae0-acc7-74ac2a804c1c/resource/179950b8-b504-4cc7-b0db-9c9eed99e9ba/download/desembolsos-mensais.csv"
+    ],
+    [
+      "anp_selected",
+      "2026-01",
+      474.49313872999994,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-02",
+      551.90987198,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-03",
+      603.81862225,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-04",
+      562.5051835099999,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-05",
+      888.97509045,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-06",
+      949.3627915200001,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-07",
+      823.4048404700001,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-08",
+      651.36485292,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-09",
+      607.3901156000001,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-10",
+      670.4422228999999,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-11",
+      839.98630011,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "anp_selected",
+      "2026-12",
+      992.42812001,
+      "BRL mn",
+      "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file"
+    ],
+    [
+      "bndes_size",
+      "2024-01",
+      7878.413789080002,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-02",
+      5390.457246180001,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-03",
+      10040.714707120002,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-04",
+      8058.4098513,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-05",
+      7842.30351471,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-06",
+      10088.04802232,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-07",
+      10933.566954499998,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-08",
+      15348.49117481,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-09",
+      11445.20732559,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-10",
+      15577.3615476,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-11",
+      14895.948902269996,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2024-12",
+      16184.783460189981,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-01",
+      8841.01375035,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-02",
+      10444.153622709999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-03",
+      5883.683018439999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-04",
+      9777.05082578,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-05",
+      8371.87274202,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-06",
+      11269.35921001999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-07",
+      15114.563239430001,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-08",
+      15102.95242904,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-09",
+      17098.78444621,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-10",
+      18125.7761083,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-11",
+      21252.21449966,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2025-12",
+      28414.633266489993,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-01",
+      10180.08390021,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-02",
+      10879.150385179999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-03",
+      15161.73520112999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-04",
+      12979.085258899999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-05",
+      8752.366770820001,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-06",
+      16818.15130264999,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-07",
+      19198.11595244001,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-08",
+      19675.98210909989,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
+    ],
+    [
+      "bndes_size",
+      "2026-09",
+      22258.980284859877,
+      "BRL mn",
+      "https://dadosabertos.bndes.gov.br/dataset/desembolsos"
     ]
   ],
   "scenario_rolling": [
@@ -19935,5 +20914,2702 @@
       -92.38093997854926,
       5.684341886080802e-14
     ]
-  ]
+  ],
+  "followup": {
+    "ipea_rows": [
+      [
+        "2026-11",
+        "Gross revenues",
+        254.2,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Transfers",
+        62.3,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Net revenues",
+        191.9,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Primary expenditure",
+        201.4,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Primary balance",
+        -9.5,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "RFB-administered revenues ex RGPS",
+        158.8,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "RGPS net revenues",
+        63.1,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Non-administered revenues",
+        32.3,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Dividends/JCP",
+        2.5,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Natural resources",
+        17.8,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Concessions",
+        0.7,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Pensions",
+        85.1,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Payroll",
+        34.5,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Other mandatory",
+        30.8,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Extraordinary credits ex PAC",
+        2.6,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Court orders",
+        0.6,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Subsidies/subventions/Proagro",
+        1.8,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Mandatory flow-controlled",
+        32.1,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "2026-11",
+        "Discretionary",
+        18.8,
+        "BRL bn",
+        "IPEA SIAFI preliminary estimate (Nov prices)",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ]
+    ],
+    "spe_bridge": [
+      [
+        "SPE 2024 vintage observed (% GDP)",
+        -0.3862532926093877
+      ],
+      [
+        "SPE 2024 vintage recurring (% GDP)",
+        -1.0466747043099796
+      ],
+      [
+        "SPE 2025 bulletin revised 2024 observed (% GDP)",
+        -0.39
+      ],
+      [
+        "SPE 2025 bulletin revised 2024 recurring (% GDP)",
+        -1.2
+      ],
+      [
+        "SPE 2025 itemized net one-offs (BRL bn)",
+        83.404
+      ],
+      [
+        "SPE 2025 ratio-implied net adjustment (BRL bn)",
+        95.41192985999999
+      ],
+      [
+        "Unresolved ratio less ledger (BRL bn)",
+        12.00792985999999
+      ]
+    ],
+    "anp": [
+      [
+        "2026-01",
+        99.76466141,
+        68.55701090000001,
+        306.17146641999994,
+        887.2955265799999,
+        4387.105920760003,
+        474.49313872999994,
+        0.0
+      ],
+      [
+        "2026-02",
+        109.8829754,
+        75.36160441,
+        366.66529216999993,
+        971.88131725,
+        4911.990342210003,
+        551.90987198,
+        4.76837158203125e-07
+      ],
+      [
+        "2026-03",
+        119.35603757000001,
+        81.49395844,
+        402.96862624,
+        1010.9959439600001,
+        5219.705165610003,
+        603.81862225,
+        4.76837158203125e-07
+      ],
+      [
+        "2026-04",
+        110.54223637,
+        76.31342287000001,
+        375.64952427,
+        955.7574775899999,
+        4883.337096459995,
+        562.5051835099999,
+        4.76837158203125e-07
+      ],
+      [
+        "2026-05",
+        179.56452441000002,
+        123.89830782,
+        585.51225822,
+        1670.81084067,
+        8202.786831590001,
+        888.97509045,
+        0.0
+      ],
+      [
+        "2026-06",
+        186.21713755000002,
+        130.07955316,
+        633.0661008100001,
+        1837.01500118,
+        8912.549186669998,
+        949.3627915200001,
+        9.5367431640625e-07
+      ],
+      [
+        "2026-07",
+        167.25021956,
+        116.19952701999999,
+        539.95509389,
+        1730.5460793,
+        8159.910124929998,
+        823.4048404700001,
+        4.76837158203125e-07
+      ],
+      [
+        "2026-08",
+        132.05052849,
+        91.24683655,
+        428.06748788,
+        1440.5106707199998,
+        6687.480077010002,
+        651.36485292,
+        0.0
+      ],
+      [
+        "2026-09",
+        123.46546162,
+        84.33591985,
+        399.58873413,
+        1431.6970626500001,
+        6507.6195272,
+        607.3901156000001,
+        0.0
+      ],
+      [
+        "2026-10",
+        136.38626476,
+        93.80574766,
+        440.25021048,
+        1626.54261187,
+        7322.796077360001,
+        670.4422228999999,
+        4.76837158203125e-07
+      ],
+      [
+        "2026-11",
+        165.8289388,
+        114.03486839,
+        560.12249292,
+        2057.56261102,
+        9230.096606299996,
+        839.98630011,
+        9.5367431640625e-07
+      ],
+      [
+        "2026-12",
+        202.70005437,
+        140.69622288,
+        649.03184276,
+        2099.76530739,
+        9896.665402350001,
+        992.42812001,
+        9.5367431640625e-07
+      ]
+    ],
+    "ytd": {
+      "2026-01": 10180.08390021,
+      "2026-02": 21059.23428539,
+      "2026-03": 36220.96948652,
+      "2026-04": 49200.05474542,
+      "2026-05": 57952.42151624,
+      "2026-06": 74770.57281889,
+      "2026-07": 93968.68877133,
+      "2026-08": 113644.67088043,
+      "2026-09": 135903.65116529
+    },
+    "selected": {
+      "2026-01": 474.49313872999994,
+      "2026-02": 551.90987198,
+      "2026-03": 603.81862225,
+      "2026-04": 562.5051835099999,
+      "2026-05": 888.97509045,
+      "2026-06": 949.3627915200001,
+      "2026-07": 823.4048404700001,
+      "2026-08": 651.36485292,
+      "2026-09": 607.3901156000001,
+      "2026-10": 670.4422228999999,
+      "2026-11": 839.98630011,
+      "2026-12": 992.42812001
+    },
+    "bridge": [
+      [
+        "RTN Jan–Oct",
+        22.22638897349,
+        "Official cash",
+        "RTN historical workbook AP"
+      ],
+      [
+        "IPEA November",
+        2.5,
+        "Preliminary estimate",
+        "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf"
+      ],
+      [
+        "CGU December through 23",
+        29.515245,
+        "Observed execution, selected scope",
+        "Pinned CGU ledger"
+      ],
+      [
+        "Mixed-perimeter proxy through 23 Dec",
+        54.241633973489996,
+        "Not definitive full-year RTN",
+        "RTN + IPEA + CGU"
+      ],
+      [
+        "CGU all selected through 23 Dec",
+        54.368427,
+        "Observed execution",
+        "Pinned CGU ledger"
+      ],
+      [
+        "CGU direct Union lines through 23 Dec",
+        54.005043,
+        "Observed narrower scope",
+        "Pinned CGU ledger"
+      ],
+      [
+        "All CGU less mixed proxy",
+        0.12679302651000057,
+        "Coverage/rounding residual",
+        "Scope reconciliation"
+      ],
+      [
+        "All CGU less direct Union",
+        0.3633839999999964,
+        "Perimeter residual",
+        "Scope reconciliation"
+      ],
+      [
+        "Previous 2026 dividend forecast",
+        32.2,
+        "Previous conditional estimate",
+        "Frozen annual model"
+      ],
+      [
+        "Revision versus previous forecast",
+        22.041633973489994,
+        "Conditional, not full-year realized",
+        "Mixed proxy minus prior"
+      ],
+      [
+        "Petrobras extraordinary direct Union entitlement",
+        4.52712,
+        "Approved extraordinary; scheduled Dec 23; payer cash not confirmed",
+        "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es; direct Union share 29.02%"
+      ],
+      [
+        "Petrobras ordinary Dec instalment, direct Union",
+        2.5212576,
+        "Scheduled ordinary distribution; payer cash not confirmed",
+        "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4#page=49; direct Union share 29.02%"
+      ],
+      [
+        "December unresolved attribution after Petrobras scheduled amounts",
+        22.466867399999998,
+        "Not classified as extraordinary",
+        "CGU aggregate less scheduled entitlements; conditional"
+      ],
+      [
+        "BNDES May minimum dividend",
+        0.20216,
+        "Issuer disclosed ordinary payout",
+        "https://www.bndes.gov.br/wps/portal/site/home/relacoes-com-investidores"
+      ],
+      [
+        "BNDES August complementary JCP",
+        7.405,
+        "Issuer disclosed complementary payout; structural classification unresolved",
+        "https://www.bndes.gov.br/wps/portal/site/home/relacoes-com-investidores"
+      ],
+      [
+        "Previous recurring dividend reference",
+        47.272685656838156,
+        "Inherited model benchmark, not realized",
+        "Prior 32.2 minus prior net deviation"
+      ],
+      [
+        "Net structural dividend deviation at fixed reference",
+        6.96894831665184,
+        "Conditional structural deviation; NOT identified extraordinary cash",
+        "Mixed proxy minus inherited recurring reference"
+      ]
+    ],
+    "coverage": [
+      [
+        "RTN net revenue and expenditure",
+        "2026-10",
+        "2026-11",
+        "Detailed RTN file unchanged; preliminary November separate",
+        "BLOCKED"
+      ],
+      [
+        "BCB central government primary",
+        "2026-10",
+        "2026-11",
+        "Next release 30 Dec",
+        "PENDING_RELEASE"
+      ],
+      [
+        "BCB rolling nominal GDP",
+        "2026-11",
+        "2026-11",
+        "New retrieval same bytes",
+        "CURRENT"
+      ],
+      [
+        "Brent monthly EIA",
+        "2026-11",
+        "2026-11",
+        "New retrieval same bytes; December incomplete",
+        "CURRENT"
+      ],
+      [
+        "ANP selected Union royalties",
+        "2026-12",
+        "2026-11",
+        "Official December cash distribution; exact beneficiary scope",
+        "CURRENT"
+      ],
+      [
+        "BNDES cash disbursement",
+        "2026-09",
+        "2026-11",
+        "Quarterly/detail datasets agree; October–November estimates separated",
+        "PENDING_RELEASE"
+      ],
+      [
+        "RFB tax revenues",
+        "2026-11",
+        "2026-11",
+        "Official RFB November; not total RTN",
+        "CURRENT"
+      ],
+      [
+        "Dividend / JCP CGU",
+        "2026-12-23",
+        "2026-12-23",
+        "Execution only through 23 Dec; payer cash not resolved",
+        "PARTIAL"
+      ],
+      [
+        "IFI one-offs",
+        "2026-11",
+        "2026-11",
+        "IFI estimates, not observed cash; January fuel carryover conditional",
+        "CURRENT"
+      ],
+      [
+        "SPE structural benchmark",
+        "2024",
+        "2024",
+        "Vintage difference and remaining itemized gap; no forced reconciliation",
+        "BLOCKED"
+      ],
+      [
+        "RPF debt trajectory",
+        "2026-12",
+        "2026-12",
+        "Tables 26 and 28 annual published data",
+        "CURRENT"
+      ],
+      [
+        "Siga / SIAFI preliminary execution",
+        "2026-12-23",
+        "2026-12-23",
+        "Pinned daily CGU and short-term model; not RTN",
+        "PARTIAL"
+      ],
+      [
+        "PAF maturity and stock",
+        "2027 plan",
+        "2027 plan",
+        "Note vintage preserved; no new plan verified",
+        "PINNED"
+      ],
+      [
+        "ANP special participation",
+        "Not integrated",
+        "2026-11",
+        "Not in legacy selected royalty proxy; RTN natural resources separately available",
+        "METHODOLOGY_SCOPE"
+      ]
+    ],
+    "actual_updates": [
+      [
+        "2026-01",
+        "I",
+        null,
+        474.49313872999994,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-02",
+        "I",
+        null,
+        551.90987198,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-03",
+        "I",
+        null,
+        603.81862225,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-04",
+        "I",
+        null,
+        562.5051835099999,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-05",
+        "I",
+        null,
+        888.97509045,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-06",
+        "I",
+        null,
+        949.3627915200001,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-07",
+        "I",
+        null,
+        823.4048404700001,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-08",
+        "I",
+        null,
+        651.36485292,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-09",
+        "I",
+        null,
+        607.3901156000001,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-10",
+        "I",
+        null,
+        670.4422228999999,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-11",
+        "I",
+        null,
+        839.98630011,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-12",
+        "I",
+        null,
+        992.42812001,
+        "ANP cash distribution; three selected beneficiaries"
+      ],
+      [
+        "2026-07",
+        "G",
+        null,
+        93968.68877133,
+        "BNDES detailed cash disbursements, verified against official size aggregate"
+      ],
+      [
+        "2026-08",
+        "G",
+        null,
+        113644.67088043,
+        "BNDES detailed cash disbursements, verified against official size aggregate"
+      ],
+      [
+        "2026-09",
+        "G",
+        null,
+        135903.65116529,
+        "BNDES detailed cash disbursements, verified against official size aggregate"
+      ]
+    ],
+    "summary": [
+      {
+        "year": "2026",
+        "net_model": "2604.46536",
+        "prior_net_conditional": "2636.1",
+        "revision": "-31.63464",
+        "cgu_endpoint_net": "2588.738465",
+        "seasonal_endpoint_net": "2620.192255",
+        "dividends": "54.241634",
+        "net_ex_dividends": "2550.223726",
+        "expense_conditional": "2644.275547",
+        "implied_primary_not_house_call": "-39.810187",
+        "implied_primary_pct_gdp": "-0.291285"
+      },
+      {
+        "year": "2027",
+        "net_model": "2719.057523",
+        "prior_net_conditional": "2785.533",
+        "revision": "-66.475477",
+        "cgu_endpoint_net": "2702.921764",
+        "seasonal_endpoint_net": "2735.19391",
+        "dividends": "45.8",
+        "net_ex_dividends": "2673.257523",
+        "expense_conditional": "2858.2",
+        "implied_primary_not_house_call": "-139.142477",
+        "implied_primary_pct_gdp": "-0.957398"
+      }
+    ],
+    "monthly_revenue": [
+      {
+        "month": "2026-01",
+        "status": "RTN_actual",
+        "import": "7.710057",
+        "ipi": "7.392821",
+        "irpf": "3.200982",
+        "irpj": "60.367728",
+        "irrf_labor": "31.432091",
+        "irrf_capital": "14.838828",
+        "irrf_external": "9.98935",
+        "irrf_other": "2.97739",
+        "iof": "8.072212",
+        "cofins": "37.011513",
+        "pis": "9.837937",
+        "csll": "37.378719",
+        "cide": "0.29159",
+        "other_rfb": "6.904632",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "59.870642",
+        "concessions": "0.773631",
+        "dividends": "0.005295",
+        "pss": "1.509828",
+        "natural_resources": "13.522291",
+        "own_revenue": "1.727524",
+        "salary_education": "3.025973",
+        "fgts": "0.0",
+        "other_nonrfb": "4.247799",
+        "fpe_fpm_ipi": "39.899561",
+        "regional_funds": "1.891558",
+        "salary_education_transfer": "3.087407",
+        "natural_resources_transfer": "4.094793",
+        "cide_transfer": "0.269702",
+        "other_transfer": "0.179345",
+        "admin": "237.40585",
+        "nonadmin": "24.812342",
+        "gross": "322.088834",
+        "transfers": "49.422365",
+        "net": "272.666469",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2026-02",
+        "status": "RTN_actual",
+        "import": "7.139079",
+        "ipi": "6.63589",
+        "irpf": "2.590382",
+        "irpj": "19.451748",
+        "irrf_labor": "17.706594",
+        "irrf_capital": "11.637645",
+        "irrf_external": "5.892033",
+        "irrf_other": "1.847526",
+        "iof": "8.743122",
+        "cofins": "30.64195",
+        "pis": "8.489822",
+        "csll": "10.354686",
+        "cide": "0.234207",
+        "other_rfb": "7.211036",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "59.337961",
+        "concessions": "0.230479",
+        "dividends": "1.797386",
+        "pss": "1.436474",
+        "natural_resources": "8.66207",
+        "own_revenue": "1.602156",
+        "salary_education": "3.119168",
+        "fgts": "0.0",
+        "other_nonrfb": "4.269033",
+        "fpe_fpm_ipi": "50.020442",
+        "regional_funds": "2.007925",
+        "salary_education_transfer": "1.815584",
+        "natural_resources_transfer": "7.470311",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.048804",
+        "admin": "138.575721",
+        "nonadmin": "21.116765",
+        "gross": "219.030447",
+        "transfers": "61.363066",
+        "net": "157.667381",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-03",
+        "status": "RTN_actual",
+        "import": "9.524562",
+        "ipi": "7.384855",
+        "irpf": "2.625924",
+        "irpj": "22.283839",
+        "irrf_labor": "22.996009",
+        "irrf_capital": "10.591243",
+        "irrf_external": "6.624243",
+        "irrf_other": "2.300734",
+        "iof": "8.389393",
+        "cofins": "33.115239",
+        "pis": "7.557777",
+        "csll": "12.982179",
+        "cide": "0.212901",
+        "other_rfb": "3.600589",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "60.293016",
+        "concessions": "0.441555",
+        "dividends": "3.220819",
+        "pss": "1.480787",
+        "natural_resources": "8.400917",
+        "own_revenue": "1.736252",
+        "salary_education": "3.114714",
+        "fgts": "0.01274",
+        "other_nonrfb": "6.135366",
+        "fpe_fpm_ipi": "30.572205",
+        "regional_funds": "1.719537",
+        "salary_education_transfer": "1.871501",
+        "natural_resources_transfer": "4.494491",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.0494",
+        "admin": "150.189488",
+        "nonadmin": "24.543149",
+        "gross": "235.025653",
+        "transfers": "38.707135",
+        "net": "196.318518",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2026-04",
+        "status": "RTN_actual",
+        "import": "8.653193",
+        "ipi": "7.096863",
+        "irpf": "3.703114",
+        "irpj": "39.582185",
+        "irrf_labor": "21.894261",
+        "irrf_capital": "13.09717",
+        "irrf_external": "9.008654",
+        "irrf_other": "2.000907",
+        "iof": "8.097392",
+        "cofins": "36.09066",
+        "pis": "9.694279",
+        "csll": "21.774285",
+        "cide": "0.298265",
+        "other_rfb": "3.693615",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "61.095633",
+        "concessions": "0.458084",
+        "dividends": "0.697601",
+        "pss": "1.607923",
+        "natural_resources": "21.81169",
+        "own_revenue": "1.574274",
+        "salary_education": "3.047525",
+        "fgts": "0.015677",
+        "other_nonrfb": "4.498204",
+        "fpe_fpm_ipi": "35.779719",
+        "regional_funds": "1.716274",
+        "salary_education_transfer": "1.868828",
+        "natural_resources_transfer": "4.180679",
+        "cide_transfer": "0.214222",
+        "other_transfer": "0.187559",
+        "admin": "184.684842",
+        "nonadmin": "33.710978",
+        "gross": "279.491453",
+        "transfers": "43.94728",
+        "net": "235.544173",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-05",
+        "status": "RTN_actual",
+        "import": "9.027524",
+        "ipi": "8.086828",
+        "irpf": "31.203868",
+        "irpj": "21.54001",
+        "irrf_labor": "5.942479",
+        "irrf_capital": "11.771707",
+        "irrf_external": "6.655779",
+        "irrf_other": "2.356492",
+        "iof": "8.147746",
+        "cofins": "31.974741",
+        "pis": "8.778974",
+        "csll": "14.16671",
+        "cide": "0.244042",
+        "other_rfb": "5.490361",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "61.610356",
+        "concessions": "0.909679",
+        "dividends": "2.268093",
+        "pss": "1.559635",
+        "natural_resources": "13.889552",
+        "own_revenue": "1.568945",
+        "salary_education": "3.040001",
+        "fgts": "0.004934",
+        "other_nonrfb": "5.984925",
+        "fpe_fpm_ipi": "43.29932",
+        "regional_funds": "1.837795",
+        "salary_education_transfer": "1.828515",
+        "natural_resources_transfer": "11.248417",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.042758",
+        "admin": "165.387263",
+        "nonadmin": "29.225765",
+        "gross": "256.223384",
+        "transfers": "58.256805",
+        "net": "197.966578",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-06",
+        "status": "RTN_actual",
+        "import": "10.510391",
+        "ipi": "11.465247",
+        "irpf": "7.971731",
+        "irpj": "18.148102",
+        "irrf_labor": "2.724176",
+        "irrf_capital": "29.558957",
+        "irrf_external": "8.799792",
+        "irrf_other": "2.200614",
+        "iof": "8.452428",
+        "cofins": "36.263775",
+        "pis": "8.476683",
+        "csll": "10.863412",
+        "cide": "0.277323",
+        "other_rfb": "8.176858",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "61.862602",
+        "concessions": "0.202095",
+        "dividends": "2.385571",
+        "pss": "1.683323",
+        "natural_resources": "12.121384",
+        "own_revenue": "1.623768",
+        "salary_education": "3.018096",
+        "fgts": "0.005789",
+        "other_nonrfb": "5.131422",
+        "fpe_fpm_ipi": "45.836046",
+        "regional_funds": "1.826709",
+        "salary_education_transfer": "1.824001",
+        "natural_resources_transfer": "6.987538",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.060792",
+        "admin": "163.889489",
+        "nonadmin": "26.171449",
+        "gross": "251.92354",
+        "transfers": "56.535087",
+        "net": "195.388453",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-07",
+        "status": "RTN_actual",
+        "import": "8.511304",
+        "ipi": "8.330052",
+        "irpf": "7.173739",
+        "irpj": "37.908025",
+        "irrf_labor": "14.213151",
+        "irrf_capital": "13.412845",
+        "irrf_external": "9.239603",
+        "irrf_other": "1.533816",
+        "iof": "8.279987",
+        "cofins": "30.367479",
+        "pis": "8.394427",
+        "csll": "23.619522",
+        "cide": "0.30711",
+        "other_rfb": "8.557277",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "61.908894",
+        "concessions": "0.237325",
+        "dividends": "6.5e-05",
+        "pss": "1.593588",
+        "natural_resources": "22.180729",
+        "own_revenue": "1.685489",
+        "salary_education": "3.132634",
+        "fgts": "0.002347",
+        "other_nonrfb": "5.294552",
+        "fpe_fpm_ipi": "39.07555",
+        "regional_funds": "1.729207",
+        "salary_education_transfer": "1.810858",
+        "natural_resources_transfer": "6.495394",
+        "cide_transfer": "0.237693",
+        "other_transfer": "0.049853",
+        "admin": "179.848336",
+        "nonadmin": "34.12673",
+        "gross": "275.88396",
+        "transfers": "49.398555",
+        "net": "226.485405",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-08",
+        "status": "RTN_actual",
+        "import": "8.72546",
+        "ipi": "9.452946",
+        "irpf": "6.070107",
+        "irpj": "4.277736",
+        "irrf_labor": "18.588583",
+        "irrf_capital": "13.8915",
+        "irrf_external": "9.248129",
+        "irrf_other": "2.209451",
+        "iof": "8.998809",
+        "cofins": "37.381791",
+        "pis": "9.763612",
+        "csll": "9.655811",
+        "cide": "0.33804",
+        "other_rfb": "6.424786",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "65.920901",
+        "concessions": "0.112098",
+        "dividends": "8.881058",
+        "pss": "1.696844",
+        "natural_resources": "11.498499",
+        "own_revenue": "1.670198",
+        "salary_education": "3.252187",
+        "fgts": "0.002553",
+        "other_nonrfb": "3.899508",
+        "fpe_fpm_ipi": "38.816476",
+        "regional_funds": "1.934432",
+        "salary_education_transfer": "1.879581",
+        "natural_resources_transfer": "11.307646",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.062575",
+        "admin": "145.026762",
+        "nonadmin": "31.012944",
+        "gross": "241.960607",
+        "transfers": "54.000709",
+        "net": "187.959898",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-09",
+        "status": "RTN_actual",
+        "import": "9.77954",
+        "ipi": "8.346952",
+        "irpf": "6.214627",
+        "irpj": "21.149876",
+        "irrf_labor": "15.698676",
+        "irrf_capital": "11.906347",
+        "irrf_external": "6.190196",
+        "irrf_other": "1.906526",
+        "iof": "8.015112",
+        "cofins": "36.156089",
+        "pis": "10.074705",
+        "csll": "9.724402",
+        "cide": "0.311597",
+        "other_rfb": "12.312997",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "58.39196",
+        "concessions": "0.071128",
+        "dividends": "1.712044",
+        "pss": "1.63412",
+        "natural_resources": "13.6695",
+        "own_revenue": "1.646904",
+        "salary_education": "2.919925",
+        "fgts": "0.0",
+        "other_nonrfb": "17.827781",
+        "fpe_fpm_ipi": "41.159558",
+        "regional_funds": "2.087467",
+        "salary_education_transfer": "1.951312",
+        "natural_resources_transfer": "5.224177",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.291",
+        "admin": "157.787642",
+        "nonadmin": "39.481401",
+        "gross": "255.661004",
+        "transfers": "50.713514",
+        "net": "204.94749",
+        "net_reconciliation": "-0.0"
+      },
+      {
+        "month": "2026-10",
+        "status": "RTN_actual",
+        "import": "10.092008",
+        "ipi": "10.744984",
+        "irpf": "5.590087",
+        "irpj": "42.501602",
+        "irrf_labor": "19.651602",
+        "irrf_capital": "14.298706",
+        "irrf_external": "7.324985",
+        "irrf_other": "2.200962",
+        "iof": "8.667013",
+        "cofins": "31.406426",
+        "pis": "9.404019",
+        "csll": "24.928656",
+        "cide": "0.247424",
+        "other_rfb": "7.678717",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "63.764483",
+        "concessions": "0.161516",
+        "dividends": "1.258457",
+        "pss": "1.682275",
+        "natural_resources": "25.838319",
+        "own_revenue": "1.573095",
+        "salary_education": "3.145555",
+        "fgts": "0.0",
+        "other_nonrfb": "4.826345",
+        "fpe_fpm_ipi": "31.558888",
+        "regional_funds": "2.117466",
+        "salary_education_transfer": "1.751955",
+        "natural_resources_transfer": "5.794942",
+        "cide_transfer": "0.277457",
+        "other_transfer": "2.339307",
+        "admin": "194.737193",
+        "nonadmin": "38.485561",
+        "gross": "296.987238",
+        "transfers": "43.840014",
+        "net": "253.147223",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2026-11",
+        "status": "PRELIMINARY_IPEA_CGU_RECONCILED_TO_RTN_NET",
+        "import": "10.1",
+        "ipi": "8.7",
+        "irpf": "5.677671",
+        "irpj": "22.631513",
+        "irrf_labor": "19.01156",
+        "irrf_capital": "13.906966",
+        "irrf_external": "6.70159",
+        "irrf_other": "2.270701",
+        "iof": "8.6",
+        "cofins": "31.7",
+        "pis": "8.3",
+        "csll": "13.3",
+        "cide": "0.1",
+        "other_rfb": "7.8",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0",
+        "rgps": "63.1",
+        "concessions": "0.7",
+        "dividends": "2.5",
+        "pss": "1.8",
+        "natural_resources": "17.8",
+        "own_revenue": "1.2",
+        "salary_education": "3.2",
+        "fgts": "0",
+        "other_nonrfb": "5.0",
+        "fpe_fpm_ipi": "47.332638",
+        "regional_funds": "2.238549",
+        "salary_education_transfer": "2.030495",
+        "natural_resources_transfer": "10.350773",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.347545",
+        "admin": "158.8",
+        "nonadmin": "32.2",
+        "gross": "254.1",
+        "transfers": "62.3",
+        "net": "193.3",
+        "net_reconciliation": "1.5"
+      },
+      {
+        "month": "2026-12",
+        "status": "FORECAST_ENSEMBLE",
+        "import": "9.052432",
+        "ipi": "8.858681",
+        "irpf": "5.299179",
+        "irpj": "10.852236",
+        "irrf_labor": "21.058841",
+        "irrf_capital": "37.813386",
+        "irrf_external": "14.769851",
+        "irrf_other": "2.129327",
+        "iof": "9.992634",
+        "cofins": "38.571565",
+        "pis": "9.71544",
+        "csll": "10.491549",
+        "cide": "0.196596",
+        "other_rfb": "9.351605",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "97.317371",
+        "concessions": "0.620115",
+        "dividends": "29.515245",
+        "pss": "3.161959",
+        "natural_resources": "19.486182",
+        "own_revenue": "1.920238",
+        "salary_education": "5.436461",
+        "fgts": "0.0",
+        "other_nonrfb": "7.55775",
+        "fpe_fpm_ipi": "60.784518",
+        "regional_funds": "2.079506",
+        "salary_education_transfer": "1.881503",
+        "natural_resources_transfer": "5.006679",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.342667",
+        "admin": "188.153324",
+        "nonadmin": "67.69795",
+        "gross": "353.168645",
+        "transfers": "70.094873",
+        "net": "283.073772",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-01",
+        "status": "FORECAST_2026-12-29",
+        "import": "9.710215",
+        "ipi": "2.64693",
+        "irpf": "3.38032",
+        "irpj": "64.632409",
+        "irrf_labor": "30.419757",
+        "irrf_capital": "18.24814",
+        "irrf_external": "10.991903",
+        "irrf_other": "2.556047",
+        "iof": "7.936737",
+        "cofins": "22.277953",
+        "pis": "24.112992",
+        "csll": "38.42375",
+        "cide": "0.119953",
+        "other_rfb": "8.93251",
+        "cbs": "0.0",
+        "selective": "0.0",
+        "incentives": "0.0",
+        "rgps": "64.105952",
+        "concessions": "0.512555",
+        "dividends": "2.104361",
+        "pss": "1.35804",
+        "natural_resources": "21.328862",
+        "own_revenue": "1.707209",
+        "salary_education": "3.250472",
+        "fgts": "0.0",
+        "other_nonrfb": "5.006164",
+        "fpe_fpm_ipi": "42.510963",
+        "regional_funds": "1.705301",
+        "salary_education_transfer": "3.270515",
+        "natural_resources_transfer": "4.00865",
+        "cide_transfer": "0.177182",
+        "other_transfer": "0.379822",
+        "admin": "244.389615",
+        "nonadmin": "35.267663",
+        "gross": "343.763231",
+        "transfers": "52.052433",
+        "net": "291.710798",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-02",
+        "status": "FORECAST_2026-12-29",
+        "import": "8.023029",
+        "ipi": "0.196879",
+        "irpf": "3.417756",
+        "irpj": "23.155224",
+        "irrf_labor": "19.006141",
+        "irrf_capital": "13.035692",
+        "irrf_external": "6.112746",
+        "irrf_other": "1.937089",
+        "iof": "8.076064",
+        "cofins": "4.177116",
+        "pis": "4.521186",
+        "csll": "13.617926",
+        "cide": "0.213765",
+        "other_rfb": "7.1334",
+        "cbs": "42.995292",
+        "selective": "2.80834",
+        "incentives": "0.0",
+        "rgps": "61.693767",
+        "concessions": "0.226594",
+        "dividends": "1.654436",
+        "pss": "1.655861",
+        "natural_resources": "8.189558",
+        "own_revenue": "1.854813",
+        "salary_education": "3.198608",
+        "fgts": "1e-06",
+        "other_nonrfb": "3.651377",
+        "fpe_fpm_ipi": "53.593272",
+        "regional_funds": "1.893885",
+        "salary_education_transfer": "1.971534",
+        "natural_resources_transfer": "8.842393",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.286859",
+        "admin": "158.427646",
+        "nonadmin": "20.431248",
+        "gross": "240.55266",
+        "transfers": "66.587943",
+        "net": "173.964717",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-03",
+        "status": "FORECAST_2026-12-29",
+        "import": "8.602234",
+        "ipi": "0.196879",
+        "irpf": "3.022981",
+        "irpj": "21.987136",
+        "irrf_labor": "23.386125",
+        "irrf_capital": "13.029434",
+        "irrf_external": "7.199903",
+        "irrf_other": "2.127455",
+        "iof": "7.668097",
+        "cofins": "1.392372",
+        "pis": "1.507062",
+        "csll": "12.993994",
+        "cide": "-0.015071",
+        "other_rfb": "5.246922",
+        "cbs": "48.851197",
+        "selective": "3.194507",
+        "incentives": "0.0",
+        "rgps": "63.798547",
+        "concessions": "0.308039",
+        "dividends": "3.452886",
+        "pss": "1.64362",
+        "natural_resources": "7.941097",
+        "own_revenue": "1.670157",
+        "salary_education": "3.179279",
+        "fgts": "0.000588",
+        "other_nonrfb": "8.060692",
+        "fpe_fpm_ipi": "32.870345",
+        "regional_funds": "1.569135",
+        "salary_education_transfer": "1.940079",
+        "natural_resources_transfer": "4.340751",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.32988",
+        "admin": "160.391227",
+        "nonadmin": "26.256359",
+        "gross": "250.446133",
+        "transfers": "41.050191",
+        "net": "209.395942",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-04",
+        "status": "FORECAST_2026-12-29",
+        "import": "8.901698",
+        "ipi": "0.196879",
+        "irpf": "4.280837",
+        "irpj": "39.551219",
+        "irrf_labor": "24.568932",
+        "irrf_capital": "13.245246",
+        "irrf_external": "7.24229",
+        "irrf_other": "2.045546",
+        "iof": "8.446428",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "23.088161",
+        "cide": "0.154258",
+        "other_rfb": "4.345933",
+        "cbs": "49.057636",
+        "selective": "3.20812",
+        "incentives": "0.0",
+        "rgps": "63.737194",
+        "concessions": "0.620236",
+        "dividends": "1.424826",
+        "pss": "1.721338",
+        "natural_resources": "20.227713",
+        "own_revenue": "1.804257",
+        "salary_education": "3.188637",
+        "fgts": "0.0",
+        "other_nonrfb": "4.707427",
+        "fpe_fpm_ipi": "35.30136",
+        "regional_funds": "1.618713",
+        "salary_education_transfer": "1.928354",
+        "natural_resources_transfer": "3.851046",
+        "cide_transfer": "0.158826",
+        "other_transfer": "0.370637",
+        "admin": "188.333182",
+        "nonadmin": "33.694435",
+        "gross": "285.76481",
+        "transfers": "43.228936",
+        "net": "242.535874",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-05",
+        "status": "FORECAST_2026-12-29",
+        "import": "8.95232",
+        "ipi": "0.196879",
+        "irpf": "28.138014",
+        "irpj": "18.620296",
+        "irrf_labor": "10.664595",
+        "irrf_capital": "12.875018",
+        "irrf_external": "7.733538",
+        "irrf_other": "2.489649",
+        "iof": "7.890293",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "12.024704",
+        "cide": "0.175024",
+        "other_rfb": "4.37604",
+        "cbs": "45.812571",
+        "selective": "2.994125",
+        "incentives": "0.0",
+        "rgps": "64.555669",
+        "concessions": "0.400799",
+        "dividends": "11.572118",
+        "pss": "1.744427",
+        "natural_resources": "7.598272",
+        "own_revenue": "1.49108",
+        "salary_education": "3.204152",
+        "fgts": "0.0",
+        "other_nonrfb": "6.933172",
+        "fpe_fpm_ipi": "42.14903",
+        "regional_funds": "1.832493",
+        "salary_education_transfer": "1.933996",
+        "natural_resources_transfer": "8.275844",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.242133",
+        "admin": "162.943067",
+        "nonadmin": "32.944021",
+        "gross": "260.442756",
+        "transfers": "54.433497",
+        "net": "206.00926",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-06",
+        "status": "FORECAST_2026-12-29",
+        "import": "9.607537",
+        "ipi": "0.196879",
+        "irpf": "8.882186",
+        "irpj": "15.919078",
+        "irrf_labor": "9.81437",
+        "irrf_capital": "30.299104",
+        "irrf_external": "9.383675",
+        "irrf_other": "2.322137",
+        "iof": "9.084044",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "11.605781",
+        "cide": "0.165351",
+        "other_rfb": "4.834654",
+        "cbs": "51.866057",
+        "selective": "3.393321",
+        "incentives": "0.0",
+        "rgps": "64.020424",
+        "concessions": "0.431648",
+        "dividends": "4.022822",
+        "pss": "1.786754",
+        "natural_resources": "7.425984",
+        "own_revenue": "1.788652",
+        "salary_education": "3.385574",
+        "fgts": "0.00761",
+        "other_nonrfb": "4.968999",
+        "fpe_fpm_ipi": "42.78711",
+        "regional_funds": "1.997509",
+        "salary_education_transfer": "1.933582",
+        "natural_resources_transfer": "3.38422",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.238909",
+        "admin": "167.374173",
+        "nonadmin": "23.818043",
+        "gross": "255.21264",
+        "transfers": "50.34133",
+        "net": "204.87131",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-07",
+        "status": "FORECAST_2026-12-29",
+        "import": "9.399995",
+        "ipi": "0.196879",
+        "irpf": "7.640658",
+        "irpj": "37.269906",
+        "irrf_labor": "10.161408",
+        "irrf_capital": "13.732772",
+        "irrf_external": "8.612217",
+        "irrf_other": "2.406948",
+        "iof": "8.390164",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "23.035829",
+        "cide": "0.332969",
+        "other_rfb": "5.920671",
+        "cbs": "50.517703",
+        "selective": "3.304404",
+        "incentives": "0.0",
+        "rgps": "64.91951",
+        "concessions": "0.27951",
+        "dividends": "0.555549",
+        "pss": "1.743266",
+        "natural_resources": "19.587131",
+        "own_revenue": "1.692569",
+        "salary_education": "3.212843",
+        "fgts": "0.001504",
+        "other_nonrfb": "4.641681",
+        "fpe_fpm_ipi": "38.234687",
+        "regional_funds": "2.132366",
+        "salary_education_transfer": "2.063367",
+        "natural_resources_transfer": "2.666952",
+        "cide_transfer": "0.164705",
+        "other_transfer": "0.232383",
+        "admin": "180.922524",
+        "nonadmin": "31.714053",
+        "gross": "277.556088",
+        "transfers": "45.494459",
+        "net": "232.061629",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-08",
+        "status": "FORECAST_2026-12-29",
+        "import": "9.538788",
+        "ipi": "0.196879",
+        "irpf": "7.691172",
+        "irpj": "15.474219",
+        "irrf_labor": "12.885515",
+        "irrf_capital": "12.962017",
+        "irrf_external": "7.388613",
+        "irrf_other": "2.240104",
+        "iof": "9.669616",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "12.144044",
+        "cide": "0.479548",
+        "other_rfb": "6.306981",
+        "cbs": "53.355956",
+        "selective": "3.491572",
+        "incentives": "0.0",
+        "rgps": "67.802349",
+        "concessions": "0.143679",
+        "dividends": "5.187695",
+        "pss": "1.764517",
+        "natural_resources": "8.897495",
+        "own_revenue": "1.603586",
+        "salary_education": "3.311375",
+        "fgts": "0.0",
+        "other_nonrfb": "4.158037",
+        "fpe_fpm_ipi": "35.393279",
+        "regional_funds": "2.309926",
+        "salary_education_transfer": "1.948805",
+        "natural_resources_transfer": "9.19662",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.241208",
+        "admin": "153.825024",
+        "nonadmin": "25.066385",
+        "gross": "246.693758",
+        "transfers": "49.089838",
+        "net": "197.60392",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-09",
+        "status": "FORECAST_2026-12-29",
+        "import": "9.941508",
+        "ipi": "0.196879",
+        "irpf": "7.050711",
+        "irpj": "13.50249",
+        "irrf_labor": "18.473939",
+        "irrf_capital": "13.286016",
+        "irrf_external": "8.448494",
+        "irrf_other": "2.465311",
+        "iof": "9.9008",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "10.620713",
+        "cide": "0.406456",
+        "other_rfb": "8.112556",
+        "cbs": "57.675899",
+        "selective": "3.77645",
+        "incentives": "0.0",
+        "rgps": "65.733377",
+        "concessions": "0.172926",
+        "dividends": "2.320478",
+        "pss": "1.720358",
+        "natural_resources": "8.707968",
+        "own_revenue": "1.705864",
+        "salary_education": "3.293005",
+        "fgts": "0.0",
+        "other_nonrfb": "11.301317",
+        "fpe_fpm_ipi": "34.52646",
+        "regional_funds": "2.359963",
+        "salary_education_transfer": "2.008605",
+        "natural_resources_transfer": "4.566217",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.558862",
+        "admin": "163.858222",
+        "nonadmin": "29.221917",
+        "gross": "258.813517",
+        "transfers": "44.020108",
+        "net": "214.793409",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-10",
+        "status": "FORECAST_2026-12-29",
+        "import": "10.536858",
+        "ipi": "0.196879",
+        "irpf": "6.57423",
+        "irpj": "38.441422",
+        "irrf_labor": "20.950848",
+        "irrf_capital": "14.35781",
+        "irrf_external": "8.2694",
+        "irrf_other": "2.315284",
+        "iof": "9.524077",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "23.590205",
+        "cide": "0.397232",
+        "other_rfb": "6.447415",
+        "cbs": "55.143155",
+        "selective": "3.609429",
+        "incentives": "0.0",
+        "rgps": "66.873153",
+        "concessions": "0.470459",
+        "dividends": "0.858999",
+        "pss": "1.732911",
+        "natural_resources": "22.140079",
+        "own_revenue": "1.89682",
+        "salary_education": "3.300103",
+        "fgts": "0.005712",
+        "other_nonrfb": "7.07785",
+        "fpe_fpm_ipi": "31.154198",
+        "regional_funds": "2.272385",
+        "salary_education_transfer": "1.997266",
+        "natural_resources_transfer": "4.318605",
+        "cide_transfer": "0.561687",
+        "other_transfer": "2.523616",
+        "admin": "200.354243",
+        "nonadmin": "37.482933",
+        "gross": "304.710328",
+        "transfers": "42.827757",
+        "net": "261.882571",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-11",
+        "status": "FORECAST_2026-12-29",
+        "import": "9.956025",
+        "ipi": "0.196879",
+        "irpf": "6.249116",
+        "irpj": "19.85188",
+        "irrf_labor": "20.654512",
+        "irrf_capital": "13.751516",
+        "irrf_external": "8.312736",
+        "irrf_other": "2.277918",
+        "iof": "9.625013",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "13.394932",
+        "cide": "0.350377",
+        "other_rfb": "6.071423",
+        "cbs": "52.925789",
+        "selective": "3.463205",
+        "incentives": "0.0",
+        "rgps": "67.074122",
+        "concessions": "0.717546",
+        "dividends": "3.02457",
+        "pss": "2.834472",
+        "natural_resources": "8.706165",
+        "own_revenue": "1.570414",
+        "salary_education": "3.329854",
+        "fgts": "0.003992",
+        "other_nonrfb": "2.422852",
+        "fpe_fpm_ipi": "41.643508",
+        "regional_funds": "2.202194",
+        "salary_education_transfer": "2.001736",
+        "natural_resources_transfer": "8.799812",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.516765",
+        "admin": "167.081322",
+        "nonadmin": "22.609865",
+        "gross": "256.765309",
+        "transfers": "55.164016",
+        "net": "201.601293",
+        "net_reconciliation": "0.0"
+      },
+      {
+        "month": "2027-12",
+        "status": "FORECAST_2026-12-29",
+        "import": "10.008366",
+        "ipi": "0.196879",
+        "irpf": "6.232715",
+        "irpj": "15.611641",
+        "irrf_labor": "22.586962",
+        "irrf_capital": "41.072123",
+        "irrf_external": "17.115425",
+        "irrf_other": "2.394835",
+        "iof": "10.342748",
+        "cofins": "0.0",
+        "pis": "0.0",
+        "csll": "11.763973",
+        "cide": "0.473137",
+        "other_rfb": "5.900866",
+        "cbs": "56.0297",
+        "selective": "3.667892",
+        "incentives": "0.0",
+        "rgps": "106.628184",
+        "concessions": "1.837609",
+        "dividends": "9.621259",
+        "pss": "2.391997",
+        "natural_resources": "12.116482",
+        "own_revenue": "1.981271",
+        "salary_education": "5.965472",
+        "fgts": "0.024633",
+        "other_nonrfb": "6.164966",
+        "fpe_fpm_ipi": "57.984943",
+        "regional_funds": "2.318842",
+        "salary_education_transfer": "2.019791",
+        "natural_resources_transfer": "4.644583",
+        "cide_transfer": "0.0",
+        "other_transfer": "0.534176",
+        "admin": "203.397263",
+        "nonadmin": "40.103689",
+        "gross": "350.129136",
+        "transfers": "67.502334",
+        "net": "282.626802",
+        "net_reconciliation": "0.0"
+      }
+    ],
+    "anchor": 47.272685656838156,
+    "mixed": 54.241633973489996,
+    "extra": 4.52712,
+    "refresh": [
+      [
+        "bcb_primary.json",
+        "032437cf2bfddbd373090e74262fd925f4697c59e9272dde444828b0ac49d989",
+        "032437cf2bfddbd373090e74262fd925f4697c59e9272dde444828b0ac49d989",
+        true
+      ],
+      [
+        "bcb_gdp.json",
+        "ec62efc4e691a6a54a44658b4d9cba9eeca91572367def5646edb068663115b9",
+        "ec62efc4e691a6a54a44658b4d9cba9eeca91572367def5646edb068663115b9",
+        true
+      ],
+      [
+        "bcb_credit.json",
+        "dc3b610213e04b14b497aaef3ce066056b6ed8bd96218886a31c505057fb98ae",
+        "dc3b610213e04b14b497aaef3ce066056b6ed8bd96218886a31c505057fb98ae",
+        true
+      ],
+      [
+        "eia_brent.html",
+        "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa",
+        "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa",
+        true
+      ],
+      [
+        "rtn.xlsx",
+        "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+        "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+        true
+      ]
+    ],
+    "rolling_revision": [
+      [
+        "2026-01",
+        -9.958996751165614,
+        0,
+        1.4624011825060887e-05,
+        0.0,
+        -0.5093487790135549,
+        -0.50936340302538,
+        -1.0576209513366834,
+        -1.0576355753485085,
+        -0.6492967251246138,
+        -0.6492821011127887,
+        -0.19813743993069563,
+        -0.19812281591887057
+      ],
+      [
+        "2026-02",
+        -99.15383637568436,
+        0,
+        0.00014991648219748376,
+        0.0,
+        -0.5106897603576529,
+        -0.5108396768398504,
+        -1.0276206373467731,
+        -1.0277705538289705,
+        -0.3678899968654801,
+        -0.3677400803832826,
+        -0.002132450903945593,
+        -0.0019825344217481093
+      ],
+      [
+        "2026-03",
+        -535.7001759305101,
+        0,
+        0.0006259763754504051,
+        0.0,
+        -0.5346361264332944,
+        -0.5352621028087448,
+        -1.6073922450947278,
+        -1.6080182214701781,
+        -0.3318540523948834,
+        -0.331228076019433,
+        0.624384750863231,
+        0.6250107272386813
+      ],
+      [
+        "2026-04",
+        -1002.937152269882,
+        0,
+        0.0006811795612432661,
+        0.0,
+        -0.44678136814941527,
+        -0.4474625477106585,
+        -1.5328062081593339,
+        -1.5334873877205772,
+        -0.3367877903216048,
+        -0.3361066107603615,
+        0.5887164157295932,
+        0.5893975952908365
+      ],
+      [
+        "2026-05",
+        -1183.866121273815,
+        0,
+        0.0003550634660240131,
+        0.0,
+        -0.6025880833405053,
+        -0.6029431468065293,
+        -1.5710352453035796,
+        -1.5713903087696037,
+        0.025464704800431393,
+        0.025819768266455406,
+        0.8700566495406844,
+        0.8704117130067084
+      ],
+      [
+        "2026-06",
+        -929.6515455270793,
+        0,
+        0.0001709492176124181,
+        0.0,
+        -0.6436782474967139,
+        -0.6438491967143263,
+        -1.6053483840784748,
+        -1.6055193332960873,
+        0.07523923638038132,
+        0.07541018559799374,
+        0.9105973367138462,
+        0.9107682859314586
+      ],
+      [
+        "2026-07",
+        -790.6102753489373,
+        -329.84599492243433,
+        6.506700894794565e-05,
+        -0.0011362045062670513,
+        -0.632687388608804,
+        -0.632752455617752,
+        -1.0866545887742611,
+        -1.085583451276942,
+        -0.05013775556241107,
+        -0.05007268855346312,
+        -0.011350865021844347,
+        -0.012422002519163453
+      ],
+      [
+        "2026-08",
+        -944.5577742219356,
+        -165.89548189987545,
+        -8.943227385677639e-05,
+        -0.0005687078743953706,
+        -0.5092935125478798,
+        -0.509204080274023,
+        -1.0744819390234472,
+        -1.073823798875195,
+        -0.13872722772412843,
+        -0.1388166599979852,
+        -0.004180883760878273,
+        -0.004839023909130421
+      ],
+      [
+        "2026-09",
+        -1399.2947050530931,
+        3.6511652900080662,
+        -0.0005891996003283082,
+        1.2461887408730212e-05,
+        -0.40693919992971134,
+        -0.406350000329383,
+        -1.0403108316693488,
+        -1.0397340939564292,
+        -0.2973409981227755,
+        -0.2979301977231038,
+        -0.10551712949005032,
+        -0.1060938672029699
+      ],
+      [
+        "2026-10",
+        -1856.7200588725416,
+        3.6511652900080662,
+        -0.0014770280000683136,
+        1.2412208022308405e-05,
+        -0.2963674005045459,
+        -0.2948903725044776,
+        -0.9372624526723315,
+        -0.9357978368802855,
+        -0.3008918460086695,
+        -0.3023688740087378,
+        -0.14252049874900707,
+        -0.1439851145410531
+      ]
+    ],
+    "conditional": [
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "primary",
+        -0.29999780494764794,
+        -0.291284815359513,
+        -0.15786807298689676,
+        -0.1665810625750317,
+        -0.008712989588134934
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "struct",
+        -0.18764127812093223,
+        -0.33888630125662517,
+        -0.3694019153241668,
+        -0.21815689218847384,
+        0.15124502313569294
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "demand",
+        -1.0185764049311405,
+        -1.1698337169652346,
+        -0.07285567640117763,
+        0.07840163563291647,
+        0.1512573120340941
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "primary",
+        -0.4999999999999997,
+        -0.9573979729450783,
+        0.20000219505235178,
+        0.6661131575855653,
+        0.46611096253321355
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "struct",
+        -0.4243970024750658,
+        -0.8826724955564473,
+        0.23675572435413356,
+        0.5437861942998221,
+        0.30703046994568856
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "demand",
+        -1.033812389458509,
+        -1.4920878825398907,
+        0.015235984527368407,
+        0.322254165574656,
+        0.3070181810472876
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "primary",
+        -0.29999780494764794,
+        -0.291284815359513,
+        -0.15786807298689676,
+        -0.1665810625750317,
+        -0.008712989588134934
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "struct",
+        -0.18764127812093223,
+        -0.17761116607798447,
+        -0.3694019153241668,
+        -0.37943202736711457,
+        -0.010030112042947792
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "demand",
+        -1.0185764049311405,
+        -1.1698337169652346,
+        -0.07285567640117763,
+        0.07840163563291647,
+        0.1512573120340941
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "primary",
+        -0.4999999999999997,
+        -0.9573979729450783,
+        0.20000219505235178,
+        0.6661131575855653,
+        0.46611096253321355
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "struct",
+        -0.4243970024750658,
+        -0.8826724955564473,
+        0.23675572435413356,
+        0.7050613294784629,
+        0.46830560512432934
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "demand",
+        -1.033812389458509,
+        -1.4920878825398907,
+        0.015235984527368407,
+        0.322254165574656,
+        0.3070181810472876
+      ]
+    ],
+    "decomposition": [
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "rev",
+        2636.1,
+        2604.46536,
+        -31.634639999999763
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "expense",
+        2677.101,
+        2644.275547,
+        -32.825452999999925
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "primary",
+        -41.001,
+        -39.810187,
+        1.1908129999999986
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "div",
+        32.2,
+        54.241634,
+        22.041633999999995
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "divdev",
+        -15.072685656838154,
+        6.968948343161841,
+        22.041633999999995
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "roy",
+        9.398780426329333,
+        8.61608115045,
+        -0.7826992758793327
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "credit",
+        226.06469,
+        226.06834116529,
+        0.003651165289994651
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "cycle",
+        9.210222708160348,
+        9.099695004472144,
+        -0.11052770368820397
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "oil",
+        0.8343840707437395,
+        0.7648993314102311,
+        -0.0694847393335084
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "struct",
+        -25.64512112206593,
+        -46.31592967904422,
+        -20.670808556978287
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2026,
+        "demand",
+        -139.2098558383439,
+        -159.8823439313556,
+        -20.67248809301168
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "rev",
+        2785.533,
+        2719.057523,
+        -66.47547699999996
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "expense",
+        2858.2,
+        2858.2,
+        0.0
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "primary",
+        -72.66699999999996,
+        -139.142477,
+        -66.47547700000005
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "div",
+        45.8,
+        45.8,
+        0.0
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "divdev",
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "roy",
+        6.653069290547729,
+        6.653069290547729,
+        0.0
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "credit",
+        226.06469,
+        226.06469,
+        0.0
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "cycle",
+        -5.278828844946406,
+        -5.151295333456931,
+        0.12753351148947534
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "oil",
+        -2.2488571973423475,
+        -2.2488571973423475,
+        0.0
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "struct",
+        -61.67931395771121,
+        -128.28232446920072,
+        -66.60301051148952
+      ],
+      [
+        "Fixed recurring dividend reference",
+        2027,
+        "demand",
+        -150.24808980956294,
+        -216.85110032105246,
+        -66.60301051148952
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "rev",
+        2636.1,
+        2604.46536,
+        -31.634639999999763
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "expense",
+        2677.101,
+        2644.275547,
+        -32.825452999999925
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "primary",
+        -41.001,
+        -39.810187,
+        1.1908129999999986
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "div",
+        32.2,
+        54.241634,
+        22.041633999999995
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "divdev",
+        -15.072685656838154,
+        -15.072685656838154,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "roy",
+        9.398780426329333,
+        8.61608115045,
+        -0.7826992758793327
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "credit",
+        226.06469,
+        226.06834116529,
+        0.003651165289994651
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "cycle",
+        9.210222708160348,
+        9.099695004472144,
+        -0.11052770368820397
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "oil",
+        0.8343840707437395,
+        0.7648993314102311,
+        -0.0694847393335084
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "struct",
+        -25.64512112206593,
+        -24.274295679044215,
+        1.3708254430217153
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2026,
+        "demand",
+        -139.2098558383439,
+        -159.8823439313556,
+        -20.67248809301168
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "rev",
+        2785.533,
+        2719.057523,
+        -66.47547699999996
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "expense",
+        2858.2,
+        2858.2,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "primary",
+        -72.66699999999996,
+        -139.142477,
+        -66.47547700000005
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "div",
+        45.8,
+        45.8,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "divdev",
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "roy",
+        6.653069290547729,
+        6.653069290547729,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "credit",
+        226.06469,
+        226.06469,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "cycle",
+        -5.278828844946406,
+        -5.151295333456931,
+        0.12753351148947534
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "oil",
+        -2.2488571973423475,
+        -2.2488571973423475,
+        0.0
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "struct",
+        -61.67931395771121,
+        -128.28232446920072,
+        -66.60301051148952
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        2027,
+        "demand",
+        -150.24808980956294,
+        -216.85110032105246,
+        -66.60301051148952
+      ]
+    ],
+    "carryover": [
+      [
+        "Payment included in headline; reclassify",
+        21,
+        -0.14334470989761092,
+        0.0
+      ],
+      [
+        "Payment absent; add cash expenditure and extraordinary adjustment",
+        21,
+        0.0,
+        0.14334470989761092
+      ]
+    ],
+    "monthly_revenue_view": [
+      [
+        "Fixed recurring dividend reference",
+        "2026-01",
+        "RTN_actual",
+        272.666469,
+        0.005295
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-02",
+        "RTN_actual",
+        157.667381,
+        1.797386
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-03",
+        "RTN_actual",
+        196.318518,
+        3.220819
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-04",
+        "RTN_actual",
+        235.544173,
+        0.697601
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-05",
+        "RTN_actual",
+        197.966578,
+        2.268093
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-06",
+        "RTN_actual",
+        195.388453,
+        2.385571
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-07",
+        "RTN_actual",
+        226.485405,
+        6.5e-05
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-08",
+        "RTN_actual",
+        187.959898,
+        8.881058
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-09",
+        "RTN_actual",
+        204.94749,
+        1.712044
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-10",
+        "RTN_actual",
+        253.147223,
+        1.258457
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-11",
+        "PRELIMINARY_IPEA_CGU_RECONCILED_TO_RTN_NET",
+        193.3,
+        2.5
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2026-12",
+        "FORECAST_ENSEMBLE",
+        283.073772,
+        29.515245
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-01",
+        "FORECAST_2026-12-29",
+        291.710798,
+        2.104361
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-02",
+        "FORECAST_2026-12-29",
+        173.964717,
+        1.654436
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-03",
+        "FORECAST_2026-12-29",
+        209.395942,
+        3.452886
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-04",
+        "FORECAST_2026-12-29",
+        242.535874,
+        1.424826
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-05",
+        "FORECAST_2026-12-29",
+        206.00926,
+        11.572118
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-06",
+        "FORECAST_2026-12-29",
+        204.87131,
+        4.022822
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-07",
+        "FORECAST_2026-12-29",
+        232.061629,
+        0.555549
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-08",
+        "FORECAST_2026-12-29",
+        197.60392,
+        5.187695
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-09",
+        "FORECAST_2026-12-29",
+        214.793409,
+        2.320478
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-10",
+        "FORECAST_2026-12-29",
+        261.882571,
+        0.858999
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-11",
+        "FORECAST_2026-12-29",
+        201.601293,
+        3.02457
+      ],
+      [
+        "Fixed recurring dividend reference",
+        "2027-12",
+        "FORECAST_2026-12-29",
+        282.626802,
+        9.621259
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-01",
+        "RTN_actual",
+        272.666469,
+        0.005295
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-02",
+        "RTN_actual",
+        157.667381,
+        1.797386
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-03",
+        "RTN_actual",
+        196.318518,
+        3.220819
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-04",
+        "RTN_actual",
+        235.544173,
+        0.697601
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-05",
+        "RTN_actual",
+        197.966578,
+        2.268093
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-06",
+        "RTN_actual",
+        195.388453,
+        2.385571
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-07",
+        "RTN_actual",
+        226.485405,
+        6.5e-05
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-08",
+        "RTN_actual",
+        187.959898,
+        8.881058
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-09",
+        "RTN_actual",
+        204.94749,
+        1.712044
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-10",
+        "RTN_actual",
+        253.147223,
+        1.258457
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-11",
+        "PRELIMINARY_IPEA_CGU_RECONCILED_TO_RTN_NET",
+        193.3,
+        2.5
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2026-12",
+        "FORECAST_ENSEMBLE",
+        283.073772,
+        29.515245
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-01",
+        "FORECAST_2026-12-29",
+        291.710798,
+        2.104361
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-02",
+        "FORECAST_2026-12-29",
+        173.964717,
+        1.654436
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-03",
+        "FORECAST_2026-12-29",
+        209.395942,
+        3.452886
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-04",
+        "FORECAST_2026-12-29",
+        242.535874,
+        1.424826
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-05",
+        "FORECAST_2026-12-29",
+        206.00926,
+        11.572118
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-06",
+        "FORECAST_2026-12-29",
+        204.87131,
+        4.022822
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-07",
+        "FORECAST_2026-12-29",
+        232.061629,
+        0.555549
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-08",
+        "FORECAST_2026-12-29",
+        197.60392,
+        5.187695
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-09",
+        "FORECAST_2026-12-29",
+        214.793409,
+        2.320478
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-10",
+        "FORECAST_2026-12-29",
+        261.882571,
+        0.858999
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-11",
+        "FORECAST_2026-12-29",
+        201.601293,
+        3.02457
+      ],
+      [
+        "Hold prior net dividend deviation unchanged",
+        "2027-12",
+        "FORECAST_2026-12-29",
+        282.626802,
+        9.621259
+      ]
+    ]
+  }
 }

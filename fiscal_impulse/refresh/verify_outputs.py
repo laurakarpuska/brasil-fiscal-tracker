@@ -28,6 +28,21 @@ for book,filename in [(w,'operational'),(c,'chart pack')]:
 for n in ['Dashboard','Annual Comparison','Monthly','Methodology']:
  ck('Original sheet '+n,n in w.sheetnames,n,n if n in w.sheetnames else None)
 ck('November BCB balance not filled',w['Monthly']['C367'].value is None,None,w['Monthly']['C367'].value)
+for period,col,previous,value,source in d['followup']['actual_updates']:
+    year,month=map(int,period.split('-'));row=9+(year-1997)*12+month-1
+    actual=w['Monthly'][f'{col}{row}'].value
+    ck('Actual upsert '+period+' '+col,close(actual,value),value,actual)
+for r in d['rolling']:
+    if not r[0].startswith('2026'):continue
+    year,month=map(int,r[0].split('-'));row=9+(year-1997)*12+month-1
+    for i,col in [(1,'C'),(2,'H'),(3,'K')]:
+        obs=w['% of GDP'][f'{col}{row}'].value
+        ck('Revised rolling level '+r[0]+col,close(100*obs,r[i]),r[i],100*obs)
+    for i,col in [(4,'C'),(5,'H'),(6,'K')]:
+        obs=w['Fiscal Impulse'][f'{col}{row}'].value
+        ck('Revised rolling impulse '+r[0]+col,close(obs,r[i]),r[i],obs)
+ck('November actual BNDES not fabricated',w['Monthly']['G367'].value is None,None,w['Monthly']['G367'].value)
+ck('Debt Treasury initial native chart',len(cf['07a Treasury debt only']._charts)==1,1,len(cf['07a Treasury debt only']._charts))
 chart_count=sum(len(s._charts) for s in cf)
 ck('Native charts',chart_count>=12,12,chart_count)
 for s in cf:
@@ -37,6 +52,7 @@ for s in cf:
         ck('Chart native linked series '+s.title,bool(link),'cell range',link)
 html=(out/'Brazil_Fiscal_Outlook_2026-12-29_review.html').read_text()
 ck('HTML review gate',('PUBLICATION '+d['publication_status']) in html,d['publication_status'],d['publication_status'] if ('PUBLICATION '+d['publication_status']) in html else None)
+ck('HTML Treasury debt plot','id="treasury-debt-chart"' in html,True,'id="treasury-debt-chart"' in html)
 for x in d['debt']:
     ck('HTML debt value '+str(x['year']),f"{x['reference']:.1f}" in html,x['reference'],f"{x['reference']:.1f}")
 if (out/'excel_driver_test.json').exists():

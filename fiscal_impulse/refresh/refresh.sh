@@ -4,13 +4,16 @@ set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 asof="${1:?usage: refresh.sh YYYY-MM-DD snapshot-path [--live]}"
 snapshot="${2:?snapshot directory}"
+evidence="${FISCAL_EVIDENCE:-$here/source_snapshots/2026-12-29-followup}"
 if [[ "${3:-}" == "--live" ]]; then
+  evidence="${FISCAL_EVIDENCE:-${snapshot}-followup}"
   python "$here/acquire.py" --as-of "$asof" --snapshot "$snapshot"
+  python "$here/acquire_followup.py" --snapshot "$evidence"
 fi
 out="$here/review"
 mkdir -p "$out"
 set +e
-python "$here/run.py" --as-of "$asof" --snapshot "$snapshot" --out "$out"
+python "$here/run.py" --as-of "$asof" --snapshot "$snapshot" --evidence "$evidence" --out "$out"
 gate=$?
 set -e
 if [[ "$gate" != 0 && "$gate" != 2 ]]; then exit "$gate"; fi

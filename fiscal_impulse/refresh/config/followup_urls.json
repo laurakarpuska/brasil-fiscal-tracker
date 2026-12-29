@@ -1,0 +1,13 @@
+{
+  "anp_royalties_2026.xlsx": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+  "bndes_package.json": "https://dadosabertos.bndes.gov.br/api/3/action/package_show?id=desembolsos",
+  "bndes_monthly_meta.json": "https://dadosabertos.bndes.gov.br/api/3/action/resource_show?id=179950b8-b504-4cc7-b0db-9c9eed99e9ba",
+  "spe2024.xlsx": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+  "ipea_nov.pdf": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+  "rtn.xlsx": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+  "bcb_primary.json": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4639/dados?formato=json",
+  "bcb_gdp.json": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json",
+  "bcb_credit.json": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7415/dados?formato=json",
+  "eia_brent.html": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+  "bndes_by_size.csv": "https://dadosabertos.bndes.gov.br/dataset/e8af6ed2-c028-4e63-bd28-dff6c31e42d5/resource/849cf14d-2dde-442d-9c67-3293b1833960/download/desembolsos-por-porte-de-empresa-desembolsos.csv"
+}

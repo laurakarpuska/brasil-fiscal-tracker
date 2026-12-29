@@ -1,0 +1,18 @@
+Item,BRL bn,Evidence status,Source
+RTN Jan–Oct,22.22638897349,Official cash,RTN historical workbook AP
+IPEA November,2.5,Preliminary estimate,https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf
+CGU December through 23,29.515245,"Observed execution, selected scope",Pinned CGU ledger
+Mixed-perimeter proxy through 23 Dec,54.241633973489996,Not definitive full-year RTN,RTN + IPEA + CGU
+CGU all selected through 23 Dec,54.368427,Observed execution,Pinned CGU ledger
+CGU direct Union lines through 23 Dec,54.005043,Observed narrower scope,Pinned CGU ledger
+All CGU less mixed proxy,0.12679302651000057,Coverage/rounding residual,Scope reconciliation
+All CGU less direct Union,0.3633839999999964,Perimeter residual,Scope reconciliation
+Previous 2026 dividend forecast,32.2,Previous conditional estimate,Frozen annual model
+Revision versus previous forecast,22.041633973489994,"Conditional, not full-year realized",Mixed proxy minus prior
+Petrobras extraordinary direct Union entitlement,4.52712,Approved extraordinary; scheduled Dec 23; payer cash not confirmed,https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es; direct Union share 29.02%
+"Petrobras ordinary Dec instalment, direct Union",2.5212576,Scheduled ordinary distribution; payer cash not confirmed,https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4#page=49; direct Union share 29.02%
+December unresolved attribution after Petrobras scheduled amounts,22.466867399999998,Not classified as extraordinary,CGU aggregate less scheduled entitlements; conditional
+BNDES May minimum dividend,0.20216,Issuer disclosed ordinary payout,https://www.bndes.gov.br/wps/portal/site/home/relacoes-com-investidores
+BNDES August complementary JCP,7.405,Issuer disclosed complementary payout; structural classification unresolved,https://www.bndes.gov.br/wps/portal/site/home/relacoes-com-investidores
+Previous recurring dividend reference,47.272685656838156,"Inherited model benchmark, not realized",Prior 32.2 minus prior net deviation
+Net structural dividend deviation at fixed reference,6.96894831665184,Conditional structural deviation; NOT identified extraordinary cash,Mixed proxy minus inherited recurring reference

@@ -1,60 +1,137 @@
-{
-  "gate_exit_code": 2,
-  "status": "PASS",
-  "checks": [
-    {
-      "file": "review_results.json",
-      "first_sha256": "e31b1ec6960fd5c398227aed94c1bfcca3537870a4e594b086343e54f6434ff3",
-      "repeat_sha256": "e31b1ec6960fd5c398227aed94c1bfcca3537870a4e594b086343e54f6434ff3",
-      "status": "PASS"
-    },
-    {
-      "file": "fiscal_audit_results.json",
-      "first_sha256": "99b5cdfed6b60a8a3e6ddf4ff8780b6d0adb3a06bb5bec09b087279626cd7000",
-      "repeat_sha256": "99b5cdfed6b60a8a3e6ddf4ff8780b6d0adb3a06bb5bec09b087279626cd7000",
-      "status": "PASS"
-    },
-    {
-      "file": "annual_regression.csv",
-      "first_sha256": "d3817931789a61a9a4e7ae88594f44a47e9e3def4e61f194e1d1a76ec6b60fc2",
-      "repeat_sha256": "d3817931789a61a9a4e7ae88594f44a47e9e3def4e61f194e1d1a76ec6b60fc2",
-      "status": "PASS"
-    },
-    {
-      "file": "monthly_scenarios.csv",
-      "first_sha256": "2a195f8691d30bd6e00ffe852790a85b279c8832034a4456f93fe4cce31efa79",
-      "repeat_sha256": "2a195f8691d30bd6e00ffe852790a85b279c8832034a4456f93fe4cce31efa79",
-      "status": "PASS"
-    },
-    {
-      "file": "conditional_rolling.csv",
-      "first_sha256": "91150415aac9ab7744a4f0c45ef4378374dbdc0e797cc5d390ef2057fa87f339",
-      "repeat_sha256": "91150415aac9ab7744a4f0c45ef4378374dbdc0e797cc5d390ef2057fa87f339",
-      "status": "PASS"
-    },
-    {
-      "file": "source_manifest.json",
-      "first_sha256": "c608b73755d81a63a2663964ee36b90809f13d154dd05e2c29b27c638a4e6f34",
-      "repeat_sha256": "c608b73755d81a63a2663964ee36b90809f13d154dd05e2c29b27c638a4e6f34",
-      "status": "PASS"
-    },
-    {
-      "file": "treasury_debt.csv",
-      "first_sha256": "0a72c7142c21293e7ff670f55b45d2f42a08d2618cc60a8c192dbc0c39a6a589",
-      "repeat_sha256": "0a72c7142c21293e7ff670f55b45d2f42a08d2618cc60a8c192dbc0c39a6a589",
-      "status": "PASS"
-    },
-    {
-      "file": "revisions.csv",
-      "first_sha256": "2114d4b9e9ec48cf5db8be05dea0410f1625c64a02cb7b29f9a67f8d7aad48fc",
-      "repeat_sha256": "2114d4b9e9ec48cf5db8be05dea0410f1625c64a02cb7b29f9a67f8d7aad48fc",
-      "status": "PASS"
-    },
-    {
-      "file": "new_observations.csv",
-      "first_sha256": "44379c72927fa806b412b2970f0469bc1bc143247aca317205b7611b339db0a5",
-      "repeat_sha256": "44379c72927fa806b412b2970f0469bc1bc143247aca317205b7611b339db0a5",
-      "status": "PASS"
-    }
-  ]
-}
+[
+  {
+    "file": "fiscal_audit_results.md",
+    "sha256": "8231d7b4215ac0428360fa064ca7dd8f007b3cd08d578ce91a75b289befc7011",
+    "identical": true
+  },
+  {
+    "file": "source_bndes_size.csv",
+    "sha256": "2d1baccaa6b708527f9f67c25468c96888d82568a46f2845c1ebc034963dc04e",
+    "identical": true
+  },
+  {
+    "file": "source_anp_selected.csv",
+    "sha256": "c37ea037f588b109e3877cadfeaa3bfb518e29db4753f3795bdb6d2290f5dbb2",
+    "identical": true
+  },
+  {
+    "file": "source_bndes_detail.csv",
+    "sha256": "50554579fcda6b4eaab8f6ad87eee1316fcf99d3e25c68f9b4b9c724eb7e0ffa",
+    "identical": true
+  },
+  {
+    "file": "source_brent.csv",
+    "sha256": "5ac87ae663f532b9bcd47409c2d54df1e24cf9839ec0c6176483129e991de055",
+    "identical": true
+  },
+  {
+    "file": "source_rtn.csv",
+    "sha256": "865f92eb520deda933e9e5bc58547661f6e88fae02f9055979fefd14fc4fac98",
+    "identical": true
+  },
+  {
+    "file": "source_bcb_credit.csv",
+    "sha256": "0b9b1e4b85aa1dda361241434493e1f2acd9ae9a4055ce1fb7f2be604436d7d7",
+    "identical": true
+  },
+  {
+    "file": "source_bcb_gdp.csv",
+    "sha256": "ac8d628ad31e3d66f33a8f89695a4e5c248265268612746b7bc74808b6ab468a",
+    "identical": true
+  },
+  {
+    "file": "source_bcb_primary.csv",
+    "sha256": "6b289ac74eab98c56c88a80f417b02418ba617d41a0c440d229b8dc9ca612841",
+    "identical": true
+  },
+  {
+    "file": "treasury_debt.csv",
+    "sha256": "0a72c7142c21293e7ff670f55b45d2f42a08d2618cc60a8c192dbc0c39a6a589",
+    "identical": true
+  },
+  {
+    "file": "conditional_rolling.csv",
+    "sha256": "91150415aac9ab7744a4f0c45ef4378374dbdc0e797cc5d390ef2057fa87f339",
+    "identical": true
+  },
+  {
+    "file": "monthly_scenarios.csv",
+    "sha256": "2a195f8691d30bd6e00ffe852790a85b279c8832034a4456f93fe4cce31efa79",
+    "identical": true
+  },
+  {
+    "file": "annual_regression.csv",
+    "sha256": "d3817931789a61a9a4e7ae88594f44a47e9e3def4e61f194e1d1a76ec6b60fc2",
+    "identical": true
+  },
+  {
+    "file": "new_observations.csv",
+    "sha256": "44379c72927fa806b412b2970f0469bc1bc143247aca317205b7611b339db0a5",
+    "identical": true
+  },
+  {
+    "file": "revisions.csv",
+    "sha256": "2114d4b9e9ec48cf5db8be05dea0410f1625c64a02cb7b29f9a67f8d7aad48fc",
+    "identical": true
+  },
+  {
+    "file": "treasury_carryover_sensitivity.csv",
+    "sha256": "599d63abdb15644e9fe0a1ff7e6afcff391b6bc829f9b1903410c878c8dd3e55",
+    "identical": true
+  },
+  {
+    "file": "conditional_decomposition.csv",
+    "sha256": "be05fcaf1084062e19298ac9597978879927d0dcdfdf519978c4a8ac55196c35",
+    "identical": true
+  },
+  {
+    "file": "revised_conditional_impulses.csv",
+    "sha256": "119bd935c9359dbd8aaec3d367ddb2e6ec0ee368840ab0f0c0cc2093c9b5ace7",
+    "identical": true
+  },
+  {
+    "file": "rolling_revisions.csv",
+    "sha256": "612b43fec2a650a8e04f4142924a3f389032b217fc28214d7112c206f3d71103",
+    "identical": true
+  },
+  {
+    "file": "actual_updates.csv",
+    "sha256": "30f7eb07f26d05687f512157cc45bcb03f7be5d67cd6d3a4d53f307d9d345c36",
+    "identical": true
+  },
+  {
+    "file": "anp_royalties.csv",
+    "sha256": "cf91ebd51f69318a9da786a820610d17306b1762ad8d911eaf4c56e36c38a5dd",
+    "identical": true
+  },
+  {
+    "file": "dividend_bridge.csv",
+    "sha256": "6eab697cee0c4f392488b472b4a18427277f0d04e4f5f2cc1a56bfab29a32ffd",
+    "identical": true
+  },
+  {
+    "file": "source_coverage.csv",
+    "sha256": "a33924c8bc1d8bfa7b87afc6685c41e9d0bb71031b4b67ab90ba8f5d8f06d65d",
+    "identical": true
+  },
+  {
+    "file": "spe_vintage_bridge.csv",
+    "sha256": "86e13434df877c7a6c57468fdb7b07646c170c387c4e981d2447e30053a3c694",
+    "identical": true
+  },
+  {
+    "file": "fiscal_audit_results.json",
+    "sha256": "4d2b499ed3470558055dd0db535fe279513f6008e936f1c2ef30bd1b4f638a1e",
+    "identical": true
+  },
+  {
+    "file": "review_results.json",
+    "sha256": "927317fad7f666d1636403bd8ddc5803c320d751f96873986ca55c0d7e76e648",
+    "identical": true
+  },
+  {
+    "file": "source_manifest.json",
+    "sha256": "da21efebc127874816c9443ce4c59eba0a79e12c4b9c046b0087c89cf1bca104",
+    "identical": true
+  }
+]

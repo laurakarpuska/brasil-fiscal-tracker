@@ -1,0 +1,33 @@
+rubric,base_2026,before_policy_2027,policy_2027,forecast_2027,method
+import,108.82555,113.178572,0.0,113.178572,Nominal imports
+ipi,102.49612,4.8126,0.0,4.8126,Neutral combined consumption-tax basket; CMO allocation shares
+irpf,87.321411,92.560696,0.0,92.560696,Nominal wage bill growth (working assumption)
+irpj,320.694601,324.016921,0.0,324.016921,"Corporate tax less allocated 2026 atypicals, grown with profits"
+irrf_labor,210.918023,223.573104,0.0,223.573104,Nominal wage bill growth (working assumption)
+irrf_capital,196.725299,209.194888,0.7,209.894888,Nominal GDP growth
+irrf_external,100.444206,106.810941,0.0,106.810941,Nominal GDP growth
+irrf_other,25.934447,27.578322,0.0,27.578322,Nominal GDP growth
+iof,102.455849,106.554083,0.0,106.554083,Nominal credit/transactions
+cofins,410.681229,27.847442,0.0,27.847442,Neutral combined consumption-tax basket; CMO allocation shares
+pis,108.487676,30.14124,0.0,30.14124,Neutral combined consumption-tax basket; CMO allocation shares
+csll,199.239931,201.30401,5.0,206.30401,"Corporate tax less allocated 2026 atypicals, grown with profits"
+cide,3.059096,3.252999,0.0,3.252999,Nominal GDP growth
+other_rfb,87.202473,61.829369,11.8,73.629369,Remove 2026 oil export duty and special installments proxy; grow remaining with nominal GDP
+cbs,0.0,559.730955,4.5,564.230955,Neutral combined consumption-tax basket; CMO allocation shares
+selective,0.0,36.911365,0.0,36.911365,Neutral combined consumption-tax basket; CMO allocation shares
+incentives,0.0,0,0.0,0.0,No explicit incentive accounting separate from receipts
+rgps,774.473819,820.942248,0.0,820.942248,Nominal wage bill growth (working assumption)
+concessions,4.917705,6.1216,0.0,6.1216,CMO November 2026 proxy; concession schedule pending
+dividends,54.241634,45.8,0.0,45.8,IFI Dec 2026 proxy; company payment schedule pending
+pss,20.846755,22.097561,0.0,22.097561,Nominal wage bill growth (working assumption)
+natural_resources,188.881133,152.866807,0.0,152.866807,Oil-sensitive share times price x volume x FX; residual nominal GDP
+own_revenue,19.528842,20.766693,0.0,20.766693,Nominal GDP growth
+salary_education,39.45224,41.819374,0.0,41.819374,Nominal wage bill growth (working assumption)
+fgts,0.04404,0.04404,0.0,0.04404,Flat small residual
+other_nonrfb,74.672685,65.794534,3.3,69.094534,Remove cancelled-claims cash proxy; grow remainder
+fpe_fpm_ipi,504.134921,526.449156,-38.3,488.149156,Scale by projected total IR; separate IPI reclassification below
+regional_funds,23.186424,24.212712,0.0,24.212712,Scale by projected total IR
+salary_education_transfer,23.601539,25.017631,0.0,25.017631,2026 effective sharing ratio to salary_education
+natural_resources_transfer,82.65584,66.895693,0.0,66.895693,2026 effective sharing ratio to natural_resources
+cide_transfer,0.999073,1.0624,0.0,1.0624,2026 effective sharing ratio to cide
+other_transfer,4.001605,4.25525,2.2,6.45525,Nominal GDP growth

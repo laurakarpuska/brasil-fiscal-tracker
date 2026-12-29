@@ -210,10 +210,12 @@ def run(args):
         for k in ('2026-07','2026-08','2026-09'):
             comparisons.append(['BNDES detailed disbursements, YTD',k,val(m[k],'G'),total[k],meta['bndes_monthly.csv']['url'],'Official detailed disbursement; reconcile against SGS'])
         latest=max(d)
-        test('BNDES detailed data coverage',latest>=target,target,latest,meta['bndes_monthly.csv']['url'],target,'critical','770 MB transaction-level file aggregated by cash disbursement month. No Oct or Nov detailed data.')
+        test('BNDES detailed data coverage',latest>=target,target,latest,meta['bndes_monthly.csv']['url'],target,'pending','Official detailed and size aggregate through September; October and November remain estimates',status='PENDING_RELEASE' if latest<target else None)
         test('BNDES September YTD benchmark',close(total['2026-09'],135900,10),135900,total['2026-09'],meta['bndes_monthly.csv']['url'],'2026-09','warning','Exact sum versus published rounded 135.9bn')
     except Exception as e:test('BNDES detail acquisition',False,'Valid monthly aggregation',str(e),'BNDES',target)
-    test('ANP 2026 selected Union royalty coverage',False,'Verified target-month observation',meta.get('anp_2026.csv',{}).get('status','not acquired'),meta.get('anp_2026.csv',{}).get('url','ANP'),target,'critical','2026 selected Union series not listed on ANP open-data page; no substitution of total royalties.')
+    from followup import prepare, revised_rolling, conditional, ANP, BNDES
+    follow=prepare(ss,Path(args.evidence),ROOT.parent,m,feeds,cfg,test,manifest,args)
+    write_json(out/'source_manifest.json',manifest)
     # Source-backed November values are separate from RTN and BCB precise data.
     nov=[['2026-11','Federal tax revenues',253.923,'BRL bn','RFB official','RFB November report p4'],
          ['2026-11','RFB-administered revenues',242.634,'BRL bn','RFB official','RFB November report p4'],
@@ -232,9 +234,9 @@ def run(args):
     # Check IFI vs RFB overlap; do not add RFB memo.
     test('IFI gross/net classification',close(19.4+13.6+11+6.5-3.4-19.6,27.5,0.11),27.5,19.4+13.6+11+6.5-3.4-19.6,'IFI RAF119 p29',target,'critical','Rounding and overlap; RFB 22 vs IFI 11 not additive')
     test('Precatório basis distinction',True,13.6,12.8,'Existing classifications',target,'warning','Structural IFI vs identified cash; do not count both in one measure')
-    test('Dividend reconciliation',False,'RTN confirmed annual amount',54.005043,'CGU archive through Dec 23 versus own 32.2',args.as_of,'critical','Direct Union lines imply provisional 21.805bn above old full-year proxy; reconcile before changing house forecast')
+    test('Dividend final RTN coverage',False,'RTN full-year 2026 actual','Preliminary mixed execution through 23 Dec','RTN / IPEA / CGU',args.as_of,'pending','Coverage reconciliation passed separately; final year not yet published',status='PENDING_RELEASE')
     test('Treasury 2027 carryover',False,'Cash payment allocation','Unallocated zero','RPF vs IFI RAF119',args.as_of,'critical','IFI projects BRL21bn in January; RPF no new credits does not establish no cash payments')
-    test('Historical SPE 2024 itemized bridge',False,0,12.008,'Prior audit / SPE benchmark',args.as_of,'critical','BRL bn unclassified aggregate vs itemized gap; preserve old results pending reconciliation')
+    nov.extend(follow['ipea_rows'])
     rows=list(w['Annual Comparison'].values)
     hist=[{k:rows[56+i][2+j] for i,k in enumerate(KEYS)} for j in range(2)]
     titles=['2024A','2025A']+list(cfg['scenarios'])
@@ -254,6 +256,8 @@ def run(args):
         if all(num(b[i]) for i in range(2,11)):
             test('Historical structural impulse '+period(a[1]),close(b[7],sum(b[2:7])),b[7],sum(b[2:7]),'Fiscal Impulse',period(a[1]))
             test('Historical demand impulse '+period(a[1]),close(b[10],sum(b[i] for i in [2,3,4,8,9])),b[10],sum(b[i] for i in [2,3,4,8,9]),'Fiscal Impulse',period(a[1]))
+    revised_rolling(w,m,rolling,follow,cfg,test)
+    conditional(follow,scenarios,cfg,primary_metrics,test)
     prior=[None,0,1,2,1,4]
     def share(d,k):return 100*d[k]/d['gdp']
     def lv(k):return [share(d,k) for d in scenarios]
@@ -331,7 +335,7 @@ def run(args):
         if name=='rtn':
             raw_recent += [[name+' '+k,p,x,'BRL mn',meta['rtn.xlsx']['url']] for k,ser in v.items() for p,x in sorted(ser.items()) if p>='2024-01']
         else:
-            url=meta.get(name+'.json',meta.get('eia_brent.html' if name=='brent' else 'bndes_monthly.csv',{})).get('url',name)
+            url=ANP if name=='anp_selected' else BNDES if name=='bndes_size' else meta.get(name+'.json',meta.get('eia_brent.html' if name=='brent' else 'bndes_monthly.csv',{})).get('url',name)
             raw_recent += [[name,p,x,'USD/bbl' if name=='brent' else 'BRL mn',url] for p,x in sorted(v.items()) if p>='2024-01']
     # Rolling scenario calculations: 2025 bridge calibrated to the existing historical December
     # totals and monthly profiles; annual nominal GDP distributed by days (conditional proxy).
@@ -378,10 +382,12 @@ def run(args):
                 test('Conditional rolling year-end '+name+' '+y+' '+k,close(rr[2+i],share(scenarios[ix],k),1e-8),share(scenarios[ix],k),rr[2+i],'Scenario rollup',y+'-12')
     critical=sum(x['status']=='FAIL' and x['severity']=='critical' for x in audit)
     pending=sum(x['status']=='PENDING_RELEASE' for x in audit)
-    payload={'as_of':args.as_of,'publication_status':'BLOCKED' if critical or pending else 'READY','critical_failures':critical,'pending_releases':pending,'assumptions':cfg,'monthly':monthly,'annual_titles':titles,'annual_rows':[{'row':r,'label':rows[r-1][1],'values':v} for r,v in sorted(arows.items())],'annual_scenarios':scenarios,'rolling':rolling,'debt':debt,'finance':finance,'maturity':notes['paf_market_maturity_brl_bn'],'stock':notes['paf_stock_illustration'],'note_tables':notes['tables'],'treasury_space':notes['treasury_discretionary_space'],'budget':budget,'november':nov,'audit':audit,'source_manifest':manifest,'raw_recent':raw_recent,'scenario_rolling':scenarios_rolling,'sensitivity':sensitivity,'impulse_sensitivity':sensitivities_impulse,'regression':regression}
+    payload={'as_of':args.as_of,'publication_status':'BLOCKED' if critical or pending else 'READY','critical_failures':critical,'pending_releases':pending,'assumptions':cfg,'monthly':monthly,'annual_titles':titles,'annual_rows':[{'row':r,'label':rows[r-1][1],'values':v} for r,v in sorted(arows.items())],'annual_scenarios':scenarios,'rolling':rolling,'debt':debt,'finance':finance,'maturity':notes['paf_market_maturity_brl_bn'],'stock':notes['paf_stock_illustration'],'note_tables':notes['tables'],'treasury_space':notes['treasury_discretionary_space'],'budget':budget,'november':nov,'audit':audit,'source_manifest':manifest,'raw_recent':raw_recent,'scenario_rolling':scenarios_rolling,'sensitivity':sensitivity,'impulse_sensitivity':sensitivities_impulse,'regression':regression,'followup':follow}
     write_json(out/'review_results.json',payload);write_json(out/'fiscal_audit_results.json',audit)
     def csvout(name,header,data):
         with (out/name).open('w',newline='') as f:c=csv.writer(f);c.writerow(header);c.writerows(data)
+    for name,headers,rows2 in [('spe_vintage_bridge',['Measure','Value'],follow['spe_bridge']),('source_coverage',['Series','Latest verified','Target','Treatment','Status'],follow['coverage']),('dividend_bridge',['Item','BRL bn','Evidence status','Source'],follow['bridge']),('anp_royalties',['Cash month','Navy','MCTI','Social Fund','Education and health','All beneficiaries','Selected Union BRL mn','Identity residual BRL'],follow['anp']),('actual_updates',['Month','Monthly column','Previous','Actual','Source'],follow['actual_updates']),('rolling_revisions',['Month','Royalty revision BRL mn','Credit revision BRL mn','Oil adj pp','Credit adj pp','Old structural','New structural','Old demand balance','New demand balance','Old structural impulse','New structural impulse','Old demand impulse','New demand impulse'],follow['rolling_revision']),('revised_conditional_impulses',['Treatment','Year','Measure','Old balance','New balance','Old impulse','New impulse','Revision pp GDP'],follow['conditional']),('conditional_decomposition',['Treatment','Year','Measure','Old BRL bn','New BRL bn','Revision BRL bn'],follow['decomposition']),('treasury_carryover_sensitivity',['Treatment','BRL bn','Structural impulse revision pp','Demand impulse revision pp'],follow['carryover'])]:
+        csvout(name+'.csv',headers,rows2)
     csvout('revisions.csv',['source series','period','old','new','difference','source'],revisions)
     csvout('new_observations.csv',['series','period','old','new','source','status'],comparisons)
     csvout('annual_regression.csv',['row','component','scenario','previous','recomputed','difference'],regression)
@@ -400,4 +406,4 @@ def run(args):
     print(payload['publication_status'],critical,'critical failures;',pending,'pending releases;',len(audit),'executed checks')
     return 2 if critical or pending else 0
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--as-of',required=True);p.add_argument('--snapshot',required=True);p.add_argument('--out',default=str(HERE/'review'));args=p.parse_args();sys.exit(run(args))
+    p=argparse.ArgumentParser();p.add_argument('--as-of',required=True);p.add_argument('--snapshot',required=True);p.add_argument('--out',default=str(HERE/'review'));p.add_argument('--evidence',default=str(HERE/'source_snapshots/2026-12-29-followup'));args=p.parse_args();sys.exit(run(args))

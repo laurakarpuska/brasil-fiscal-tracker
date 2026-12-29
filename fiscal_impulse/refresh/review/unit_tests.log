@@ -1,15 +1,19 @@
-test_accounting_mismatch_detectable (__main__.RefreshTests.test_accounting_mismatch_detectable) ... ok
-test_driver_change (__main__.RefreshTests.test_driver_change) ... ok
-test_duplicate_source_rejected (__main__.RefreshTests.test_duplicate_source_rejected) ... ok
-test_empty_source_rejected (__main__.RefreshTests.test_empty_source_rejected) ... ok
-test_invalid_weights (__main__.RefreshTests.test_invalid_weights) ... ok
-test_missing_source_is_error (__main__.RefreshTests.test_missing_source_is_error) ... ok
-test_revised_history_detectable (__main__.RefreshTests.test_revised_history_detectable) ... ok
-test_seasonality_and_exact_total (__main__.RefreshTests.test_seasonality_and_exact_total) ... ok
-test_sign (__main__.RefreshTests.test_sign) ... ok
-test_zero_denominator_rejected (__main__.RefreshTests.test_zero_denominator_rejected) ... ok
+test_accounting_mismatch_detectable (test_refresh.RefreshTests.test_accounting_mismatch_detectable) ... ok
+test_driver_change (test_refresh.RefreshTests.test_driver_change) ... ok
+test_duplicate_source_rejected (test_refresh.RefreshTests.test_duplicate_source_rejected) ... ok
+test_empty_source_rejected (test_refresh.RefreshTests.test_empty_source_rejected) ... ok
+test_invalid_weights (test_refresh.RefreshTests.test_invalid_weights) ... ok
+test_missing_source_is_error (test_refresh.RefreshTests.test_missing_source_is_error) ... ok
+test_revised_history_detectable (test_refresh.RefreshTests.test_revised_history_detectable) ... ok
+test_seasonality_and_exact_total (test_refresh.RefreshTests.test_seasonality_and_exact_total) ... ok
+test_sign (test_refresh.RefreshTests.test_sign) ... ok
+test_zero_denominator_rejected (test_refresh.RefreshTests.test_zero_denominator_rejected) ... ok
+test_anp_beneficiaries_nonoverlap_and_identity (test_followup.FollowupTests.test_anp_beneficiaries_nonoverlap_and_identity) ... ok
+test_anp_source_missing_fails (test_followup.FollowupTests.test_anp_source_missing_fails) ... ok
+test_carryover_reclassification_not_demand_easing (test_followup.FollowupTests.test_carryover_reclassification_not_demand_easing) ... ok
+test_dividend_structural_vs_demand (test_followup.FollowupTests.test_dividend_structural_vs_demand) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.008s
+Ran 14 tests in 0.189s
 
 OK

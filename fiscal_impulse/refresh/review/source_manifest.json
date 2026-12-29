@@ -138,5 +138,88 @@
     "status": "retrieved",
     "bytes": 20128,
     "sha256": "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa"
+  },
+  {
+    "name": "followup/anp_royalties_2026.xlsx",
+    "url": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+    "status": "retrieved",
+    "bytes": 5198523,
+    "sha256": "d23d1f45d4d2fd20f321eb55633c571fb7237fb452b66840bfc2640314c27e67",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "followup/rtn.xlsx",
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "status": "retrieved",
+    "bytes": 4341845,
+    "sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "followup/ipea_nov.pdf",
+    "url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+    "status": "retrieved",
+    "bytes": 515357,
+    "sha256": "970ca04ad6afad4a2b866b9b30bddb321ccc5a5ce0155fb563d9580acaf3cf58",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "followup/spe2024.xlsx",
+    "url": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+    "status": "retrieved",
+    "bytes": 54953,
+    "sha256": "f402451f527dd49de0296a46202d933f7a37be308f3d16e9040c7c1f56d82d8a",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "followup/bndes_monthly_meta.json",
+    "url": "https://dadosabertos.bndes.gov.br/api/3/action/resource_show?id=179950b8-b504-4cc7-b0db-9c9eed99e9ba",
+    "status": "retrieved",
+    "bytes": 1684,
+    "sha256": "193e69db7d11d5c53289bdc0a01d7b8ccd0f8488dea5bed50b3ea0ae6e268b6b",
+    "content_type": "application/json;charset=utf-8"
+  },
+  {
+    "name": "followup/bndes_package.json",
+    "url": "https://dadosabertos.bndes.gov.br/api/3/action/package_show?id=desembolsos",
+    "status": "retrieved",
+    "bytes": 43117,
+    "sha256": "9c3f529b79a0441270f488a0c648a465d1af92fb5dd94484f98114618a830413",
+    "content_type": "application/json;charset=utf-8"
+  },
+  {
+    "name": "followup/bndes_by_size.csv",
+    "url": "https://dadosabertos.bndes.gov.br/dataset/e8af6ed2-c028-4e63-bd28-dff6c31e42d5/resource/849cf14d-2dde-442d-9c67-3293b1833960/download/desembolsos-por-porte-de-empresa-desembolsos.csv",
+    "status": "retrieved",
+    "bytes": 27469,
+    "sha256": "8759cfaf1a7f31f60b782353c31227520b43535acd33bc2f8e4987b2559005d4"
+  },
+  {
+    "name": "annual_revenue/summary.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/summary.csv",
+    "sha256": "986672f08a33559648b067ebe3307701671e6142e04808361da06a10763ea404",
+    "bytes": 405
+  },
+  {
+    "name": "annual_revenue/monthly_plan.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/monthly_plan.csv",
+    "sha256": "e2b181b34ed6c8e9b9b9498212547d885de9f732fa3709cc2938f7f359bbd93c",
+    "bytes": 8818
+  },
+  {
+    "name": "annual_revenue/annual_by_rubric.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/annual_by_rubric.csv",
+    "sha256": "d8fe07193561033737657054fa2c4671c078097ce4c8b6ce1d629222bd2b6516",
+    "bytes": 6026
+  },
+  {
+    "name": "annual_revenue/drivers_2027.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/drivers_2027.csv",
+    "sha256": "39ae6f06f7558c37d9cec8955282f0c75d62c5a2b87ba0ca4ff64660111345dc",
+    "bytes": 2903
   }
 ]

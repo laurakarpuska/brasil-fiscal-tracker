@@ -30,7 +30,7 @@ function chart(s,title,heads,rows,kind='line'){
  c.title=title;c.titleTextStyle.fontSize=12;c.titleTextStyle.typeface='Arial';c.legend={position:'top',textStyle:{typeface:'Arial',fontSize:10}};
  c.xAxis={axisType:'textAxis',textStyle:{typeface:'Arial',fontSize:10},majorGridlines:{visible:false},tickLabelInterval:Math.max(1,Math.floor(rows.length/10))};
  c.yAxis={numberFormatCode:'0.0',numberFormatSourceLinked:false,textStyle:{typeface:'Arial',fontSize:10}};
- c.series.items.forEach((ss,i)=>{let color=[blue,brown,teal,gray][i%4];if(kind==='line')ss.line={fill:color,style:i===0?'solid':'solid',width:2};else ss.fill=color});
+ c.series.items.forEach((ss,i)=>{let color=[blue,brown,teal,gray][i%4];if(kind==='line')ss.line={fill:color,style:i===0?'solid':i===2?'dash':'solid',width:2};else ss.fill=color});
  c.setPosition(letter(heads.length+3)+'5',letter(heads.length+14)+'25');
  return c;
 }
@@ -41,7 +41,7 @@ const a=Object.fromEntries(d.annual_rows.map(x=>[x.row,x]));
 const annual=d.annual_titles;
 const results=d.rolling.filter(r=>r[0]>='2024-01');
 const chartwb=Workbook.create();
-tab(chartwb,'Read me','Brazil Fiscal Outlook | 29 December 2026',['Status','Detail'],[['Publication',d.publication_status],['Reference','Pinned October rolling calculations; November partial'],['Annual','Conditional estimates; original house and Treasury headline forecasts unchanged'],['Debt','RPF Tables 26, 28 and 32; conditional own path is not a house forecast'],['Source','Shared review_results.json; data originate in workbook and official sources']],25).getRange('C:C').format.columnWidth=95;
+tab(chartwb,'Read me','Brazil Fiscal Outlook | 29 December 2026',['Status','Detail'],[['Publication',d.publication_status],['Reference','Revised through October; selected ANP royalties through December and BNDES actuals through September'],['Annual','Conditional estimates; original house and Treasury headline forecasts unchanged'],['Debt','RPF Tables 26, 28 and 32; conditional own path is not a house forecast'],['Source','Shared review_results.json; data originate in workbook and official sources']],25).getRange('C:C').format.columnWidth=95;
 plot(chartwb,'01 Rolling impulse','Figure 1. Underlying fiscal effort versus demand support (pp GDP)',['Month','Headline','Structural','Demand incl. BNDES'],results.map(r=>[r[0],r[4],r[5],r[6]]));
 plot(chartwb,'02 Balances','Primary and adjusted balances (% GDP)',['Month','Headline','Structural','Demand-equivalent'],results.map(r=>r.slice(0,4)));
 plot(chartwb,'03 Annual impulse','Annual comparison (pp GDP)',['Scenario','Headline','Structural','Demand'],annual.slice(1).map((x,i)=>[x,a[13].values[i+1],a[32].values[i+1],a[51].values[i+1]]),'bar');
@@ -51,6 +51,7 @@ plot(chartwb,'04a Structural contributions','Structural impulse contributions, 2
 plot(chartwb,'05a Demand contributions','Demand impulse contributions, 2027 (pp GDP)',['Component','Own','Treasury'],d.annual_rows.filter(x=>x.row>=42&&x.row<=49).map(x=>[x.label,x.values[3],x.values[5]]),'bar',48);
 plot(chartwb,'06 Stabilizing primary','Figure 2. Central-government primary surplus required (% GDP)',['Year','Required','Treasury reference'],d.debt.filter(r=>r.year>=2026).map(r=>[String(r.year),r.required,r.central_primary]),'bar');
 plot(chartwb,'07 Debt trajectory','Gross general government debt (% GDP)',['Year','Treasury reference','Treasury initial','Conditional simulation'],d.debt.map(r=>[String(r.year),r.reference,r.initial,r.conditional]));
+plot(chartwb,'07a Treasury debt only','Treasury reference and initial scenarios (% GDP)',['Year','Treasury reference','Treasury initial'],d.debt.map(r=>[String(r.year),r.reference,r.initial]));
 plot(chartwb,'08 Spending','Treasury primary expenditure (BRL bn)',['Year','Mandatory groups','Discretionary executive','Total'],d.debt.map(r=>[String(r.year),r.mandatory,r.discretionary,r.total]));
 let sp=d.treasury_space;
 plot(chartwb,'09 Discretionary space','Figure 3. Treasury discretionary fiscal space (BRL bn)',['Year','Initial','Reference'],sp.years.map((y,i)=>[String(y),sp.initial_brl_bn[i],sp.reference_brl_bn[i]]));
@@ -65,6 +66,8 @@ for(let j=2;j<d.note_tables.length;j++){
  tab(chartwb,'Table '+(j+1),t.title,['Component',...t.columns.slice(1)],t.rows.map(r=>[r[0],...r.slice(1).map(parse)]),55);
 }
 plot(chartwb,'Conditional 12m','Conditional projected fiscal impulse to demand (pp GDP)',['Period','Own','Treasury'],d.scenario_rolling.filter(r=>r[0]==='Own').map(r=>[r[1],r[7],d.scenario_rolling.find(x=>x[0]==='Treasury'&&x[1]===r[1])[7]]));
+tab(chartwb,'Revenue revision','Conditional revenue model revisions (not house forecasts)',['Treatment','Year','Measure','Old balance','New balance','Old impulse','New impulse','Revision pp'],d.followup.conditional,49);
+tab(chartwb,'Dividend bridge','Dividend cash coverage and classification (BRL bn)',['Item','BRL bn','Evidence','Source'],d.followup.bridge,55).getRange('E:E').format.columnWidth=90;
 tab(chartwb,'Sensitivity','Conditional revisions to fiscal impulse (pp GDP)',['Scenario','Measure','2026 impulse revision','2027 impulse revision','Treatment'],d.impulse_sensitivity,48);
 chartwb.recalculate();
 for(const name of ['01 Rolling impulse','03 Annual impulse','06 Stabilizing primary','07 Debt trajectory','08 Spending','11 Maturities']){
@@ -75,7 +78,14 @@ console.log('Chart workbook exported');
 // Add review schedules to exact operational workbook. Only source-verified BNDES detailed entries
 // are staged on a separate tab: do not replace locked vintage or stale target-month actuals.
 const wb=await SpreadsheetFile.importXlsx(await FileBlob.load(base));
-let status=tab(wb,'Review status','Monthly refresh | publication gate',['Measure','Status'],[['Publication',d.publication_status],['Critical failures',d.critical_failures],['Pending releases',d.pending_releases],['Reference date',d.as_of],['Historical master','Original historical sheets preserved; annual forecast input links updated; November not marked actual'],['New forecast','Conditional 2026/27 allocations; edit Scenario inputs and refresh Python JSON/HTML'],['Debt','RPF complete annual series; conditional simulation explicitly separate'],['Conditional rolling','Python-generated conditional monthly rolling outputs; rerun pipeline after editing drivers'],['Central method','Beta, elasticity and reference linked from existing Methodology tab']],32);status.getRange('C:C').format.columnWidth=100;
+const ms=wb.worksheets.getItem('Monthly');
+// Exact observed values replace previous proxy inputs. Never fill November headline with estimates.
+for(const [period,col,previous,value,source] of d.followup.actual_updates){
+ const [year,month]=period.split('-').map(Number);const r=9+(year-1997)*12+month-1;
+ ms.getRange(col+r).values=[[value]];
+ if(col==='G')ms.getRange('X'+r).values=[['BNDES detail']];
+}
+let status=tab(wb,'Review status','Monthly refresh | publication gate',['Measure','Status'],[['Publication',d.publication_status],['Critical failures',d.critical_failures],['Pending releases',d.pending_releases],['Reference date',d.as_of],['Historical master','Previous model preserved; ANP and BNDES verified raw inputs updated; November not marked complete'],['New forecast','Conditional 2026/27 allocations; edit Scenario inputs and refresh Python JSON/HTML'],['Debt','RPF complete annual series; conditional simulation explicitly separate'],['Conditional rolling','Python-generated conditional monthly rolling outputs; rerun pipeline after editing drivers'],['Central method','Beta, elasticity and reference linked from existing Methodology tab']],32);status.getRange('C:C').format.columnWidth=100;
 let keys=Object.keys(d.assumptions.scenarios[Object.keys(d.assumptions.scenarios)[0]]);
 let names=Object.keys(d.assumptions.scenarios);
 let ins=tab(wb,'Scenario inputs','Centralized annual scenario assumptions',['Driver',...names,'Unit','Source','Date'],keys.map(k=>[k,...names.map(n=>d.assumptions.scenarios[n][k]),d.assumptions.metadata[k].unit,d.assumptions.metadata[k].source,d.as_of]),24);
@@ -145,6 +155,16 @@ let raw=tab(wb,'Verified source data','Official recent data, 2024 to latest avai
 tab(wb,'November sources','November observations / estimates (do not mix scopes)',['Period','Measure','Value','Unit','Status','Source'],d.november,22).getRange('C:C').format.columnWidth=48;
 const dv=tab(wb,'Debt funding','Treasury full-year trajectory and conditional own simulation',['Year','Reference DBGG','Initial DBGG','Conditional DBGG','Primary expenditure','Mandatory groups','Discretionary','Required primary','Reference primary'],d.debt.map(r=>[r.year,r.reference,r.initial,r.conditional,r.total,r.mandatory,r.discretionary,r.required,r.central_primary]),20);
 dv.getRange('B24:D24').values=[['Scenario','Primary balance','Net financing needs']];dv.getRange('B25:D29').values=d.finance;
+const fu=d.followup;
+tab(wb,'Source coverage','Data coverage by source and accounting perimeter',['Series','Latest verified','Target','Treatment','Gate'],fu.coverage,42).getRange('E:E').format.columnWidth=88;
+tab(wb,'SPE vintage bridge','SPE structural benchmark vintage reconciliation',['Measure','Value'],fu.spe_bridge,60);
+tab(wb,'Dividend bridge','Cash reconciliation and extraordinary distribution evidence (BRL bn)',['Item','BRL bn','Evidence','Source'],fu.bridge,59).getRange('E:E').format.columnWidth=100;
+tab(wb,'Actual revisions','Verified input upserts to Monthly',['Month','Column','Previous','Actual','Source'],fu.actual_updates,24).getRange('F:F').format.columnWidth=80;
+tab(wb,'Rolling revisions','Reconciliation of changed actual rolling metrics',['Month','Royalty delta mn','Credit delta mn','Oil adj pp','Credit adj pp','Old structural','New structural','Old demand bal','New demand bal','Old struct impulse','New struct impulse','Old demand impulse','New demand impulse'],fu.rolling_revision,18);
+tab(wb,'Revenue revised scenarios','Conditional revenue revision; prior house scenarios preserved',['Treatment','Year','Measure','Old balance','New balance','Old impulse','New impulse','Revision pp'],fu.conditional,48);
+tab(wb,'Revenue model components','Revenue revision decomposition (BRL bn)',['Treatment','Year','Measure','Old','New','Revision'],fu.decomposition,48);
+tab(wb,'Revenue monthly inputs','Pinned line-by-line revenue model (BRL bn)',['Treatment','Month','Status','Net revenue','Dividends'],fu.monthly_revenue_view,48);
+tab(wb,'Fuel carryover','Treasury 2027 January carryover sensitivity',['Treatment','Cash BRL bn','Structural impulse delta pp','Demand impulse delta pp'],fu.carryover,80);
 let audit=tab(wb,'Audit review','Executed tests — publication blocked when critical inputs fail',['Test','Status','Severity','Expected','Observed','Difference','Source','Reference','Action'],d.audit.map(t=>[t.test,t.status,t.severity,String(t.expected??''),String(t.observed??''),t.difference,t.source,t.reference_date,t.action]),48);
 audit.getRange('H:H').format.columnWidth=60;audit.getRange('J:J').format.columnWidth=90;
 let sm=tab(wb,'Source manifest','Official source retrieval and integrity record',['File','Status','Bytes','SHA256','URL','Error'],d.source_manifest.map(s=>[s.name,s.status,s.bytes??null,s.sha256??null,s.url,s.error??null]),30);sm.getRange('E:E').format.columnWidth=70;sm.getRange('F:F').format.columnWidth=90;
