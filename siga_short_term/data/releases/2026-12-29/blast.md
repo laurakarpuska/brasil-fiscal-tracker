@@ -1,0 +1,5 @@
+**Brazil Fiscal: Oil receipts mask softer underlying revenue growth**
+
+November's central government primary deficit of BRL 9.1bn was broadly in line with our forecast (BRL 9.5bn). Net revenue rose 10.5%oya in real terms, supported by oil-related receipts (BRL 9.2bn yoy increase in natural resource revenues, BRL 8bn in atypical IRPJ/CSLL payments by oil companies, and BRL 3.6bn from the temporary crude oil export tax). Excluding the latter two, RFB-administered revenues grew just 2.8%oya in real terms. Softer activity and fuel tax relief (federal tax exemptions on gasoline and ethanol) weighed on consumption-related taxes. Expenditure rose 3.2%oya.
+
+Our preliminary December tracking points to a BRL 9bn deficit, implying a full-year shortfall of around BRL 56bn (0.4% of GDP), versus our BRL 41bn forecast. Strong dividend and JCP receipts (BRL 29.5bn through December 23) have helped offset accelerated fuel subsidy payments (BRL 31.4bn through December 27). Incomplete year-end data warrant caution.
