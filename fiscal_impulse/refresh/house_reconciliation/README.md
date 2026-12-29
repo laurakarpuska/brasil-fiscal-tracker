@@ -1,0 +1,2 @@
+# House-anchored annual reconciliation
+Inputs: main 97cebc70fb3d376cc05fc6ada4cc68fc9b553be2 integrated November release; frozen annual regression on review branch 50c0fb07427e6d7003117c25a219b2604d9c9d5a. House anchors -0.4/-0.5. Explicit unallocated recurring bridge, not verified rubric allocation. Updated annual adjustment ratios applied to frozen contributions. Retain IFI net atypical tax, recurring dividend benchmark and Treasury vintage. Conditional annual tables only; monthly pipeline and workbooks not rebuilt.
