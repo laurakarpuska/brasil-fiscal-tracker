@@ -2,72 +2,118 @@
 
 *29 December 2026*
 
-- We estimate an underlying fiscal tightening of 0.75pp of GDP in 2025 and 0.72pp in the 12 months through October 2026. The demand impulse was close to neutral (−0.10pp and −0.05pp, respectively).
-- We expect headline fiscal easing of 0.2% of GDP in 2027 against a budgeted tightening of 0.6%. The difference would add R$113bn to the Treasury’s financing needs.
-- Even if Brazil meets its primary targets, the Treasury sees debt rising through 2031. Between 2027 and 2032, the surplus needed to stabilize debt falls by 3.3pp of GDP. The projected surplus rises by just 1.3pp.
+- Brazil’s underlying fiscal tightening is fading: from 0.64pp of GDP in 2025 to an estimated 0.37pp in 2026. The drag on demand is much smaller (0.22pp and 0.07pp, respectively).
+- We project modest structural easing of 0.24pp of GDP in 2027 and a nearly neutral demand impulse. Applying our framework to the Treasury’s projections implies greater restraint on demand (0.83pp), but just 0.22pp of underlying tightening.
+- A near-neutral demand impulse should not be mistaken for a sustainable fiscal position. Our 2027 consolidated primary forecast falls 5.5–5.7pp of GDP short of the surplus needed to stabilize debt; even the Treasury sees gross debt rising to 92% of GDP by 2030.
+- Our primary forecast implies R$113bn more financing than the approved 2027 budget, just as R$1.18tn of Selic-linked bonds mature and the Treasury seeks to reduce their share of public debt.
 
-Brazil’s domestic demand is slowing as restrictive monetary conditions weigh on activity. With GDP growth likely to slow from 1.5% this year to 0.6% in 2027, how much support can the economy expect from fiscal policy?
+Brazil’s domestic demand is slowing as restrictive monetary conditions weigh on activity. We expect GDP growth to slow from 1.5% in 2026 to 0.6% in 2027. How much support can fiscal policy provide, and how much further adjustment is needed to stabilize debt? The primary balance alone is a poor guide to either.
 
-## 1. How has the fiscal impulse changed since 2023?
+## 1. What has changed since 2024?
 
-The central government gave a sizeable boost to demand at the start of President Lula’s third term and withdrew much of it in 2024. Since then, the headline balance has moved little. But it matters whether we are asking how much fiscal policy supports demand today or how much the underlying fiscal position has improved.
+In 2025 the central government deficit widened slightly, from 0.39% to 0.46% of GDP. But the headline balance masks a sizeable underlying adjustment. Temporary receipts fell from R$83.9bn in 2024 to R$20.7bn in 2025. Extraordinary dividends, concessions, judicial deposits and unclaimed balances accounted for much of this decline. The underlying primary deficit fell from 1.20% to 0.56% of GDP (Table 1). Recurring cash revenue rose by 0.40pp of GDP and recurring spending by 0.14pp; normalizing the 2024 payment calendar explains another 0.27pp of structural tightening.
 
-**Table 1. The central government’s fiscal impulse**
-
-*Percentage points of GDP unless indicated. Positive denotes easing.*
-
-|  | 2023 | 2024 | 2025 | Oct-26¹ |
-| --- | ---: | ---: | ---: | ---: |
-| Primary balance, % of GDP | −2.42 | −0.39 | −0.46 | −0.29 |
-| Observed impulse | +2.96 | −2.03 | +0.07 | −0.04 |
-| Activity and oil adjustments | +0.03 | −0.01 | −0.07 | 0.00 |
-| Net temporary items and calendar | −1.33 | +1.26 | −0.75 | −0.67 |
-| Partial structural impulse | +1.66 | −0.79 | −0.75 | −0.72 |
-| Demand impulse, incl. BNDES | +2.75 | −1.84 | −0.10 | −0.05 |
-
-*¹12 months through October 2026, compared with the preceding 12 months; 2023–25 are calendar years. Sources: [BCB](https://www.bcb.gov.br/estatisticas/estatisticasfiscais), [SPE](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf), Treasury, [IFI](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf), BNDES, EIA and our calculations. The measures use the same rolling nominal GDP denominator. Totals use unrounded figures.*
-
-Temporary receipts net of temporary spending fell from 0.81% of GDP in 2024 to 0.06% in 2025. With the reported deficit little changed, the government had to replace most of these resources. That pattern persisted: in the year through October, net temporary items fell from 0.60% to -0.07% of GDP, accounting for 0.67pp of the 0.72pp underlying tightening. The headline impulse was just −0.04pp.
-
-This does not mean domestic demand faced a fiscal drag of that size. Temporary taxes and spending affect incomes while they are in place. We retain them in the demand measure, exclude identified financial transactions without a direct demand effect, and add the contribution from BNDES lending.
-
-*We estimate cyclical revenue from a two-sided HP filter on quarterly GDP through 2025 and [BCB output gaps](https://www.bcb.gov.br/publicacoes/rpm) for 2026, with unit revenue elasticity and acyclical spending. The oil correction compares selected royalties with a five-year Brent reference at fixed volumes and exchange rates. Our estimates are partial structural and cash-based demand proxies, not fiscal multipliers.*
-
-## 2. How much has public credit offset budgetary restraint?
-
-BNDES disbursements rose from BRL 169.7bn in 2025 to an estimated BRL 209.7bn in the 12 months through October 2026. Applying the R$0.46 of additional investment per real lent estimated by [Barboza and Vasconcelos (2019)](https://doi.org/10.1016/j.najef.2018.12.013) to the change in lending as a share of GDP adds 0.09pp to the 2025 impulse and 0.16pp to the latest rolling measure. We assume investment occurs within the year and give it the same weight as budgetary easing.
+This did not translate into an equally large withdrawal of demand. Much of the 2024 revenue was financial in nature rather than a tax on current household or corporate income. The fall in these receipts in 2025 does not constitute a stimulus equivalent to a tax cut. Excluding all dividends and other identified financial receipts, rather than only their temporary component, and including higher BNDES lending leaves a smaller tightening of 0.22pp (Table 2).
 
 **Figure 1. Underlying fiscal effort versus demand support**
 
-*Rolling 12-month fiscal impulse, pp of GDP. Positive denotes easing.*
+*Rolling 12-month impulse, pp of GDP. Positive denotes easing.*
 
 ![Figure 1. Underlying fiscal effort versus demand support](figures/impulse.svg)
 
-*Source: monthly fiscal tracker, BCB, Treasury, IFI, SPE, EIA and BNDES. October credit and royalties include estimated observations. The demand proxy is not a causal GDP estimate.*
+*Sources: reconciled monthly tracker, [BCB](https://www.bcb.gov.br/estatisticas/estatisticasfiscais), [SPE](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf), Treasury, [IFI](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf), EIA and BNDES. October royalties and credit include estimates. Demand impulse is a cash-based proxy, not a causal estimate of GDP.*
 
-**Table 2. From the budget to cash-based demand support**
+## 2. Is the underlying adjustment continuing?
 
-*Percentage points of GDP. The three components sum to the demand impulse.*
+It is, but at a slower pace. The structural and demand impulses were −0.30pp and −0.14pp in the 12 months through October. We estimate −0.37pp and −0.07pp for 2026 as a whole. New temporary taxes and canceled precatórios support the reported primary balance, while the rise in extraordinary spending masks some underlying tightening (−0.35pp adjustment to the headline impulse). BNDES credit adds 0.15pp to the demand measure, offsetting much of the remaining restraint.
 
-|  | 2023 | 2024 | 2025 | Oct-26¹ |
-| --- | ---: | ---: | ---: | ---: |
-| Observed + activity + oil | +2.99 | −2.05 | 0.00 | −0.04 |
-| BNDES contribution | +0.04 | +0.04 | +0.09 | +0.16 |
-| Identified non-demand adjustment | −0.28 | +0.17 | −0.19 | −0.17 |
-| Demand impulse | +2.75 | −1.84 | −0.10 | −0.05 |
-Credit support has increased, but it would be misleading to add it directly to the structural impulse. Excluding identified non-demand items subtracts 0.19pp in 2025 and 0.17pp in the year through October. The resulting demand impulse moves from −0.10pp to −0.05pp. Fiscal policy has not provided much of an additional cushion to the slowdown.
+**Table 1. From the headline to the structural fiscal impulse**
 
-### What do we know about temporary measures through November?
+*Central government. Levels as indicated; adjustment contributions and impulses in pp of GDP. Positive = easing.*
 
-The [IFI’s December report](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=29) identifies R$27.5bn in exceptional receipts through November: R$19.4bn in oil export duties, R$11bn in exceptional corporate tax collections, R$13.6bn in returned funds for canceled precatórios and R$6.5bn in special installments, partly offset by R$3.4bn in fuel tax relief and a R$19.6bn dividend shortfall relative to its benchmark. We reconstruct receipts month by month, rather than holding their GDP share fixed.
+|  | 2024A | 2025A | 2026E Own | 2027E Own | 2026E STN | 2027E STN |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Nominal GDP (R$bn) | 11,779 | 12,818 | 13,667 | 14,533 | 13,628 | 14,650 |
+| Net primary revenue (% GDP) | 18.35 | 18.20 | 19.29 | 19.17 | 19.12 | 19.29 |
+| Primary expenditure (% GDP) | 18.72 | 18.68 | 19.59 | 19.67 | 19.68 | 19.23 |
+| Accounting / rounding bridge (% GDP) | −0.02 | +0.02 | 0.00 | 0.00 | 0.00 | −0.01 |
+| Primary balance (% GDP) | −0.39 | −0.46 | −0.30 | −0.50 | −0.57 | +0.05 |
+| Headline fiscal impulse | — | +0.07 | −0.16 | +0.20 | +0.11 | −0.62 |
+| Economic cycle | — | −0.06 | +0.03 | −0.10 | +0.03 | +0.12 |
+| Oil price cycle | — | −0.01 | +0.01 | −0.02 | +0.01 | 0.00 |
+| Temporary oil export tax | — | 0.00 | +0.16 | −0.10 | +0.16 | −0.14 |
+| Other atypical taxes¹ | — | −0.15 | +0.06 | −0.08 | +0.06 | −0.08 |
+| Special tax installments | — | 0.00 | +0.05 | −0.05 | +0.05 | −0.05 |
+| Temporary fuel tax relief | — | 0.00 | −0.02 | +0.02 | −0.02 | +0.02 |
+| Canceled precatórios (structural) | — | 0.00 | +0.10 | −0.10 | +0.10 | −0.10 |
+| Dividend deviation from recurring level | — | −0.19 | −0.17 | +0.11 | −0.02 | −0.03 |
+| Judicial deposits | — | −0.05 | −0.02 | 0.00 | −0.02 | 0.00 |
+| Unclaimed balances | — | −0.07 | 0.00 | 0.00 | 0.00 | 0.00 |
+| Concessions | — | −0.08 | −0.06 | 0.00 | −0.06 | 0.00 |
+| Other temporary revenue | — | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| Extraordinary expenditure | — | +0.17 | −0.35 | +0.26 | −0.51 | +0.56 |
+| Election expenditure | — | +0.04 | −0.04 | +0.04 | −0.04 | +0.04 |
+| Financial aid to states | — | −0.03 | +0.04 | 0.00 | +0.04 | 0.00 |
+| Other temporary spending² | — | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| Precatórios calendar normalization | — | −0.27 | 0.00 | +0.06 | 0.00 | +0.06 |
+| Structural primary balance (% GDP) | −1.20 | −0.56 | −0.19 | −0.42 | −0.44 | −0.22 |
+| Structural fiscal impulse | — | −0.64 | −0.37 | +0.24 | −0.11 | −0.22 |
 
-We treat returned court deposits and exceptional dividend flows as financial adjustments in the demand proxy; we assume the R$13.6bn is recognized in the BCB primary balance. The exact below-the-line bridge is not yet available. Temporary spending, including extraordinary credits and election funding, remains in the demand measure in the cash month. The historical reconstruction uses quarterly SPE anchors for 2022–24; some monthly allocations remain estimates.
+*A = actual; E = estimate. STN = our calculation using Treasury’s December reference scenario, not a Treasury impulse estimate. Each impulse compares with the preceding year in that same scenario; 2024 is the level base. Revenue is net of transfers; the accounting bridge reconciles RTN and BCB definitions or published rounding. ¹Historical other atypical taxes include all identified net tax items. ²Includes PSI, SOE capitalizations and the reconciliation residual. Source: [reconciled workbook and replication](https://github.com/laurakarpuska/brasil-fiscal-tracker/tree/fd6407c91fd151b4c00d24748699e3e93bde704f/fiscal_impulse/annual), [Treasury Tables 18–23](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=67), [IFI](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf) and our estimates. Unrounded figures sum to the totals.*
 
-*The November IFI benchmark is not a November rolling fiscal estimate: the latest complete window is October. We do not extrapolate unknown December items. Monthly installment, fuel-tax and dividend profiles are estimated, and the 2025 monthly profile remains estimated from annual anchors, and historical financial classifications remain partial. RFB identifies R$11bn of further unusual corporate tax receipts outside the IFI benchmark; we do not add them without reconciliation. BNDES investment additionality is uncertain and does not identify a GDP multiplier.*
+## 3. What do the two measures imply for 2027?
 
-## 3. How much of the fiscal gap closes through higher primary surpluses?
+In our forecast the underlying adjustment reverses, but support to demand remains negligible. We expect 0.20pp of headline easing. Removing the effects of the economic and oil cycles reduces this to about 0.08pp; stripping out temporary items, including the expiration of taxes and lower extraordinary spending, brings the structural impulse to +0.24pp. The demand measure instead retains temporary taxes and actual cash spending, excludes all dividends and identified financial receipts, and adds the BNDES contribution. Lower financial receipts and a smaller credit-to-GDP ratio leave a near-zero impulse (+0.02pp).
 
-How can fiscal policy provide so little support to demand and still leave debt rising rapidly? The impulse measures the change in the primary balance. What matters for debt is how far the balance itself falls short of the surplus needed to stabilize it.
+**Table 2. From the headline to the demand impulse**
+
+*Central government and BNDES. Levels as indicated; contributions and impulses in pp of GDP. Positive = easing.*
+
+|  | 2024A | 2025A | 2026E Own | 2027E Own | 2026E STN | 2027E STN |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Nominal GDP (R$bn) | 11,779 | 12,818 | 13,667 | 14,533 | 13,628 | 14,650 |
+| Net primary revenue (% GDP) | 18.35 | 18.20 | 19.29 | 19.17 | 19.12 | 19.29 |
+| Primary expenditure (% GDP) | 18.72 | 18.68 | 19.59 | 19.67 | 19.68 | 19.23 |
+| Accounting / rounding bridge (% GDP) | −0.02 | +0.02 | 0.00 | 0.00 | 0.00 | −0.01 |
+| Primary balance (% GDP) | −0.39 | −0.46 | −0.30 | −0.50 | −0.57 | +0.05 |
+| Headline fiscal impulse | — | +0.07 | −0.16 | +0.20 | +0.11 | −0.62 |
+| Economic cycle | — | −0.06 | +0.03 | −0.10 | +0.03 | +0.12 |
+| Oil price cycle | — | −0.01 | +0.01 | −0.02 | +0.01 | 0.00 |
+| Cash-basis reconciliation | — | +0.04 | −0.02 | 0.00 | −0.02 | 0.00 |
+| All dividends | — | −0.23 | −0.15 | +0.08 | +0.02 | −0.18 |
+| Canceled precatórios (cash receipts) | — | 0.00 | +0.09 | −0.09 | +0.09 | −0.09 |
+| Other net financial receipts³ | — | −0.13 | −0.02 | 0.00 | −0.02 | 0.00 |
+| BNDES (0.46 × change in credit/GDP) | — | +0.09 | +0.15 | −0.05 | +0.15 | −0.05 |
+| Demand-equivalent balance (% GDP) | −1.31 | −1.09 | −1.02 | −1.03 | −1.46 | −0.63 |
+| Demand impulse | — | −0.22 | −0.07 | +0.02 | +0.37 | −0.83 |
+
+*The demand measure adjusts for activity and oil, excludes identified financial flows without a direct contemporaneous demand effect, retains temporary taxes and actual cash expenditure, and adds weighted BNDES credit. ³Includes deposits and capitalizations, net. The demand-equivalent balance normalizes BNDES credit against its fixed 0.9675% of GDP benchmark, which cancels from the impulse. The cash reconciliation corrects the impulse; the accounting bridge reconciles balance levels. Sources: as in Table 1; [Barboza and Vasconcelos (2019)](https://doi.org/10.1016/j.najef.2018.12.013).*
+
+The Treasury’s scenario implies 0.83pp of demand restraint but just 0.22pp of structural tightening. Why? The assumed reduction in extraordinary expenditure alone adds back 0.56pp in the structural bridge; it is retained in the cash measure. The 0.82pp headline impulse gap also reflects the weaker Treasury starting point and much stronger 2027 balance. Its assumed dividend decline, versus the rise in our proxy, adds 0.26pp to the relative demand drag once financial receipts are excluded; more favorable activity assumptions offset 0.23pp.
+
+This is a proxy for the direction and magnitude of fiscal support, not a GDP impact: taxes and expenditures differ in incidence and subsidy payments may lag the consumption decision.
+
+## 4. What assumptions drive the difference with the Treasury?
+
+The most important uncertainty in the comparison is cash expenditure. The [IFI](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=43) projects R$55.2bn in extraordinary spending in 2026 and R$21bn in January 2027 for fuel subsidies incurred in 2026. We allocate these amounts within our unchanged headline forecast. The Treasury uses R$76.4bn in 2026 and projects no opening of new extraordinary credits in 2027. Its report does not separately identify prior-year obligations paid in 2027. We allocate zero to that line in the Treasury bridge, pending confirmation; this is not evidence of zero carryover.
+
+Cash timing matters for interpreting the demand impulse. The IFI estimates R$20.8bn in fuel reimbursements through November, R$24.1bn in December and R$21bn in January. Households buying fuel at subsidized prices in 2026 received the benefit then, regardless of when suppliers are reimbursed. The cash-based demand measure retains the actual fiscal payment timing; it need not match the timing of household demand.
+
+Dividend assumptions also matter. Total dividends in the IFI forecast, which we use as a proxy, rise from R$32.2bn in 2026 to R$45.8bn in 2027. The Treasury projects a fall from R$55.4bn to R$33bn. IFI assumes oil prices affect dividends with a lag. For the structural classification, we update the IFI’s R$19.6bn January–November shortfall by the R$4.5bn portion of the announced December Petrobras extraordinary dividend attributable directly to the Union; we do not count all R$15.6bn distributed to shareholders. This is an annual extrapolation pending the December RTN, not an observed full-year dividend shortfall.
+
+The oil export tax adds R$22.4bn in estimated 2026 receipts in both bridges. Given the December extension, we allow R$9bn in 2027 versus the Treasury’s R$3bn residual proxy under expiry. These amounts are embedded in, not added to, the headline projections. We also correct the temporary shortening of the precatórios calendar from twelve to ten months in 2027 by an estimated R$8.5bn, solely in the structural measure.
+
+The IFI identified R$27.5bn in net temporary receipts through November, including the dividend shortfall. This is a year-to-date benchmark, not a full-year figure. Canceled precatórios are R$13.6bn in its structural classification, versus R$12.8bn of identified cash receipts in our demand bridge. We also do not add the R$11bn of further unusual corporate receipts identified by the RFB without reconciling their overlap with IFI.
+
+### How much has BNDES offset fiscal restraint?
+
+BNDES disbursements rose from R$133.7bn in 2024 to R$169.7bn in 2025 and an estimated R$209.7bn in the 12 months through October 2026. Applying the unchanged 0.46 investment additionality coefficient adds 0.09pp to the 2025 demand impulse, 0.16pp in the latest rolling window and 0.15pp in our full-year 2026 estimate. We assume nominally unchanged disbursements at R$226.1bn in 2027, implying a modest negative contribution as GDP grows. This is a conditional assumption, not a published BNDES forecast.
+
+*Method: [BCB](https://www.bcb.gov.br/estatisticas/estatisticasfiscais), [RTN](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56352_1822313/boletim_out26.pdf), [SPE](https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf), [IFI](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf), [RARDP](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56297_1778523/Relatorio_5__bimestre_2026_final.pdf), [RFB](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-nov-2026.pdf), [BNDES](https://dadosabertos.bndes.gov.br/dataset/desembolsos), [Petrobras dividends](https://www.investidorpetrobras.com.br/en/shares-dividends-and-debts/dividends/), [oil-tax extension](https://www.in.gov.br/en/web/dou/-/resolucao-gecex-n-1.012-de-23-de-dezembro-de-2026-752630450), and [court-order calendar](https://legis.senado.gov.br/sdleg-getter/documento/download/f98c7c03-dc54-4ba9-a6e3-69d3c4fb0c00?disposition=inline). Activity correction uses unit revenue elasticity and acyclical expenditure; the Treasury output gap is inferred from the common potential path, not published by STN. Oil correction uses selected royalties and a rolling five-year Brent benchmark. We remove R$34bn of IPI compensation from the 2027 cycle base, not the headline. Other unallocated forecast items are assumed zero. The own revenue/expenditure split is conditional on the forecast primary, rather than an independent house forecast. 2026 annual estimates are distinct from October 12m actuals; within-year historical allocations and some financial classifications remain estimated. See the [source audit and replication](https://github.com/laurakarpuska/brasil-fiscal-tracker/tree/fd6407c91fd151b4c00d24748699e3e93bde704f/fiscal_impulse/annual).*
+
+## 5. How far is Brazil from stabilizing its debt?
+
+Why does sizable fiscal restraint in the Treasury scenario still leave debt rising? The impulse measures a change in stance; debt stabilization requires a primary surplus sufficient to offset the interest-growth differential.
 
 Take 2027. In its December [Fiscal Projections Report](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf), the Treasury estimates that a central government surplus of 4.1% of GDP would keep gross general government debt stable as a share of GDP. Meeting the midpoint of the primary target after exclusions would deliver a surplus of just 0.1% before exclusions.
 
@@ -81,41 +127,41 @@ Take 2027. In its December [Fiscal Projections Report](https://cdn.tesouro.gov.b
 
 By 2032, the first year the debt ratio declines, the projected surplus exceeds the required one by 0.6pp. What accounts for the 4.6pp swing? The primary balance improves by 1.3pp. The remaining 3.3pp, or 72%, comes from the decline in the surplus required to stabilize debt.
 
-The Treasury assumes real GDP growth picks up from 1.8% in 2027 to 2.8% in 2032, while the average Selic falls from 12.9% to 6.5%. Even so, debt rises from 83.8% of GDP in 2026 to 92.1% in 2031. At 88% in 2036, it is nearly 10pp above its 2025 level. Without additional measures, it reaches 96%. Of the 4.9pp upward revision to the 2036 forecast since June, the higher Selic path alone accounts for 4pp.
+The Treasury’s benign macro assumptions do much of the work: real GDP growth rises from 1.8% in 2027 to 2.8% in 2032, and average Selic falls from 12.9% to 6.5%. Even so, gross debt rises from 83.8% of GDP in 2026 to 92.0% in 2030 and 92.1% in 2031. In 2036 it reaches 88% (96% without additional measures), nearly 10pp above 2025. Higher Selic explains 4pp of the 4.9pp upward revision since June.
 
 ### What if financing conditions improve more slowly?
 
 Keeping the Treasury’s primary path and substituting only the Focus survey’s Selic path raises projected debt by 9.5pp of GDP in 2035. Substituting growth as well adds another 7.8pp through the GDP denominator. With all the Focus assumptions, including the primary balance, the Treasury’s simulation puts debt at 114.7% of GDP, against 88.8% in its reference scenario.
 
-We see less scope for rates to fall in 2027. With opening debt at 84% of GDP, nominal growth of 6.34% and an effective nominal interest cost of 12.76–13.05%, the consolidated surplus needed to stabilize debt is 5.1–5.3% of GDP. Against our consolidated deficit forecast of 0.4%, the gap is 5.5–5.7pp. A 1pp decline in the effective cost would narrow it by about 0.8pp.
+With opening debt at 84% of GDP, nominal growth of 6.34% and an effective nominal interest cost of 12.76–13.05%, we estimate a debt-stabilizing consolidated surplus of 5.1–5.3% of GDP. Against our consolidated primary deficit forecast of 0.4%, this implies a fiscal gap of 5.5–5.7pp (the improvement needed in the primary balance, not the nominal deficit). A 1pp decline in effective interest costs narrows the gap by roughly 0.8pp.
 
 *Our calculation multiplies opening debt by the difference between the effective interest cost and nominal growth, divided by one plus nominal growth. It abstracts from other debt flows and uses a consolidated balance. The Treasury models central government requirements, regional balances and other flows separately. See [Tables 15 and 18](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=53), [Figure 28](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=54) and [Figure 34](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=62). The Focus simulation differs from the survey’s direct debt forecast.*
 
-## 4. How much adjustment does the 2027 budget deliver?
+## 6. How much adjustment does the 2027 budget deliver?
 
-The budget approved by Congress implies a 0.58pp of GDP tightening relative to our full-year 2026 forecast (a primary deficit of 0.30% of GDP). We expect a 0.20pp headline easing. With activity slowing, much hinges on how much of the increase in revenue assumed in the budget actually materializes.
+The congressional budget implies 0.58pp of headline tightening relative to our 2026 deficit forecast of 0.30% of GDP; we expect 0.20pp of easing. With activity slowing, much hinges on the projected revenue gains.
 
-**Table 3. What the different 2027 projections imply for the headline impulse**
+**Table 3. What alternative 2027 balances imply from our 2026 starting point**
 
 *Central government. R$bn except for the last row. Balances include spending excluded from the target.*
 
 |  | Congress | Treasury¹ | IFI | Our forecast |
 | --- | ---: | ---: | ---: | ---: |
-| Net revenue | 2,898.8 | 2,826.0 | 2,783.3 | — |
-| Primary spending | 2,835.6 | 2,817.0 | 2,813.0 | — |
-| Cash adjustments | −22.6 | — | — | — |
+| Net revenue | 2,898.8 | 2,826.0 | 2,783.3 | 2,785.5² |
+| Primary spending | 2,835.6 | 2,817.0 | 2,813.0 | 2,835.6² |
+| Cash adjustments | −22.6 | — | — | −22.6² |
 | Primary balance | +40.6 | +8.0 | −29.7 | −72.7 |
 | Impulse, pp of GDP | −0.58 | −0.36 | −0.10 | +0.20 |
 
-*Sources include the [congressional budget](https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/Raio_X_do_Orcamento_2027__Autgrafo_final.pdf#page=2), [Treasury, Table 23](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=71), [IFI, Table 10](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=43) and our estimates. ¹Reference scenario. To isolate the 2027 differences we use our 2026 deficit of 0.30% of GDP and 2027 GDP of R$14,533bn throughout. Dashes indicate no separate estimate. Published totals differ slightly due to rounding.*
+*Sources include the [congressional budget](https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/Raio_X_do_Orcamento_2027__Autgrafo_final.pdf#page=2), [Treasury, Table 23](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=71), [IFI, Table 10](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=43) and our estimates. ¹Reference scenario. To isolate the 2027 differences we use our 2026 deficit of 0.30% of GDP and 2027 GDP of R$14,533bn throughout. ²Conditional split using budget spending and cash adjustments; not an independent forecast. Published totals differ slightly due to rounding.*
 
-How demanding is the revenue assumption? Take the IFI’s revenue forecast and hold spending and cash adjustments at their budgeted levels. The result is a deficit of R$74.9bn, within R$2.2bn of our forecast. The entire R$113bn gap with the budget could therefore arise on the revenue side, with no spending overrun.
+How demanding is the revenue assumption? Plugging the IFI’s revenue forecast into congressional spending and cash adjustments yields a R$74.9bn deficit, within R$2.2bn of our forecast. The entire R$113bn gap with the budget could arise on the revenue side, without a spending overrun.
 
-Congress added R$38.5bn in gross oil royalties and related receipts during the budget process. The Treasury assumes Brent averages US$95/bbl next year. Even at that price, the increase in federal natural resource receipts after transfers, from R$94bn to R$128bn, is almost entirely offset as a share of GDP by lower dividends. Slower growth also matters. We expect 0.6% GDP growth against the Treasury’s 1.8%.
+Congress added R$38.5bn in gross resource receipts. Even with Brent at US$95/bbl (our forecast: US$63), the increase in the Treasury’s net resource receipts from R$94bn to R$128bn is nearly offset in GDP terms by lower dividends. Our GDP forecast of 0.6% is also below the Treasury’s 1.8%.
 
 ### Where does the Treasury’s tightening come from?
 
-Starting from its own 2026 deficit of R$77bn, the Treasury projects a 0.62pp improvement in 2027. Net revenue appears to rise by 0.18pp of GDP. But the Treasury now records R$34bn in compensation for lost industrial products tax (IPI) receipts as spending. Previously, it deducted the transfer to states and municipalities from gross revenue.
+From its own 2026 deficit of R$77bn, the Treasury projects 0.62pp of tightening (Table 1). The apparent 0.18pp revenue gain reflects R$34bn in IPI compensation to states and municipalities now recorded as spending rather than a deduction from gross revenue.
 
 **Table 4. Reclassifying the IPI transfer changes the source of the adjustment**
 
@@ -129,21 +175,13 @@ Starting from its own 2026 deficit of R$77bn, the Treasury projects a 0.62pp imp
 
 *¹Recast 2027 less 2026, calculated from [Treasury Tables 18–23](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=67) and [Box 1](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=18). We subtract R$34bn from both lines in 2027. We use the published balances and fiscal GDP of R$13,628bn and R$14,650bn. Rounded R$bn items need not add up.*
 
-On a comparable basis, virtually all of the improvement comes from lower spending outside the ceiling. Spending under the ceiling stays at 17.5% of GDP. The Treasury assumes no new extraordinary appropriations, and only ten months of new court orders enter the 2027 budget. The usual twelve-month window returns in 2028.
-
-*See the [congressional revenue review](https://escriba.camara.leg.br/escriba-servicosweb/pdf/83437#page=3), [Treasury, pp. 20–21](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=24) and [expenditure assumptions](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=74). The Treasury retains the original proposal’s 2027 consumption-tax receipts. Under the [December agreement](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs), collection of the new taxes starts March 1, subject to review by the full Supreme Court. Legacy collections, credits and refunds will determine the net cash impact.*
+On a comparable basis the improvement comes from lower spending outside the ceiling: spending under the ceiling stays at 17.5% of GDP. The same recast of our conditional split gives a 0.36pp fall in revenue versus a 0.16pp fall in spending. Our easing thus reflects weaker receipts, not higher spending.
 
 ## The 2027 budget and the primary target
 
-A shift of just R$10bn in the timing of fuel subsidy payments could account for two-thirds of the fiscal easing we forecast for next year.
+A nearly neutral demand impulse is not the same as compliance with the fiscal rule. The primary forecast includes all cash spending; the statutory target does not.
 
-### How much of the apparent easing would reach households?
-
-The IFI estimates that the government reimbursed fuel suppliers R$20.8bn through November. It assumes a further R$24.1bn in December and R$21bn in January for fuel sold this year. A household that paid less to fill its tank in November received the benefit then, irrespective of when the Treasury reimburses the supplier.
-
-Moving R$10bn of payments from December into January improves this year’s balance and worsens next year’s by about 0.07% of GDP each. The measured 2027 impulse rises by 0.14pp, even if the subsidy and the price at the pump are unchanged.
-
-The activity and selected oil adjustment alone would reduce the 2027 headline impulse from +0.20pp to +0.08pp, before the revised nonrecurring and financial adjustments or BNDES lending. We do not project either complete adjusted measure until those inputs are available. The timing of fuel reimbursements is one reason to be cautious about translating even modest headline easing into stronger household spending.
+*See the [congressional revenue review](https://escriba.camara.leg.br/escriba-servicosweb/pdf/83437#page=3), [Treasury, pp. 20–21](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=24) and [expenditure assumptions](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=74). The Treasury retains the original proposal’s 2027 consumption-tax receipts. Under the [December agreement](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs), collection of the new taxes starts March 1, subject to review by the full Supreme Court. Legacy collections, credits and refunds will determine the net cash impact.*
 
 ### How far would that leave us from the target?
 
@@ -169,7 +207,7 @@ The adjustment peaks at 1.7% of GDP in 2032, when the tax reform’s compensatio
 
 *See [IFI, pp. 42–46](https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=42), the [budget’s target reconciliation](https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/Raio_X_do_Orcamento_2027__Autgrafo_final.pdf#page=2) and [Treasury Box 3](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=35). The [review of tax incentives](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/relatorio-coordenado-pela-spe-subsidia-processo-de-governanca-de-gastos-tributarios) also matters for revenue. We assign no additional savings to the existing [restriction on renewals in 2027](https://legis.senado.gov.br/sdleg-getter/documento/download/ec76ee7e-29ed-4c98-8962-72d8e9778057?disposition=inline&ts=1796997439610#page=6) without evidence that a specific benefit assumed in the baseline will expire.*
 
-## 5. How much room is there to cut discretionary spending?
+## 7. How much room is there to cut discretionary spending?
 
 Of the R$2.84tn in primary spending Congress approved for 2027, R$2.54tn is mandatory. The remaining R$300.5bn amounts to 2.1% of GDP, less than half the adjustment needed to stabilize debt in our exercise. Even this amount includes parliamentary amendments and spending needed to meet health and education floors.
 
@@ -204,7 +242,7 @@ Even the maximum spending freeze in the initial scenario leaves a shortfall agai
 
 *In the [Treasury’s reference scenario](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=26), mandatory spending under the cap grows 2.8% a year in real terms. [Executive discretionary spending](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf#page=70) falls from 1.8% of GDP in 2027 to 0.9% in 2036. This measure is narrower than the [congressional budget](https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2027/Raio_X_do_Orcamento_2027__Autgrafo_final.pdf#page=2) classification. Lower additional revenue after 2032 also slows ceiling growth from 2034.*
 
-## 6. What does this imply for market borrowing?
+## 8. What does this imply for market borrowing?
 
 The Treasury needs to finance R$2.17tn next year under its [Annual Financing Plan](https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56587_1792888/PAF%202027.pdf#page=6). The plan draws on the original budget proposal. Using the proposal’s R$18.6bn primary surplus as a starting point, our forecast adds R$91bn to financing needs. The difference relative to the budget approved by Congress is R$113bn.
 

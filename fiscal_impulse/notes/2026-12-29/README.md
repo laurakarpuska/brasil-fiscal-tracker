@@ -1,42 +1,40 @@
 # Brazil’s Fiscal Outlook: A Near-Neutral Impulse and a Wide Fiscal Gap
 
-**29 December 2026 — private research working draft**
+**29 December 2026 — reconciled research draft (revision 2)**
 
-[Read the note (Markdown)](Brazil_Fiscal_Outlook.md) · [PDF](Brazil_Fiscal_Outlook_2026-12-29.pdf) · [Self-contained HTML](Brazil_Fiscal_Outlook_2026-12-29.html)
+[PDF](Brazil_Fiscal_Outlook_2026-12-29.pdf) · [Self-contained HTML](Brazil_Fiscal_Outlook_2026-12-29.html) · [Research text (Markdown)](Brazil_Fiscal_Outlook.md)
 
 ## What changed
 
-This is the successor to the 28 December seven-page draft. The new rolling monitor replaces the former provisional 2026 calculation and the two credit sensitivities. The rest of the fiscal outlook retains its December Treasury report, 2027 budget and Annual Financing Plan analysis. Previously cited figures in those sections were carried forward, not newly sourced or reforecast.
+Replaces the first 29 December draft with the empirically reconciled tracker and the complete annual scenario comparison. The prior draft remains in Git history at commit `98112156cff651ff2dd9f5456f7dd396df6f9703`. Tables 1 and 2 are linked directly to the **Annual Comparison** sheet, including 2024 and 2025 reported balances, the 2026/27 own and Treasury forecasts, and every adjustment line. Positive impulse means easing. The monthly chart is recomputed from the reconciled October vintage, not the old preliminary estimate.
 
-| Impulse (pp of GDP) | 2023 | 2024 | 2025 | 12m to Oct 2026 |
-|---|---:|---:|---:|---:|
-| Observed | +2.96 | −2.03 | +0.07 | −0.04 |
-| Partial structural | +1.66 | −0.79 | −0.75 | −0.72 |
-| Demand, including BNDES | +2.75 | −1.84 | −0.10 | −0.05 |
+| Impulse (pp GDP) | 2025 A | 12m to Oct 2026 A | 2026 E own | 2027 E own | 2026 E Treasury | 2027 E Treasury |
+|---|---:|---:|---:|---:|---:|---:|
+| Headline | +0.07 | −0.04 | −0.16 | +0.20 | +0.11 | −0.62 |
+| Structural | −0.64 | −0.30 | −0.37 | +0.24 | −0.11 | −0.22 |
+| Demand | −0.22 | −0.14 | −0.07 | +0.02 | +0.37 | −0.83 |
 
-Calendar years 2023–25; the latest column compares the 12 months through October 2026 with the preceding 12 months. Credit and royalties include estimates. The November revenue reconstruction is not a November rolling result. No 2026 full-year or 2027 complete structural/demand forecast is inferred from incomplete inputs. The 2027 headline forecast and conditional activity/oil calculation are preserved.
+The Treasury impulse is a **conditional application of our framework** to its December reference scenario, not a published Treasury fiscal-impulse series. The 2026 annual columns are projections and the October column is a realized rolling window with estimated adjustment inputs. The 2027 own headline is unchanged; its net revenue/spending split is conditional, and Treasury’s 2027 extraordinary credit cash carryover is unallocated pending confirmation. Dividend cash and extraordinary classification, oil tax extension, precatórios calendar, and BNDES assumptions are documented in [annual/README.md](../../annual/README.md). No new multipliers or credit sensitivities. BNDES coefficient 0.46 and baseline unchanged.
+
+The debt stabilization, fiscal rules, expenditure and funding/LFT sections retain the earlier calculations and published source anchors. The 2027 required central-government primary surplus is 4.1% of GDP (2.6% is 2028), per RPF Figure 29. The budget/forecast funding difference is R$113bn; the R$91bn difference is relative to the original PAF starting point. The financing exercise is an all-else-equal cash need, not a prediction of extra bond issuance.
 
 ## Reproduce
 
-Use a checkout of the private repository. From this directory:
+From this directory in the private repository:
 
-```bash
+```sh
 python -m pip install -r requirements.txt
 python build_note.py
 ```
 
-This produces the PDF, HTML, Markdown, four vector figures and `results.json`. For HTML and Markdown without PDF, use `python build_note.py --html-only`. The ReportLab PDF is the default; optional Chromium printing requires Playwright and an installed Chromium browser.
+This produces the PDF, HTML, Markdown, four vector figures and `results.json`. For HTML/Markdown only: `python build_note.py --html-only`. The default PDF uses ReportLab. The optional Chromium exporter requires Playwright and a compatible Chromium browser.
 
-The dated note is locked to the exact [tracker vintage](https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/2127d6fb4ceff4202056986108279edbe4f5ae50/fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx). The builder verifies its SHA-256 and reads cached Excel results, including the impulse decomposition and IFI reconciliation. If the operational tracker has since changed, the builder retrieves the original workbook with `git show` at the pinned commit. Keep the Git history available (or set `FISCAL_WORKBOOK` to an exact downloaded copy of that vintage).
+The note is pinned to [tracker commit fd6407c](https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/fd6407c91fd151b4c00d24748699e3e93bde704f/fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx). Workbook SHA-256: `49f0f2bb9244165c181755008d46570275ec63d51c1fed3b20aae4cf45651083`. The builder verifies the hash and retrieves the pinned Git version if the operational workbook has changed. Alternatively set `FISCAL_WORKBOOK` to the exact downloaded vintage.
 
-- `note_data.py`: source text, direct workbook extraction, source URLs and calculations. Treasury, IFI, budget and PAF inputs inherited from the previous note are identified by source in the text and kept as explicit numerical anchors, not re-downloaded.
-- `build_note.py`: renders the same source to Markdown, self-contained HTML, vector figures and PDF.
-- `render_pdf.py`: portable vector PDF exporter.
-- `results.json`: unrounded tracker results, published/scenario anchors, arithmetic and table contents.
-- `figures/`: reproducible SVG figures; no separate manual chart inputs.
+- `note_data.py`: source prose, direct cached workbook extraction, scenario anchors, calculations and tables.
+- `build_note.py` and `render_pdf.py`: editable HTML/Markdown/vector figures and PDF.
+- `results.json`: unrounded annual/rolling series, table and chart values, debt, budget, spending and funding calculations.
+- `figures/`: generated SVG figures.
+- [Annual replication](../../annual/annual_comparison.py) independently calculates the bridge and exports the CSV; the workbook carries the formulas and source audit.
 
-No separate duplicate workbook is stored here. The [monthly tracker](../../monthly/README.md) contains the inputs, formulas, methodology and monthly official-data updater. Its original history remains pinned so the note can still be replicated after subsequent releases.
-
-## Validation and limitations
-
-The build checks both impulse identities, IFI revenue totals (R$7.5bn and R$27.5bn), 2027 scenario arithmetic, and the previously reported debt and expenditure exercises. The PDF has seven pages. The demand indicator is a cash-based proxy, not an identified effect on GDP. Historical financial classification and parts of the within-year one-off allocations remain estimated; the precise below-the-line bridge for canceled precatórios is not established. The previous note's archived reports are linked, not copied; replication of the numbers is from the saved workbook and transcribed source anchors rather than a new source download.
+Validation: all rolling and annual impulse identities checked; both Table 1 and Table 2 match the pinned workbook's calculations, including historical 2025; funding, target and discretionary arithmetic retained. The nine-page PDF was rendered and checked for layout and readability. Debt and financing anchors are from the earlier published exercises and sources; not reforecast for this revision. The remaining assumptions are forecasts or conditional allocations, not verified December outturns.
