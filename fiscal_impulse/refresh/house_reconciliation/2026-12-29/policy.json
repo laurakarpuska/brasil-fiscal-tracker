@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-29",
+  "release": "2026-11_2026-12-29_9b95efdeb917_044c45f0",
+  "main": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+  "review": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+  "beta": 0.46,
+  "credit_reference": 0.009675012691627302,
+  "revenue_elasticity": 1,
+  "oil_elasticity": 1,
+  "dividend_reference": 47.272685656838156,
+  "years": {
+    "2026": {
+      "gdp": 13667.1,
+      "primary_pct": -0.4,
+      "revenue": 7.803206,
+      "rgps": 6,
+      "bpc": 1,
+      "reclass": 0,
+      "credit": 226.06103883471
+    },
+    "2027": {
+      "gdp": 14533.4,
+      "primary_pct": -0.5,
+      "revenue": 13.37037,
+      "rgps": 10,
+      "bpc": 2,
+      "reclass": 31.5,
+      "credit": 226.06469
+    }
+  },
+  "taxes": {
+    "import": {
+      "elasticity": 1,
+      "base": "Imports"
+    },
+    "ipi": {
+      "elasticity": 1,
+      "base": "Consumption basket"
+    },
+    "irpf": {
+      "elasticity": 1,
+      "base": "Wages"
+    },
+    "irpj": {
+      "elasticity": 1,
+      "base": "Profits"
+    },
+    "irrf_labor": {
+      "elasticity": 1,
+      "base": "Wages"
+    },
+    "irrf_capital": {
+      "elasticity": 1,
+      "base": "Nominal GDP"
+    },
+    "irrf_external": {
+      "elasticity": 1,
+      "base": "Nominal GDP"
+    },
+    "irrf_other": {
+      "elasticity": 1,
+      "base": "Nominal GDP"
+    },
+    "iof": {
+      "elasticity": 1,
+      "base": "Credit"
+    },
+    "cofins": {
+      "elasticity": 1,
+      "base": "Consumption basket"
+    },
+    "pis": {
+      "elasticity": 1,
+      "base": "Consumption basket"
+    },
+    "csll": {
+      "elasticity": 1,
+      "base": "Profits"
+    },
+    "cbs": {
+      "elasticity": 1,
+      "base": "Consumption basket"
+    },
+    "selective": {
+      "elasticity": 1,
+      "base": "Consumption basket"
+    }
+  },
+  "notes": [
+    "Elasticities to each tax base follow the integrated forecast.py build_2027 multiplicative rules. No separate GDP-to-base elasticity is estimated. The aggregate gap adjustment keeps the pre-calibration conditional revenue bases, including the original IPI convention.",
+    "Distribute the net tax calibration across positive recurring bases of named RFB taxes. Exclude mixed other RFB, earmarked fuel CIDE, tax incentives, contributions to RGPS, non-tax revenue and sharing. Transfer forecasts and specific policy overlays remain fixed.",
+    "BNDES 2026 retains the annual lending level implicit in the signed-off house bridge. Actual YTD cash is locked through September. Q4 uses the old seasonal weights within the remaining annual envelope.",
+    "Only prospective changes. A new release is compared against the signed-off base. Publish a separate revision bridge and require any additional reconciliation to be explicit. Never move an outturn to preserve a target."
+  ],
+  "december_export": 3.146425
+}

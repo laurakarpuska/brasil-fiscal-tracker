@@ -1,0 +1,12 @@
+{
+  "asof": "2026-12-29",
+  "archived_utc": "2026-12-29T19:49:04.678666+00:00",
+  "latest_rtn_month": "2026-11",
+  "workbook_sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+  "assumption_sha256": "044c45f0d088f8685ed28c6bd58740729ca688da777f1f5948f7489e3e4cf11a",
+  "source": "/workspace/scratch/79828cce7c33/annual_work/reference/serie_historica_nov26.xlsx",
+  "source_modified": null,
+  "previous_vintage": "2026-12-29",
+  "fuel_carryover_requires_update": false,
+  "official_house_forecast_unchanged": true
+}

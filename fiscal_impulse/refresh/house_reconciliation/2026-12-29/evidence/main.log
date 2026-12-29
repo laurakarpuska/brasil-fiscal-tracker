@@ -1,0 +1,10 @@
+test_blank_is_not_zero (test_release.ReleaseTests.test_blank_is_not_zero) ... ok
+test_gdp_merge (test_release.ReleaseTests.test_gdp_merge) ... ok
+test_idempotency_and_pending (test_release.ReleaseTests.test_idempotency_and_pending) ... ok
+test_latest_catalog_and_host (test_release.ReleaseTests.test_latest_catalog_and_host) ... ok
+test_rtn_coverage_and_identities (test_release.ReleaseTests.test_rtn_coverage_and_identities) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.148s
+
+OK
