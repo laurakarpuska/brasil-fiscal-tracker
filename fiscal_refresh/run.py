@@ -105,9 +105,8 @@ def execute(args):
             print(f"Official catalog still at {cutoff}; last archived RTN {latest}. Wait for updated official workbook.")
             return None
         match=[(m,d) for m,d in old_archives if m["workbook_sha256"]==sha and m["assumption_sha256"]==fingerprint()]
-        if match and should_skip(state,sha,match[-1][1].name,args.force):
-            print(f"No new source/assumptions; {cutoff} already synchronized.")
-            return None
+        # SGS/ANP can revise independently of the RTN hash. Recheck sources
+        # before deciding that there are no changed inputs.
         new_releases=stage/"integrated_releases"
         copy_archives(INTEGRATED/"releases",new_releases)
         release=monitor.run(raw_path.read_bytes(),provenance["source"],args.asof,

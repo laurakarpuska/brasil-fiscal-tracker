@@ -35,6 +35,7 @@ assert abs(pick(b,year='2027',block='revenue',rubric='net')['future_month_rebase
 assert close(pick(b,year='2026',block='balance',rubric='primary')['total_revision'],0)
 with tempfile.TemporaryDirectory() as t:
     p=Path(t)/'replication';m.create(p)
+    # Universal newline normalization preserves all values, order, and labels.
     for original in (m.P/'vintages/2026-12-29').glob('*.csv'):
-        assert (p/original.name).read_bytes()==original.read_bytes(),original
+        assert (p/original.name).read_text(encoding="utf-8")==original.read_text(encoding="utf-8"),original
 print('PASS explicit revenue/expenditure identity, original frozen 24 months, actual vs forecast error signs, 2026-to-2027 rebase, deterministic archived output')

@@ -4,6 +4,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [**Public Sector & Debt Tracker — BCB**](public_sector/README.md): histórico oficial, primário/juros/nominal, DBGG/DLSP, vintages, testes e gatilho próprio de Estatísticas Fiscais.
+
 - [**Atualização integrada a cada RTN**](fiscal_refresh/README.md): dois trackers Excel, histórico de vintages, testes, cobertura de fontes e publicação conjunta.
 
 - [**Federal Revenue Monitor**](federal_revenue/README.md): Receita Federal, chart pack de divulgação e nowcast; especificação inicial, automação pendente.

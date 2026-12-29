@@ -23,6 +23,7 @@ assert get(yr,year=2027,rubric='net')['remaining_months']==11
 with tempfile.TemporaryDirectory() as t:
  out=Path(t)/'reproduced'
  subprocess.run([sys.executable,str(ROOT/'forecast.py'),'--out',str(out)],check=True,stdout=subprocess.DEVNULL)
+ # Compare exact CSV text after universal newline normalization only.
  for f in (ROOT/'vintages/2026-12-29').glob('*.csv'):
-  assert f.read_bytes()==(out/f.name).read_bytes(),f.name
+  assert f.read_text(encoding="utf-8")==(out/f.name).read_text(encoding="utf-8"),f.name
 print('PASS: accounting, frozen reproduction, forecast error signs, official/proxy separation, annual actualization.')

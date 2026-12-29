@@ -1,0 +1,26 @@
+{
+  "month": "2026-10",
+  "asof": "2026-12-29",
+  "sha256": "8e6c4ea6f7a2095a1ac8c4d2af7988f2a1c7d40d052ace080bca0a0e1488ffb6",
+  "coverage": {
+    "4649": "2026-10",
+    "4639": "2026-10",
+    "4642": "2026-10",
+    "4643": "2026-10",
+    "4644": "2026-10",
+    "4645": "2026-10",
+    "4616": "2026-10",
+    "4583": "2026-10",
+    "4478": "2026-10",
+    "13761": "2026-10",
+    "4382": "2026-11",
+    "4513": "2026-10",
+    "13762": "2026-10"
+  },
+  "validation": "PASS",
+  "raw_unit": "R$ million; ratios percentage points",
+  "source": "BCB SGS",
+  "house_forecasts": "UNCHANGED",
+  "forecast_baselines": "Frozen, not promoted",
+  "debt_bridge": "DLSP stock-flow residual; DBGG gross stock change and denominator only"
+}

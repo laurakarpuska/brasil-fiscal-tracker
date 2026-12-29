@@ -1,0 +1,67 @@
+name: Fiscal trackers — BCB release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bcb-fiscal-monitor.yml'
+      - 'public_sector/*.py'
+      - 'public_sector/requirements.txt'
+      - 'public_sector/frozen_forecasts.csv'
+  schedule:
+    # Brasília: checks at 11:45, 13:15, 16:15 and 19:15 on weekdays.
+    - cron: '45 14 * * 1-5'
+    - cron: '15 16,19,22 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: annual-revenue-rtn-release
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install validation dependencies
+        run: python -m pip install -r public_sector/requirements.txt
+      - name: Reproduce frozen official BCB release
+        run: python -m unittest discover -s public_sector -p 'test_*.py'
+      - name: Check official SGS independently of RTN
+        run: python public_sector/refresh.py
+      - name: Identify whether structural BCB inputs changed
+        id: structural
+        run: |
+          python public_sector/sync_structural.py --check | tee /tmp/bcb-structural.log
+          echo "changed=$(grep '^STRUCTURAL_CHANGED=' /tmp/bcb-structural.log | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+      - name: Install LibreOffice only when structural worksheet needs recalculation
+        if: steps.structural.outputs.changed == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y libreoffice-calc
+      - name: Refresh structural official BCB cells and verify decomposition
+        if: steps.structural.outputs.changed == 'true'
+        run: python public_sector/sync_structural.py
+      - name: Publish validated BCB release
+        run: |
+          git add -- public_sector/Brazil_Public_Sector_Debt_Tracker.xlsx public_sector/state.json public_sector/releases/
+          git add -- fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx
+          if git diff --cached --quiet; then echo 'No new validated BCB data'; exit 0; fi
+          python -c "import json; assert json.load(open('public_sector/state.json'))['validation']=='PASS'"
+          MONTH=$(python -c "import json; print(json.load(open('public_sector/state.json'))['month'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh BCB public sector and structural fiscal data for $MONTH"
+          git push origin HEAD:main
+      - name: Release coverage
+        if: always()
+        run: |
+          if [ -f public_sector/state.json ]; then
+            printf '## Last validated BCB release\n\n```json\n' >> "$GITHUB_STEP_SUMMARY"
+            cat public_sector/state.json >> "$GITHUB_STEP_SUMMARY"
+            printf '\n```\n' >> "$GITHUB_STEP_SUMMARY"
+          fi

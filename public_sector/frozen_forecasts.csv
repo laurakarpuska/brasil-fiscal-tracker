@@ -1,0 +1,15 @@
+vintage,period,metric,forecast,unit,scope,status,source
+2026-11-24,2026-10,Consolidated primary,-0.4010,% GDP 12m,BCB consolidated,exploratory,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-24,2026-11,Consolidated primary,-0.3876,% GDP 12m,BCB consolidated,exploratory,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-24,2026-10,Consolidated nominal,-9.2923,% GDP 12m,BCB consolidated,exploratory,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-24,2026-11,Consolidated nominal,-9.3719,% GDP 12m,BCB consolidated,exploratory,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-24,2026-10,DLSP,69.4245,% GDP stock,BCB consolidated,exploratory FX adjustment,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-24,2026-10,DLSP,70.0968,% GDP stock,BCB consolidated,conditional zero adjustment,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-24,2026-11,DLSP,70.6171,% GDP stock,BCB consolidated,conditional zero adjustment,siga_short_term/data/runs/2026-11-24/README.md
+2026-11-18,2026-12,DBGG,82.5,% GDP stock,General government,archived IFI opening assumption,modelos_fiscais/reconciliation_scenarios.csv
+2026-11-18,2027-12,DBGG,88.6788186351,% GDP stock,General government,archived scenario including R$40bn pressure,modelos_fiscais/reconciliation_scenarios.csv
+2026-11-18,2027-12,DBGG,88.4035905398,% GDP stock,General government,conditional without R$40bn pressure,modelos_fiscais/reconciliation_scenarios.csv
+2026-11-18,2027-12,Consolidated primary,-0.7,% GDP 12m,BCB consolidated,archived conditional no pressure,primario_e_divida/data/inputs/assumptions.csv
+2026-12-29,2027-12,RTN house,-0.4,% GDP annual,Central government above line,main house reference not a consolidated forecast,siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/summary.csv
+2026-12-29,2026-12,RTN review,-0.4,% GDP annual,Central government above line,review branch calibration not main,fiscal_impulse/refresh/house_reconciliation/approved_calibration.csv
+2026-12-29,2027-12,RTN review,-0.5,% GDP annual,Central government above line,review branch calibration not main,fiscal_impulse/refresh/house_reconciliation/approved_calibration.csv
