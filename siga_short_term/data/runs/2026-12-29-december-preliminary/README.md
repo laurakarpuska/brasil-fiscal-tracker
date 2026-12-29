@@ -66,3 +66,14 @@ Download the CGU raw files from official paths below under their original names 
 - November RTN evaluation in data/releases/2026-12-29; Dec 27 fuel from user-supplied Santander note, not independently verified against Siga (public report returned 404).
 
 No official baseline change, no synthetic actuals.
+
+## Machine-readable outputs (29 December)
+
+- [december_rubrics.csv](december_rubrics.csv): 42 rows, individual taxes and spending categories, historical actual, cutoff observation when available, scenario, comparison/notes; totals and subtotals overlap components. Blank house forecasts are deliberately not imputed.
+- [revenue_bridge.csv](revenue_bridge.csv): CGU–RTN source-level contrasts through Dec 23, yoy change, and seasonal alternative.
+- [aggregate_forecast_bridge.csv](aggregate_forecast_bridge.csv): frozen annual split, implied December, revised scenario, primary contribution. Rounded Jan-Nov component sums differ from reported primary by R$0.053435bn; annual primary uses reported -47.04.
+- [observed_execution.csv](observed_execution.csv): separate reported cash and raw CGU partial bookings, with cutoff and scope. [annual_rubric_check.csv](annual_rubric_check.csv): compares conditional annual analytical proxies; different-scope RFB atypicals are flagged, no numeric revision implied.
+- [sensitivity.csv](sensitivity.csv) and [validation.csv](validation.csv): alternative assumptions, arithmetic check, and Dec25 pseudo-backtest (ordinary matched receipts -26.91bn error).
+- Run `python publish_tables.py` after downloading the frozen inputs above; this imports and runs [reproduce.py](reproduce.py) and emits the tables. [November blast](../../releases/2026-12-29/blast.md).
+
+The RFB report shows gross IRPJ/CSLL atypicals of R$22bn Jan-Nov at November prices, versus the annual model's IFI net atypical-tax proxy R$11bn; these are not a comparable difference and require classification reconciliation before revising structural inputs. No overwrite of the annual model.
