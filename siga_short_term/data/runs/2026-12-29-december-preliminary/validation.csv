@@ -1,0 +1,5 @@
+check,value_brl_bn,status
+revenue_component_sum,-2e-06,pass (rounding <1e-5)
+expense_component_sum,1e-06,pass (rounding <1e-5)
+Dec25 pseudo-backtest: selected ordinary receipt lines CGU bridge error,-26.91183,low confidence; not full-model backtest
+Jan-Nov reported primary less rounded revenue-minus-expenditure,-0.053435,rounding/vintage bridge; use reported primary for annual scenario
