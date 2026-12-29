@@ -9,8 +9,8 @@ on:
       - 'public_sector/requirements.txt'
       - 'public_sector/frozen_forecasts.csv'
   schedule:
-    # Brasília: checks at 11:45, 13:15, 16:15 and 19:15 on weekdays.
-    - cron: '45 14 * * 1-5'
+    # Brasília: checks at 08:45, 09:45, 11:45, 13:15, 16:15 and 19:15 on weekdays.
+    - cron: '45 11,12,14 * * 1-5'
     - cron: '15 16,19,22 * * 1-5'
 permissions:
   contents: write
