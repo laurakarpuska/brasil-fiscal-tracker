@@ -1,0 +1,21 @@
+item,period,amount_brl_bn,source,scope_or_note
+Dividend and JCP,2026 Jan-Nov,24.853182,CGU 2026 receipts,"All selected dividend/JCP records, signed current revenue, excluding intra-budget"
+Dividend and JCP,2026 Dec through 23,29.515245,CGU 2026 receipts,Observed; not an announced dividend or residual
+Dividend and JCP,2026 year through Dec 23,54.368427,CGU 2026 receipts,Historical 2025 CGU 50.087 vs RTN 49.797; check reversals
+Dividend and JCP direct Union lines,2026 year through Dec 23,54.005043,CGU 2026 receipts,Direct Union-only line selection
+Oil export duty,2026 Jan-Nov,19.41295,CGU 2026 receipts,"Export tax category, including minor non-oil receipts"
+Oil export duty,2026 Dec through 23,3.146425,CGU 2026 receipts,Export tax category
+Oil export duty,2026 year through Dec 23,22.558599,CGU 2026 receipts,Export tax category
+Pension action 00SJ,Dec snapshot modified 18,65.406196,CGU 202612 expense,Paid plus paid RAP
+GND1 personnel,Dec snapshot modified 18,38.426175,CGU 202612 expense,"Paid plus paid RAP, not full RTN scope"
+BPC 00IN + 00H5,Dec snapshot modified 18,6.163772,CGU 202612 expense,Paid plus paid RAP
+Bolsa Familia 8442,Dec snapshot modified 18,14.688971,CGU 202612 expense,Paid plus paid RAP
+Unemployment/bonus 00H4/00H3,Dec snapshot modified 18,3.183903,CGU 202612 expense,Selected actions only
+FPE/FPM 0044/0045,Dec snapshot modified 18,24.849277,CGU 202612 expense,Subset of revenue sharing only
+GND1+3+4,Dec snapshot modified 18,203.860122,CGU 202612 expense,"Includes sharing and intra-budget, not RTN primary"
+Selected fuel actions,Dec snapshot modified 18,12.198179,CGU 202612 expense,00YN/00YO/00YY; superseded in scenario by newer tracking
+Fuel subsidy,2026 Dec through 27,31.4,Santander as supplied by user,Dec paid increment; not independent Siga verification
+Fuel subsidy,2026 YTD through Dec 27,52.1,Santander as supplied by user,Paid
+Fuel subsidy,2026 allocation as of Dec 27,58.4,Santander as supplied by user,"Authorized, not paid"
+Extraordinary credit,2026 Jan-Nov,31.1,Santander as supplied by user,Paid
+Extraordinary credit minimal reported total,2026 year through Dec 27,62.5,Santander as supplied by user,Jan-Nov credits plus December fuel only; excludes any other Dec extraordinary spending
