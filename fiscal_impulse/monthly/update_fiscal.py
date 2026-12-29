@@ -5,9 +5,11 @@ Manual adjustments (Monthly J:M, AB:AH, AM and Methodology) are never overwritte
 Official data refreshed; exceptional items are classified manually, not extrapolated.
 """
 import argparse
+import tempfile
 import csv
 import io
 import json
+import math
 import re
 from collections import defaultdict
 from datetime import datetime
@@ -21,7 +23,7 @@ from openpyxl.utils.datetime import from_excel
 FILE = Path(__file__).with_name("Brasil_Impulso_Fiscal_12m.xlsx")
 CKAN = "https://www.tesourotransparente.gov.br/ckan/"
 DATASET = "ab56485b-9c40-4efb-8563-9ce3e1973c4b"
-RTN_RESOURCE = "527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6"
+from rtn_source import discover, download, read_table
 ANP = "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/"
 
 
@@ -30,53 +32,21 @@ def get(url):
         return response.read()
 
 
-def bcb(code, sign=1):
-    start = datetime.today().year - 1
+def bcb(code, sign=1, start=None):
+    start = start or datetime.today().year - 1
     url = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados?formato=json&dataInicial=01/01/{start}"
     return {datetime.strptime(r["data"], "%d/%m/%Y").strftime("%Y-%m"): sign * float(r["valor"])
             for r in json.loads(get(url)) if r.get("valor") not in ("", None)}
 
 
 def rtn(local=None):
+    """Local releases use the same strict table 1.2 parser as scheduled runs."""
     if local:
-        content = Path(local).read_bytes()
-    else:
-        try:
-            resource = json.loads(get(f"{CKAN}api/3/action/resource_show?id={RTN_RESOURCE}"))["result"]
-            content = get(resource["url"])
-        except Exception:
-            resources = json.loads(get(f"{CKAN}api/3/action/package_show?id={DATASET}"))["result"]["resources"]
-            resource = next(r for r in resources if r["id"] == RTN_RESOURCE)
-            content = get(resource["url"])
-    book = load_workbook(io.BytesIO(content), read_only=True, data_only=True)
-    rows = list(book["1.1"].values)
-    dates = rows[4]
-    revenue = next(r for r in rows if re.match(r"^3\.\s*RECEITA LÍQUIDA", str(r[0]), re.I))
-    extra = next(r for r in rows if re.match(r"^4\.3\.0?7\s+Créditos Extraordinários", str(r[0]), re.I))
-    detail_rows = {
-        "dividends": next(r for r in rows if re.match(r"^1\.4\.2\s+Dividendos", str(r[0]), re.I)),
-        "campaign": next(r for r in rows if re.match(r"^4\.3\.19\s+Financiamento", str(r[0]), re.I)),
-        "support": next(r for r in rows if re.match(r"^4\.3\.03\s+Apoio", str(r[0]), re.I))
-    }
-    details = {name: {date.strftime("%Y-%m"): value
-                       for date, value in zip(dates[1:], row[1:])
-                       if isinstance(date, datetime) and isinstance(value, (int, float))}
-               for name, row in detail_rows.items()}
-    net, ytd = {}, {}
-    total = None
-    for date, rev, expense in zip(dates[1:], revenue[1:], extra[1:]):
-        if not isinstance(date, datetime):
-            continue
-        key = date.strftime("%Y-%m")
-        if isinstance(rev, (int, float)):
-            net[key] = rev
-        if date.month == 1:
-            total = 0
-        total = total + expense if total is not None and isinstance(expense, (int, float)) else None
-        if total is not None:
-            ytd[key] = total
-    book.close()
-    return net, ytd, details
+        return read_table(local)
+    with tempfile.TemporaryDirectory() as temp:
+        path = Path(temp) / "official.xlsx"
+        download(path, discover())
+        return read_table(path)
 
 
 def brent():
@@ -98,71 +68,82 @@ def royalties(year):
     return result
 
 
-def update(path=FILE, local_rtn=None):
-    book = load_workbook(path)
-    sheet = book["Monthly"]
-    index = {sheet.cell(r, 2).value.strftime("%Y-%m"): r for r in range(9, sheet.max_row + 1)
-             if isinstance(sheet.cell(r, 2).value, datetime)}
-    # Refresh only the latest 24 months, and only published numeric observations.
-    current = max(k for k, r in index.items() if isinstance(sheet.cell(r, 3).value, (int, float)))
-    cutoff = f"{int(current[:4])-1}-01"
-    changes = 0
-
-    def put(column, series):
-        nonlocal changes
-        if not series:
-            raise ValueError("No observations returned")
-        count = 0
-        for key, value in series.items():
-            if key >= cutoff and key in index:
-                cell = sheet.cell(index[key], column)
-                if cell.value != value:
-                    cell.value = value
-                    changes += 1
-                    count += 1
-        print(f"Column {column}: latest {max(series)}, {count} changes")
-
-    def attempt(name, action):
+def fetch_ancillary(cutoff):
+    """Fetch sources once; missing publications are explicit, not zeros."""
+    series, warnings = {}, []
+    year = int(cutoff[:4])
+    def attempt(key, action):
         try:
-            action()
+            series[key] = {k: v for k,v in action().items() if k <= cutoff}
+            if not series[key]:
+                warnings.append(f"{key}: no observations through {cutoff}")
         except Exception as exc:
-            print(f"{name}: unavailable ({exc}); previous data kept.")
-
-    for column, code, sign in [(3, 4639, -1), (4, 4382, 1), (7, 7415, 1)]:
-        attempt(f"BCB {code}", lambda c=column, n=code, s=sign: put(c, bcb(n, s)))
-    def refresh_rtn():
-        net, extra, details = rtn(local_rtn)
-        put(5, net)
-        put(6, extra)
-        for column, name in [(36, "campaign"), (37, "support"), (42, "dividends")]:
-            put(column, details[name])
-    attempt("RTN", refresh_rtn)
-    attempt("Brent", lambda: put(8, brent()))
+            warnings.append(f"{key}: unavailable ({exc})")
+            series[key] = {}
+    for column, code, sign in [("C", 4639, -1), ("D", 4382, 1), ("G", 7415, 1)]:
+        attempt(column, lambda n=code,s=sign: bcb(n,s,year-1))
+    attempt("H",brent)
     oil = {}
-    for year in range(int(cutoff[:4])-1, datetime.today().year + 1):
-        attempt(f"ANP {year}", lambda y=year: oil.update({y: royalties(y)}))
-    # Cash month may occur in the following year. Combine adjacent files only
-    # when both downloaded; otherwise keep the previously entered value.
+    for y in range(year-2,year+1):
+        try: oil[y] = royalties(y)
+        except Exception as exc: warnings.append(f"ANP {y}: unavailable ({exc})")
     combined = defaultdict(float)
-    for year, series in oil.items():
-        for key, amount in series.items():
-            cash_year = int(key[:4])
-            if cash_year in oil and cash_year-1 in oil:
-                combined[key] += amount
-    if combined:
-        put(9, combined)
-
-    if changes:
-        book.calculation = CalcProperties(calcMode="auto", fullCalcOnLoad=True, forceFullCalc=True)
-        temp = path.with_name(path.stem + ".tmp.xlsx")
-        book.save(temp)
-        temp.replace(path)
-    print(f"{changes} cells changed. Open Excel to recalculate. Review Monthly J:M, AB:AH and AM for new exceptional items; Methodology records the assumptions. Blank inputs mean the full measure remains pending.")
+    for series_year, observations in oil.items():
+        for key,value in observations.items():
+            cash_year=int(key[:4])
+            if key<=cutoff and cash_year in oil and cash_year-1 in oil:
+                combined[key]+=value
+    series["I"]=dict(combined)
+    return series,warnings
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--rtn", help="Optional local official RTN XLSX if the download is unavailable")
-    parser.add_argument("--file", type=Path, default=FILE, help="Optional workbook path")
-    args = parser.parse_args()
-    update(args.file, args.rtn)
+def update(path=FILE, local_rtn=None, *, official=None, ancillary=None):
+    """Refresh only official source cells. Preserve assumptions, formulas and review inputs."""
+    official = official if official is not None else rtn(local_rtn)
+    cutoff = max(official)
+    ancillary,warnings = ancillary if ancillary is not None else fetch_ancillary(cutoff)
+    path=Path(path)
+    book=load_workbook(path)
+    sheet=book["Monthly"]
+    index={sheet.cell(r,2).value.strftime("%Y-%m"):r for r in range(9,sheet.max_row+1)
+           if isinstance(sheet.cell(r,2).value,datetime)}
+    if cutoff not in index:raise ValueError(f"RTN {cutoff} outside workbook horizon")
+    change=0
+    def put(col,key,value):
+        nonlocal change
+        if value is None or key not in index:return
+        cell=sheet[f"{col}{index[key]}"]
+        original=cell.value
+        if isinstance(original,(float,int)) and isinstance(value,(float,int)) and math.isclose(original,value,rel_tol=1e-14,abs_tol=1e-9):return
+        if original != value:
+            cell.value=value;change+=1
+    # RTN historical revisions: consider all published numeric values; no
+    # unidentified below-line adjustments or non-recurring classifications.
+    for key,row in official.items():
+        for col,value in row.items():put(col,key,value)
+    # Below-line, GDP and companion series come directly from their own sources.
+    # Never use RTN's above-line primary as a substitute for BCB 4639.
+    for col,observations in ancillary.items():
+        if col not in {"C","D","G","H","I"}:raise ValueError(f"Unexpected source column {col}")
+        for key,value in observations.items():
+            if key<=cutoff:put(col,key,value)
+    coverage={}
+    for col,name in [("C","bcb_primary"),("D","bcb_gdp"),("G","bndes"),("H","brent"),("I","royalties")]:
+        valid=[k for k,r in index.items() if k<=cutoff and isinstance(sheet[f"{col}{r}"].value,(int,float))]
+        coverage[name]=max(valid,default=None)
+    if change:
+        book.calculation=CalcProperties(calcMode="autoNoTable",fullCalcOnLoad=True,forceFullCalc=True,iterate=True,iterateCount=100,iterateDelta=0.001)
+        temp=path.with_name(path.stem+".tmp.xlsx")
+        book.save(temp);temp.replace(path)
+    print(f"RTN {cutoff}: {change} official source cells changed; classification still subject to review.")
+    for warning in warnings:print("REVIEW:",warning)
+    return {"changes":change,"source_coverage":coverage,"warnings":warnings}
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--rtn",type=Path,help="Optional local official RTN XLSX")
+    parser.add_argument("--file",type=Path,default=FILE)
+    args=parser.parse_args()
+    update(args.file,args.rtn)
+    print("Open/save in Excel to recalculate, or use fiscal_refresh/run.py for headless recalculation and validation.")

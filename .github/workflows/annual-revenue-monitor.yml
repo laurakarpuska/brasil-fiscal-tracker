@@ -1,36 +1,75 @@
-name: Annual revenue forecast — RTN release monitor
+name: Fiscal trackers — RTN release
 on:
   schedule:
-    - cron: '20 19 * * 1-5'
+    # Brasília: 12:30, 15:30 and 18:30 on business days; 15:30 weekends.
+    - cron: '30 15,18,21 * * 1-5'
+    - cron: '30 18 * * 0,6'
   workflow_dispatch:
+    inputs:
+      force:
+        description: Recalculate and validate even if the latest RTN is already synchronized
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
   group: annual-revenue-rtn-release
   cancel-in-progress: false
 jobs:
-  score-release:
+  refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install RTN workbook parser
-        run: python -m pip install openpyxl==3.1.5
-      - name: Test frozen forecast and error accounting
+      - name: Install portable Excel refresh dependencies
+        run: |
+          python -m pip install -r fiscal_refresh/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y libreoffice-calc
+      - name: Test frozen revenue forecast and accounting
         working-directory: siga_short_term/annual_revenue
         run: python test_model.py
-      - name: Check official RTN and archive new release
-        working-directory: siga_short_term/annual_revenue
-        run: python update_release.py
-      - name: Commit only new official release evaluations
+      - name: Test integrated expenditure and revenue model
+        working-directory: siga_short_term/annual_revenue/integrated
+        run: python test_model.py
+      - name: Test release discovery and publication gates
+        run: python -m unittest discover -s fiscal_refresh -p 'test_*.py'
+      - name: Refresh both trackers with one official RTN workbook
+        env:
+          FORCE_REFRESH: ${{ inputs.force }}
         run: |
-          if [ ! -d siga_short_term/annual_revenue/releases ]; then exit 0; fi
-          git add siga_short_term/annual_revenue/releases/
-          if git diff --cached --quiet; then exit 0; fi
+          if [ "$FORCE_REFRESH" = "true" ]; then
+            python fiscal_refresh/run.py --force
+          else
+            python fiscal_refresh/run.py
+          fi
+      - name: Publish only if all validations succeeded
+        run: |
+          git add -- fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx
+          git add -- siga_short_term/annual_revenue/integrated/presentation/Brasil_Fiscal_Forecast.xlsx
+          for dir in siga_short_term/annual_revenue/releases siga_short_term/annual_revenue/integrated/releases fiscal_refresh/sources; do
+            if [ -d "$dir" ]; then git add -- "$dir"; fi
+          done
+          git add -- fiscal_refresh/source_bcb_gdp.csv
+          if [ -f fiscal_refresh/state.json ]; then git add -- fiscal_refresh/state.json; fi
+          if git diff --cached --quiet; then echo "No new validated release"; exit 0; fi
+          python -c "import json; assert json.load(open('fiscal_refresh/state.json'))['validation']=='PASS'"
+          MONTH=$(python -c "import json; print(json.load(open('fiscal_refresh/state.json'))['rtn_month'])")
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Archive RTN revenue forecast evaluation"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git commit -m "Refresh fiscal forecast and structural impulse from RTN $MONTH"
+          # Never force or rebase generated results over a concurrent analyst edit.
+          # If main has advanced, the push fails and the next run regenerates.
+          git push origin HEAD:main
+      - name: Write release coverage summary
+        if: always()
+        run: |
+          if [ -f fiscal_refresh/state.json ]; then
+            printf '## Most recent validated fiscal refresh\n\n```json\n' >> "$GITHUB_STEP_SUMMARY"
+            cat fiscal_refresh/state.json >> "$GITHUB_STEP_SUMMARY"
+            printf '\n```\n' >> "$GITHUB_STEP_SUMMARY"
+          fi

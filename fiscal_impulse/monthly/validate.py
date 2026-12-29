@@ -1,14 +1,18 @@
 """Read-only checks for the monthly workbook. Recalculate/save in Excel first."""
+import argparse
 from pathlib import Path
 from math import isclose
 from openpyxl import load_workbook
 
-path = Path(__file__).with_name("Brasil_Impulso_Fiscal_12m.xlsx")
+parser=argparse.ArgumentParser()
+parser.add_argument("--file",type=Path,default=Path(__file__).with_name("Brasil_Impulso_Fiscal_12m.xlsx"))
+path=parser.parse_args().file
 values = load_workbook(path, data_only=True)
 formulas = load_workbook(path)
-assert formulas.sheetnames == [
+assert formulas.sheetnames[:6] == [
     "Dashboard", "Monthly", "Rolling 12m", "% of GDP", "Fiscal Impulse", "Methodology"
 ]
+assert "Annual Comparison" in formulas.sheetnames
 assert len(formulas["Dashboard"]._charts) == 3
 for sheet in values:
     errors = [cell.coordinate for row in sheet for cell in row if cell.data_type == "e"]

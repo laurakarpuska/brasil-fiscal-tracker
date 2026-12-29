@@ -1,0 +1,141 @@
+"""Refresh the checked-in Excel template with Python, preserving its layout.
+
+Usage: python refresh_wide.py payload.json benchmark_comparison.csv workbook.xlsx
+Recalculate the result with the shared fiscal_refresh/recalculate.py before use.
+"""
+import argparse
+import csv
+import json
+from datetime import datetime
+from pathlib import Path
+from copy import copy
+
+from openpyxl import load_workbook
+from openpyxl.utils import get_column_letter
+from openpyxl.workbook.properties import CalcProperties
+
+
+def read_csv(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def refresh(payload, benchmark, workbook):
+    data = json.loads(Path(payload).read_text())
+    cols, rows, prior = data["columns"], data["rows"], data["prior"]
+    cutoff = data["cutoff"]
+    label = datetime.strptime(cutoff, "%Y-%m").strftime("%b-%y")
+    asof = data["asof"]
+    bymonth = {r["month"]: i + 9 for i, r in enumerate(rows)}
+    last = bymonth[cutoff]
+    letters = {c["key"]: get_column_letter(i + 4) for i, c in enumerate(cols)}
+    w = load_workbook(workbook)
+    required = ["Dashboard","2026-27","Monthly","Rolling 12m","% of GDP",
+                "Calendar year","Forecast variance","Benchmarks","Source data",
+                "Prior forecast","Methodology"]
+    if w.sheetnames != required or len(rows) != 372 or len(prior) != 24:
+        raise ValueError("Workbook/schema/horizon changed; review template explicitly")
+    header = [c["label"].replace("\n", " ") for c in cols]
+    for n in required[1:-1]:
+        if [w[n].cell(8,i+4).value for i in range(len(cols))] != header:
+            raise ValueError("Rubric column mismatch in " + n)
+    for r in rows:
+        for c in cols:
+            if c["kind"] != "memo" and r["values"].get(c["key"]) is None:
+                raise ValueError(f"Missing {r['month']} {c['key']}")
+    def period(s, rn, r, status=None):
+        s.cell(rn,2).value = datetime.strptime(r["month"], "%Y-%m")
+        s.cell(rn,3).value = status or r["status"]
+    def values(s, rr):
+        for rn, r in enumerate(rr,9):
+            period(s,rn,r)
+            for j,c in enumerate(cols,4):
+                s.cell(rn,j).value = r["values"].get(c["key"])
+    def status_styles(s, end, get_status):
+        # Reuse the template's actual and forecast fills (not a restyle).
+        actual = [copy(s.cell(9,j)._style) for j in range(2,len(cols)+4)]
+        forecast = [copy(s.cell(end,j)._style) for j in range(2,len(cols)+4)]
+        for rn in range(9,end+1):
+            is_future=get_status(rn)
+            for j in range(2,len(cols)+4):
+                s.cell(rn,j)._style=(forecast if is_future else actual)[j-2]
+    values(w["Source data"],rows)
+    values(w["Prior forecast"],prior)
+    for name in ["Monthly","Rolling 12m","% of GDP"]:
+        for rn,r in enumerate(rows,9):
+            status = "Mixed / forecast" if name != "Monthly" and r["month"]>cutoff else r["status"]
+            period(w[name],rn,r,status)
+        status_styles(w[name],380,lambda rn:rn>last)
+    status_styles(w["Source data"],380,lambda rn:rn>last)
+    focused=[r for r in rows if r["month"]>="2026-01"]
+    for rn,r in enumerate(focused,9):
+        period(w["2026-27"],rn,r)
+    status_styles(w["2026-27"],32,lambda rn:focused[rn-9]["month"]>cutoff)
+    for rn,r in enumerate([r for r in rows if r["month"].endswith("-12")],9):
+        period(w["Calendar year"],rn,r,"Actual + forecast" if r["month"]>cutoff else "Actual")
+    status_styles(w["Calendar year"],39,lambda rn: w["Calendar year"].cell(rn,2).value.strftime("%Y-%m")>cutoff)
+    for rn,r in enumerate(prior,9):
+        status=("Actual revision" if r["status"]=="Actual" else
+                "Provisional → actual" if r["status"]=="Provisional" else "Actual vs forecast"
+                ) if r["month"]<=cutoff else "Forecast revision"
+        period(w["Forecast variance"],rn,r,status)
+    status_styles(w["Forecast variance"],32,lambda rn:prior[rn-9]["month"]>cutoff)
+    # Prior-vintage row shading describes the prior vintage, not the current cutoff.
+    status_styles(w["Prior forecast"],32,lambda rn:prior[rn-9]["status"]!="Actual")
+    benchmarks={(r["year"],r["block"],r["rubric"]):r for r in read_csv(benchmark)}
+    summary={r["year"]:r for r in read_csv(Path(benchmark).with_name("summary.csv"))}
+    def bval(y,c,which):
+        k=c["key"]
+        if which=="ifi" and k in ("primary","net","expense"):
+            z=summary[str(y)].get({"primary":"IFI_reported_primary","net":"IFI_net","expense":"IFI_spend"}[k])
+            if z not in ("",None):return float(z)*1000
+        if k=="primary":
+            n=benchmarks.get((str(y),"revenue","net"),{}).get(which)
+            e=benchmarks.get((str(y),"expenditure","total"),{}).get(which)
+            if n not in ("",None) and e not in ("",None):return (float(n)-float(e))*1000
+        if not c["model"]:return None
+        z=benchmarks.get((str(y),*c["model"]),{}).get(which)
+        return None if z in ("",None) else float(z)*1000
+    bs=w["Benchmarks"]
+    for y in (2026,2027):
+        rn=9+(y-2026)*5
+        for j,c in enumerate(cols,4):
+            bs.cell(rn+1,j).value=bval(y,c,"ifi")
+            bs.cell(rn+2,j).value=bval(y,c,"rpf")
+    # Update every date-sensitive pointer in the original dashboard.
+    ds=w["Dashboard"]
+    ds["B4"]=f"RTN release: {label} | Updated {asof} | R$ billion unless indicated"
+    ds["C6"]=label;ds["D6"]="12m "+label
+    keys=["primary","net","expense","gross","admin","rgps_rev","nonadmin","dividends","natural_resources",
+          "transfers","pension","personnel","other_mand","flow","disc"]
+    for rn,k in enumerate(keys,7):
+        cl=letters[k]
+        ds.cell(rn,3).value=f"=Monthly!{cl}{last}/1000"
+        ds.cell(rn,4).value=f"='Rolling 12m'!{cl}{last}/1000"
+    ds["D22"]=f"='% of GDP'!D{last}"
+    for y,j in [(2026,6),(2027,7)]:
+        ds.cell(6,j).value=str(y)+("E" if f"{y}-12">cutoff else "A")
+    for n in ["Monthly","Source data","2026-27"]:
+        w[n]["B5"]=f"R$ million, nominal. RTN actual through {label}; later fiscal months are working forecasts."
+    w["Prior forecast"]["B5"]=f"Frozen previous model vintage: {data.get('prior_vintage','see release manifest')}. Company-level dividend forecasts not allocated."
+    ms=w["Methodology"]
+    ms["C7"]=f"Tesouro Nacional RTN historical table 1.2, through {label}; {data['rtn_name']}."
+    ms["C8"]=f"Central government, above the line; R$ million. Jan-1997 to {label} actual. BCB below-line primary is not mixed in."
+    ms["C9"]=f"BCB SGS 4382 rolling nominal GDP actual through {data['gdp_cutoff']}. Later GDP levels use the documented allocation proxy, even when fiscal cash is already actual."
+    ms["C11"]=f"Working bottom-up model updated on {asof}; all fiscal months after {label} are conditional."
+    ms["C12"]=f"Previous frozen release: {data.get('prior_vintage','see manifest')}. GDP denominator held fixed for fiscal revision comparison."
+    ms["C18"]="Shared fiscal_refresh/run.py; the workflow checks sources, refreshes both workbooks and validates before a single commit."
+    for rn,k,text in [(25,"primary","primary"),(26,"net","net revenue"),(27,"expense","spending")]:
+        cl=letters[k]
+        ms.cell(rn,2).value=f"{label} {text}"
+        ms.cell(rn,3).value=f"='Source data'!{cl}{last}"
+        ms.cell(rn,4).value=f"=Monthly!{cl}{last}"
+    # House assumptions and all non-date formulas remain exactly as supplied.
+    w.calculation=CalcProperties(calcMode="autoNoTable",fullCalcOnLoad=True,forceFullCalc=True,iterate=True,iterateCount=100,iterateDelta=0.001)
+    w.save(workbook)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    for n in ("payload","benchmark","workbook"):p.add_argument(n,type=Path)
+    a=p.parse_args();refresh(a.payload,a.benchmark,a.workbook)

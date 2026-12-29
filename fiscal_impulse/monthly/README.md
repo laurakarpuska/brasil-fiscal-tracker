@@ -24,19 +24,11 @@ The picture and table are a dated snapshot, not a live dashboard. Open the workb
 
 ## Monthly routine
 
-From this directory:
+Use the [unified RTN refresh](../../fiscal_refresh/README.md) from the repository root. The scheduled routine pulls both trackers from the same official RTN, recalculates and validates their Excel formulas, preserves manual classifications, and publishes both workbooks together only after the checks pass.
 
-```bash
-python -m pip install -r requirements.txt
-python update_fiscal.py
-```
+To review inputs manually, enter verified exceptional items in **Monthly** (yellow inputs). Unknown values remain blank; enter zero only when verified. The latest complete window may lag the RTN because BCB and ancillary data are published separately. See the shared release state for coverage and unresolved classifications.
 
-1. Open the workbook in Excel to recalculate and check the latest complete month on **Dashboard**.
-2. Enter or revise exceptional items in **Monthly** (yellow inputs). Leave unknown inputs blank; enter zero only when verified.
-3. Save the workbook in Excel; optionally run `python validate.py` to check structure, reconciliation and coverage.
-4. Commit the updated workbook with the release date and a short explanation of any reclassification. Do not overwrite the historical Git versions.
-
-The updater downloads official data and keeps manual inputs, formulas and methodology intact. It reports unavailable sources rather than replacing previous values with blanks. For a manually downloaded Treasury historical workbook, use `python update_fiscal.py --rtn path/to/seriehistorica.xlsx`. No scheduled update is enabled; classification of non-recurring items still requires review.
+For a stand-alone local check: `python validate.py --file /path/to/recalculated.xlsx`. The stand-alone updater remains available, but use the integrated refresh for production publication.
 
 ## Workbook structure
 
@@ -48,6 +40,7 @@ The updater downloads official data and keeps manual inputs, formulas and method
 | % of GDP | Observed, structural and demand-equivalent balances |
 | Fiscal Impulse | Changes relative to 12 months earlier, in GDP percentage points |
 | Methodology | Definitions, source links, anchors, assumptions and reconciliation |
+| Annual Comparison | Reviewed annual scenario decomposition (not mechanically refitted) |
 
 ## Two measures, one monthly dataset
 

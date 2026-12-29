@@ -14,9 +14,9 @@ def fetch(url):
  req=urllib.request.Request(url,headers={'User-Agent':'BrazilFiscalTracker/1.0'})
  with urllib.request.urlopen(req,timeout=90) as f:return f.read()
 def main():
- p=argparse.ArgumentParser();p.add_argument('--xlsx',type=Path,help='Optional official local workbook (testing/manual fallback)');p.add_argument('--asof',default=datetime.now(timezone.utc).date().isoformat());args=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--xlsx',type=Path,help='Optional official local workbook (testing/manual fallback)');p.add_argument('--asof',default=datetime.now(timezone.utc).date().isoformat());p.add_argument('--release-root',type=Path);p.add_argument('--source');p.add_argument('--modified');args=p.parse_args()
  if args.xlsx:
-  raw=args.xlsx.read_bytes();source=str(args.xlsx);modified=None
+  raw=args.xlsx.read_bytes();source=args.source or args.xlsx.name;modified=args.modified
  else:
   cat=json.loads(fetch(CATALOG))['result']
   res=next(x for x in cat['resources'] if 'Série Histórica - Mensal' in x['name'])
@@ -26,7 +26,7 @@ def main():
   file=Path(tmp)/'official.xlsx';file.write_bytes(raw);rows=read_rtn(file)
  last=rows[-1]['month']
  if last<='2026-10':print('Detailed RTN not yet updated:',last);return
- releases=ROOT/'releases';releases.mkdir(exist_ok=True)
+ releases=args.release_root or ROOT/'releases';releases.mkdir(parents=True,exist_ok=True)
  if any(x.name.endswith(sha[:12]) for x in releases.iterdir()):print('Already archived:',last);return
  plan=load_hist(ROOT/'vintages/2026-12-29/monthly_plan.csv')
  actual={r['month']:r for r in rows}

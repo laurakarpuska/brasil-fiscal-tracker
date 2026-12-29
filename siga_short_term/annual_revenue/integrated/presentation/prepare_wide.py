@@ -1,5 +1,5 @@
 """Prepare a readable historical RTN-wide presentation; no mutation of source data.
-Usage: prepare_wide.py RTN.xlsx structural_reference.xlsx bcb_gdp_12m.csv
+Usage: prepare_wide.py RTN.xlsx gdp_allocation.csv bcb_gdp_12m.csv
        latest_monthly_plan.csv frozen_monthly_plan.csv output.json
 All amounts in R$ million, with source reconciliation and GDP basis explicit.
 """
@@ -77,6 +77,13 @@ def actual_rows(rtn):
             if re.fullmatch(r'\d+(?:\.\d+)*',code):
                 if code in mp:raise ValueError('Duplicate RTN code '+code)
                 mp[code]=x
+    new_tax_codes={}
+    for code,x in mp.items():
+        label=str(x[0]).lower()
+        if re.match(r'^1\.1\.\d+\s+(?:contribuição sobre bens e serviços|cbs)(?:\s|$)',label):
+            new_tax_codes['cbs']=code
+        if re.match(r'^1\.1\.\d+\s+(?:imposto seletivo|is)(?:\s|$)',label):
+            new_tax_codes['selective']=code
     def v(c,j):
         x=mp[c][j]
         if isinstance(x,(int,float)):return float(x)
@@ -86,6 +93,9 @@ def actual_rows(rtn):
         if not isinstance(t,datetime) or t.year<1997:continue
         if not v('1',j):continue
         d={c['key']:v(c['code'],j) if c['code'] else 0. for c in COL}
+        for k,code in new_tax_codes.items():d[k]=v(code,j)
+        if t>=datetime(2027,2,1) and len(new_tax_codes)!=2:
+            raise ValueError("2027 CBS/IS not separately identified; revise wide RTN mapping")
         # Published subtotal differences are kept as explicit source residuals,
         # not merged into later classifications. Early 4.4 totals have no split.
         d['admin_rec']=reconcile(d,['import','ipi','irpf','irpj','irrf_labor','irrf_capital','irrf_external','irrf_other','iof','cofins','pis','csll','cpmf','cide','other_rfb','cbs','selective'],'admin')
@@ -119,11 +129,27 @@ def main():
     observed=dict(actual_rows(args.rtn));current=collect_model(args.current);old=collect_model(args.frozen)
     old_status={r['month']:('Actual' if r['status']=='RTN_actual' else 'Provisional' if r['status'].startswith('PRELIMINARY') else 'Forecast') for r in csvrows(args.frozen) if r['block']=='balance' and r['rubric']=='primary'}
     cutoff=max(observed);gdp={x['period']:float(x['value_brl_mn']) for x in csvrows(args.gdp)}
-    w=openpyxl.load_workbook(args.reference,read_only=True,data_only=True)
-    alloc={str(r[2]):1000*float(r[4]) for r in w['Monthly projection'].values if len(r)>4 and r[1] in ('2026E Own','2027E Own')}
-    w.close()
+    gdp_cutoff=max(gdp)
+    if args.reference.suffix.lower()=='.csv':
+        alloc={x['period']:float(x['value_brl_mn']) for x in csvrows(args.reference)}
+    else:
+        w=openpyxl.load_workbook(args.reference,read_only=True,data_only=True)
+        alloc={str(r[2]):1000*float(r[4]) for r in w['Monthly projection'].values if len(r)>4 and r[1] in ('2026E Own','2027E Own')}
+        w.close()
+    assert len(alloc)==24 and all(v>0 for v in alloc.values())
+    # Keep the approved annual nominal GDP denominator in sync with the
+    # forecast vintage, retaining only the seasonality of the allocation file.
+    drivers=args.current.parent/'revenue_drivers.json'
+    if drivers.exists():
+        approved=json.loads(drivers.read_text())
+        for year in ('2026','2027'):
+            keys=[k for k in alloc if k.startswith(year)]
+            factor=1000*float(approved['gdp_'+year])/sum(alloc[k] for k in keys)
+            for k in keys:alloc[k]*=factor
     for m in sorted(current):
-        if m>cutoff:
+        # RTN may be published before BCB nominal GDP. Use the existing
+        # documented projection path only for missing GDP; label that cutoff.
+        if m not in gdp:
             if m=='2026-12':gdp[m]=sum(v for k,v in alloc.items() if k.startswith('2026'))
             elif m.startswith('2027'):
                 mo=int(m[-2:]);gdp[m]=sum(v for k,v in alloc.items() if (k.startswith('2027') and int(k[-2:])<=mo) or (k.startswith('2026') and int(k[-2:])>mo))
@@ -145,12 +171,12 @@ def main():
             prior.append(dict(month=m,status=old_status.get(m,'Forecast'),values=r))
     assert len(out)==31*12,(len(out),out[0]['month'],out[-1]['month'])
     assert '2026-11'<=cutoff<='2027-12'
-    if cutoff<'2026-12':assert abs(gdp['2026-12']-13667100)<0.1
-    if cutoff<'2027-12':assert abs(gdp['2027-12']-14533400)<.1
+    if gdp_cutoff<'2026-12':assert abs(gdp['2026-12']-sum(v for k,v in alloc.items() if k.startswith('2026')))<0.1
+    if gdp_cutoff<'2027-12':assert abs(gdp['2027-12']-sum(v for k,v in alloc.items() if k.startswith('2027')))<.1
     # No official source gaps are suppressed. Keep full precision.
     manifest=args.current.parent/'manifest.json'
     release=json.loads(manifest.read_text()) if manifest.exists() else {}
-    data=dict(columns=COL,rows=out,prior=prior,cutoff=cutoff,gdp_allocation=alloc,
+    data=dict(columns=COL,rows=out,prior=prior,cutoff=cutoff,gdp_cutoff=gdp_cutoff,gdp_allocation=alloc,
               asof=release.get('asof','2026-12-29'),rtn_name=args.rtn.name,
               template='Brasil_Impulso_Fiscal_12m.xlsx',source=f'RTN Table 1.2 {cutoff}; BCB SGS 4382; integrated model {release.get("asof","2026-12-29")}')
     args.out.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))

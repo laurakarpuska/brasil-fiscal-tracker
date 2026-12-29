@@ -15,31 +15,9 @@ columns and must not be added.
 
 ## Build after each RTN release
 
-1. Run the integrated `monitor.py --xlsx <official RTN.xlsx> --asof <YYYY-MM-DD>`
-   and preserve the resulting release. Keep the previous monthly plan frozen.
-2. Refresh the BCB SGS 4382 rolling nominal GDP CSV (columns `period`,
-   `value_brl_mn`), and the documented monthly GDP allocations in the structural
-   workbook's Monthly projection sheet if assumptions change.
-3. Run:
+Use the [shared RTN refresh](../../../../fiscal_refresh/README.md) at the repository root. The portable Python refresh preserves this workbook's layout and formulas, updates the complete monthly series and frozen prior vintage, recalculates its formula caches, and validates every line of its rolling, annual and GDP views. The original Node build script remains a template construction tool rather than a scheduled dependency.
 
-   ```sh
-   python presentation/prepare_wide.py \
-     <official-RTN.xlsx> <Brasil_Impulso_Fiscal_12m.xlsx> \
-     <source_bcb_gdp.csv> <new-release/monthly_plan.csv> \
-     <frozen-prior/monthly_plan.csv> <wide-data.json>
-   node presentation/build_wide.mjs <wide-data.json> \
-     <new-release/benchmark_comparison.csv> <Brasil_Fiscal_Forecast.xlsx>
-   ```
-
-   Python requires openpyxl (reading only). Node requires @oai/artifact-tool to
-   author the workbook. The benchmark file's sibling summary.csv supplies IFI
-   headline values. The current view covers 1997–2027; extend the model horizon
-   and GDP allocations together when adding another forecast year.
-
-4. Check the Methodology reconciliation controls, compare all forecast revisions
-   and review unallocated or coverage residuals before interpreting the results.
-   Do not force the working bottom-up estimate to equal the approved house
-   forecast. Do not combine above-the-line RTN with below-the-line BCB balances.
+Future GDP follows the approved annual GDP assumptions in the release snapshot and documented allocation shares; observed SGS 4382 values replace the proxy. The forecast horizon is 1997–2027: extend the layout and model before adding another forecast year. Review unallocated or coverage residuals and preserve the distinction between the working bottom-up estimate, approved house call and below-the-line BCB balance.
 
 The November 2026 release was ingested using official RTN table 1.2 from
 `serie_historica_nov26.xlsx` (SHA-256

@@ -4,6 +4,8 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
+- [**Atualização integrada a cada RTN**](fiscal_refresh/README.md): dois trackers Excel, histórico de vintages, testes, cobertura de fontes e publicação conjunta.
+
 - [**Federal Revenue Monitor**](federal_revenue/README.md): Receita Federal, chart pack de divulgação e nowcast; especificação inicial, automação pendente.
 
 - [**Brazil Fiscal Impulse Monitor**](fiscal_impulse/README.md): tracker mensal em Excel, Python de atualização, decomposição do esforço estrutural e suporte à demanda; pesquisa histórica preservada.
