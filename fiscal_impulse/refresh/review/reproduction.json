@@ -1,0 +1,60 @@
+{
+  "gate_exit_code": 2,
+  "status": "PASS",
+  "checks": [
+    {
+      "file": "review_results.json",
+      "first_sha256": "e31b1ec6960fd5c398227aed94c1bfcca3537870a4e594b086343e54f6434ff3",
+      "repeat_sha256": "e31b1ec6960fd5c398227aed94c1bfcca3537870a4e594b086343e54f6434ff3",
+      "status": "PASS"
+    },
+    {
+      "file": "fiscal_audit_results.json",
+      "first_sha256": "99b5cdfed6b60a8a3e6ddf4ff8780b6d0adb3a06bb5bec09b087279626cd7000",
+      "repeat_sha256": "99b5cdfed6b60a8a3e6ddf4ff8780b6d0adb3a06bb5bec09b087279626cd7000",
+      "status": "PASS"
+    },
+    {
+      "file": "annual_regression.csv",
+      "first_sha256": "d3817931789a61a9a4e7ae88594f44a47e9e3def4e61f194e1d1a76ec6b60fc2",
+      "repeat_sha256": "d3817931789a61a9a4e7ae88594f44a47e9e3def4e61f194e1d1a76ec6b60fc2",
+      "status": "PASS"
+    },
+    {
+      "file": "monthly_scenarios.csv",
+      "first_sha256": "2a195f8691d30bd6e00ffe852790a85b279c8832034a4456f93fe4cce31efa79",
+      "repeat_sha256": "2a195f8691d30bd6e00ffe852790a85b279c8832034a4456f93fe4cce31efa79",
+      "status": "PASS"
+    },
+    {
+      "file": "conditional_rolling.csv",
+      "first_sha256": "91150415aac9ab7744a4f0c45ef4378374dbdc0e797cc5d390ef2057fa87f339",
+      "repeat_sha256": "91150415aac9ab7744a4f0c45ef4378374dbdc0e797cc5d390ef2057fa87f339",
+      "status": "PASS"
+    },
+    {
+      "file": "source_manifest.json",
+      "first_sha256": "c608b73755d81a63a2663964ee36b90809f13d154dd05e2c29b27c638a4e6f34",
+      "repeat_sha256": "c608b73755d81a63a2663964ee36b90809f13d154dd05e2c29b27c638a4e6f34",
+      "status": "PASS"
+    },
+    {
+      "file": "treasury_debt.csv",
+      "first_sha256": "0a72c7142c21293e7ff670f55b45d2f42a08d2618cc60a8c192dbc0c39a6a589",
+      "repeat_sha256": "0a72c7142c21293e7ff670f55b45d2f42a08d2618cc60a8c192dbc0c39a6a589",
+      "status": "PASS"
+    },
+    {
+      "file": "revisions.csv",
+      "first_sha256": "2114d4b9e9ec48cf5db8be05dea0410f1625c64a02cb7b29f9a67f8d7aad48fc",
+      "repeat_sha256": "2114d4b9e9ec48cf5db8be05dea0410f1625c64a02cb7b29f9a67f8d7aad48fc",
+      "status": "PASS"
+    },
+    {
+      "file": "new_observations.csv",
+      "first_sha256": "44379c72927fa806b412b2970f0469bc1bc143247aca317205b7611b339db0a5",
+      "repeat_sha256": "44379c72927fa806b412b2970f0469bc1bc143247aca317205b7611b339db0a5",
+      "status": "PASS"
+    }
+  ]
+}

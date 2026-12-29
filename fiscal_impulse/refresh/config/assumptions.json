@@ -1,0 +1,332 @@
+{
+  "as_of": "2026-12-29",
+  "baseline_commit": "605072511e1265dfe134cbd8177a2139894e32bc",
+  "workbook_sha256": "49f0f2bb9244165c181755008d46570275ec63d51c1fed3b20aae4cf45651083",
+  "beta": 0.46,
+  "credit_reference": 0.009675012691627302,
+  "revenue_elasticity": 1,
+  "oil_elasticity": 1,
+  "scenarios": {
+    "2026E Own": {
+      "gdp": 13667.1,
+      "rev": 2636.1,
+      "expense": 2677.101,
+      "primary": -41.001,
+      "export": 22.4,
+      "atyp": 11,
+      "install": 6.5,
+      "relief": -3.4,
+      "cancel": 13.6,
+      "divdev": -15.072685656838154,
+      "deposits": 0,
+      "balances": 0,
+      "concessions": 0,
+      "other_rev": 0,
+      "extra": 55.2,
+      "election": 4.9615,
+      "aid": 0.2663,
+      "other_exp": 0,
+      "cal": 0,
+      "div": 32.2,
+      "claimcash": 12.8,
+      "other_fin": 0,
+      "credit": 226.06469,
+      "cash_bridge": 0,
+      "gap": 0.35,
+      "price": 89,
+      "ref": 80.788,
+      "roy": 9.398780426329333,
+      "reclass": 0
+    },
+    "2027E Own": {
+      "gdp": 14533.4,
+      "rev": 2785.533,
+      "expense": 2858.2,
+      "primary": -72.667,
+      "export": 9,
+      "atyp": 0,
+      "install": 0,
+      "relief": 0,
+      "cancel": 0,
+      "divdev": 0,
+      "deposits": 0,
+      "balances": 0,
+      "concessions": 0,
+      "other_rev": 0,
+      "extra": 21,
+      "election": 0,
+      "aid": 0,
+      "other_exp": 0,
+      "cal": 8.54,
+      "div": 45.8,
+      "claimcash": 0,
+      "other_fin": 0,
+      "credit": 226.06469,
+      "cash_bridge": 0,
+      "gap": -0.19166666666666662,
+      "price": 63,
+      "ref": 84.416,
+      "roy": 6.653069290547729,
+      "reclass": 34
+    },
+    "2026E Treasury": {
+      "gdp": 13628,
+      "rev": 2605,
+      "expense": 2682,
+      "primary": -77,
+      "export": 22.4,
+      "atyp": 11,
+      "install": 6.5,
+      "relief": -3.4,
+      "cancel": 13.6,
+      "divdev": 4.527314343161847,
+      "deposits": 0,
+      "balances": 0,
+      "concessions": 0,
+      "other_rev": 0,
+      "extra": 76.4068,
+      "election": 4.9615,
+      "aid": 0.2663,
+      "other_exp": 0,
+      "cal": 0,
+      "div": 55.3986,
+      "claimcash": 12.8,
+      "other_fin": 0,
+      "credit": 226.06469,
+      "cash_bridge": 0,
+      "gap": 0.35,
+      "price": 92.3,
+      "ref": 80.788,
+      "roy": 9.747274532024688,
+      "reclass": 0
+    },
+    "2027E Treasury": {
+      "gdp": 14650,
+      "rev": 2826,
+      "expense": 2817,
+      "primary": 8,
+      "export": 3,
+      "atyp": 0,
+      "install": 0,
+      "relief": 0,
+      "cancel": 0,
+      "divdev": 0,
+      "deposits": 0,
+      "balances": 0,
+      "concessions": 0,
+      "other_rev": 0,
+      "extra": 0,
+      "election": 0,
+      "aid": 0,
+      "other_exp": 0,
+      "cal": 8.54,
+      "div": 33,
+      "claimcash": 0,
+      "other_fin": 0,
+      "credit": 226.06469,
+      "cash_bridge": 0,
+      "gap": 0.99411797841168,
+      "price": 95.23,
+      "ref": 85.076,
+      "roy": 10.05669505617239,
+      "reclass": 34
+    }
+  },
+  "metadata": {
+    "gdp": {
+      "unit": "BRL bn",
+      "source": "Own house assumptions / RPF Tables 18\u201319",
+      "as_of": "2026-12-29"
+    },
+    "rev": {
+      "unit": "BRL bn",
+      "source": "Frozen scenario / RPF Tables 19\u201324",
+      "as_of": "2026-12-29"
+    },
+    "expense": {
+      "unit": "BRL bn",
+      "source": "Frozen scenario / RPF Tables 21\u201324",
+      "as_of": "2026-12-29"
+    },
+    "primary": {
+      "unit": "BRL bn",
+      "source": "House forecast / RPF Table 23",
+      "as_of": "2026-12-29"
+    },
+    "cycle": {
+      "unit": "BRL bn",
+      "source": "Derived",
+      "as_of": "2026-12-29"
+    },
+    "oil": {
+      "unit": "BRL bn",
+      "source": "Derived",
+      "as_of": "2026-12-29"
+    },
+    "export": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119 p29; GECEX extension",
+      "as_of": "2026-12-29"
+    },
+    "atyp": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119 p29, not additive to RFB",
+      "as_of": "2026-12-29"
+    },
+    "install": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119 p29",
+      "as_of": "2026-12-29"
+    },
+    "relief": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119 p29",
+      "as_of": "2026-12-29"
+    },
+    "cancel": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119 p29",
+      "as_of": "2026-12-29"
+    },
+    "divdev": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119; announced Petrobras direct Union stake",
+      "as_of": "2026-12-29"
+    },
+    "deposits": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "balances": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "concessions": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "other_rev": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "extra": {
+      "unit": "BRL bn",
+      "source": "IFI RAF119 p44; Treasury RARDP/RPF; zero STN carryover unconfirmed",
+      "as_of": "2026-12-29"
+    },
+    "election": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "aid": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "other_exp": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "cal": {
+      "unit": "BRL bn",
+      "source": "Court payment calendar estimate",
+      "as_of": "2026-12-29"
+    },
+    "div": {
+      "unit": "BRL bn",
+      "source": "IFI proxy; RARDP/RPF; CGU pending reconciliation",
+      "as_of": "2026-12-29"
+    },
+    "claimcash": {
+      "unit": "BRL bn",
+      "source": "Prior RTN cash classification (R$12.8bn)",
+      "as_of": "2026-12-29"
+    },
+    "other_fin": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "credit": {
+      "unit": "BRL bn",
+      "source": "Existing tracker conditional flat nominal 2027",
+      "as_of": "2026-12-29"
+    },
+    "cash_bridge": {
+      "unit": "BRL bn",
+      "source": "Forecast cash accounting basis, not observed",
+      "as_of": "2026-12-29"
+    },
+    "gap": {
+      "unit": "percent",
+      "source": "House gap path; STN inferred relative growth",
+      "as_of": "2026-12-29"
+    },
+    "price": {
+      "unit": "USD/bbl",
+      "source": "House Brent / RPF",
+      "as_of": "2026-12-29"
+    },
+    "ref": {
+      "unit": "USD/bbl",
+      "source": "Average prior five years",
+      "as_of": "2026-12-29"
+    },
+    "roy": {
+      "unit": "BRL bn",
+      "source": "Selected ANP royalties calibration (not total government participation)",
+      "as_of": "2026-12-29"
+    },
+    "reclass": {
+      "unit": "BRL bn",
+      "source": "RPF IPI compensation",
+      "as_of": "2026-12-29"
+    },
+    "bridge": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "struct": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    },
+    "demand": {
+      "unit": "BRL bn",
+      "source": "Existing annual scenario: unallocated zero or dated adjustment",
+      "as_of": "2026-12-29"
+    }
+  },
+  "macro": {
+    "own_real_growth_2026": 1.5,
+    "own_real_growth_2027": 0.6,
+    "own_selic_2027": 13.75,
+    "own_selic_end_2028": 12.25,
+    "conditional_real_effective_debt_cost": 6,
+    "conditional_midterm_real_growth": 1.5,
+    "conditional_consolidated_primary_pct_gdp": -0.4,
+    "illustrative_debt_pct_gdp": 90
+  },
+  "timing": {
+    "own_2027_extra": {
+      "01": 21
+    },
+    "own_2027_export": {
+      "01": 3,
+      "02": 3,
+      "03": 3
+    },
+    "treasury_2027_export": {
+      "01": 3
+    },
+    "calendar": "Conditional structural calendar normalization allocated to November and December equally; not actual payments",
+    "other": "Use 2025 corresponding recurring revenue/expense, GDP increment, dividend, credit and royalty seasonal profiles. Quarterly output gap conditional; no monthly source for annual Brent, use flat price assumption."
+  }
+}

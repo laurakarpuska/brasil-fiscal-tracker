@@ -103,10 +103,12 @@ def update(path=FILE, local_rtn=None):
     sheet = book["Monthly"]
     index = {sheet.cell(r, 2).value.strftime("%Y-%m"): r for r in range(9, sheet.max_row + 1)
              if isinstance(sheet.cell(r, 2).value, datetime)}
+    # Legacy updater; use ../refresh for source vintages, coverage gates and conditional output.
     # Refresh only the latest 24 months, and only published numeric observations.
     current = max(k for k, r in index.items() if isinstance(sheet.cell(r, 3).value, (int, float)))
     cutoff = f"{int(current[:4])-1}-01"
     changes = 0
+    failures = []
 
     def put(column, series):
         nonlocal changes
@@ -126,7 +128,8 @@ def update(path=FILE, local_rtn=None):
         try:
             action()
         except Exception as exc:
-            print(f"{name}: unavailable ({exc}); previous data kept.")
+            failures.append(f"{name}: {exc}")
+            print(f"{name}: unavailable ({exc}); no workbook will be saved.")
 
     for column, code, sign in [(3, 4639, -1), (4, 4382, 1), (7, 7415, 1)]:
         attempt(f"BCB {code}", lambda c=column, n=code, s=sign: put(c, bcb(n, s)))
@@ -152,6 +155,8 @@ def update(path=FILE, local_rtn=None):
     if combined:
         put(9, combined)
 
+    if failures:
+        raise RuntimeError('Refresh blocked; original workbook unchanged: ' + '; '.join(failures))
     if changes:
         book.calculation = CalcProperties(calcMode="auto", fullCalcOnLoad=True, forceFullCalc=True)
         temp = path.with_name(path.stem + ".tmp.xlsx")

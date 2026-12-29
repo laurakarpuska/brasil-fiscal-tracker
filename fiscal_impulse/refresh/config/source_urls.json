@@ -1,0 +1,13 @@
+{
+  "rtn_meta.json": "https://www.tesourotransparente.gov.br/ckan/api/3/action/resource_show?id=527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6",
+  "bcb_primary.json": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4639/dados?formato=json",
+  "bcb_gdp.json": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json",
+  "bcb_credit.json": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7415/dados?formato=json",
+  "eia_brent.html": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+  "anp_2026.csv": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2026.csv/@@download/file",
+  "anp_2025.csv": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2025.csv/@@download/file",
+  "bndes_monthly.csv": "https://dadosabertos.bndes.gov.br/dataset/102e89ec-836a-4ae0-acc7-74ac2a804c1c/resource/179950b8-b504-4cc7-b0db-9c9eed99e9ba/download/desembolsos-mensais.csv",
+  "rpf.pdf": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf",
+  "ifi.pdf": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf",
+  "rfb.pdf": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-nov-2026.pdf"
+}

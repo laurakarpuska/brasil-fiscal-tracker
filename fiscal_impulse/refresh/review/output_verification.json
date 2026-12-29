@@ -1,0 +1,812 @@
+[
+  {
+    "test": "Excel scenario 32/0",
+    "status": "PASS",
+    "expected": -0.3694019153241668,
+    "observed": -0.3694019153241668
+  },
+  {
+    "test": "Annual linked 32/0",
+    "status": "PASS",
+    "expected": -0.3694019153241668,
+    "observed": -0.36940191532416683
+  },
+  {
+    "test": "Excel scenario 32/1",
+    "status": "PASS",
+    "expected": 0.23675572435413356,
+    "observed": 0.23675572435413333
+  },
+  {
+    "test": "Annual linked 32/1",
+    "status": "PASS",
+    "expected": 0.23675572435413356,
+    "observed": 0.2367557243541333
+  },
+  {
+    "test": "Excel scenario 32/2",
+    "status": "PASS",
+    "expected": -0.11474837471976479,
+    "observed": -0.11474837471976485
+  },
+  {
+    "test": "Annual linked 32/2",
+    "status": "PASS",
+    "expected": -0.11474837471976479,
+    "observed": -0.11474837471976487
+  },
+  {
+    "test": "Excel scenario 32/3",
+    "status": "PASS",
+    "expected": -0.22296995109785533,
+    "observed": -0.2229699510978554
+  },
+  {
+    "test": "Annual linked 32/3",
+    "status": "PASS",
+    "expected": -0.22296995109785533,
+    "observed": -0.22296995109785536
+  },
+  {
+    "test": "Excel scenario 51/0",
+    "status": "PASS",
+    "expected": -0.07285567640117763,
+    "observed": -0.07285567640117718
+  },
+  {
+    "test": "Annual linked 51/0",
+    "status": "PASS",
+    "expected": -0.07285567640117763,
+    "observed": -0.0728556764011774
+  },
+  {
+    "test": "Excel scenario 51/1",
+    "status": "PASS",
+    "expected": 0.015235984527368407,
+    "observed": 0.015235984527367963
+  },
+  {
+    "test": "Annual linked 51/1",
+    "status": "PASS",
+    "expected": 0.015235984527368407,
+    "observed": 0.01523598452736804
+  },
+  {
+    "test": "Excel scenario 51/2",
+    "status": "PASS",
+    "expected": 0.36747669024412866,
+    "observed": 0.36747669024412866
+  },
+  {
+    "test": "Annual linked 51/2",
+    "status": "PASS",
+    "expected": 0.36747669024412866,
+    "observed": 0.36747669024412843
+  },
+  {
+    "test": "Excel scenario 51/3",
+    "status": "PASS",
+    "expected": -0.8283221505624586,
+    "observed": -0.8283221505624583
+  },
+  {
+    "test": "Annual linked 51/3",
+    "status": "PASS",
+    "expected": -0.8283221505624586,
+    "observed": -0.8283221505624584
+  },
+  {
+    "test": "Excel scenario 13/0",
+    "status": "PASS",
+    "expected": -0.15786807298689676,
+    "observed": -0.15786807298689676
+  },
+  {
+    "test": "Annual linked 13/0",
+    "status": "PASS",
+    "expected": -0.15786807298689676,
+    "observed": -0.15786807298689673
+  },
+  {
+    "test": "Excel scenario 13/1",
+    "status": "PASS",
+    "expected": 0.20000219505235178,
+    "observed": 0.20000219505235156
+  },
+  {
+    "test": "Annual linked 13/1",
+    "status": "PASS",
+    "expected": 0.20000219505235178,
+    "observed": 0.2000021950523515
+  },
+  {
+    "test": "Excel scenario 13/2",
+    "status": "PASS",
+    "expected": 0.10714733016642386,
+    "observed": 0.10714733016642386
+  },
+  {
+    "test": "Annual linked 13/2",
+    "status": "PASS",
+    "expected": 0.10714733016642386,
+    "observed": 0.10714733016642386
+  },
+  {
+    "test": "Excel scenario 13/3",
+    "status": "PASS",
+    "expected": -0.6196207166333921,
+    "observed": -0.6196207166333921
+  },
+  {
+    "test": "Annual linked 13/3",
+    "status": "PASS",
+    "expected": -0.6196207166333921,
+    "observed": -0.6196207166333922
+  },
+  {
+    "test": "Excel scenario 12/0",
+    "status": "PASS",
+    "expected": -0.29999780494764794,
+    "observed": -0.29999780494764794
+  },
+  {
+    "test": "Annual linked 12/0",
+    "status": "PASS",
+    "expected": -0.29999780494764794,
+    "observed": -0.29999780494764794
+  },
+  {
+    "test": "Excel scenario 12/1",
+    "status": "PASS",
+    "expected": -0.4999999999999997,
+    "observed": -0.4999999999999995
+  },
+  {
+    "test": "Annual linked 12/1",
+    "status": "PASS",
+    "expected": -0.4999999999999997,
+    "observed": -0.4999999999999995
+  },
+  {
+    "test": "Excel scenario 12/2",
+    "status": "PASS",
+    "expected": -0.5650132081009686,
+    "observed": -0.5650132081009686
+  },
+  {
+    "test": "Annual linked 12/2",
+    "status": "PASS",
+    "expected": -0.5650132081009686,
+    "observed": -0.5650132081009686
+  },
+  {
+    "test": "Excel scenario 12/3",
+    "status": "PASS",
+    "expected": 0.05460750853242357,
+    "observed": 0.05460750853242362
+  },
+  {
+    "test": "Annual linked 12/3",
+    "status": "PASS",
+    "expected": 0.05460750853242357,
+    "observed": 0.05460750853242362
+  },
+  {
+    "test": "Excel scenario 31/0",
+    "status": "PASS",
+    "expected": -0.18764127812093223,
+    "observed": -0.18764127812093223
+  },
+  {
+    "test": "Annual linked 31/0",
+    "status": "PASS",
+    "expected": -0.18764127812093223,
+    "observed": -0.18764127812093223
+  },
+  {
+    "test": "Excel scenario 31/1",
+    "status": "PASS",
+    "expected": -0.4243970024750658,
+    "observed": -0.42439700247506557
+  },
+  {
+    "test": "Annual linked 31/1",
+    "status": "PASS",
+    "expected": -0.4243970024750658,
+    "observed": -0.42439700247506557
+  },
+  {
+    "test": "Excel scenario 31/2",
+    "status": "PASS",
+    "expected": -0.4422948187253342,
+    "observed": -0.44229481872533416
+  },
+  {
+    "test": "Annual linked 31/2",
+    "status": "PASS",
+    "expected": -0.4422948187253342,
+    "observed": -0.44229481872533416
+  },
+  {
+    "test": "Excel scenario 31/3",
+    "status": "PASS",
+    "expected": -0.21932486762747888,
+    "observed": -0.21932486762747877
+  },
+  {
+    "test": "Annual linked 31/3",
+    "status": "PASS",
+    "expected": -0.21932486762747888,
+    "observed": -0.21932486762747877
+  },
+  {
+    "test": "Excel scenario 50/0",
+    "status": "PASS",
+    "expected": -1.0185764049311405,
+    "observed": -1.0185764049311408
+  },
+  {
+    "test": "Annual linked 50/0",
+    "status": "PASS",
+    "expected": -1.0185764049311405,
+    "observed": -1.0185764049311408
+  },
+  {
+    "test": "Excel scenario 50/1",
+    "status": "PASS",
+    "expected": -1.033812389458509,
+    "observed": -1.0338123894585087
+  },
+  {
+    "test": "Annual linked 50/1",
+    "status": "PASS",
+    "expected": -1.033812389458509,
+    "observed": -1.0338123894585087
+  },
+  {
+    "test": "Excel scenario 50/2",
+    "status": "PASS",
+    "expected": -1.4589087715764468,
+    "observed": -1.4589087715764466
+  },
+  {
+    "test": "Annual linked 50/2",
+    "status": "PASS",
+    "expected": -1.4589087715764468,
+    "observed": -1.4589087715764466
+  },
+  {
+    "test": "Excel scenario 50/3",
+    "status": "PASS",
+    "expected": -0.6305866210139882,
+    "observed": -0.6305866210139883
+  },
+  {
+    "test": "Annual linked 50/3",
+    "status": "PASS",
+    "expected": -0.6305866210139882,
+    "observed": -0.6305866210139883
+  },
+  {
+    "test": "Debt chart data 6/3",
+    "status": "PASS",
+    "expected": 78.2,
+    "observed": 78.2
+  },
+  {
+    "test": "Debt chart data 6/4",
+    "status": "PASS",
+    "expected": 78.2,
+    "observed": 78.2
+  },
+  {
+    "test": "Debt chart data 6/5",
+    "status": "PASS",
+    "expected": null,
+    "observed": null
+  },
+  {
+    "test": "Debt chart data 7/3",
+    "status": "PASS",
+    "expected": 83.8,
+    "observed": 83.8
+  },
+  {
+    "test": "Debt chart data 7/4",
+    "status": "PASS",
+    "expected": 83.8,
+    "observed": 83.8
+  },
+  {
+    "test": "Debt chart data 7/5",
+    "status": "PASS",
+    "expected": 83.8,
+    "observed": 83.8
+  },
+  {
+    "test": "Debt chart data 8/3",
+    "status": "PASS",
+    "expected": 88.1,
+    "observed": 88.1
+  },
+  {
+    "test": "Debt chart data 8/4",
+    "status": "PASS",
+    "expected": 88.0,
+    "observed": 88
+  },
+  {
+    "test": "Debt chart data 8/5",
+    "status": "PASS",
+    "expected": 88.69821073558649,
+    "observed": 88.69821073558649
+  },
+  {
+    "test": "Debt chart data 9/3",
+    "status": "PASS",
+    "expected": 90.1,
+    "observed": 90.1
+  },
+  {
+    "test": "Debt chart data 9/4",
+    "status": "PASS",
+    "expected": 90.3,
+    "observed": 90.3
+  },
+  {
+    "test": "Debt chart data 9/5",
+    "status": "PASS",
+    "expected": 93.03064372386373,
+    "observed": 93.03064372386373
+  },
+  {
+    "test": "Debt chart data 10/3",
+    "status": "PASS",
+    "expected": 91.6,
+    "observed": 91.6
+  },
+  {
+    "test": "Debt chart data 10/4",
+    "status": "PASS",
+    "expected": 92.5,
+    "observed": 92.5
+  },
+  {
+    "test": "Debt chart data 10/5",
+    "status": "PASS",
+    "expected": 97.55515502196609,
+    "observed": 97.55515502196609
+  },
+  {
+    "test": "Debt chart data 11/3",
+    "status": "PASS",
+    "expected": 92.0,
+    "observed": 92
+  },
+  {
+    "test": "Debt chart data 11/4",
+    "status": "PASS",
+    "expected": 94.0,
+    "observed": 94
+  },
+  {
+    "test": "Debt chart data 11/5",
+    "status": "PASS",
+    "expected": 102.28026041702864,
+    "observed": 102.28026041702864
+  },
+  {
+    "test": "Debt chart data 12/3",
+    "status": "PASS",
+    "expected": 92.1,
+    "observed": 92.1
+  },
+  {
+    "test": "Debt chart data 12/4",
+    "status": "PASS",
+    "expected": 95.6,
+    "observed": 95.6
+  },
+  {
+    "test": "Debt chart data 12/5",
+    "status": "PASS",
+    "expected": 107.21485324339939,
+    "observed": 107.21485324339939
+  },
+  {
+    "test": "Debt chart data 13/3",
+    "status": "PASS",
+    "expected": 91.5,
+    "observed": 91.5
+  },
+  {
+    "test": "Debt chart data 13/4",
+    "status": "PASS",
+    "expected": 96.4,
+    "observed": 96.4
+  },
+  {
+    "test": "Debt chart data 13/5",
+    "status": "PASS",
+    "expected": 112.36822112118558,
+    "observed": 112.36822112118558
+  },
+  {
+    "test": "Debt chart data 14/3",
+    "status": "PASS",
+    "expected": 90.7,
+    "observed": 90.7
+  },
+  {
+    "test": "Debt chart data 14/4",
+    "status": "PASS",
+    "expected": 96.6,
+    "observed": 96.6
+  },
+  {
+    "test": "Debt chart data 14/5",
+    "status": "PASS",
+    "expected": 117.7500634369032,
+    "observed": 117.7500634369032
+  },
+  {
+    "test": "Debt chart data 15/3",
+    "status": "PASS",
+    "expected": 89.8,
+    "observed": 89.8
+  },
+  {
+    "test": "Debt chart data 15/4",
+    "status": "PASS",
+    "expected": 96.5,
+    "observed": 96.5
+  },
+  {
+    "test": "Debt chart data 15/5",
+    "status": "PASS",
+    "expected": 123.37050959913046,
+    "observed": 123.37050959913046
+  },
+  {
+    "test": "Debt chart data 16/3",
+    "status": "PASS",
+    "expected": 88.8,
+    "observed": 88.8
+  },
+  {
+    "test": "Debt chart data 16/4",
+    "status": "PASS",
+    "expected": 96.2,
+    "observed": 96.2
+  },
+  {
+    "test": "Debt chart data 16/5",
+    "status": "PASS",
+    "expected": 129.24013810352542,
+    "observed": 129.24013810352542
+  },
+  {
+    "test": "Debt chart data 17/3",
+    "status": "PASS",
+    "expected": 88.0,
+    "observed": 88
+  },
+  {
+    "test": "Debt chart data 17/4",
+    "status": "PASS",
+    "expected": 96.0,
+    "observed": 96
+  },
+  {
+    "test": "Debt chart data 17/5",
+    "status": "PASS",
+    "expected": 135.36999644309063,
+    "observed": 135.36999644309063
+  },
+  {
+    "test": "operational formula errors",
+    "status": "PASS",
+    "expected": 0,
+    "observed": 0
+  },
+  {
+    "test": "chart pack formula errors",
+    "status": "PASS",
+    "expected": 0,
+    "observed": 0
+  },
+  {
+    "test": "Original sheet Dashboard",
+    "status": "PASS",
+    "expected": "Dashboard",
+    "observed": "Dashboard"
+  },
+  {
+    "test": "Original sheet Annual Comparison",
+    "status": "PASS",
+    "expected": "Annual Comparison",
+    "observed": "Annual Comparison"
+  },
+  {
+    "test": "Original sheet Monthly",
+    "status": "PASS",
+    "expected": "Monthly",
+    "observed": "Monthly"
+  },
+  {
+    "test": "Original sheet Methodology",
+    "status": "PASS",
+    "expected": "Methodology",
+    "observed": "Methodology"
+  },
+  {
+    "test": "November BCB balance not filled",
+    "status": "PASS",
+    "expected": null,
+    "observed": null
+  },
+  {
+    "test": "Native charts",
+    "status": "PASS",
+    "expected": 12,
+    "observed": 13
+  },
+  {
+    "test": "Chart native linked series 01 Rolling impulse",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'01 Rolling impulse'!$C$6:$C$39"
+  },
+  {
+    "test": "Chart native linked series 01 Rolling impulse",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'01 Rolling impulse'!$D$6:$D$39"
+  },
+  {
+    "test": "Chart native linked series 01 Rolling impulse",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'01 Rolling impulse'!$E$6:$E$39"
+  },
+  {
+    "test": "Chart native linked series 02 Balances",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'02 Balances'!$C$6:$C$39"
+  },
+  {
+    "test": "Chart native linked series 02 Balances",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'02 Balances'!$D$6:$D$39"
+  },
+  {
+    "test": "Chart native linked series 02 Balances",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'02 Balances'!$E$6:$E$39"
+  },
+  {
+    "test": "Chart native linked series 03 Annual impulse",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'03 Annual impulse'!$C$6:$C$10"
+  },
+  {
+    "test": "Chart native linked series 03 Annual impulse",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'03 Annual impulse'!$D$6:$D$10"
+  },
+  {
+    "test": "Chart native linked series 03 Annual impulse",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'03 Annual impulse'!$E$6:$E$10"
+  },
+  {
+    "test": "Chart native linked series 04a Structural contributions",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'04a Structural contributions'!$C$6:$C$23"
+  },
+  {
+    "test": "Chart native linked series 04a Structural contributions",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'04a Structural contributions'!$D$6:$D$23"
+  },
+  {
+    "test": "Chart native linked series 05a Demand contributions",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'05a Demand contributions'!$C$6:$C$13"
+  },
+  {
+    "test": "Chart native linked series 05a Demand contributions",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'05a Demand contributions'!$D$6:$D$13"
+  },
+  {
+    "test": "Chart native linked series 06 Stabilizing primary",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'06 Stabilizing primary'!$C$6:$C$16"
+  },
+  {
+    "test": "Chart native linked series 06 Stabilizing primary",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'06 Stabilizing primary'!$D$6:$D$16"
+  },
+  {
+    "test": "Chart native linked series 07 Debt trajectory",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'07 Debt trajectory'!$C$6:$C$17"
+  },
+  {
+    "test": "Chart native linked series 07 Debt trajectory",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'07 Debt trajectory'!$D$6:$D$17"
+  },
+  {
+    "test": "Chart native linked series 07 Debt trajectory",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'07 Debt trajectory'!$E$6:$E$17"
+  },
+  {
+    "test": "Chart native linked series 08 Spending",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'08 Spending'!$C$6:$C$17"
+  },
+  {
+    "test": "Chart native linked series 08 Spending",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'08 Spending'!$D$6:$D$17"
+  },
+  {
+    "test": "Chart native linked series 08 Spending",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'08 Spending'!$E$6:$E$17"
+  },
+  {
+    "test": "Chart native linked series 09 Discretionary space",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'09 Discretionary space'!$C$6:$C$16"
+  },
+  {
+    "test": "Chart native linked series 09 Discretionary space",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'09 Discretionary space'!$D$6:$D$16"
+  },
+  {
+    "test": "Chart native linked series 10 Funding",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'10 Funding'!$C$6:$C$10"
+  },
+  {
+    "test": "Chart native linked series 11 Maturities",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'11 Maturities'!$C$6:$C$17"
+  },
+  {
+    "test": "Chart native linked series 12 Debt composition",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'12 Debt composition'!$C$6:$C$7"
+  },
+  {
+    "test": "Chart native linked series 12 Debt composition",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'12 Debt composition'!$D$6:$D$7"
+  },
+  {
+    "test": "Chart native linked series Conditional 12m",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'Conditional 12m'!$C$6:$C$29"
+  },
+  {
+    "test": "Chart native linked series Conditional 12m",
+    "status": "PASS",
+    "expected": "cell range",
+    "observed": "'Conditional 12m'!$D$6:$D$29"
+  },
+  {
+    "test": "HTML review gate",
+    "status": "PASS",
+    "expected": "BLOCKED",
+    "observed": "BLOCKED"
+  },
+  {
+    "test": "HTML debt value 2025",
+    "status": "PASS",
+    "expected": 78.2,
+    "observed": "78.2"
+  },
+  {
+    "test": "HTML debt value 2026",
+    "status": "PASS",
+    "expected": 83.8,
+    "observed": "83.8"
+  },
+  {
+    "test": "HTML debt value 2027",
+    "status": "PASS",
+    "expected": 88.1,
+    "observed": "88.1"
+  },
+  {
+    "test": "HTML debt value 2028",
+    "status": "PASS",
+    "expected": 90.1,
+    "observed": "90.1"
+  },
+  {
+    "test": "HTML debt value 2029",
+    "status": "PASS",
+    "expected": 91.6,
+    "observed": "91.6"
+  },
+  {
+    "test": "HTML debt value 2030",
+    "status": "PASS",
+    "expected": 92.0,
+    "observed": "92.0"
+  },
+  {
+    "test": "HTML debt value 2031",
+    "status": "PASS",
+    "expected": 92.1,
+    "observed": "92.1"
+  },
+  {
+    "test": "HTML debt value 2032",
+    "status": "PASS",
+    "expected": 91.5,
+    "observed": "91.5"
+  },
+  {
+    "test": "HTML debt value 2033",
+    "status": "PASS",
+    "expected": 90.7,
+    "observed": "90.7"
+  },
+  {
+    "test": "HTML debt value 2034",
+    "status": "PASS",
+    "expected": 89.8,
+    "observed": "89.8"
+  },
+  {
+    "test": "HTML debt value 2035",
+    "status": "PASS",
+    "expected": 88.8,
+    "observed": "88.8"
+  },
+  {
+    "test": "HTML debt value 2036",
+    "status": "PASS",
+    "expected": 88.0,
+    "observed": "88.0"
+  },
+  {
+    "test": "Workbook beta change and restore",
+    "status": "PASS",
+    "expected": "PASS",
+    "observed": "PASS"
+  }
+]

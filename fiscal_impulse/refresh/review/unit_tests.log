@@ -1,0 +1,15 @@
+test_accounting_mismatch_detectable (__main__.RefreshTests.test_accounting_mismatch_detectable) ... ok
+test_driver_change (__main__.RefreshTests.test_driver_change) ... ok
+test_duplicate_source_rejected (__main__.RefreshTests.test_duplicate_source_rejected) ... ok
+test_empty_source_rejected (__main__.RefreshTests.test_empty_source_rejected) ... ok
+test_invalid_weights (__main__.RefreshTests.test_invalid_weights) ... ok
+test_missing_source_is_error (__main__.RefreshTests.test_missing_source_is_error) ... ok
+test_revised_history_detectable (__main__.RefreshTests.test_revised_history_detectable) ... ok
+test_seasonality_and_exact_total (__main__.RefreshTests.test_seasonality_and_exact_total) ... ok
+test_sign (__main__.RefreshTests.test_sign) ... ok
+test_zero_denominator_rejected (__main__.RefreshTests.test_zero_denominator_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.008s
+
+OK

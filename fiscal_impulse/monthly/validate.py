@@ -6,8 +6,8 @@ from openpyxl import load_workbook
 path = Path(__file__).with_name("Brasil_Impulso_Fiscal_12m.xlsx")
 values = load_workbook(path, data_only=True)
 formulas = load_workbook(path)
-assert formulas.sheetnames == [
-    "Dashboard", "Monthly", "Rolling 12m", "% of GDP", "Fiscal Impulse", "Methodology"
+assert formulas.sheetnames[:7] == [
+    "Dashboard", "Monthly", "Rolling 12m", "% of GDP", "Fiscal Impulse", "Methodology", "Annual Comparison"
 ]
 assert len(formulas["Dashboard"]._charts) == 3
 for sheet in values:
