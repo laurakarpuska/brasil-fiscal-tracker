@@ -1,0 +1,1410 @@
+{
+  "tables": [
+    {
+      "id": "method",
+      "title": "How the structural balance and the fiscal impulse differ",
+      "unit": "Treatment by measure",
+      "source": "Fiscal tracker methodology",
+      "columns": [
+        "Adjustment",
+        "Structural primary balance",
+        "Fiscal impulse to domestic demand"
+      ],
+      "rows": [
+        [
+          "Economic cycle",
+          "Adjusted",
+          "Adjusted"
+        ],
+        [
+          "Oil price cycle",
+          "Adjusted",
+          "Adjusted"
+        ],
+        [
+          "Temporary taxes",
+          "Removed",
+          "Retained"
+        ],
+        [
+          "Temporary expenditure",
+          "Removed",
+          "Retained"
+        ],
+        [
+          "Payment calendar",
+          "Normalized",
+          "Cash payment date"
+        ],
+        [
+          "Dividends",
+          "Extraordinary component removed",
+          "All dividends removed"
+        ],
+        [
+          "Other identified financial transactions",
+          "Removed if non-recurring",
+          "Removed"
+        ],
+        [
+          "BNDES credit",
+          "Excluded",
+          "46% of the change in disbursements relative to GDP"
+        ]
+      ],
+      "totals": []
+    },
+    {
+      "id": "bridge",
+      "title": "What drives the change in the structural primary balance?",
+      "unit": "2027 versus 2026, pp of GDP. Positive values improve the balance.",
+      "source": "November RTN, calibrated forecast and our calculations. IPI compensation deducted from both sides.",
+      "columns": [
+        "Contribution to the change in the structural primary balance",
+        "pp of GDP"
+      ],
+      "rows": [
+        [
+          "Social security contributions",
+          0.06864706620948804
+        ],
+        [
+          "Corporate income taxes (IRPJ and CSLL), gross",
+          -0.17189552246594658
+        ],
+        [
+          "Personal income tax and withholding taxes",
+          -0.005609816942666462
+        ],
+        [
+          "Consumption taxes and financial transactions tax (IOF)",
+          -0.008229326080699123
+        ],
+        [
+          "Net revenues from natural resources",
+          -0.18290017372006992
+        ],
+        [
+          "Other net revenues and transfers, including the IPI adjustment",
+          -0.1981920488508589
+        ],
+        [
+          "Economic cycle, oil prices and temporary revenues",
+          0.48013967171849115
+        ],
+        [
+          "Adjusted net revenues",
+          -0.01804015013226179
+        ],
+        [
+          "Pension benefits",
+          -0.10575620169504252
+        ],
+        [
+          "Federal payroll",
+          0.05073349463813673
+        ],
+        [
+          "Means-tested benefits (BPC)",
+          -0.04267759079960888
+        ],
+        [
+          "Federal education fund transfers (Fundeb)",
+          -0.0
+        ],
+        [
+          "Bolsa Família",
+          -0.042288717378179304
+        ],
+        [
+          "Health and education, selected mandatory and discretionary programs",
+          0.023443975915213442
+        ],
+        [
+          "Other expenditure, including temporary items and the IPI adjustment",
+          0.514724863188172
+        ],
+        [
+          "Removal of temporary expenditure and payment calendar adjustment",
+          -0.5086212719232551
+        ],
+        [
+          "Adjusted expenditure",
+          -0.11044144805456364
+        ],
+        [
+          "Change in the structural primary balance",
+          -0.12848159818682542
+        ]
+      ],
+      "totals": [
+        7,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "t1",
+      "title": "Table 1. From the primary balance to the structural fiscal impulse",
+      "unit": "Central government. Levels in % of GDP unless noted. Contributions in pp of GDP. Positive impulses indicate easing.",
+      "source": "Treasury, BCB, SPE, IFI, Receita Federal and our estimates.",
+      "columns": [
+        "Item",
+        "2024A",
+        "2025A",
+        "2026E Own",
+        "2027E Own",
+        "2026E STN",
+        "2027E STN"
+      ],
+      "rows": [
+        [
+          "Nominal GDP (R$bn)",
+          11779.2506,
+          12817.533,
+          13667.1,
+          14533.4,
+          13628.0,
+          14650.0
+        ],
+        [
+          "Net primary revenues (% of GDP)",
+          18.352505396483973,
+          18.19816107695208,
+          18.998785242403006,
+          18.717347545588375,
+          19.115057235104196,
+          19.2901023890785
+        ],
+        [
+          "Primary expenditure (% of GDP)",
+          18.716906265420118,
+          18.67948856002537,
+          19.39878524474102,
+          19.21734754590845,
+          19.680070443205167,
+          19.22866894197952
+        ],
+        [
+          "Accounting and rounding (% of GDP)¹",
+          -0.020719810982151338,
+          0.023461605138750535,
+          0.0,
+          0.0,
+          0.0,
+          -0.006825938566552901
+        ],
+        [
+          "Headline primary balance (% of GDP)",
+          -0.3851206799182963,
+          -0.4578658779345448,
+          -0.4000000023380158,
+          -0.5000000003200735,
+          -0.5650132081009669,
+          0.05460750853242357
+        ],
+        [
+          "Headline fiscal impulse",
+          null,
+          0.07274519801624851,
+          -0.057865875596529004,
+          0.09999999798205772,
+          0.10714733016642208,
+          -0.6196207166333905
+        ],
+        [
+          "Economic cycle",
+          null,
+          -0.056312899271316476,
+          0.025891254803275886,
+          -0.10202555314526823,
+          0.026095988800699042,
+          0.12173483968041168
+        ],
+        [
+          "Oil price cycle",
+          null,
+          -0.011521115516566373,
+          0.010842112890466788,
+          -0.021070363996268278,
+          0.013916294990874316,
+          -0.0020303806713291607
+        ],
+        [
+          "Temporary oil export tax",
+          null,
+          0.0,
+          0.16505768597581053,
+          -0.10313136453691804,
+          0.16436747872028176,
+          -0.14388966302062306
+        ],
+        [
+          "Other atypical taxes",
+          null,
+          -0.15190282618236486,
+          0.05707981287381009,
+          -0.08048525290661515,
+          0.0573107325530476,
+          -0.08071617258585266
+        ],
+        [
+          "Special tax installments",
+          null,
+          0.0,
+          0.047559467626636216,
+          -0.047559467626636216,
+          0.04769592016436748,
+          -0.04769592016436748
+        ],
+        [
+          "Temporary fuel tax relief",
+          null,
+          0.0,
+          -0.02487725998931741,
+          0.02487725998931741,
+          -0.024948635162899913,
+          0.024948635162899913
+        ],
+        [
+          "Canceled precatórios",
+          null,
+          0.0,
+          0.09950903995726965,
+          -0.09950903995726965,
+          0.09979454065159965,
+          -0.09979454065159965
+        ],
+        [
+          "Dividend deviation from recurring reference",
+          null,
+          -0.19059888553070203,
+          -0.005600320674161982,
+          -0.051235889538832985,
+          -0.023615529679080628,
+          -0.03322068053391434
+        ],
+        [
+          "Judicial deposits",
+          null,
+          -0.05313763793657676,
+          -0.02496580270165874,
+          0.0,
+          -0.02496580270165874,
+          0.0
+        ],
+        [
+          "Unclaimed balances",
+          null,
+          -0.0713118371044759,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          "Concessions",
+          null,
+          -0.08365688348588808,
+          -0.05616525426538789,
+          0.0,
+          -0.05616525426538789,
+          0.0
+        ],
+        [
+          "Other temporary revenue",
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          "Extraordinary expenditure",
+          null,
+          0.168339265428406,
+          -0.435248699190611,
+          0.41160727750173565,
+          -0.5110223463679489,
+          0.5606604050484297
+        ],
+        [
+          "Election expenditure",
+          null,
+          0.04206274634703842,
+          -0.036304321273935215,
+          0.036304321273935215,
+          -0.03640666275315527,
+          0.03640666275315527
+        ],
+        [
+          "Financial aid to states",
+          null,
+          -0.029022606579075325,
+          0.04177612821478194,
+          0.0019484748044574195,
+          0.04177053785927458,
+          0.0019540651599647785
+        ],
+        [
+          "Other temporary spending",
+          null,
+          -0.0012849621912055503,
+          0.004277032303798239,
+          -0.0,
+          0.004277032303798239,
+          -0.0
+        ],
+        [
+          "Precatórios calendar normalization",
+          null,
+          -0.2738119859679359,
+          0.0,
+          0.05876119834312686,
+          0.0,
+          0.05829351535836177
+        ],
+        [
+          "Structural primary balance (% of GDP)",
+          -1.196457623419514,
+          -0.5570431934450987,
+          -0.3680081943993474,
+          -0.4964897925861686,
+          -0.44229481872533294,
+          -0.21932486762747858
+        ],
+        [
+          "Structural fiscal impulse",
+          null,
+          -0.6394144299744152,
+          -0.18903499904575127,
+          0.1284815981868212,
+          -0.11474837471976573,
+          -0.22296995109785436
+        ]
+      ],
+      "totals": [
+        4,
+        5,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "t2",
+      "title": "Table 2. Measuring the fiscal impulse to domestic demand",
+      "unit": "Central government and BNDES. Levels in % of GDP unless noted. Contributions in pp of GDP. Positive impulses indicate easing.",
+      "source": "As in Table 1, BNDES and Barboza and Vasconcelos (2019). ¹ As in Table 1.",
+      "columns": [
+        "Item",
+        "2024A",
+        "2025A",
+        "2026E Own",
+        "2027E Own",
+        "2026E STN",
+        "2027E STN"
+      ],
+      "rows": [
+        [
+          "Nominal GDP (R$bn)",
+          11779.2506,
+          12817.533,
+          13667.1,
+          14533.4,
+          13628.0,
+          14650.0
+        ],
+        [
+          "Net primary revenues (% of GDP)",
+          18.352505396483973,
+          18.19816107695208,
+          18.998785242403006,
+          18.717347545588375,
+          19.115057235104196,
+          19.2901023890785
+        ],
+        [
+          "Primary expenditure (% of GDP)",
+          18.716906265420118,
+          18.67948856002537,
+          19.39878524474102,
+          19.21734754590845,
+          19.680070443205167,
+          19.22866894197952
+        ],
+        [
+          "Accounting and rounding (% of GDP)¹",
+          -0.020719810982151338,
+          0.023461605138750535,
+          0.0,
+          0.0,
+          0.0,
+          -0.006825938566552901
+        ],
+        [
+          "Headline primary balance (% of GDP)",
+          -0.3851206799182963,
+          -0.4578658779345448,
+          -0.4000000023380158,
+          -0.5000000003200735,
+          -0.5650132081009669,
+          0.05460750853242357
+        ],
+        [
+          "Headline fiscal impulse",
+          null,
+          0.07274519801624851,
+          -0.057865875596529004,
+          0.09999999798205772,
+          0.10714733016642208,
+          -0.6196207166333905
+        ],
+        [
+          "Economic cycle",
+          null,
+          -0.056312899271316476,
+          0.025891254803275886,
+          -0.10202555314526823,
+          0.026095988800699042,
+          0.12173483968041168
+        ],
+        [
+          "Oil price cycle",
+          null,
+          -0.011521115516566373,
+          0.010842112890466788,
+          -0.021070363996268278,
+          0.013916294990874316,
+          -0.0020303806713291607
+        ],
+        [
+          "Cash-basis reconciliation",
+          null,
+          0.04418141612090183,
+          -0.023461605138750743,
+          -0.0,
+          -0.023461605138750743,
+          -0.0
+        ],
+        [
+          "All dividends",
+          null,
+          -0.2259784769505755,
+          0.008618699462123403,
+          -0.08198645322646742,
+          0.018001800645933985,
+          -0.18124975081417402
+        ],
+        [
+          "Canceled precatórios, cash basis",
+          null,
+          0.0,
+          0.09365556701860672,
+          -0.09365556701860672,
+          0.09392427355444673,
+          -0.09392427355444673
+        ],
+        [
+          "Other net financial flows",
+          null,
+          -0.12524106424906048,
+          -0.022196158964443474,
+          0.0,
+          -0.022196158964443474,
+          0.0
+        ],
+        [
+          "BNDES credit contribution",
+          null,
+          0.0869517800296291,
+          0.15185345170665346,
+          -0.04534167819428208,
+          0.15404876618894517,
+          -0.053231868569528135
+        ],
+        [
+          "Demand-equivalent balance (% of GDP)",
+          -1.3066072431530569,
+          -1.0914320813323177,
+          -1.2787695275137214,
+          -1.0346899099148859,
+          -1.4589087715764448,
+          -0.6305866210139879
+        ],
+        [
+          "Fiscal impulse to domestic demand",
+          null,
+          -0.21517516182073915,
+          0.1873374461814037,
+          -0.24407961759883556,
+          0.3674766902441271,
+          -0.828322150562457
+        ]
+      ],
+      "totals": [
+        4,
+        5,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "t3",
+      "title": "Table 3. 2027 financing needs under alternative primary balance forecasts",
+      "unit": "R$bn",
+      "source": "Treasury Annual Financing Plan, December Fiscal Projections Report (RPF), congressional budget, IFI and our calculations.",
+      "columns": [
+        "R$bn",
+        "Original proposal",
+        "Approved budget",
+        "Treasury RPF",
+        "IFI",
+        "Our forecast"
+      ],
+      "rows": [
+        [
+          "Primary balance",
+          18.6,
+          40.6,
+          8.000000000000053,
+          -29.7,
+          -72.66700004651756
+        ],
+        [
+          "Net financing needs",
+          2171.2,
+          2149.2,
+          2181.7999999999997,
+          2219.4999999999995,
+          2262.467000046517
+        ]
+      ],
+      "totals": [
+        1
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "id": "fig1",
+      "title": "Figure 1. Underlying fiscal adjustment versus demand impulse",
+      "unit": "Rolling 12-month impulses in pp of GDP. Positive values indicate easing.",
+      "source": "Monthly fiscal tracker, December 29 vintage. Dashed lines show November Treasury cash flows and our December forecast. BNDES flows after September are estimates.",
+      "columns": [
+        "Month",
+        "Headline",
+        "Structural",
+        "Demand incl. BNDES"
+      ],
+      "rows": [
+        [
+          "2024-01",
+          2.942199895835707,
+          1.6015713076533502,
+          2.0734144658408176
+        ],
+        [
+          "2024-02",
+          2.894143695791108,
+          1.5227274663559858,
+          2.0836679391371797
+        ],
+        [
+          "2024-03",
+          2.795378259416535,
+          1.3637173188467966,
+          2.0226713799567344
+        ],
+        [
+          "2024-04",
+          2.724936757730325,
+          1.123842674345383,
+          1.909484805871854
+        ],
+        [
+          "2024-05",
+          2.8373685363329337,
+          1.066203217927785,
+          1.9676025262939896
+        ],
+        [
+          "2024-06",
+          2.1937242869484543,
+          0.26839868317389937,
+          1.5384367659300553
+        ],
+        [
+          "2024-07",
+          1.4704041641531433,
+          0.15181483656967187,
+          0.8016762319111795
+        ],
+        [
+          "2024-08",
+          1.6483836754192425,
+          0.5771381500633477,
+          1.1035942871347388
+        ],
+        [
+          "2024-09",
+          1.270600473134211,
+          0.4834520409059686,
+          1.3277571279996419
+        ],
+        [
+          "2024-10",
+          0.9911874800691423,
+          0.8749402296463511,
+          1.1227860726315384
+        ],
+        [
+          "2024-11",
+          0.4994740705814909,
+          0.9926307490626811,
+          0.6931906525349788
+        ],
+        [
+          "2024-12",
+          -2.032173001783972,
+          -0.8886093138824609,
+          -1.3913765804040081
+        ],
+        [
+          "2025-01",
+          -2.0153190959774374,
+          -0.8545703493042407,
+          -1.3651461364970643
+        ],
+        [
+          "2025-02",
+          -2.4155112448994003,
+          -1.2605805885816541,
+          -1.7681876918231638
+        ],
+        [
+          "2025-03",
+          -2.336226374189793,
+          -1.1549744273999225,
+          -1.7806053527977448
+        ],
+        [
+          "2025-04",
+          -2.4530702352387825,
+          -1.2303754556917679,
+          -1.8379779166031784
+        ],
+        [
+          "2025-05",
+          -2.7887166256026146,
+          -1.524673928197215,
+          -2.2180268371734204
+        ],
+        [
+          "2025-06",
+          -2.688702056620724,
+          -1.4150692853044962,
+          -2.1704984905954374
+        ],
+        [
+          "2025-07",
+          -2.0728569783276924,
+          -1.4248749605991553,
+          -1.5030122069043086
+        ],
+        [
+          "2025-08",
+          -2.077487287831284,
+          -1.4678252078627656,
+          -1.4711281306103765
+        ],
+        [
+          "2025-09",
+          -1.868295017976734,
+          -1.3818272935149065,
+          -1.5209258739518103
+        ],
+        [
+          "2025-10",
+          -1.6610380073572029,
+          -1.6338313696049789,
+          -1.4900240685486683
+        ],
+        [
+          "2025-11",
+          -1.2818427142465525,
+          -1.5974115907997266,
+          -1.1798518974085392
+        ],
+        [
+          "2025-12",
+          0.07274519801624837,
+          -0.6394144299744144,
+          -0.21517516182073948
+        ],
+        [
+          "2026-01",
+          0.05626249529108733,
+          -0.6492821011127887,
+          -0.19812281591887057
+        ],
+        [
+          "2026-02",
+          0.31033194646743845,
+          -0.3677400803832826,
+          -0.0019825344217481093
+        ],
+        [
+          "2026-03",
+          0.8603549601110393,
+          -0.331228076019433,
+          0.6250107272386813
+        ],
+        [
+          "2026-04",
+          0.8419527268340381,
+          -0.3361066107603615,
+          0.5893975952908365
+        ],
+        [
+          "2026-05",
+          1.163594398835513,
+          0.025819768266455406,
+          0.8704114034855722
+        ],
+        [
+          "2026-06",
+          1.1569708473491853,
+          0.07541018559799374,
+          0.91076789734685
+        ],
+        [
+          "2026-07",
+          0.2620461843429828,
+          -0.05007268855346312,
+          -0.012422439165960149
+        ],
+        [
+          "2026-08",
+          0.30292210926792873,
+          -0.1388166599979852,
+          -0.00484153705529667
+        ],
+        [
+          "2026-09",
+          0.07842378116374218,
+          -0.2979320485180617,
+          -0.10530489906021143
+        ],
+        [
+          "2026-10",
+          -0.044106794543434566,
+          -0.30237089570313225,
+          -0.14328885438240707
+        ],
+        [
+          "2026-11",
+          -0.2373689183517867,
+          -0.24489650677792818,
+          -0.26110769776681575
+        ],
+        [
+          "2026-12",
+          -0.05786587559652889,
+          -0.18903499904574994,
+          0.18733744618140324
+        ]
+      ],
+      "totals": [],
+      "kind": "line"
+    },
+    {
+      "id": "fig2",
+      "title": "Figure 2. Gross general government debt",
+      "unit": "% of GDP. Both paths are Treasury projections.",
+      "source": "Treasury, December 2026 Fiscal Projections Report, Tables 26 and 28. The initial path excludes additional measures. Debt ratios use revised GDP. Primary balances use the November GDP vintage.",
+      "columns": [
+        "Year",
+        "Treasury reference",
+        "Treasury initial"
+      ],
+      "rows": [
+        [
+          "2025",
+          78.2,
+          78.2
+        ],
+        [
+          "2026",
+          83.8,
+          83.8
+        ],
+        [
+          "2027",
+          88.1,
+          88.0
+        ],
+        [
+          "2028",
+          90.1,
+          90.3
+        ],
+        [
+          "2029",
+          91.6,
+          92.5
+        ],
+        [
+          "2030",
+          92.0,
+          94.0
+        ],
+        [
+          "2031",
+          92.1,
+          95.6
+        ],
+        [
+          "2032",
+          91.5,
+          96.4
+        ],
+        [
+          "2033",
+          90.7,
+          96.6
+        ],
+        [
+          "2034",
+          89.8,
+          96.5
+        ],
+        [
+          "2035",
+          88.8,
+          96.2
+        ],
+        [
+          "2036",
+          88.0,
+          96.0
+        ]
+      ],
+      "totals": [],
+      "kind": "line"
+    },
+    {
+      "id": "fig3",
+      "title": "Figure 3. The primary surplus needed to stabilize public debt",
+      "unit": "Central government primary balances, % of GDP.",
+      "source": "Treasury, December 2026 Fiscal Projections Report, Tables 24 and 32. The required surplus keeps gross general government debt stable as a share of GDP under Treasury assumptions for other public sector flows.",
+      "columns": [
+        "Year",
+        "Required for stabilization",
+        "Treasury reference scenario"
+      ],
+      "rows": [
+        [
+          "2026",
+          5.1,
+          -0.6
+        ],
+        [
+          "2027",
+          4.1,
+          0.1
+        ],
+        [
+          "2028",
+          2.6,
+          0.6
+        ],
+        [
+          "2029",
+          2.4,
+          0.9
+        ],
+        [
+          "2030",
+          1.6,
+          1.3
+        ],
+        [
+          "2031",
+          1.4,
+          1.3
+        ],
+        [
+          "2032",
+          0.8,
+          1.4
+        ],
+        [
+          "2033",
+          0.6,
+          1.4
+        ],
+        [
+          "2034",
+          0.6,
+          1.4
+        ],
+        [
+          "2035",
+          0.5,
+          1.5
+        ],
+        [
+          "2036",
+          0.7,
+          1.5
+        ]
+      ],
+      "totals": [],
+      "kind": "bar"
+    },
+    {
+      "id": "fig4",
+      "title": "Figure 4. Fiscal initiatives by type and outcome",
+      "kind": "composition_and_outcomes",
+      "unit": "Number of initiatives by announcement year. The last row shows the December package included in 2026.",
+      "source": "Sources · Fiscal initiatives tracker, Ministry of Finance, Congress and enacted legislation through December 30, 2026. November 16 register plus the December 7 package. IFI, December report, Table 6. Each mechanism counts once. Adoption includes partial enactments and measures taken under existing authority. Direct changes affect federal pay, benefit amounts, indexation or eligibility. Each entry has equal weight, regardless of its fiscal impact.",
+      "columns": [
+        "Cohort",
+        "Taxes and tax breaks",
+        "Spending rules and flexibility",
+        "Fiscal institutions and rules",
+        "Administration and temporary measures",
+        "Spending increases and financing",
+        "Announced",
+        "Passed Congress",
+        "Adopted",
+        "Direct",
+        "Lower",
+        "Higher"
+      ],
+      "rows": [
+        [
+          "2023",
+          8,
+          0,
+          2,
+          3,
+          0,
+          13,
+          10,
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          "2024",
+          0,
+          6,
+          2,
+          4,
+          1,
+          13,
+          10,
+          12,
+          4,
+          3,
+          1
+        ],
+        [
+          "2025",
+          11,
+          0,
+          3,
+          2,
+          0,
+          16,
+          7,
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026",
+          7,
+          8,
+          6,
+          11,
+          3,
+          35,
+          25,
+          29,
+          1,
+          0,
+          1
+        ],
+        [
+          "Dec 2026",
+          6,
+          6,
+          5,
+          5,
+          1,
+          23,
+          20,
+          20,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "fig5",
+      "title": "Figure 5. Federal public debt maturities in 2027",
+      "unit": "R$bn, principal and interest on market-held debt across all indexation types.",
+      "source": "Treasury, 2027 Annual Financing Plan, Figure 2. Outstanding as of December 10, 2026. Monthly amounts are rounded.",
+      "columns": [
+        "Month",
+        "Maturities"
+      ],
+      "rows": [
+        [
+          "Jan",
+          162.0
+        ],
+        [
+          "Feb",
+          31.6
+        ],
+        [
+          "Mar",
+          615.3
+        ],
+        [
+          "Apr",
+          186.6
+        ],
+        [
+          "May",
+          169.4
+        ],
+        [
+          "Jun",
+          1.1
+        ],
+        [
+          "Jul",
+          153.8
+        ],
+        [
+          "Aug",
+          32.7
+        ],
+        [
+          "Sep",
+          567.2
+        ],
+        [
+          "Oct",
+          125.1
+        ],
+        [
+          "Nov",
+          28.6
+        ],
+        [
+          "Dec",
+          1.1
+        ]
+      ],
+      "totals": [],
+      "kind": "bar"
+    }
+  ],
+  "narrative": {
+    "ifi_fuel": 21,
+    "fuel_total": 65.9,
+    "rfb": 22,
+    "previous_div": 32.2,
+    "def24": 0.3851206799182963,
+    "def25": 0.4578658779345448,
+    "def26": 0.4000000023380158,
+    "def27": 0.5000000003200735,
+    "sdef24": 1.196457623419514,
+    "sdef25": 0.5570431934450987,
+    "temp24": 0.7119807774528544,
+    "temp25": 0.16137270721284666,
+    "rec25": 0.39626375070811337,
+    "spend25": 0.1426767376104151,
+    "cal25": 0.2738119859679359,
+    "drag25": 0.21517516182073915,
+    "tight26": 0.18903499904575127,
+    "dem26": 0.1873374461814037,
+    "dem27": -0.24407961759883556,
+    "credit26": 0.15185345170665346,
+    "credit27": -0.04534167819428208,
+    "credit_share": 40.34659115786337,
+    "cycle_oil27": 0.1230959171415365,
+    "headline27": 0.09999999798205772,
+    "drag27": 0.24407961759883556,
+    "ease27": 0.12848159818682542,
+    "spend27": 0.11044144805456364,
+    "rev27": 0.01804015013226179,
+    "benefits27": 0.19072250987283068,
+    "base26": 39.86519431953866,
+    "base27": 47.29663004651775,
+    "tax26": 7.803206000000046,
+    "tax27": 13.370370000000094,
+    "rgps26": 6.0,
+    "rgps27": 10.0,
+    "bpc26": 1.0,
+    "bpc27": 2.0,
+    "inc27": 0.06625325813567177,
+    "base27change": 0.062228340051153644,
+    "ipi": 31.5,
+    "stn_ipi": 34.0,
+    "stn_tight": 0.22296995109785436,
+    "stn_drag": 0.828322150562457,
+    "stn_def": 0.5650132081009669,
+    "diff": 0.5842425329636214,
+    "start": 0.1801392440627234,
+    "end": 0.404103288900898,
+    "stn_reclass": 0.23208191126279865,
+    "stn_e": 0.6834834124884451,
+    "stn_r": 0.05703675728849611,
+    "comp_r": 0.49817982185075294,
+    "comp_e": 0.39817982386869144,
+    "atyp": 11.0,
+    "beta": 0.46,
+    "credit_bn": 226.06103883471,
+    "fuel26": 55.24999999999999,
+    "fuel27": 10.650000000000013,
+    "div26": 54.275145916,
+    "div27": 45.8,
+    "divdev": 7.002460259161843,
+    "divbench": 47.272685656838156,
+    "cancel": 13.6,
+    "claimcash": 12.8,
+    "cal": 8.54,
+    "growth26": 1.5,
+    "growth27": 0.6,
+    "g27": 1.8,
+    "g32": 2.8,
+    "s27": 12.9,
+    "s32": 6.5,
+    "selic27": 13.75,
+    "selic28": 12.25,
+    "ceiling": 17.5,
+    "peak_year": 2031,
+    "peak": 92.1,
+    "req27": 4.1,
+    "pb27": 0.1,
+    "above25": 9.799999999999997,
+    "reference36": 88.0,
+    "initial36": 96.0,
+    "gap27": 3.9999999999999996,
+    "above32": 0.5999999999999999,
+    "pb_gain": 1.2999999999999998,
+    "swing": 4.6,
+    "req_fall": 3.3,
+    "share": 71.73913043478261,
+    "cost": 6,
+    "growth": 1.5,
+    "debt_ratio": 90,
+    "illustrative": 3.9901477832512313,
+    "sensitivity": 0.8866995073891626,
+    "need28": 0.5,
+    "need30": 1.5,
+    "known30": 0.31,
+    "missing30": 1.19,
+    "disc27": 1.8,
+    "disc30": 1.5,
+    "disc36": 0.9,
+    "start_surplus": 0.5,
+    "max_surplus": 2.0,
+    "approved": 40.6,
+    "our_def": 72.66700004651756,
+    "ifi_def": 29.7,
+    "ifi_gap": 115.5,
+    "ifi_diff": 74.9,
+    "plan_tn": 2.1712,
+    "proposal": 18.6,
+    "ours_tn": 2.262467000046517,
+    "vs_plan": 91.2670000465173,
+    "vs_budget": 113.2670000465173,
+    "plan": 2171.2,
+    "float_due": 1.1769,
+    "concentration": 56.99893955461294,
+    "float26": 51.3,
+    "float_min": 47,
+    "float_max": 51,
+    "mid_stock": 11.2,
+    "mid_share": 49.0,
+    "float_change": 410.0,
+    "mid_float": 5.4879999999999995,
+    "liquidity": 6.6
+  },
+  "initiatives": {
+    "decisions": {
+      "enacted": 12,
+      "modified": 6,
+      "partial": 2,
+      "dropped": 3
+    },
+    "cohorts": [
+      {
+        "label": "2023",
+        "mix": [
+          8,
+          0,
+          2,
+          3,
+          0
+        ],
+        "announced": 13,
+        "adopted": 13,
+        "direct": 0,
+        "lower": 0,
+        "higher": 0,
+        "congress": 10,
+        "other_adoption": 3
+      },
+      {
+        "label": "2024",
+        "mix": [
+          0,
+          6,
+          2,
+          4,
+          1
+        ],
+        "announced": 13,
+        "adopted": 12,
+        "direct": 4,
+        "lower": 3,
+        "higher": 1,
+        "congress": 10,
+        "other_adoption": 2
+      },
+      {
+        "label": "2025",
+        "mix": [
+          11,
+          0,
+          3,
+          2,
+          0
+        ],
+        "announced": 16,
+        "adopted": 12,
+        "direct": 0,
+        "lower": 0,
+        "higher": 0,
+        "congress": 7,
+        "other_adoption": 5
+      },
+      {
+        "label": "2026",
+        "mix": [
+          7,
+          8,
+          6,
+          11,
+          3
+        ],
+        "announced": 35,
+        "adopted": 29,
+        "direct": 1,
+        "lower": 0,
+        "higher": 1,
+        "congress": 25,
+        "other_adoption": 5
+      },
+      {
+        "label": "Dec 2026",
+        "mix": [
+          6,
+          6,
+          5,
+          5,
+          1
+        ],
+        "announced": 23,
+        "adopted": 20,
+        "direct": 0,
+        "lower": 0,
+        "higher": 0,
+        "congress": 20,
+        "other_adoption": 0
+      }
+    ],
+    "all": {
+      "label": "2023–26",
+      "mix": [
+        26,
+        14,
+        13,
+        20,
+        4
+      ],
+      "announced": 77,
+      "adopted": 66,
+      "direct": 5,
+      "lower": 3,
+      "higher": 2,
+      "congress": 52,
+      "other_adoption": 15
+    },
+    "categories": [
+      "Revenue and tax expenditure",
+      "Expenditure rules and flexibility",
+      "Fiscal rules and institutions",
+      "Administrative and temporary",
+      "Spending expansion and financial interventions"
+    ],
+    "original": [
+      [
+        8,
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        6,
+        2,
+        4,
+        0
+      ],
+      [
+        11,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        6,
+        3
+      ]
+    ],
+    "scores": [
+      {
+        "id": "D04",
+        "measure": "Benefit reviews",
+        "ifi_2027_bn": "0.0",
+        "ifi_2028_bn": "4.3",
+        "source": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=27"
+      },
+      {
+        "id": "D05",
+        "measure": "Judicial awards of benefits",
+        "ifi_2027_bn": "1.5",
+        "ifi_2028_bn": "1.6",
+        "source": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf#page=27"
+      }
+    ]
+  }
+}

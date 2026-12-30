@@ -1,0 +1,56 @@
+id_medida;id_pacote;medida;proposta_original;resultado_politico_ou_regra
+M001;P00;PEC da Transição: ampliação do teto;R$ 145 bi de espaço em 2023;EC 126 promulgada
+M002;P01;Reoneração de combustíveis;Recomposição de receitas;Calendário alterado por decretos
+M003;P01;Revisão de despesas e restos a pagar;R$ 50 bi de corte anunciado;Execução atribuível não isolada
+M004;P02;Regra do limite de despesas;70%/50% receita, piso 0,6% e teto 2,5%;LC 200 promulgada
+M005;P02;Banda de meta e piso de investimentos;±0,25pp e investimento mínimo 0,6% PIB;LC 200 promulgada
+M006;P03;Offshores;Tributação de aplicações externas;Lei 14.754/2023
+M007;P03;Fundos exclusivos;Come-cotas e transição;Lei 14.754/2023
+M008;P03;Subvenções;Novo regime de tributação;Lei 14.789/2023
+M009;P03;CARF;Voto de qualidade e contencioso;Lei 14.689/2023
+M010;P03;JCP;Restrição proposta;Não aprovada na forma original
+M011;P04;Precatórios extraordinários;Pagamento fora da meta em 2023;Executado
+M012;P04;EC 136/2025: precatórios;Reincorporação às metas;Mudança normativa posterior
+M013;P05;Folha: reoneração;MP 1.202;"Renegociado; Lei 14.973 gradual"
+M014;P05;Compensações tributárias;Limitação na MP 1.202;Modificada
+M015;P05;Perse;Redução de benefício;Renegociada
+M016;P06;Metas de primário 2025-27;Redução das metas;Aprovada
+M017;P07;Créditos enchentes RS;Pacote R$ 50,9 bi;R$ 31,8 bi excluídos da meta 2024
+M018;P08;Bloqueio orçamentário 2024;R$ 11,2 bi julho;Aplicado e revisto
+M019;P08;Contingenciamento 2024;R$ 3,8 bi julho;Aplicado e revisto
+M020;P09;Salário mínimo;Ganhos reais 0,6-2,5%;"Aprovado; economia ex ante R$ 2,2 bi 2025 e R$ 9,7 bi 2026"
+M021;P09;Abono salarial;Elegibilidade 2 para 1,5 salários mínimos;Aprovado via EC 135
+M022;P09;BPC: elegibilidade;Revisão cadastral e controles;Suavizado pelo Congresso
+M023;P09;Bolsa Família: unipessoais;Revisão de regras;Aprovada com mudanças
+M024;P09;Fundeb;Alocação para educação integral;Modificado na negociação
+M025;P09;Emendas parlamentares;Limites ao crescimento e execução;Aprovado com alterações
+M026;P09;Gatilhos fiscais;Mecanismos de contenção;LC 211/2024
+M027;P09;Revisão de gastos PLOA25;R$ 25,9 bi anunciados em agosto/24;Anúncio separado de novembro
+M028;P10;IRPF: isenção até R$ 5 mil;Custo estimado R$ 25,8 bi;Lei 15.270/2025
+M029;P10;IRPF: tributação altas rendas;Compensações estimadas R$ 34,1 bi;Lei 15.270/2025
+M030;P11;IOF-crédito para empresas;Alíquota fixa inicial 0,95%;Reduzida pelo Executivo, parcialmente mantida
+M031;P11;IOF câmbio: cartões e moeda;3,5%;Mantido após STF
+M032;P11;IOF câmbio: investimentos externos;3,5% em operações inicialmente alcançadas;Recuo do Executivo
+M033;P11;IOF empréstimos externos curtos;3,5% sobre operações de menos de 365 dias;"Mantido; bonds merecem exame separado"
+M034;P11;IOF risco sacado;Equiparação a crédito;Excluído pelo STF
+M035;P11;IOF VGBL grandes aportes;Alíquota 5% acima de limite;Limite revisado para R$ 600 mil/ano em 2026
+M036;P11;IOF FIDC;0,38% aquisição primária;Incluído em junho, mantido
+M037;P12;MP 1.303: tributos investimentos;Receitas estimadas R$ 20,9 bi em 2026;MP perdeu eficácia em outubro
+M038;P12;MP 1.303: economia de despesas;Economia prevista R$ 10,6 bi em 2026;MP perdeu eficácia
+M039;P13;Lei 15.265: compensações;Nova restrição tributária;Aprovada
+M040;P14;LC 224: benefícios tributários;"Corte linear 10%; aproximadamente R$ 20 bi/ano";Aprovada
+M041;P15;Subsídio diesel;Até R$ 10 bi;Implementado
+M042;P15;PIS/Cofins diesel;Renúncia projetada R$ 21 bi;Implementado
+M043;P15;Imposto exportação petróleo;Receita projetada R$ 15,6 bi;Implementado
+M044;P16;PLDO27: meta e exclusões;Meta 0,5% PIB e deduções projetadas;Em tramitação no corte
+M045;P17;FGO Novo Desenrola;Garantias até R$ 5 bi;Implementação por etapas
+M046;P18;Bloqueio maio/26;R$ 23,7 bi;Revisado R$ 17,9 bi em julho
+M047;P18;Contingenciamento setembro/26;R$ 13,6 bi;Aplicado
+M048;P18;Reajustes funcionalismo;Acordos plurianuais de despesas;Medida distinta dos bloqueios
+M049;P19;Bolsa Família: reajuste de 15%;R$ 5,8 bi 2026, R$ 22 bi 2027;Anunciado e operacionalizado
+M050;P20;PLP 299: benefícios tributários;R$ 15 bi de receita adicional em 2027;Texto-base Senado 12/11 inclui exceções CPRB, TI/semicondutores e veículos PcD/TEA por substitutivo do relator Eduardo Braga; estimativa ainda não revisada
+M051;P20;PLP 299: contenção real;Teto condicional 2%;Em tramitação
+M052;P20;PLP 299: compensações;Redução vinculada aos limites de despesa;Em tramitação
+M053;P20;PLP 299: transferências e petróleo;Mudanças em regras, receitas e pagamentos;Em tramitação
+M054;P02;LC 221: defesa;Exclusão fiscal;Aprovado
+M055;P02;LC 223: Fundo Social;Exclusão fiscal;Aprovado

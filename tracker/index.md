@@ -1,5 +1,9 @@
 # Índice de pacotes e medidas
 
+[Base consolidada de 30/12](structural_adjustment/2026-12-30/initiatives.csv) · [Metodologia e reconciliação](structural_adjustment/2026-12-30/README.md) · [Anúncio de dezembro e texto aprovado](structural_adjustment/2026-12-30/december.md) · [Nota e Excel](../fiscal_impulse/refresh/house_reconciliation/2026-12-30/publish/)
+
+## Fichas do acervo original
+
 | Data | Pacote | Medidas |
 |---|---|---|
 | 2022-12 | [P00 — PEC da Transição](pacotes/P00.md) | [M001](medidas/M001.md) |
@@ -23,3 +27,4 @@
 | 2026-05 | [P18 — Bloqueios e contingenciamentos](pacotes/P18.md) | [M046](medidas/M046.md) · [M047](medidas/M047.md) · [M048](medidas/M048.md) |
 | 2026-09 | [P19 — Reajuste Bolsa Família](pacotes/P19.md) | [M049](medidas/M049.md) |
 | 2026-11 | [P20 — Ajuste e alterações de regras](pacotes/P20.md) | [M050](medidas/M050.md) · [M051](medidas/M051.md) · [M052](medidas/M052.md) · [M053](medidas/M053.md) |
+| 2026-12 | [Plano fiscal de dezembro](structural_adjustment/2026-12-30/december.md) | [D01–D23 e três disposições adicionais](structural_adjustment/2026-12-30/inputs/december_initiatives.csv) |
