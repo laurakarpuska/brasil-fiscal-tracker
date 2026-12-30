@@ -13,3 +13,5 @@ vintage,period,metric,forecast,unit,scope,status,source
 2026-12-29,2027-12,RTN house,-0.4,% GDP annual,Central government above line,main house reference not a consolidated forecast,siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/summary.csv
 2026-12-29,2026-12,RTN review,-0.4,% GDP annual,Central government above line,review branch calibration not main,fiscal_impulse/refresh/house_reconciliation/approved_calibration.csv
 2026-12-29,2027-12,RTN review,-0.5,% GDP annual,Central government above line,review branch calibration not main,fiscal_impulse/refresh/house_reconciliation/approved_calibration.csv
+2026-12-30,2026-12,RTN house,-0.4,% GDP annual,Central government above line,Approved on main | RTN only,fiscal_impulse/refresh/house_reconciliation/2026-12-29/policy.json
+2026-12-30,2027-12,RTN house,-0.5,% GDP annual,Central government above line,Approved on main | RTN only,fiscal_impulse/refresh/house_reconciliation/2026-12-29/policy.json

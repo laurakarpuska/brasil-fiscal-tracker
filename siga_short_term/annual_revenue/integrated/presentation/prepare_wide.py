@@ -1,12 +1,14 @@
 """Prepare a readable historical RTN-wide presentation; no mutation of source data.
 Usage: prepare_wide.py RTN.xlsx gdp_allocation.csv bcb_gdp_12m.csv
-       latest_monthly_plan.csv frozen_monthly_plan.csv output.json
+       calibrated_monthly_plan.csv frozen_monthly_plan.csv output.json
 All amounts in R$ million, with source reconciliation and GDP basis explicit.
 """
 import argparse,csv,json,re
 from datetime import datetime
 from pathlib import Path
 import openpyxl
+
+HOUSE=Path(__file__).resolve().parents[4]/'fiscal_impulse/refresh/house_reconciliation/2026-12-29'
 
 def csvrows(p):
     with open(p,encoding='utf-8') as f:return list(csv.DictReader(f))
@@ -58,11 +60,42 @@ add('oil_net','Natural resources net of sharing','Memo: non-additive',model=('re
 for k,l,c,model in [('rgps_judicial','RGPS judicial (memo)',None,('expenditure','rgps_judicial')),('bpc_judicial','BPC judicial (memo)','4.3.05.1',('expenditure','bpc_judicial')),('personnel_judicial','Payroll judicial (memo)','4.2.1',('expenditure','personnel_judicial')),('proex','Proex (memo)','4.3.15.1.5',('expenditure','proex')),('election_funding','Election financing (memo)','4.3.19',('expenditure','election_funding')),('div_petrobras','Petrobras dividends (memo)','1.4.2.8',None),('div_bndes','BNDES dividends (memo)','1.4.2.3',None),('div_bb','BB dividends (memo)','1.4.2.1',None),('div_caixa','CEF dividends (memo)','1.4.2.4',None),('div_other','Other dividends (memo)',None,None)]:
     add(k,l,'Memo: non-additive',c,model,kind='memo')
 
-def collect_model(path):
+def collect_model(rows):
     d={}
-    for row in csvrows(path):
-        d.setdefault(row['month'],{})[(row['block'],row['rubric'])]=float(row['value_brl_bn'])*1000 if row['value_brl_bn'] else None
+    for row in rows:
+        m=row['month'];key=(row['block'],row['rubric'])
+        if key in d.setdefault(m,{}):raise ValueError(f'Duplicate budget cell: {m} {key}')
+        d[m][key]=float(row['value_brl_bn'])*1000 if row['value_brl_bn'] else None
     return d
+
+def house_inputs(rows,cutoff):
+    policy=json.loads((HOUSE/'policy.json').read_text())['years']
+    scenarios=json.loads((HOUSE/'inputs/assumptions.json').read_text())['scenarios']
+    out={}
+    for y,p in policy.items():
+        annual=[r for r in rows if r['month'].startswith(y)]
+        for r in annual:
+            if (r['month']<=cutoff)!=(r['status']=='RTN_actual'):
+                raise ValueError(f"RTN cutoff mismatch: {r['month']}")
+            if r['status']=='RTN_actual' and float(r['value_brl_bn'])!=float(r['bottom_up']):
+                raise ValueError(f"House overlay changed actual cash: {r['month']}")
+        primary=[r for r in annual if r['block']=='balance' and r['rubric']=='primary']
+        if len(primary)!=12:raise ValueError(f'Incomplete year {y}')
+        # Signed contributions to the primary balance. Only forecast months
+        # may carry the approved adjustments. Closed years retain actuals.
+        def effect(block,key):
+            return sum(float(r['value_brl_bn'])-float(r['bottom_up']) for r in annual
+                       if r['block']==block and r['rubric']==key)
+        treasury=scenarios[f'{y}E Treasury']
+        tax=-p['revenue'] if y+'-12'>cutoff else 0.
+        revision=effect('revenue','net')-tax
+        out[y]=dict(gdp=p['gdp'],anchor=p['primary_pct']/100,
+                    baseline=sum(float(r['bottom_up']) for r in primary),
+                    tax=tax,revision=revision if abs(revision)>1e-9 else 0.,
+                    pension=-effect('expenditure','rgps'),
+                    bpc=-effect('expenditure','bpc'),
+                    treasury=dict(primary=treasury['primary'],net=treasury['rev'],expense=treasury['expense']))
+    return out
 
 def reconcile(row,keys,total):
     return row[total]-sum(row[k] for k in keys)
@@ -126,9 +159,14 @@ def main():
     p=argparse.ArgumentParser()
     for x in ('rtn','reference','gdp','current','frozen','out'):p.add_argument(x,type=Path)
     args=p.parse_args()
-    observed=dict(actual_rows(args.rtn));current=collect_model(args.current);old=collect_model(args.frozen)
-    old_status={r['month']:('Actual' if r['status']=='RTN_actual' else 'Provisional' if r['status'].startswith('PRELIMINARY') else 'Forecast') for r in csvrows(args.frozen) if r['block']=='balance' and r['rubric']=='primary'}
+    live=csvrows(args.current);frozen=csvrows(args.frozen)
+    if not live or 'bottom_up' not in live[0]:
+        raise ValueError('The active plan must include the signed-off house overlay')
+    observed=dict(actual_rows(args.rtn));current=collect_model(live);old=collect_model(frozen)
+    old_status={r['month']:('Actual' if r['status']=='RTN_actual' else 'Provisional' if r['status'].startswith('PRELIMINARY') else 'Forecast') for r in frozen if r['block']=='balance' and r['rubric']=='primary'}
     cutoff=max(observed);gdp={x['period']:float(x['value_brl_mn']) for x in csvrows(args.gdp)}
+    house=house_inputs(live,cutoff)
+    prior_basis='Calibrated' if 'bottom_up' in frozen[0] else 'Legacy bottom-up (before calibration)'
     gdp_cutoff=max(gdp)
     if args.reference.suffix.lower()=='.csv':
         alloc={x['period']:float(x['value_brl_mn']) for x in csvrows(args.reference)}
@@ -139,13 +177,10 @@ def main():
     assert len(alloc)==24 and all(v>0 for v in alloc.values())
     # Keep the approved annual nominal GDP denominator in sync with the
     # forecast vintage, retaining only the seasonality of the allocation file.
-    drivers=args.current.parent/'revenue_drivers.json'
-    if drivers.exists():
-        approved=json.loads(drivers.read_text())
-        for year in ('2026','2027'):
-            keys=[k for k in alloc if k.startswith(year)]
-            factor=1000*float(approved['gdp_'+year])/sum(alloc[k] for k in keys)
-            for k in keys:alloc[k]*=factor
+    for year,p in house.items():
+        keys=[k for k in alloc if k.startswith(year)]
+        factor=1000*p['gdp']/sum(alloc[k] for k in keys)
+        for k in keys:alloc[k]*=factor
     for m in sorted(current):
         # RTN may be published before BCB nominal GDP. Use the existing
         # documented projection path only for missing GDP; label that cutoff.
@@ -177,6 +212,7 @@ def main():
     manifest=args.current.parent/'manifest.json'
     release=json.loads(manifest.read_text()) if manifest.exists() else {}
     data=dict(columns=COL,rows=out,prior=prior,cutoff=cutoff,gdp_cutoff=gdp_cutoff,gdp_allocation=alloc,
+              house=house,prior_basis=prior_basis,prior_vintage=args.frozen.parent.name,
               asof=release.get('asof','2026-12-29'),rtn_name=args.rtn.name,
               template='Brasil_Impulso_Fiscal_12m.xlsx',source=f'RTN Table 1.2 {cutoff}; BCB SGS 4382; integrated model {release.get("asof","2026-12-29")}')
     args.out.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))

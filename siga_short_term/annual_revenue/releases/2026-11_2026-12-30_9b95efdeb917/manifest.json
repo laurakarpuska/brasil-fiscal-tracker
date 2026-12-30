@@ -1,0 +1,9 @@
+{
+  "asof": "2026-12-30",
+  "latest_rtn_month": "2026-11",
+  "source": "fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-nov/rtn.xlsx",
+  "source_modified": null,
+  "workbook_sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+  "forecast_vintage": "2026-12-29",
+  "correction_candidate_scored": false
+}

@@ -1,0 +1,106 @@
+{
+  "rtn_meta.json": {
+    "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/resource_show?id=527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6",
+    "status": "retrieved",
+    "bytes": 1294,
+    "content_type": "application/json;charset=utf-8"
+  },
+  "bcb_primary.json": {
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4639/dados?formato=json",
+    "status": "retrieved",
+    "bytes": 17417,
+    "content_type": "application/json; charset=utf-8"
+  },
+  "bcb_gdp.json": {
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json",
+    "status": "retrieved",
+    "bytes": 18338,
+    "content_type": "application/json; charset=utf-8"
+  },
+  "bcb_credit.json": {
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7415/dados?formato=json",
+    "status": "retrieved",
+    "bytes": 14258,
+    "content_type": "application/json; charset=utf-8"
+  },
+  "brent.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU",
+    "status": "failed",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  "anp_2026.csv": {
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2026.csv/@@download/file",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "anp_2025.csv": {
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2025.csv/@@download/file",
+    "status": "retrieved",
+    "bytes": 1251,
+    "content_type": "text/csv"
+  },
+  "bndes.html": {
+    "url": "https://dadosabertos.bndes.gov.br/dataset/desembolsos",
+    "status": "retrieved",
+    "bytes": 66213,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "rpf.pdf": {
+    "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf",
+    "status": "retrieved",
+    "bytes": 2112237,
+    "content_type": "application/pdf"
+  },
+  "rfb.pdf": {
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-nov-2026.pdf",
+    "status": "retrieved",
+    "bytes": 1048968,
+    "content_type": "application/pdf"
+  },
+  "ifi.pdf": {
+    "url": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf",
+    "status": "retrieved",
+    "bytes": 2458860,
+    "content_type": "application/pdf"
+  },
+  "rtn.xlsx": {
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "status": "retrieved",
+    "bytes": 4341845,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  "rtn_nov.xlsx": {
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricanov26.xlsx",
+    "status": "retrieved",
+    "bytes": 4341845,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  "bndes_monthly.html": {
+    "url": "https://dadosabertos.bndes.gov.br/dataset/desembolsos-mensais",
+    "status": "retrieved",
+    "bytes": 33313,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "eia.html": {
+    "url": "https://www.eia.gov/dnav/pet/hist/RBRTEM.htm",
+    "status": "retrieved",
+    "bytes": 1286,
+    "content_type": "text/html"
+  },
+  "anp_index.html": {
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/participacoes-governamentais",
+    "status": "retrieved",
+    "bytes": 316573,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "bndes_monthly.csv": {
+    "url": "https://dadosabertos.bndes.gov.br/dataset/102e89ec-836a-4ae0-acc7-74ac2a804c1c/resource/179950b8-b504-4cc7-b0db-9c9eed99e9ba/download/desembolsos-mensais.csv",
+    "status": "retrieved",
+    "bytes": 770023677
+  },
+  "eia_brent.html": {
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+    "status": "retrieved",
+    "bytes": 20128
+  }
+}

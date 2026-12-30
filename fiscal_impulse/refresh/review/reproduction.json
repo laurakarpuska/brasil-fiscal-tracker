@@ -1,0 +1,145 @@
+{
+  "status": "PASS",
+  "gate_exit": 2,
+  "identical": 34,
+  "elapsed_seconds": 10.8,
+  "files": [
+    {
+      "file": "Brazil_Fiscal_Outlook_2026-12-29_review.html",
+      "sha256": "99042b8bf9f75359be51e404330c56250ff71ac8c4a935a91a522516f7f68263"
+    },
+    {
+      "file": "actual_updates.csv",
+      "sha256": "4a640c6777d0d8ce3d49e61f469744cf6bc2b58144369e531d729dbe59583950"
+    },
+    {
+      "file": "annual_regression.csv",
+      "sha256": "b3e78353ee052ccce313255a14eaf9e786b2106811ee919b8de8dc23a53226e1"
+    },
+    {
+      "file": "anp_royalties.csv",
+      "sha256": "cf91ebd51f69318a9da786a820610d17306b1762ad8d911eaf4c56e36c38a5dd"
+    },
+    {
+      "file": "conditional_decomposition.csv",
+      "sha256": "be05fcaf1084062e19298ac9597978879927d0dcdfdf519978c4a8ac55196c35"
+    },
+    {
+      "file": "conditional_rolling.csv",
+      "sha256": "c6af8a6d0a819c66f10511186aa4fa4431782d1a61fafd3e9395c4429d0395e1"
+    },
+    {
+      "file": "dividend_bridge.csv",
+      "sha256": "018bd026d35876c8cad91cd287f843f6f51c2634515b95fb542629560e8dddfd"
+    },
+    {
+      "file": "dividend_event_matches.csv",
+      "sha256": "894be461a7375bd391df9e09d7346ce9262b3f088f3427d1cf3903aa0e589aa8"
+    },
+    {
+      "file": "dividend_rtn_payers.csv",
+      "sha256": "4a963b669e75ebdcde50127715c631e9fd04b6d0d3ae1852edd3ea8a3222d182"
+    },
+    {
+      "file": "fiscal_audit_results.json",
+      "sha256": "33220041cbabc2fcf34beef9e8c679fc65eb8d1efaf842ae72d6f88b4be02b32"
+    },
+    {
+      "file": "fiscal_audit_results.md",
+      "sha256": "dc3aa82d7dcce758ea8bdff6bf0c19787c2ceea8adfbfc4a90f4c3e54a0ad42b"
+    },
+    {
+      "file": "fuel_carryover_evidence.csv",
+      "sha256": "9621d82933f0fcb3fe2f484a9ea3348e1068517e98ba233677cff077a931db20"
+    },
+    {
+      "file": "monthly_scenarios.csv",
+      "sha256": "a410e22f369d7c6f81bba54ab4250418832a52f4f165216d0a6fa930180a1233"
+    },
+    {
+      "file": "new_observations.csv",
+      "sha256": "ba07f8cf29ff1fce7ee3657e650cbf665ec185b6066494c4f55768ce030b71df"
+    },
+    {
+      "file": "november_conof.csv",
+      "sha256": "60f60b667c6426114d5704fde55163593b740f3c0be12f47f730204bdbdf6d2e"
+    },
+    {
+      "file": "november_rtn_bridge.csv",
+      "sha256": "e4fdf46f03b07f1b0320323c895c4fefe827d2657d5abef9d0886bd73787bae9"
+    },
+    {
+      "file": "review_results.json",
+      "sha256": "3540004f896f5feba7c2c43d58d1834ab114104a828d56425a985c01e650318e"
+    },
+    {
+      "file": "revised_conditional_impulses.csv",
+      "sha256": "119bd935c9359dbd8aaec3d367ddb2e6ec0ee368840ab0f0c0cc2093c9b5ace7"
+    },
+    {
+      "file": "revisions.csv",
+      "sha256": "4a93c0d72e45990559ae86a78329e359a9756e065f5faebe75fd02e8f8a4e97e"
+    },
+    {
+      "file": "rolling_revisions.csv",
+      "sha256": "bf5bbce32fb1a88a6c4f28ffe5ae436b25a416f05a4c7d845dff29c2bb7ab39a"
+    },
+    {
+      "file": "source_anp_selected.csv",
+      "sha256": "c37ea037f588b109e3877cadfeaa3bfb518e29db4753f3795bdb6d2290f5dbb2"
+    },
+    {
+      "file": "source_bcb_credit.csv",
+      "sha256": "0b9b1e4b85aa1dda361241434493e1f2acd9ae9a4055ce1fb7f2be604436d7d7"
+    },
+    {
+      "file": "source_bcb_gdp.csv",
+      "sha256": "ac8d628ad31e3d66f33a8f89695a4e5c248265268612746b7bc74808b6ab468a"
+    },
+    {
+      "file": "source_bcb_primary.csv",
+      "sha256": "6b289ac74eab98c56c88a80f417b02418ba617d41a0c440d229b8dc9ca612841"
+    },
+    {
+      "file": "source_bndes_detail.csv",
+      "sha256": "50554579fcda6b4eaab8f6ad87eee1316fcf99d3e25c68f9b4b9c724eb7e0ffa"
+    },
+    {
+      "file": "source_bndes_size.csv",
+      "sha256": "2d1baccaa6b708527f9f67c25468c96888d82568a46f2845c1ebc034963dc04e"
+    },
+    {
+      "file": "source_brent.csv",
+      "sha256": "5ac87ae663f532b9bcd47409c2d54df1e24cf9839ec0c6176483129e991de055"
+    },
+    {
+      "file": "source_coverage.csv",
+      "sha256": "baed5700800878747a495bdfc6fb0e5401b4f7d31c6850930ac140b4d030a180"
+    },
+    {
+      "file": "source_manifest.json",
+      "sha256": "42e619b6f9bcb981d96fdb574cf683a76f30ce2a460bd45cd88257aff8c17782"
+    },
+    {
+      "file": "source_rtn.csv",
+      "sha256": "325b2108e1263dde43c68c3c959e5104a7a0e5646a3245cc4aef6741a5b9aa32"
+    },
+    {
+      "file": "spe_forensic.csv",
+      "sha256": "e8cb1fe4f97261667470eb801a06877e0961aede38bc28063cc126877d087cea"
+    },
+    {
+      "file": "spe_vintage_bridge.csv",
+      "sha256": "781550e912653b476d73b8a55037ca6a5f15b0c34c0da172bb13d2968e4f5378"
+    },
+    {
+      "file": "treasury_carryover_sensitivity.csv",
+      "sha256": "dbc3766b50a8ebde280b16527948d76252bdb2eed18168767c9fc6f9b0530914"
+    },
+    {
+      "file": "treasury_debt.csv",
+      "sha256": "0a72c7142c21293e7ff670f55b45d2f42a08d2618cc60a8c192dbc0c39a6a589"
+    }
+  ],
+  "differences": []
+}

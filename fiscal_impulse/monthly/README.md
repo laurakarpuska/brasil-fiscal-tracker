@@ -6,7 +6,11 @@ A single operational workbook for monitoring Brazil's central-government fiscal 
 
 [Research note, 29 December 2026](../notes/2026-12-29/README.md) — frozen analysis of this initial monthly vintage.
 
-## Latest complete window — October 2026
+[Current calibrated forecast and release procedure](../../fiscal_refresh/README.md) · [Coverage](../../fiscal_refresh/state.json) · [Signed research package](../refresh/house_reconciliation/2026-12-29/publish/)
+
+The scheduled RTN entry point is `python fiscal_refresh/run.py` at the repository root. The standalone source loader updates only the historical data. Use the shared entry point to apply the approved calibration, recalculate the two workbooks and validate the release.
+
+## Initial complete window — October 2026
 
 Initial vintage: 29 December 2026. Units: percentage points of GDP; positive = expansion.
 

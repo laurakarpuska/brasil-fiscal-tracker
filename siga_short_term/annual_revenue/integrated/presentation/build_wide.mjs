@@ -4,7 +4,9 @@ import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
 
 const [jsonPath, benchmarkPath, output, previewDir] = process.argv.slice(2);
 const data = JSON.parse(await fs.readFile(jsonPath,'utf8'));
-const {columns,rows,prior,cutoff}=data;
+const {columns,rows,prior,cutoff,house}=data;
+const frozen=data.prior_basis+' | '+data.prior_vintage;
+const status=y=>String(y)+(y+'-12'>cutoff?'E':'A');
 const cutLabel=new Date(cutoff+'-01T00:00:00Z').toLocaleDateString('en-GB',{month:'short',year:'2-digit',timeZone:'UTC'}).replace(' ','-');
 const workbook=Workbook.create();
 const names=['Dashboard','2026-27','Monthly','Rolling 12m','% of GDP','Calendar year','Forecast variance','Benchmarks','Source data','Prior forecast','Methodology'];
@@ -70,9 +72,9 @@ function sourceLink(c,r,sheet='Source data'){
   const ref=fref(sheet,c.key,r);return c.kind==='memo'?`=IF(COUNT(${ref})=0,"",${ref})`:`=${ref}`;
 }
 
-wide(S['Source data'],'Brazil | Fiscal source data','R$ million, nominal. Extracted RTN table 1.2 through '+cutLabel+'; integrated working baseline thereafter. Blue values = inputs.',rows.length,{source:true,forecastStart:actualLast+1});
+wide(S['Source data'],'Brazil | Fiscal source data','R$ million, nominal. Extracted RTN table 1.2 through '+cutLabel+'; calibrated estimates thereafter. Blue values = inputs.',rows.length,{source:true,forecastStart:actualLast+1});
 writeValues(S['Source data'],rows);
-wide(S['Prior forecast'],'Brazil | Prior fiscal vintage','R$ million. Frozen 29-Dec-2026 pre-RTN vintage; November provisional. Company dividends not estimated.',prior.length,{source:true,forecastStart:20});
+wide(S['Prior forecast'],'Brazil | Prior fiscal vintage','R$ million. Frozen prior | '+frozen+'. Company dividends not estimated.',prior.length,{source:true,forecastStart:start+prior.filter(r=>r.status==='Actual').length});
 writeValues(S['Prior forecast'],prior);
 console.log('source inputs written');
 
@@ -107,12 +109,12 @@ writeFormulas(S['% of GDP'],rows.map((r,i)=>columns.map(c=>{
 })));
 console.log('rolling and GDP views written');
 
-wide(S['Calendar year'],'Brazil | Calendar-year fiscal accounts','R$ million, nominal. December 12-month reading = calendar-year total. 2026 and 2027 include forecast months.',yearRows.length,{forecastStart:9+yearRows.filter(r=>r.month<=cutoff).length});
+wide(S['Calendar year'],'Brazil | Calendar-year fiscal accounts','R$ million, nominal. December 12-month reading = calendar-year total. Status reflects whether any fiscal month is projected.',yearRows.length,{forecastStart:9+yearRows.filter(r=>r.month<=cutoff).length});
 periods(S['Calendar year'],yearRows,r=>r.month>cutoff?'Actual + forecast':r.status);
 S['Calendar year'].getRange(`B9:B${8+yearRows.length}`).setNumberFormat('yyyy');
 writeFormulas(S['Calendar year'],yearRows.map(r=>columns.map(c=>sourceLink(c,rowIndex[r.month],'Rolling 12m'))));
 
-wide(S['Forecast variance'],'Brazil | Changes versus frozen prior vintage','R$ million. Current minus prior; positive change in spending/transfers means deterioration; GDP denominator held fixed. No estimate = blank.',prior.length+3,{forecastStart:start+prior.filter(r=>r.month<=cutoff).length});
+wide(S['Forecast variance'],'Brazil | Changes versus frozen prior vintage','R$ million. Latest less frozen prior | '+frozen+'. GDP held fixed. Higher expenditure or transfers lower the primary balance.',prior.length+3,{forecastStart:start+prior.filter(r=>r.month<=cutoff).length});
 periods(S['Forecast variance'],prior,r=>r.month<=cutoff?(r.status==='Actual'?'Actual revision':r.status==='Provisional'?'Provisional → actual':'Actual vs forecast'):'Forecast revision');
 writeFormulas(S['Forecast variance'],prior.map((r,i)=>columns.map(c=>{
  const now=fref('Monthly',c.key,rowIndex[r.month]),old=fref('Prior forecast',c.key,start+i);
@@ -138,14 +140,14 @@ const smLines=(await fs.readFile(path.join(path.dirname(benchmarkPath),'summary.
 const summary=new Map(smLines.slice(1).map(r=>[r[0],Object.fromEntries(smLines[0].map((k,i)=>[k,r[i]]))]));
 const bvalue=(y,c,which)=>{
  if(which===4&&['primary','net','expense'].includes(c.key)){const k={primary:'IFI_reported_primary',net:'IFI_net',expense:'IFI_spend'}[c.key],v=summary.get(String(y))?.[k];if(v!=null&&v!=='')return +v*1000;}
- if(c.key==='primary'){const n=bmap.get(`${y}|revenue|net`),e=bmap.get(`${y}|expenditure|total`);if(n&&e&&n[which]!==''&&e[which]!=='')return 1000*(+n[which]-+e[which]);}
+ if(which===5&&c.key in house[y].treasury)return house[y].treasury[c.key]*1000;
  if(!c.model)return null;const r=bmap.get(`${y}|${c.model[0]}|${c.model[1]}`);return r&&r[which]!==''?+r[which]*1000:null;
 };
 const bs=S.Benchmarks;
-wide(bs,'Brazil | Model and benchmark comparison','R$ million. IFI and government RPF available rubrics only. Empty = not published / not comparable; differences are model less benchmark.',10,{source:true,date:false});
+wide(bs,'Brazil | Model and benchmark comparison','R$ million. The Treasury reports its primary balance separately. Rounded net revenue less spending can differ from the published balance.',10,{source:true,date:false});
 for(let year of [2026,2027]){
  const rn=9+(year-2026)*5, ar=9+year-1997;
- bs.getRange(`B${rn}:C${rn+4}`).values=[[String(year),'Working baseline'],[String(year),'IFI'],[String(year),'Government RPF'],[String(year),'Model less IFI'],[String(year),'Model less RPF']];
+ bs.getRange(`B${rn}:C${rn+4}`).values=[[String(year),year+'-12'>cutoff?'Calibrated forecast':'RTN outturn'],[String(year),'IFI'],[String(year),'Government RPF'],[String(year),'Latest less IFI'],[String(year),'Latest less RPF']];
  bs.getRange(`D${rn}:${last}${rn}`).formulas=[columns.map(c=>sourceLink(c,ar,'Calendar year'))];
  bs.getRange(`D${rn+1}:${last}${rn+2}`).values=[columns.map(c=>bvalue(year,c,4)),columns.map(c=>bvalue(year,c,5))];
  bs.getRange(`D${rn+3}:${last}${rn+4}`).formulas=[1,2].map(j=>columns.map(c=>`=IF(COUNT(${letter[c.key]}${rn},${letter[c.key]}${rn+j})=2,${letter[c.key]}${rn}-${letter[c.key]}${rn+j},"")`));
@@ -162,32 +164,39 @@ function narrow(s,title,sub,widths){
  s.getRange(`B4:${end}4`).merge();textCell(s,'B4',sub);s.getRange('B4').format.font={name:'Arial',size:10,color:gray,italic:true};s.getRange('B4').format.rowHeight=20;
 }
 const ds=S.Dashboard;
-narrow(ds,'Brazil | Central government fiscal forecast','RTN release: '+cutLabel+' | Updated '+data.asof+' | R$ billion unless indicated',{B:38,C:17,D:17,E:17,F:17,G:20});
-ds.getRange('B6:G6').values=[['Fiscal metric',cutLabel,'12m '+cutLabel,'2025','2026E','2027E']];
+narrow(ds,'Brazil | Central government fiscal forecast','RTN release: '+cutLabel+' | Updated '+data.asof+' | R$ billion unless indicated',{B:38,C:17,D:17,E:26,F:17,G:20});
+ds.getRange('B6:G6').values=[['Fiscal metric',cutLabel,'12m '+cutLabel,'2025',status(2026),status(2027)]];
 const dashKeys=[['Primary balance','primary'],['Net revenue','net'],['Primary expenditure','expense'],['Gross revenue','gross'],['RFB-administered revenue','admin'],['RGPS contributions','rgps_rev'],['Non-administered revenue','nonadmin'],['Dividends','dividends'],['Natural resources','natural_resources'],['Revenue sharing','transfers'],['RGPS benefits','pension'],['Personnel and payroll','personnel'],['Other mandatory expenditure','other_mand'],['Mandatory flow-controlled','flow'],['Discretionary expenditure','disc']];
 const y25=9+2025-1997,y26=y25+1,y27=y25+2;
 ds.getRange(`B7:B${6+dashKeys.length}`).values=dashKeys.map(([l])=>[l]);
 ds.getRange(`C7:G${6+dashKeys.length}`).formulas=dashKeys.map(([l,k])=>[`=${fref('Monthly',k,actualLast)}/1000`,`=${fref('Rolling 12m',k,actualLast)}/1000`,...[y25,y26,y27].map(r=>`=${fref('Calendar year',k,r)}/1000`)]);
 ds.getRange('B22:G22').values=[['Primary balance (% GDP)',null,null,null,null,null]];
 ds.getRange('D22:G22').formulas=[[`=${fref('% of GDP','primary',actualLast)}`,...[y25,y26,y27].map(r=>`=${fref('Calendar year','primary',r)}/${fref('Calendar year','gdp',r)}`)]];
-ds.getRange('B25:G25').values=[['Forecast review','2026E','2027E',null,null,null]];
-ds.getRange('B26:B33').values=[['Current working baseline (R$ bn)'],['Frozen prior model (R$ bn)'],['Revision (R$ bn)'],['IFI primary (R$ bn)'],['House reference (% GDP)'],['House reference (R$ bn)'],['Working baseline less house (R$ bn)'],['Prior house reference, pre-PEC']];
+ds.getRange('B25:G25').values=[['Forecast review',status(2026),status(2027),'Primary bridge (R$ bn)',status(2026),status(2027)]];
+ds.getRange('B26:B34').values=[['Latest primary (R$ bn)'],['Frozen prior primary (R$ bn)'],['Revision (R$ bn)'],['IFI primary (R$ bn)'],['House anchor (% GDP)'],['House anchor (R$ bn)'],['Latest less anchor (R$ bn)'],['Prior house reference, pre-PEC'],['GDP at approval (R$ bn)']];
+ds.getRange('E26:E33').values=[['Bottom-up'],['Recurring taxes'],['RGPS benefits'],['BPC'],['Tax reconciliation'],['Net adjustment'],['After adjustment'],['Check vs latest']];
 ds.getRange('C26:D26').formulas=[[`=F7`,`=G7`]];
 ds.getRange('C27:D27').formulas=[[`=SUM('Prior forecast'!D9:D20)/1000`,`=SUM('Prior forecast'!D21:D32)/1000`]];
 ds.getRange('C28:D28').formulas=[['=C26-C27','=D26-D27']];
 ds.getRange('C29:D29').formulas=[[`='Benchmarks'!D10/1000`,`='Benchmarks'!D15/1000`]];
-textCell(ds,'D30',-.004);textCell(ds,'D33',-.006);
-ds.getRange('D31').formulas=[[`=D30*${fref('Calendar year','gdp',y27)}/1000`]];
-ds.getRange('D32').formulas=[['=D26-D31']];
-ds.getRange('B35:G35').merge();textCell(ds,'B35','Working bottom-up projections are conditional, not a change to the house forecast.');
-ds.getRange('B36:G36').merge();textCell(ds,'B36','Use 2026-27 for monthly tracking; Monthly, Rolling 12m and % of GDP preserve the long history.');
+textCell(ds,'D33',-.006);
+for(const [y,left,right] of [[2026,'C','F'],[2027,'D','G']]){
+ const p=house[y];
+ textCell(ds,left+'30',p.anchor);
+ textCell(ds,left+'34',p.gdp);
+ ds.getRange(left+'31:'+left+'32').formulas=[['='+left+'30*'+left+'34'],['=ROUND('+left+'26-'+left+'31,6)']];
+ ds.getRange(right+'26:'+right+'30').values=[[p.baseline],[p.tax],[p.pension],[p.bpc],[p.revision]];
+ ds.getRange(right+'31:'+right+'33').formulas=[['=SUM('+right+'27:'+right+'30)'],['='+right+'26+'+right+'31'],['=ROUND('+right+'32-'+left+'26,6)']];
+}
+ds.getRange('B35:G35').merge();textCell(ds,'B35','Frozen prior | '+frozen);
+ds.getRange('B36:G36').merge();textCell(ds,'B36','Adjustments apply only to forecast cash. Closed years show RTN outturns and the difference from the original call.');
 ds.getRange('B38:G38').merge();textCell(ds,'B38','All totals are above-the-line RTN; do not mix with BCB below-the-line primary series.');
 ds.getRange('B6:G38').format.font={name:'Arial',size:10,color:black};
 ds.getRange('B6:G38').format.rowHeight=14;
 for(const r of [6,25]){ds.getRange(`B${r}:G${r}`).format.fill=navy;ds.getRange(`B${r}:G${r}`).format.font={name:'Arial',size:10,color:'#FFFFFF',bold:true};ds.getRange(`B${r}:G${r}`).format.rowHeight=20;}
 for(const r of [7,22,26,28,32]){ds.getRange(`B${r}:G${r}`).format.fill=light;ds.getRange(`B${r}:G${r}`).format.font={name:'Arial',size:10,color:navy,bold:true};}
-ds.getRange('F8:G21').format.fill=pale;ds.getRange('C7:G21').setNumberFormat(fmt);ds.getRange('D22:G22').setNumberFormat(pct);ds.getRange('C26:D33').setNumberFormat(fmt);ds.getRange('D30').setNumberFormat(pct);ds.getRange('D33').setNumberFormat(pct);
-ds.getRange('D30').format.font={name:'Arial',size:10,color:blue};ds.getRange('D33').format.font={name:'Arial',size:10,color:blue};
+ds.getRange('F8:G21').format.fill=pale;ds.getRange('C7:G21').setNumberFormat(fmt);ds.getRange('D22:G22').setNumberFormat(pct);ds.getRange('C26:D34').setNumberFormat(fmt);ds.getRange('F26:G33').setNumberFormat(fmt);ds.getRange('C30:D30').setNumberFormat(pct);ds.getRange('D33').setNumberFormat(pct);
+ds.getRange('C30:D30').format.font={name:'Arial',size:10,color:blue};ds.getRange('D33').format.font={name:'Arial',size:10,color:blue};
 
 const ms=S.Methodology;
 narrow(ms,'Brazil | Source notes and reconciliation','Definitions, sources and controls for updating the tracker each month.',{B:38,C:32,D:28,E:28,F:28});
@@ -195,18 +204,18 @@ const notes=[
  ['Source / definition','Details'],
  ['Fiscal actuals','Tesouro Nacional, Resultado do Tesouro Nacional (RTN), historical table 1.2, release '+cutLabel+'; original XLSX: '+data.rtn_name+'.'],
  ['Coverage','Central government, above the line; current prices, R$ million. Actual months Jan-1997 to '+cutLabel+'. No below-the-line BCB primary data mixed in.'],
- ['GDP','BCB SGS series 4382 (nominal GDP, accumulated 12 months, R$ million), through '+cutLabel+'.'],
- ['GDP projections','Dec-26 = R$ 13,667.1bn; Dec-27 = R$ 14,533.4bn. Interim 2027 rolling GDP built from previously documented monthly allocations; proxy, not observed seasonality.'],
- ['Working forecast','Integrated bottom-up model updated with '+cutLabel+' RTN on '+data.asof+'. All subsequent months are conditional estimates.'],
- ['Prior vintage','Frozen integrated model as of 29-Dec-2026 before ingesting official November RTN. November was provisional. Retained without overwriting.'],
- ['IFI / RPF','Matching benchmark rubrics from integrated model benchmark_comparison.csv and IFI headline figures from summary.csv. Missing or non-comparable rubrics remain blank.'],
+ ['GDP','BCB SGS 4382 rolling nominal GDP through '+data.gdp_cutoff+'.'],
+ ['GDP projections','Use the GDP assumptions in the dashboard until reported GDP is available. Interim rolling GDP follows the approved monthly allocation shares.'],
+ ['Calibrated forecast','Updated '+data.asof+'. Tax, RGPS and BPC adjustments apply only to projected cash. Tax reconciliation separately offsets RTN and model revisions in open years.'],
+ ['Prior vintage',''+frozen+'. GDP held fixed for fiscal revisions.'],
+ ['IFI / RPF','IFI and RPF detail from the integrated release. Treasury totals from the December 2026 RPF scenario in inputs/assumptions.json. Primary reported separately.'],
  ['Reconciliation columns','Preserve RTN historical classification and differences between available subtotals and lower-level rubrics, including legacy programmed expenditure.'],
  ['Revenue sharing','Displayed as positive outflow deducted from gross revenue. Expenditure also positive. Memo series overlap totals and must not be added.'],
  ['Dividends','Company-level actuals from RTN. Company-level forecast not allocated; blank instead of zero. Aggregate dividends are projected.'],
  ['Rolling windows','Fiscal amounts sum the most recent 12 months. First 11 months have no complete 12-month window. Memo series blank if any monthly observation missing.'],
- ['Monthly update','Run monitor.py with next RTN XLSX and as-of date; preserve its release/vintage. Run prepare_wide.py against the new release, then build_wide.mjs. Recheck benchmarks, GDP projections and totals.'],
- ['Status','Actual = RTN; Forecast = working estimate. Mixed / forecast = 12-month window contains forecast month(s).'],
- ['House forecast','2027 house reference = -0.4% of GDP after PEC; previous -0.6%. Working model is shown separately, not forced to the house number.'],
+ ['Monthly update','Run fiscal_refresh/run.py to update, recalculate and validate both workbooks.'],
+ ['Status','Actual = RTN. Forecast = calibrated estimate. Mixed / forecast = rolling window with at least one forecast month.'],
+ ['House anchors','Central government before exclusions. Dashboard rows 30–31 use policy.json (29 Dec 2026) and GDP at approval. Observed GDP replaces the proxy for reported ratios.'],
  ['Source links','https://www.tesourotransparente.gov.br/publicacoes/resultado-do-tesouro-nacional-rtn/ ; https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json']
 ];
 for(let i=0;i<notes.length;i++){const r=i+6;textCell(ms,`B${r}`,notes[i][0]);ms.getRange(`C${r}:F${r}`).merge();textCell(ms,`C${r}`,notes[i][1]);ms.getRange(`B${r}:F${r}`).format.rowHeight=i===0?20:34;}

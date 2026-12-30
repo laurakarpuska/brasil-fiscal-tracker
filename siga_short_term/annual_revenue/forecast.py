@@ -9,8 +9,10 @@ ROOT=Path(__file__).resolve().parent
 I=ROOT/'inputs'
 IR=['irpf','irpj','irrf_labor','irrf_capital','irrf_external','irrf_other']
 VAT=['ipi','cofins','pis','cbs','selective']
-def read_csv(p): return list(csv.DictReader(open(p,encoding='utf-8')))
-def read_json(p):return json.load(open(p,encoding='utf-8'))
+def read_csv(p):
+ with open(p,encoding='utf-8') as f:return list(csv.DictReader(f))
+def read_json(p):
+ with open(p,encoding='utf-8') as f:return json.load(f)
 def load_hist(p):
  return {r['month']:{**r,**{k:float(r[k]) for k in FIELDS}} for r in read_csv(p)}
 def totals(d):

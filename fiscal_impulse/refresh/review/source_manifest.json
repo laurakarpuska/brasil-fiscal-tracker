@@ -1,0 +1,446 @@
+[
+  {
+    "name": "rtn_meta.json",
+    "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/resource_show?id=527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6",
+    "status": "retrieved",
+    "bytes": 1294,
+    "content_type": "application/json;charset=utf-8",
+    "sha256": "569625db15623a08419bee7d4dd04ae084064b8a4bbf03b832cb25f1d9d8d42a"
+  },
+  {
+    "name": "bcb_primary.json",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4639/dados?formato=json",
+    "status": "retrieved",
+    "bytes": 17417,
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "032437cf2bfddbd373090e74262fd925f4697c59e9272dde444828b0ac49d989"
+  },
+  {
+    "name": "bcb_gdp.json",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json",
+    "status": "retrieved",
+    "bytes": 18338,
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "ec62efc4e691a6a54a44658b4d9cba9eeca91572367def5646edb068663115b9"
+  },
+  {
+    "name": "bcb_credit.json",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7415/dados?formato=json",
+    "status": "retrieved",
+    "bytes": 14258,
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "dc3b610213e04b14b497aaef3ce066056b6ed8bd96218886a31c505057fb98ae"
+  },
+  {
+    "name": "brent.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU",
+    "status": "failed",
+    "error": "HTTP Error 503: Service Unavailable",
+    "sha256": null
+  },
+  {
+    "name": "anp_2026.csv",
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2026.csv/@@download/file",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found",
+    "sha256": null
+  },
+  {
+    "name": "anp_2025.csv",
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pg/royalties-uniao/royalties-uniao-2025.csv/@@download/file",
+    "status": "retrieved",
+    "bytes": 1251,
+    "content_type": "text/csv",
+    "sha256": "57af172bc9ce326e6c710fa3fb82b74a8b69ac6dd471dfaeba197a128b223924"
+  },
+  {
+    "name": "bndes.html",
+    "url": "https://dadosabertos.bndes.gov.br/dataset/desembolsos",
+    "status": "retrieved",
+    "bytes": 66213,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "75c14d6ed49e6001edb534c42fdea544822d12799f220ed740d90aaa70ef4c04"
+  },
+  {
+    "name": "rpf.pdf",
+    "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56653_1777987/RPF-dez26.pdf",
+    "status": "retrieved",
+    "bytes": 2112237,
+    "content_type": "application/pdf",
+    "sha256": "c52634b7296a6d509888f6ff8b6f65a44c1ee3604058aebe624eb2a773727cfd"
+  },
+  {
+    "name": "rfb.pdf",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/arrecadacao-federal/2026/analise-mensal-nov-2026.pdf",
+    "status": "retrieved",
+    "bytes": 1048968,
+    "content_type": "application/pdf",
+    "sha256": "e1e5e0b1b897902adb7f4a6d1c70882f0c7b7c6367a5c18acf4ae568b284e6f4"
+  },
+  {
+    "name": "ifi.pdf",
+    "url": "https://www12.senado.leg.br/ifi/pdf/raf119_dez2026.pdf",
+    "status": "retrieved",
+    "bytes": 2458860,
+    "content_type": "application/pdf",
+    "sha256": "fc14b2d90690177afa63e08f6a400db0f9840771696f0072cddbac2029757771"
+  },
+  {
+    "name": "rtn.xlsx",
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "status": "retrieved",
+    "bytes": 4341845,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db"
+  },
+  {
+    "name": "rtn_nov.xlsx",
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricanov26.xlsx",
+    "status": "retrieved",
+    "bytes": 4341845,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db"
+  },
+  {
+    "name": "bndes_monthly.html",
+    "url": "https://dadosabertos.bndes.gov.br/dataset/desembolsos-mensais",
+    "status": "retrieved",
+    "bytes": 33313,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "baed745288a7538d53bc19e22996be4b959e5286d3cfbe6af2fa4e6efcf09135"
+  },
+  {
+    "name": "eia.html",
+    "url": "https://www.eia.gov/dnav/pet/hist/RBRTEM.htm",
+    "status": "retrieved",
+    "bytes": 1286,
+    "content_type": "text/html",
+    "sha256": "bcde53b49bed9b11e3148368a076066fc223bb6bee38b4845aafe1c39cdf5fd6"
+  },
+  {
+    "name": "anp_index.html",
+    "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/participacoes-governamentais",
+    "status": "retrieved",
+    "bytes": 316573,
+    "content_type": "text/html;charset=utf-8",
+    "sha256": "19bd6172a30be950f6187cd5b6f6ff0fb0ae709e601ea25a495d9d283cec13b7"
+  },
+  {
+    "name": "bndes_monthly.csv",
+    "url": "https://dadosabertos.bndes.gov.br/dataset/102e89ec-836a-4ae0-acc7-74ac2a804c1c/resource/179950b8-b504-4cc7-b0db-9c9eed99e9ba/download/desembolsos-mensais.csv",
+    "status": "retrieved",
+    "bytes": 770023677,
+    "sha256": "89b9ceca9f17a444b0f810338d4c87014b459ffa76bf9282497e8e3eebf79daf"
+  },
+  {
+    "name": "eia_brent.html",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+    "status": "retrieved",
+    "bytes": 20128,
+    "sha256": "023b4e658cc2203830e7ec14fcd53b628b7998eef3c09013f74e07280fcdf1aa"
+  },
+  {
+    "name": "rtn_release/rtn.xlsx",
+    "target": "2026-11",
+    "status": "VERIFIED",
+    "attempts": [],
+    "latest": "2026-11",
+    "url": "User-provided official RTN original: serie_historica_nov26.xlsx",
+    "sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+    "bytes": 4355723,
+    "identity_residuals_brl_mn": {
+      "Net revenues": 4.86397766508162e-09,
+      "Primary expenditure": 5.093170329928398e-11,
+      "Primary balance": 1.4551915228366852e-11,
+      "Gross revenues": 3.452527153058327e-11,
+      "Below-line bridge": 4.547473508864641e-13
+    },
+    "detail_rows": 82193,
+    "previous_sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+    "pdfs": [
+      {
+        "name": "boletim_nov26.pdf",
+        "sha256": "bd797a753b5ce89e9e79e8d89d91619e6944857b8dbf19029d51ed724a2af3bd",
+        "bytes": 1017608,
+        "source": "User-provided official RTN original"
+      },
+      {
+        "name": "sumario_executivo_nov26.pdf",
+        "sha256": "022cfcc14894b549decca8704c48d280d26aaaa6763e568b0d1a0b21414f0818",
+        "bytes": 415273,
+        "source": "User-provided official RTN original"
+      }
+    ]
+  },
+  {
+    "name": "followup/anp_royalties_2026.xlsx",
+    "url": "https://www.gov.br/anp/pt-br/assuntos/royalties-e-outras-participacoes/arq-royalties/tabelas-contendo-o-valor-mensal-dos-royalties-dos-beneficiarios/2026/royalties-tabelas-jan-dez-2026_03.xlsx/@@download/file",
+    "status": "retrieved",
+    "bytes": 5198523,
+    "sha256": "d23d1f45d4d2fd20f321eb55633c571fb7237fb452b66840bfc2640314c27e67",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "followup/rtn.xlsx",
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx",
+    "status": "retrieved",
+    "bytes": 4341845,
+    "sha256": "611fed3087d140141549c71bdd201c588d9844af3e9b7cb3c87fa0a6123f77db",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "followup/ipea_nov.pdf",
+    "url": "https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261215_Nota-12-Siafi.pdf",
+    "status": "retrieved",
+    "bytes": 515357,
+    "sha256": "970ca04ad6afad4a2b866b9b30bddb321ccc5a5ce0155fb563d9580acaf3cf58",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "followup/spe2024.xlsx",
+    "url": "https://www.gov.br/fazenda/pt-br/assuntos/politica-fiscal/atuacao-spe/resultado-fiscal-estrutural/tabelas-de-dados/series_historicas_rfe_2025_2024.xlsx/@@download/file",
+    "status": "retrieved",
+    "bytes": 54953,
+    "sha256": "f402451f527dd49de0296a46202d933f7a37be308f3d16e9040c7c1f56d82d8a",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  },
+  {
+    "name": "followup/bndes_monthly_meta.json",
+    "url": "https://dadosabertos.bndes.gov.br/api/3/action/resource_show?id=179950b8-b504-4cc7-b0db-9c9eed99e9ba",
+    "status": "retrieved",
+    "bytes": 1684,
+    "sha256": "193e69db7d11d5c53289bdc0a01d7b8ccd0f8488dea5bed50b3ea0ae6e268b6b",
+    "content_type": "application/json;charset=utf-8"
+  },
+  {
+    "name": "followup/bndes_package.json",
+    "url": "https://dadosabertos.bndes.gov.br/api/3/action/package_show?id=desembolsos",
+    "status": "retrieved",
+    "bytes": 43117,
+    "sha256": "9c3f529b79a0441270f488a0c648a465d1af92fb5dd94484f98114618a830413",
+    "content_type": "application/json;charset=utf-8"
+  },
+  {
+    "name": "followup/bndes_by_size.csv",
+    "url": "https://dadosabertos.bndes.gov.br/dataset/e8af6ed2-c028-4e63-bd28-dff6c31e42d5/resource/849cf14d-2dde-442d-9c67-3293b1833960/download/desembolsos-por-porte-de-empresa-desembolsos.csv",
+    "status": "retrieved",
+    "bytes": 27469,
+    "sha256": "8759cfaf1a7f31f60b782353c31227520b43535acd33bc2f8e4987b2559005d4"
+  },
+  {
+    "name": "annual_revenue/summary.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/summary.csv",
+    "sha256": "986672f08a33559648b067ebe3307701671e6142e04808361da06a10763ea404",
+    "bytes": 405
+  },
+  {
+    "name": "annual_revenue/monthly_plan.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/monthly_plan.csv",
+    "sha256": "e2b181b34ed6c8e9b9b9498212547d885de9f732fa3709cc2938f7f359bbd93c",
+    "bytes": 8818
+  },
+  {
+    "name": "annual_revenue/annual_by_rubric.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/annual_by_rubric.csv",
+    "sha256": "d8fe07193561033737657054fa2c4671c078097ce4c8b6ce1d629222bd2b6516",
+    "bytes": 6026
+  },
+  {
+    "name": "annual_revenue/drivers_2027.csv",
+    "status": "pinned",
+    "url": "https://github.com/laurakarpuska/brasil-fiscal-tracker/blob/94f2aca0f38a531918db17779e144beef33615c8/siga_short_term/annual_revenue/vintages/2026-12-29/drivers_2027.csv",
+    "sha256": "39ae6f06f7558c37d9cec8955282f0c75d62c5a2b87ba0ca4ff64660111345dc",
+    "bytes": 2903
+  },
+  {
+    "name": "closeout/camara_nov.pdf",
+    "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+    "final_url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+    "status": "retrieved",
+    "bytes": 1148674,
+    "sha256": "9b0130062ca5bba6a21c57346d5a432414f30726721b453d9cf3e044a4e455e6",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "closeout/camara_nov.txt",
+    "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/Previa_Resultado_Primario_Acumulado_novembro20263.pdf",
+    "status": "derived_verified",
+    "sha256": "edc13b3d294925b0d3f526991bd3f9a6b69377a7159f29052c27174f040ec613",
+    "bytes": 16422,
+    "parent_sha256": "9b0130062ca5bba6a21c57346d5a432414f30726721b453d9cf3e044a4e455e6"
+  },
+  {
+    "name": "closeout/spe2024.pdf",
+    "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+    "final_url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+    "status": "retrieved",
+    "bytes": 1027092,
+    "sha256": "14bab7504a94cba2053b0cef63b6e82c56791cc18b0f27a9e6b1f9bd666c6cb4",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "closeout/spe2024.txt",
+    "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf/@@download/file",
+    "status": "derived_verified",
+    "sha256": "447520459df0bd5c0c4f11382fe18b223942ac2ae07e188546abb3c274dbef3d",
+    "bytes": 226303,
+    "parent_sha256": "14bab7504a94cba2053b0cef63b6e82c56791cc18b0f27a9e6b1f9bd666c6cb4"
+  },
+  {
+    "name": "closeout/spe2025.pdf",
+    "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+    "final_url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+    "status": "retrieved",
+    "bytes": 393184,
+    "sha256": "5d7ec334377a3ba7b755b38b88e7b132c5ff998200588157fe40390de188fdfa",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "closeout/spe2025.txt",
+    "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2026/boletim-rfe-2025vf2.pdf/@@download/file",
+    "status": "derived_verified",
+    "sha256": "754c3688ee106f1fc79b72ab3e5cffcb610d06f5a99669d1c3097efe3e68da96",
+    "bytes": 92912,
+    "parent_sha256": "5d7ec334377a3ba7b755b38b88e7b132c5ff998200588157fe40390de188fdfa"
+  },
+  {
+    "name": "closeout/bndes_ri.html",
+    "url": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+    "final_url": "https://ri.bndes.gov.br/informacoes-financeiras/remuneracao-ao-acionista/",
+    "status": "retrieved",
+    "bytes": 74347,
+    "sha256": "58bff1b026f8cb8a0094cec41d8fe31322a5745c10e6783351d285e5953cc674",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "closeout/rtn_meta.json",
+    "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
+    "final_url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resultado-do-tesouro-nacional",
+    "status": "retrieved",
+    "bytes": 9993,
+    "sha256": "8a2f4e82e32ff5a2f318431ce9f640ce6b2be7cb4c5139c17eeec13d790cddb6",
+    "content_type": "application/json;charset=utf-8"
+  },
+  {
+    "name": "closeout/cgu_dividend_records.csv",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+    "status": "derived_verified",
+    "sha256": "7b3dfbb2d9386ba3f05a27353f2303f5be8ae7471ff57700099d2a57b146b689",
+    "bytes": 24801,
+    "parent_sha256": "be1a23916da23de58e5c565132531b94b51a0a20a72507e6c80d8fdaa462392e"
+  },
+  {
+    "name": "closeout/cgu_fuel_actions.csv",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+    "status": "derived_verified",
+    "sha256": "207538f6f3b2eeae7e3d64ba1969d127c13350d926e3882afdd7d705ec7c8a98",
+    "bytes": 509,
+    "parent_sha256": "c0553e97a14cc563809ee0b8ee4d593fec9bb00094db219e477dd8e5281d23e6"
+  },
+  {
+    "name": "closeout/bcb_fx_daily.json",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026",
+    "final_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=29/12/2026",
+    "status": "retrieved",
+    "bytes": 9634,
+    "sha256": "284c5d22a427ef226f1ab6b60c8a430bb5f88f150a81b3e41be0d76f6f3c28c8",
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "name": "closeout/petro_plan.pdf",
+    "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+    "final_url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+    "status": "retrieved",
+    "bytes": 799602,
+    "sha256": "1d46c97a53951f3746827f4bafed71f163bf16aa0ccdc99c049e3f84d2f99cc2",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "closeout/petro_plan.txt",
+    "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/26978772-40d8-152f-6382-e2129398d21f?origin=1",
+    "status": "derived_verified",
+    "sha256": "e3d6e17ab1d4c60607b5507b1ec528314320c41524563a9005ead3623d530a7b",
+    "bytes": 32828,
+    "parent_sha256": "1d46c97a53951f3746827f4bafed71f163bf16aa0ccdc99c049e3f84d2f99cc2"
+  },
+  {
+    "name": "closeout/petro_ordinary.pdf",
+    "url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+    "final_url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+    "status": "retrieved",
+    "bytes": 1560422,
+    "sha256": "6e052a850ad597282b03f195c4e9aea0acc465ebfcf1ec16143e40a88e5982cb",
+    "content_type": "application/pdf"
+  },
+  {
+    "name": "closeout/petro_ordinary.txt",
+    "url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/5add3c51-2b72-441a-b46f-c78ab8b8edd4",
+    "status": "derived_verified",
+    "sha256": "6ceee1bf444f69c514e99dd9a10090519878375d4f08e22c5c737b130f0ab775",
+    "bytes": 373518,
+    "parent_sha256": "6e052a850ad597282b03f195c4e9aea0acc465ebfcf1ec16143e40a88e5982cb"
+  },
+  {
+    "name": "closeout/petro_extra.html",
+    "url": "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es",
+    "final_url": "https://agencia.petrobras.com.br/w/institucional/petrobras-aprova-pagamento-de-remunera%C3%A7%C3%A3o-extraordin%C3%A1ria-aos-acionistas-no-valor-de-r-15-6-bilh%C3%B5es",
+    "status": "retrieved",
+    "bytes": 658838,
+    "sha256": "086d70108cd009002fe12b6a512eb32c68f04c1c65d828b040d2726dbe1bb7c5",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "name": "closeout/2026_Receitas.zip",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+    "final_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/receitas/2026_Receitas.zip",
+    "status": "retrieved",
+    "bytes": 1877157,
+    "sha256": "be1a23916da23de58e5c565132531b94b51a0a20a72507e6c80d8fdaa462392e",
+    "content_type": "application/x-zip-compressed"
+  },
+  {
+    "name": "closeout/202612_Despesas.zip",
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+    "final_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202612_Despesas.zip",
+    "status": "retrieved",
+    "bytes": 7400688,
+    "sha256": "c0553e97a14cc563809ee0b8ee4d593fec9bb00094db219e477dd8e5281d23e6",
+    "content_type": "application/x-zip-compressed"
+  },
+  {
+    "name": "closeout/rtn_nov_page.html",
+    "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/11",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "closeout/rtn_english.html",
+    "url": "https://www.tesourotransparente.gov.br/publicacoes/central-government-primary-balance-rtn-english/2026/11",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "closeout/aria_docs.html",
+    "url": "https://apiapex.tesouro.gov.br/aria/v1/series-temporais/docs",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "closeout/aria_openapi.json",
+    "url": "https://apiapex.tesouro.gov.br/aria/v1/series-temporais/openapi.json",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "closeout/rtn_latest.html",
+    "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn",
+    "final_url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/10",
+    "status": "retrieved",
+    "bytes": 43963,
+    "sha256": "8642a843f8455580fde2d95655dbfa9cd7cde56bd3deef69a5353a087e2e3d86",
+    "content_type": "text/html;charset=utf-8"
+  }
+]

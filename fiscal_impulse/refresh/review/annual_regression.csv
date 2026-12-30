@@ -1,0 +1,427 @@
+row,component,scenario,previous,recomputed,difference
+8,Nominal GDP (R$bn),2024A,11779.2506,11779.2506,0.0
+8,Nominal GDP (R$bn),2025A,12817.533,12817.533,0.0
+8,Nominal GDP (R$bn),2026E Own,13667.1,13667.1,0.0
+8,Nominal GDP (R$bn),2027E Own,14533.4,14533.4,0.0
+8,Nominal GDP (R$bn),2026E Treasury,13628,13628.0,0.0
+8,Nominal GDP (R$bn),2027E Treasury,14650,14650.0,0.0
+9,Primary net revenue (after transfers),2024A,18.35250539648397,18.352505396483977,7.105427357601002e-15
+9,Primary net revenue (after transfers),2025A,18.19816107695208,18.19816107695208,0.0
+9,Primary net revenue (after transfers),2026E Own,19.28792501701166,19.287925017011656,-3.552713678800501e-15
+9,Primary net revenue (after transfers),2027E Own,19.16642354851583,19.166423548515834,3.552713678800501e-15
+9,Primary net revenue (after transfers),2026E Treasury,19.1150572351042,19.115057235104196,-3.552713678800501e-15
+9,Primary net revenue (after transfers),2027E Treasury,19.2901023890785,19.2901023890785,0.0
+10,Primary expenditure,2024A,18.71690626542012,18.716906265420118,-3.552713678800501e-15
+10,Primary expenditure,2025A,18.67948856002537,18.679488560025373,3.552713678800501e-15
+10,Primary expenditure,2026E Own,19.58792282195931,19.587922821959307,-3.552713678800501e-15
+10,Primary expenditure,2027E Own,19.66642354851583,19.666423548515834,3.552713678800501e-15
+10,Primary expenditure,2026E Treasury,19.68007044320517,19.680070443205167,-3.552713678800501e-15
+10,Primary expenditure,2027E Treasury,19.22866894197952,19.22866894197952,0.0
+11,Accounting / rounding bridge,2024A,-0.02071981098215303,-0.020719810982153027,3.469446951953614e-18
+11,Accounting / rounding bridge,2025A,0.02346160513874881,0.023461605138748814,3.469446951953614e-18
+11,Accounting / rounding bridge,2026E Own,1.507689219881533e-15,1.5076892198815334e-15,3.944304526105059e-31
+11,Accounting / rounding bridge,2027E Own,-5.866839713433335e-16,-2.9334198567166673e-16,2.9334198567166673e-16
+11,Accounting / rounding bridge,2026E Treasury,0,0.0,0.0
+11,Accounting / rounding bridge,2027E Treasury,-0.006825938566552901,-0.006825938566552538,3.634245682171411e-16
+12,Primary balance (before target exclusions),2024A,-0.3851206799182963,-0.38512067991829635,-5.551115123125783e-17
+12,Primary balance (before target exclusions),2025A,-0.4578658779345447,-0.4578658779345447,0.0
+12,Primary balance (before target exclusions),2026E Own,-0.2999978049476479,-0.29999780494764794,-5.551115123125783e-17
+12,Primary balance (before target exclusions),2027E Own,-0.5,-0.4999999999999997,2.7755575615628914e-16
+12,Primary balance (before target exclusions),2026E Treasury,-0.5650132081009686,-0.5650132081009686,0.0
+12,Primary balance (before target exclusions),2027E Treasury,0.05460750853242321,0.05460750853242357,3.608224830031759e-16
+13,Headline fiscal impulse,2025A,0.0727451980162484,0.07274519801624835,-5.551115123125783e-17
+13,Headline fiscal impulse,2026E Own,-0.1578680729868968,-0.15786807298689676,5.551115123125783e-17
+13,Headline fiscal impulse,2027E Own,0.2000021950523521,0.20000219505235178,-3.0531133177191805e-16
+13,Headline fiscal impulse,2026E Treasury,0.1071473301664239,0.10714733016642386,-4.163336342344337e-17
+13,Headline fiscal impulse,2027E Treasury,-0.6196207166333918,-0.6196207166333921,-3.3306690738754696e-16
+37,Nominal GDP (R$bn),2024A,11779.2506,11779.2506,0.0
+37,Nominal GDP (R$bn),2025A,12817.533,12817.533,0.0
+37,Nominal GDP (R$bn),2026E Own,13667.1,13667.1,0.0
+37,Nominal GDP (R$bn),2027E Own,14533.4,14533.4,0.0
+37,Nominal GDP (R$bn),2026E Treasury,13628,13628.0,0.0
+37,Nominal GDP (R$bn),2027E Treasury,14650,14650.0,0.0
+38,Primary net revenue (after transfers),2024A,18.35250539648397,18.352505396483977,7.105427357601002e-15
+38,Primary net revenue (after transfers),2025A,18.19816107695208,18.19816107695208,0.0
+38,Primary net revenue (after transfers),2026E Own,19.28792501701166,19.287925017011656,-3.552713678800501e-15
+38,Primary net revenue (after transfers),2027E Own,19.16642354851583,19.166423548515834,3.552713678800501e-15
+38,Primary net revenue (after transfers),2026E Treasury,19.1150572351042,19.115057235104196,-3.552713678800501e-15
+38,Primary net revenue (after transfers),2027E Treasury,19.2901023890785,19.2901023890785,0.0
+39,Primary expenditure,2024A,18.71690626542012,18.716906265420118,-3.552713678800501e-15
+39,Primary expenditure,2025A,18.67948856002537,18.679488560025373,3.552713678800501e-15
+39,Primary expenditure,2026E Own,19.58792282195931,19.587922821959307,-3.552713678800501e-15
+39,Primary expenditure,2027E Own,19.66642354851583,19.666423548515834,3.552713678800501e-15
+39,Primary expenditure,2026E Treasury,19.68007044320517,19.680070443205167,-3.552713678800501e-15
+39,Primary expenditure,2027E Treasury,19.22866894197952,19.22866894197952,0.0
+40,Accounting / rounding bridge,2024A,-0.02071981098215303,-0.020719810982153027,3.469446951953614e-18
+40,Accounting / rounding bridge,2025A,0.02346160513874881,0.023461605138748814,3.469446951953614e-18
+40,Accounting / rounding bridge,2026E Own,1.507689219881533e-15,1.5076892198815334e-15,3.944304526105059e-31
+40,Accounting / rounding bridge,2027E Own,-5.866839713433335e-16,-2.9334198567166673e-16,2.9334198567166673e-16
+40,Accounting / rounding bridge,2026E Treasury,0,0.0,0.0
+40,Accounting / rounding bridge,2027E Treasury,-0.006825938566552901,-0.006825938566552538,3.634245682171411e-16
+41,Primary balance (before target exclusions),2024A,-0.3851206799182963,-0.38512067991829635,-5.551115123125783e-17
+41,Primary balance (before target exclusions),2025A,-0.4578658779345447,-0.4578658779345447,0.0
+41,Primary balance (before target exclusions),2026E Own,-0.2999978049476479,-0.29999780494764794,-5.551115123125783e-17
+41,Primary balance (before target exclusions),2027E Own,-0.5,-0.4999999999999997,2.7755575615628914e-16
+41,Primary balance (before target exclusions),2026E Treasury,-0.5650132081009686,-0.5650132081009686,0.0
+41,Primary balance (before target exclusions),2027E Treasury,0.05460750853242321,0.05460750853242357,3.608224830031759e-16
+42,Headline fiscal impulse,2025A,0.0727451980162484,0.07274519801624835,-5.551115123125783e-17
+42,Headline fiscal impulse,2026E Own,-0.1578680729868968,-0.15786807298689676,5.551115123125783e-17
+42,Headline fiscal impulse,2027E Own,0.2000021950523521,0.20000219505235178,-3.0531133177191805e-16
+42,Headline fiscal impulse,2026E Treasury,0.1071473301664239,0.10714733016642386,-4.163336342344337e-17
+42,Headline fiscal impulse,2027E Treasury,-0.6196207166333918,-0.6196207166333921,-3.3306690738754696e-16
+14,Economic cycle,2025A,-0.05631289927131645,-0.05631289927131649,-4.163336342344337e-17
+14,Economic cycle,2026E Own,0.02669996845641521,0.026699968456415223,1.3877787807814457e-17
+14,Economic cycle,2027E Own,-0.1037117869347107,-0.10371178693471066,4.163336342344337e-17
+14,Economic cycle,2026E Treasury,0.02609598880069904,0.026095988800699056,1.734723475976807e-17
+14,Economic cycle,2027E Treasury,0.1217348396804117,0.12173483968041171,1.3877787807814457e-17
+15,Oil price cycle,2025A,-0.01152111551656637,-0.011521115516566371,-1.734723475976807e-18
+15,Oil price cycle,2026E Own,0.01135052169214021,0.011350521692140209,-1.734723475976807e-18
+15,Oil price cycle,2027E Own,-0.0215787727979417,-0.021578772797941702,-3.469446951953614e-18
+15,Oil price cycle,2026E Treasury,0.01391629499087431,0.01391629499087431,0.0
+15,Oil price cycle,2027E Treasury,-0.002030380671329161,-0.0020303806713291572,3.903127820947816e-18
+16,Temporary oil export tax,2025A,0,0.0,0.0
+16,Temporary oil export tax,2026E Own,0.1638972422825618,0.16389724228256178,-2.7755575615628914e-17
+16,Temporary oil export tax,2027E Own,-0.1019709208436693,-0.1019709208436693,0.0
+16,Temporary oil export tax,2026E Treasury,0.1643674787202818,0.16436747872028176,-2.7755575615628914e-17
+16,Temporary oil export tax,2027E Treasury,-0.1438896630206231,-0.14388966302062306,2.7755575615628914e-17
+17,Other atypical taxes (historical: net tax items),2025A,-0.1519028261823649,-0.15190282618236486,2.7755575615628914e-17
+17,Other atypical taxes (historical: net tax items),2026E Own,0.05707981287381009,0.05707981287381009,0.0
+17,Other atypical taxes (historical: net tax items),2027E Own,-0.08048525290661515,-0.08048525290661515,0.0
+17,Other atypical taxes (historical: net tax items),2026E Treasury,0.0573107325530476,0.0573107325530476,0.0
+17,Other atypical taxes (historical: net tax items),2027E Treasury,-0.08071617258585266,-0.08071617258585266,0.0
+18,Special installments,2025A,0,0.0,0.0
+18,Special installments,2026E Own,0.04755946762663623,0.04755946762663623,0.0
+18,Special installments,2027E Own,-0.04755946762663623,-0.04755946762663623,0.0
+18,Special installments,2026E Treasury,0.04769592016436748,0.04769592016436748,0.0
+18,Special installments,2027E Treasury,-0.04769592016436748,-0.04769592016436748,0.0
+19,Temporary fuel tax relief,2025A,0,0.0,0.0
+19,Temporary fuel tax relief,2026E Own,-0.02487725998931741,-0.02487725998931741,0.0
+19,Temporary fuel tax relief,2027E Own,0.02487725998931741,0.02487725998931741,0.0
+19,Temporary fuel tax relief,2026E Treasury,-0.02494863516289991,-0.024948635162899913,-3.469446951953614e-18
+19,Temporary fuel tax relief,2027E Treasury,0.02494863516289991,0.024948635162899913,3.469446951953614e-18
+20,Cancelled claims: structural classification,2025A,0,0.0,0.0
+20,Cancelled claims: structural classification,2026E Own,0.09950903995726965,0.09950903995726965,0.0
+20,Cancelled claims: structural classification,2027E Own,-0.09950903995726965,-0.09950903995726965,0.0
+20,Cancelled claims: structural classification,2026E Treasury,0.09979454065159965,0.09979454065159965,0.0
+20,Cancelled claims: structural classification,2027E Treasury,-0.09979454065159965,-0.09979454065159965,0.0
+21,Dividend deviation from recurring level,2025A,-0.190598885530702,-0.19059888553070203,-2.7755575615628914e-17
+21,Dividend deviation from recurring level,2026E Own,-0.1671206572195886,-0.16712065721958858,2.7755575615628914e-17
+21,Dividend deviation from recurring level,2027E Own,0.1102844470065936,0.1102844470065936,0.0
+21,Dividend deviation from recurring level,2026E Treasury,-0.02361552967908062,-0.02361552967908062,0.0
+21,Dividend deviation from recurring level,2027E Treasury,-0.03322068053391435,-0.033220680533914346,6.938893903907228e-18
+22,Judicial deposits,2025A,-0.05313763793657676,-0.053137637936576755,6.938893903907228e-18
+22,Judicial deposits,2026E Own,-0.02496580270165874,-0.024965802701658747,-6.938893903907228e-18
+22,Judicial deposits,2027E Own,0,0.0,0.0
+22,Judicial deposits,2026E Treasury,-0.02496580270165874,-0.024965802701658747,-6.938893903907228e-18
+22,Judicial deposits,2027E Treasury,0,0.0,0.0
+23,Unclaimed balances,2025A,-0.0713118371044759,-0.0713118371044759,0.0
+23,Unclaimed balances,2026E Own,0,0.0,0.0
+23,Unclaimed balances,2027E Own,0,0.0,0.0
+23,Unclaimed balances,2026E Treasury,0,0.0,0.0
+23,Unclaimed balances,2027E Treasury,0,0.0,0.0
+24,Concessions,2025A,-0.08365688348588808,-0.08365688348588808,0.0
+24,Concessions,2026E Own,-0.05616525426538789,-0.05616525426538789,0.0
+24,Concessions,2027E Own,0,0.0,0.0
+24,Concessions,2026E Treasury,-0.05616525426538789,-0.05616525426538789,0.0
+24,Concessions,2027E Treasury,0,0.0,0.0
+25,Other identified temporary revenue,2025A,0,0.0,0.0
+25,Other identified temporary revenue,2026E Own,0,0.0,0.0
+25,Other identified temporary revenue,2027E Own,0,0.0,0.0
+25,Other identified temporary revenue,2026E Treasury,0,0.0,0.0
+25,Other identified temporary revenue,2027E Treasury,0,0.0,0.0
+26,Extraordinary expenditure,2025A,0.168339265428406,0.168339265428406,0.0
+26,Extraordinary expenditure,2026E Own,-0.3542515740872606,-0.3542515740872606,0.0
+26,Extraordinary expenditure,2027E Own,0.259394882743659,0.259394882743659,0.0
+26,Extraordinary expenditure,2026E Treasury,-0.5110223463679489,-0.5110223463679489,0.0
+26,Extraordinary expenditure,2027E Treasury,0.5606604050484297,0.5606604050484297,0.0
+27,Election expenditure,2025A,0.04206274634703842,0.04206274634703842,0.0
+27,Election expenditure,2026E Own,-0.0363025074814701,-0.0363025074814701,0.0
+27,Election expenditure,2027E Own,0.0363025074814701,0.0363025074814701,0.0
+27,Election expenditure,2026E Treasury,-0.03640666275315527,-0.03640666275315527,0.0
+27,Election expenditure,2027E Treasury,0.03640666275315527,0.03640666275315527,0.0
+28,State financial aid,2025A,-0.02902260657907533,-0.029022606579075325,3.469446951953614e-18
+28,State financial aid,2026E Own,0.04177612821478194,0.04177612821478194,0.0
+28,State financial aid,2027E Own,0.001948474804457419,0.0019484748044574195,4.336808689942018e-19
+28,State financial aid,2026E Treasury,0.04177053785927458,0.04177053785927458,0.0
+28,State financial aid,2027E Treasury,0.001954065159964778,0.0019540651599647785,4.336808689942018e-19
+29,"Other temporary spending (PSI, SOEs, rounding)",2025A,-0.001284962191205548,-0.0012849621912055485,-4.336808689942018e-19
+29,"Other temporary spending (PSI, SOEs, rounding)",2026E Own,0.00427703230379824,0.00427703230379824,0.0
+29,"Other temporary spending (PSI, SOEs, rounding)",2027E Own,0,-0.0,-0.0
+29,"Other temporary spending (PSI, SOEs, rounding)",2026E Treasury,0.00427703230379824,0.00427703230379824,0.0
+29,"Other temporary spending (PSI, SOEs, rounding)",2027E Treasury,0,-0.0,-0.0
+30,Precatórios calendar normalization,2025A,-0.2738119859679359,-0.2738119859679359,0.0
+30,Precatórios calendar normalization,2026E Own,0,0.0,0.0
+30,Precatórios calendar normalization,2027E Own,0.05876119834312686,0.05876119834312686,0.0
+30,Precatórios calendar normalization,2026E Treasury,0,0.0,0.0
+30,Precatórios calendar normalization,2027E Treasury,0.05829351535836177,0.05829351535836177,0.0
+31,Structural primary balance,2024A,-1.196457623419513,-1.1964576234195128,2.220446049250313e-16
+31,Structural primary balance,2025A,-0.557043193445099,-0.557043193445099,0.0
+31,Structural primary balance,2026E Own,-0.1876412781209322,-0.18764127812093223,-2.7755575615628914e-17
+31,Structural primary balance,2027E Own,-0.4243970024750661,-0.4243970024750658,3.3306690738754696e-16
+31,Structural primary balance,2026E Treasury,-0.4422948187253342,-0.4422948187253342,0.0
+31,Structural primary balance,2027E Treasury,-0.2193248676274793,-0.21932486762747888,4.163336342344337e-16
+32,Structural fiscal impulse,2025A,-0.6394144299744142,-0.6394144299744138,4.440892098500626e-16
+32,Structural fiscal impulse,2026E Own,-0.3694019153241668,-0.3694019153241668,0.0
+32,Structural fiscal impulse,2027E Own,0.2367557243541338,0.23675572435413356,-2.498001805406602e-16
+32,Structural fiscal impulse,2026E Treasury,-0.1147483747197648,-0.11474837471976479,1.3877787807814457e-17
+32,Structural fiscal impulse,2027E Treasury,-0.2229699510978549,-0.22296995109785533,-4.440892098500626e-16
+43,Economic cycle,2025A,-0.05631289927131645,-0.05631289927131649,-4.163336342344337e-17
+43,Economic cycle,2026E Own,0.02669996845641521,0.026699968456415223,1.3877787807814457e-17
+43,Economic cycle,2027E Own,-0.1037117869347107,-0.10371178693471066,4.163336342344337e-17
+43,Economic cycle,2026E Treasury,0.02609598880069904,0.026095988800699056,1.734723475976807e-17
+43,Economic cycle,2027E Treasury,0.1217348396804117,0.12173483968041171,1.3877787807814457e-17
+44,Oil price cycle,2025A,-0.01152111551656637,-0.011521115516566371,-1.734723475976807e-18
+44,Oil price cycle,2026E Own,0.01135052169214021,0.011350521692140209,-1.734723475976807e-18
+44,Oil price cycle,2027E Own,-0.0215787727979417,-0.021578772797941702,-3.469446951953614e-18
+44,Oil price cycle,2026E Treasury,0.01391629499087431,0.01391629499087431,0.0
+44,Oil price cycle,2027E Treasury,-0.002030380671329161,-0.0020303806713291572,3.903127820947816e-18
+45,Cash-basis reconciliation,2025A,0.04418141612090182,0.04418141612090182,0.0
+45,Cash-basis reconciliation,2026E Own,-0.02346160513875073,-0.023461605138750733,-3.469446951953614e-18
+45,Cash-basis reconciliation,2027E Own,0,-0.0,-0.0
+45,Cash-basis reconciliation,2026E Treasury,-0.02346160513875073,-0.023461605138750733,-3.469446951953614e-18
+45,Cash-basis reconciliation,2027E Treasury,0,-0.0,-0.0
+46,All dividends,2025A,-0.2259784769505754,-0.22597847695057538,2.7755575615628914e-17
+46,All dividends,2026E Own,-0.1529016370833032,-0.15290163708330318,2.7755575615628914e-17
+46,All dividends,2027E Own,0.07953388331895916,0.07953388331895916,0.0
+46,All dividends,2026E Treasury,0.01800180064593399,0.018001800645933985,-3.469446951953614e-18
+46,All dividends,2027E Treasury,-0.181249750814174,-0.18124975081417402,-2.7755575615628914e-17
+47,Cancelled claims: actual cash receipts,2025A,0,0.0,0.0
+47,Cancelled claims: actual cash receipts,2026E Own,0.09365556701860672,0.09365556701860672,0.0
+47,Cancelled claims: actual cash receipts,2027E Own,-0.09365556701860672,-0.09365556701860672,0.0
+47,Cancelled claims: actual cash receipts,2026E Treasury,0.09392427355444673,0.09392427355444673,0.0
+47,Cancelled claims: actual cash receipts,2027E Treasury,-0.09392427355444673,-0.09392427355444673,0.0
+48,Other financial receipts net of capitalizations,2025A,-0.1252410642490605,-0.12524106424906045,5.551115123125783e-17
+48,Other financial receipts net of capitalizations,2026E Own,-0.02219615896444347,-0.02219615896444348,-1.0408340855860843e-17
+48,Other financial receipts net of capitalizations,2027E Own,0,0.0,0.0
+48,Other financial receipts net of capitalizations,2026E Treasury,-0.02219615896444347,-0.02219615896444348,-1.0408340855860843e-17
+48,Other financial receipts net of capitalizations,2027E Treasury,0,0.0,0.0
+49,BNDES (0.46 × change in disbursements/GDP),2025A,0.0869517800296291,0.0869517800296291,0.0
+49,BNDES (0.46 × change in disbursements/GDP),2026E Own,0.1518657406050548,0.1518657406050548,0.0
+49,BNDES (0.46 × change in disbursements/GDP),2027E Own,-0.04535396709268346,-0.04535396709268346,0.0
+49,BNDES (0.46 × change in disbursements/GDP),2026E Treasury,0.1540487661889452,0.15404876618894517,-2.7755575615628914e-17
+49,BNDES (0.46 × change in disbursements/GDP),2027E Treasury,-0.05323186856952813,-0.053231868569528135,-6.938893903907228e-18
+50,Demand-equivalent primary balance,2024A,-1.306607243153057,-1.3066072431530569,2.220446049250313e-16
+50,Demand-equivalent primary balance,2025A,-1.091432081332318,-1.0914320813323182,-2.220446049250313e-16
+50,Demand-equivalent primary balance,2026E Own,-1.018576404931141,-1.0185764049311405,4.440892098500626e-16
+50,Demand-equivalent primary balance,2027E Own,-1.033812389458509,-1.033812389458509,0.0
+50,Demand-equivalent primary balance,2026E Treasury,-1.458908771576447,-1.4589087715764468,2.220446049250313e-16
+50,Demand-equivalent primary balance,2027E Treasury,-0.6305866210139885,-0.6305866210139882,3.3306690738754696e-16
+51,Demand impulse,2025A,-0.2151751618207394,-0.2151751618207387,6.938893903907228e-16
+51,Demand impulse,2026E Own,-0.07285567640117718,-0.07285567640117763,-4.440892098500626e-16
+51,Demand impulse,2027E Own,0.01523598452736885,0.015235984527368407,-4.423544863740858e-16
+51,Demand impulse,2026E Treasury,0.3674766902441291,0.36747669024412866,-4.440892098500626e-16
+51,Demand impulse,2027E Treasury,-0.8283221505624583,-0.8283221505624586,-3.3306690738754696e-16
+33,Reconciliation check (zero),2025A,2.220446049250313e-16,6.661338147750939e-16,4.440892098500626e-16
+33,Reconciliation check (zero),2026E Own,-5.551115123125783e-17,-5.551115123125783e-17,0.0
+33,Reconciliation check (zero),2027E Own,5.551115123125783e-17,5.551115123125783e-17,0.0
+33,Reconciliation check (zero),2026E Treasury,-2.775557561562891e-17,-2.7755575615628914e-17,-3.0814879110195774e-33
+33,Reconciliation check (zero),2027E Treasury,5.551115123125783e-17,-2.7755575615628914e-17,-8.326672684688674e-17
+52,Reconciliation check (zero),2025A,0,7.216449660063518e-16,7.216449660063518e-16
+52,Reconciliation check (zero),2026E Own,0,-4.440892098500626e-16,-4.440892098500626e-16
+52,Reconciliation check (zero),2027E Own,1.665334536937735e-16,0.0,-1.665334536937735e-16
+52,Reconciliation check (zero),2026E Treasury,2.220446049250313e-16,-2.220446049250313e-16,-4.440892098500626e-16
+52,Reconciliation check (zero),2027E Treasury,-1.110223024625157e-16,-1.1102230246251565e-16,4.930380657631324e-32
+57,Nominal GDP (R$bn),2024A,11779.2506,11779.2506,0.0
+57,Nominal GDP (R$bn),2025A,12817.533,12817.533,0.0
+57,Nominal GDP (R$bn),2026E Own,13667.1,13667.1,0.0
+57,Nominal GDP (R$bn),2027E Own,14533.4,14533.4,0.0
+57,Nominal GDP (R$bn),2026E Treasury,13628,13628.0,0.0
+57,Nominal GDP (R$bn),2027E Treasury,14650,14650.0,0.0
+58,Primary net revenue (after transfers),2024A,2161.787602030371,2161.787602030371,0.0
+58,Primary net revenue (after transfers),2025A,2332.555301431488,2332.555301431488,0.0
+58,Primary net revenue (after transfers),2026E Own,2636.1,2636.1,0.0
+58,Primary net revenue (after transfers),2027E Own,2785.533,2785.533,0.0
+58,Primary net revenue (after transfers),2026E Treasury,2605,2605.0,0.0
+58,Primary net revenue (after transfers),2027E Treasury,2826,2826.0,0.0
+59,Primary expenditure,2024A,2204.711293570937,2204.711293570937,0.0
+59,Primary expenditure,2025A,2394.249610412477,2394.249610412477,0.0
+59,Primary expenditure,2026E Own,2677.101,2677.101,0.0
+59,Primary expenditure,2027E Own,2858.2,2858.2,0.0
+59,Primary expenditure,2026E Treasury,2682,2682.0,0.0
+59,Primary expenditure,2027E Treasury,2817,2817.0,0.0
+60,Primary balance (before target exclusions),2024A,-45.36433,-45.36433,0.0
+60,Primary balance (before target exclusions),2025A,-58.68710999999998,-58.68710999999998,0.0
+60,Primary balance (before target exclusions),2026E Own,-41.001,-41.001,0.0
+60,Primary balance (before target exclusions),2027E Own,-72.667,-72.66699999999996,4.263256414560601e-14
+60,Primary balance (before target exclusions),2026E Treasury,-77,-77.0,0.0
+60,Primary balance (before target exclusions),2027E Treasury,8,8.000000000000053,5.3290705182007514e-14
+61,Economic cycle,2024A,11.4261872983976,11.4261872983976,0.0
+61,Economic cycle,2025A,5.215424475653712,5.215424475653712,0.0
+61,Economic cycle,2026E Own,9.210222708160348,9.210222708160348,0.0
+61,Economic cycle,2027E Own,-5.278828844946406,-5.278828844946406,0.0
+61,Economic cycle,2026E Treasury,9.10156297361925,9.10156297361925,0.0
+61,Economic cycle,2027E Treasury,27.61826742406394,27.618267424063937,-3.552713678800501e-15
+62,Oil price cycle,2024A,0.7392244869911629,0.7392244869911629,0.0
+62,Oil price cycle,2025A,-0.6723393315743014,-0.6723393315743014,0.0
+62,Oil price cycle,2026E Own,0.8343840707437395,0.8343840707437395,0.0
+62,Oil price cycle,2027E Own,-2.248857197342347,-2.2488571973423475,-4.440892098500626e-16
+62,Oil price cycle,2026E Treasury,1.181660579107457,1.1816605791074568,-2.220446049250313e-16
+62,Oil price cycle,2027E Treasury,0.9728256833617719,0.9728256833617724,5.551115123125783e-16
+63,Temporary oil export tax,2024A,0,0,0
+63,Temporary oil export tax,2025A,0,0,0
+63,Temporary oil export tax,2026E Own,22.4,22.4,0.0
+63,Temporary oil export tax,2027E Own,9,9.0,0.0
+63,Temporary oil export tax,2026E Treasury,22.4,22.4,0.0
+63,Temporary oil export tax,2027E Treasury,3,3,0
+64,Other atypical taxes (historical: net tax items),2024A,20.65,20.65,0.0
+64,Other atypical taxes (historical: net tax items),2025A,3,3,0
+64,Other atypical taxes (historical: net tax items),2026E Own,11,11.0,0.0
+64,Other atypical taxes (historical: net tax items),2027E Own,0,0.0,0.0
+64,Other atypical taxes (historical: net tax items),2026E Treasury,11,11.0,0.0
+64,Other atypical taxes (historical: net tax items),2027E Treasury,0,0.0,0.0
+65,Special installments,2024A,0,0,0
+65,Special installments,2025A,0,0,0
+65,Special installments,2026E Own,6.5,6.5,0.0
+65,Special installments,2027E Own,0,0.0,0.0
+65,Special installments,2026E Treasury,6.5,6.5,0.0
+65,Special installments,2027E Treasury,0,0.0,0.0
+66,Temporary fuel tax relief,2024A,0,0,0
+66,Temporary fuel tax relief,2025A,0,0,0
+66,Temporary fuel tax relief,2026E Own,-3.4,-3.4,0.0
+66,Temporary fuel tax relief,2027E Own,0,0.0,0.0
+66,Temporary fuel tax relief,2026E Treasury,-3.4,-3.4,0.0
+66,Temporary fuel tax relief,2027E Treasury,0,0.0,0.0
+67,Cancelled claims: structural classification,2024A,0,0,0
+67,Cancelled claims: structural classification,2025A,0,0,0
+67,Cancelled claims: structural classification,2026E Own,13.6,13.6,0.0
+67,Cancelled claims: structural classification,2027E Own,0,0.0,0.0
+67,Cancelled claims: structural classification,2026E Treasury,13.6,13.6,0.0
+67,Cancelled claims: structural classification,2027E Treasury,0,0.0,0.0
+68,Dividend deviation from recurring level,2024A,29.146,29.146,0.0
+68,Dividend deviation from recurring level,2025A,7.285,7.285,0.0
+68,Dividend deviation from recurring level,2026E Own,-15.072685656838154,-15.072685656838154,0.0
+68,Dividend deviation from recurring level,2027E Own,0,0.0,0.0
+68,Dividend deviation from recurring level,2026E Treasury,4.527314343161847,4.527314343161847,0.0
+68,Dividend deviation from recurring level,2027E Treasury,0,0.0,0.0
+69,Judicial deposits,2024A,9.2,9.2,0.0
+69,Judicial deposits,2025A,3.200000000000001,3.200000000000001,0.0
+69,Judicial deposits,2026E Own,0,0.0,0.0
+69,Judicial deposits,2027E Own,0,0.0,0.0
+69,Judicial deposits,2026E Treasury,0,0.0,0.0
+69,Judicial deposits,2027E Treasury,0,0.0,0.0
+70,Unclaimed balances,2024A,8.4,8.4,0.0
+70,Unclaimed balances,2025A,0,0,0
+70,Unclaimed balances,2026E Own,0,0.0,0.0
+70,Unclaimed balances,2027E Own,0,0.0,0.0
+70,Unclaimed balances,2026E Treasury,0,0.0,0.0
+70,Unclaimed balances,2027E Treasury,0,0.0,0.0
+71,Concessions,2024A,16.47,16.47,0.0
+71,Concessions,2025A,7.199,7.199,0.0
+71,Concessions,2026E Own,0,0.0,0.0
+71,Concessions,2027E Own,0,0.0,0.0
+71,Concessions,2026E Treasury,0,0.0,0.0
+71,Concessions,2027E Treasury,0,0.0,0.0
+72,Other identified temporary revenue,2024A,0,0,0
+72,Other identified temporary revenue,2025A,0,0,0
+72,Other identified temporary revenue,2026E Own,0,0.0,0.0
+72,Other identified temporary revenue,2027E Own,0,0.0,0.0
+72,Other identified temporary revenue,2026E Treasury,0,0.0,0.0
+72,Other identified temporary revenue,2027E Treasury,0,0.0,0.0
+73,Extraordinary expenditure,2024A,25.67609525796,25.67609525796,0.0
+73,Extraordinary expenditure,2025A,6.36237455193,6.36237455193,0.0
+73,Extraordinary expenditure,2026E Own,55.2,55.2,0.0
+73,Extraordinary expenditure,2027E Own,21,21,0
+73,Extraordinary expenditure,2026E Treasury,76.4068,76.4068,0.0
+73,Extraordinary expenditure,2027E Treasury,0,0,0
+74,Election expenditure,2024A,4.95467630146,4.95467630146,0.0
+74,Election expenditure,2025A,0,0,0
+74,Election expenditure,2026E Own,4.9615,4.9615,0.0
+74,Election expenditure,2027E Own,0,0.0,0.0
+74,Election expenditure,2026E Treasury,4.9615,4.9615,0.0
+74,Election expenditure,2027E Treasury,0,0.0,0.0
+75,State financial aid,2024A,1.73178500389,1.73178500389,0.0
+75,State financial aid,2025A,5.60441542111,5.60441542111,0.0
+75,State financial aid,2026E Own,0.2663,0.2663,0.0
+75,State financial aid,2027E Own,0,0.0,0.0
+75,State financial aid,2026E Treasury,0.2663,0.2663,0.0
+75,State financial aid,2027E Treasury,0,0.0,0.0
+76,"Other temporary spending (PSI, SOEs, rounding)",2024A,0.3524434366899953,0.3524434366899953,0.0
+76,"Other temporary spending (PSI, SOEs, rounding)",2025A,0.5482100269599997,0.5482100269599997,0.0
+76,"Other temporary spending (PSI, SOEs, rounding)",2026E Own,0,0.0,0.0
+76,"Other temporary spending (PSI, SOEs, rounding)",2027E Own,0,0.0,0.0
+76,"Other temporary spending (PSI, SOEs, rounding)",2026E Treasury,0,0.0,0.0
+76,"Other temporary spending (PSI, SOEs, rounding)",2027E Treasury,0,0.0,0.0
+77,Precatórios calendar normalization,2024A,32.253,32.253,0.0
+77,Precatórios calendar normalization,2025A,0,0,0
+77,Precatórios calendar normalization,2026E Own,0,0.0,0.0
+77,Precatórios calendar normalization,2027E Own,8.54,8.54,0.0
+77,Precatórios calendar normalization,2026E Treasury,0,0.0,0.0
+77,Precatórios calendar normalization,2027E Treasury,8.54,8.54,0.0
+78,All dividends,2024A,72.38142176710998,72.38142176710998,0.0
+78,All dividends,2025A,49.79661851945,49.79661851945,0.0
+78,All dividends,2026E Own,32.2,32.2,0.0
+78,All dividends,2027E Own,45.8,45.8,0.0
+78,All dividends,2026E Treasury,55.3986,55.3986,0.0
+78,All dividends,2027E Treasury,33,33.0,0.0
+79,Cancelled claims: actual cash receipts,2024A,0,0,0
+79,Cancelled claims: actual cash receipts,2025A,0,0,0
+79,Cancelled claims: actual cash receipts,2026E Own,12.8,12.8,0.0
+79,Cancelled claims: actual cash receipts,2027E Own,0,0.0,0.0
+79,Cancelled claims: actual cash receipts,2026E Treasury,12.8,12.8,0.0
+79,Cancelled claims: actual cash receipts,2027E Treasury,0,0.0,0.0
+80,Other financial receipts net of capitalizations,2024A,17.367,17.367,0.0
+80,Other financial receipts net of capitalizations,2025A,2.845000000000001,2.845000000000001,0.0
+80,Other financial receipts net of capitalizations,2026E Own,0,0.0,0.0
+80,Other financial receipts net of capitalizations,2027E Own,0,0.0,0.0
+80,Other financial receipts net of capitalizations,2026E Treasury,0,0.0,0.0
+80,Other financial receipts net of capitalizations,2027E Treasury,0,0.0,0.0
+81,BNDES disbursements,2024A,133.684,133.684,0.0
+81,BNDES disbursements,2025A,169.696,169.696,0.0
+81,BNDES disbursements,2026E Own,226.06469,226.06469,0.0
+81,BNDES disbursements,2027E Own,226.06469,226.06469,0.0
+81,BNDES disbursements,2026E Treasury,226.06469,226.06469,0.0
+81,BNDES disbursements,2027E Treasury,226.06469,226.06469,0.0
+82,Cash-basis reconciliation,2024A,2.440638459433898,2.440638459433898,0.0
+82,Cash-basis reconciliation,2025A,-3.007198980989071,-3.007198980989071,0.0
+82,Cash-basis reconciliation,2026E Own,0,0.0,0.0
+82,Cash-basis reconciliation,2027E Own,0,0.0,0.0
+82,Cash-basis reconciliation,2026E Treasury,0,0.0,0.0
+82,Cash-basis reconciliation,2027E Treasury,0,0.0,0.0
+83,Output gap (%),2024A,0.5299545074243659,0.5299545074243659,0.0
+83,Output gap (%),2025A,0.2238430888974248,0.2238430888974248,0.0
+83,Output gap (%),2026E Own,0.35,0.3499999999999999,-5.551115123125783e-17
+83,Output gap (%),2027E Own,-0.19166666666666662,-0.19166666666666662,0.0
+83,Output gap (%),2026E Treasury,0.35,0.3499999999999999,-5.551115123125783e-17
+83,Output gap (%),2027E Treasury,0.99411797841168,0.9941179784116799,-1.1102230246251565e-16
+84,Brent (USD/bbl),2024A,80.52,80.52,0.0
+84,Brent (USD/bbl),2025A,69.14,69.14,0.0
+84,Brent (USD/bbl),2026E Own,89,89.0,0.0
+84,Brent (USD/bbl),2027E Own,63,63.0,0.0
+84,Brent (USD/bbl),2026E Treasury,92.3,92.3,0.0
+84,Brent (USD/bbl),2027E Treasury,95.23,95.23,0.0
+85,Reference Brent (USD/bbl),2024A,72.108,72.108,0.0
+85,Reference Brent (USD/bbl),2025A,75.352,75.352,0.0
+85,Reference Brent (USD/bbl),2026E Own,80.788,80.788,0.0
+85,Reference Brent (USD/bbl),2027E Own,84.416,84.416,0.0
+85,Reference Brent (USD/bbl),2026E Treasury,80.788,80.788,0.0
+85,Reference Brent (USD/bbl),2027E Treasury,85.076,85.076,0.0
+86,Oil-related revenue calibration (R$bn),2024A,7.452955780299999,7.452955780299999,0.0
+86,Oil-related revenue calibration (R$bn),2025A,7.30147953569,7.30147953569,0.0
+86,Oil-related revenue calibration (R$bn),2026E Own,9.398780426329333,9.398780426329333,0.0
+86,Oil-related revenue calibration (R$bn),2027E Own,6.653069290547729,6.653069290547729,0.0
+86,Oil-related revenue calibration (R$bn),2026E Treasury,9.747274532024688,9.747274532024688,0.0
+86,Oil-related revenue calibration (R$bn),2027E Treasury,10.05669505617239,10.05669505617239,0.0
+87,IPI compensation reclassification (R$bn),2024A,0,0,0
+87,IPI compensation reclassification (R$bn),2025A,0,0,0
+87,IPI compensation reclassification (R$bn),2026E Own,0,0.0,0.0
+87,IPI compensation reclassification (R$bn),2027E Own,34,34.0,0.0
+87,IPI compensation reclassification (R$bn),2026E Treasury,0,0.0,0.0
+87,IPI compensation reclassification (R$bn),2027E Treasury,34,34.0,0.0
+88,Accounting / rounding bridge,2024A,-2.440638459434126,-2.440638459434126,0.0
+88,Accounting / rounding bridge,2025A,3.007198980988825,3.007198980988825,0.0
+88,Accounting / rounding bridge,2026E Own,2.060573933704291e-13,2.0605739337042905e-13,-5.048709793414476e-29
+88,Accounting / rounding bridge,2027E Own,-8.526512829121202e-14,-4.263256414560601e-14,4.263256414560601e-14
+88,Accounting / rounding bridge,2026E Treasury,0,0.0,0.0
+88,Accounting / rounding bridge,2027E Treasury,-1,-0.9999999999999467,5.3290705182007514e-14
+89,Structural primary balance,2024A,-140.9337417853887,-140.9337417853887,0.0
+89,Structural primary balance,2025A,-71.3991951440794,-71.3991951440794,0.0
+89,Structural primary balance,2026E Own,-25.64512112206593,-25.64512112206593,0.0
+89,Structural primary balance,2027E Own,-61.67931395771125,-61.67931395771121,4.263256414560601e-14
+89,Structural primary balance,2026E Treasury,-60.27593789588855,-60.275937895888546,7.105427357601002e-15
+89,Structural primary balance,2027E Treasury,-32.13109310742571,-32.131093107425656,5.684341886080802e-14
+90,Demand-equivalent primary balance,2024A,-153.9085415287499,-153.9085415287499,0.0
+90,Demand-equivalent primary balance,2025A,-139.8946671973567,-139.8946671973567,0.0
+90,Demand-equivalent primary balance,2026E Own,-139.2098558383439,-139.2098558383439,0.0
+90,Demand-equivalent primary balance,2027E Own,-150.248089809563,-150.24808980956294,5.684341886080802e-14
+90,Demand-equivalent primary balance,2026E Treasury,-198.8200873904382,-198.82008739043818,2.842170943040401e-14
+90,Demand-equivalent primary balance,2027E Treasury,-92.38093997854932,-92.38093997854926,5.684341886080802e-14

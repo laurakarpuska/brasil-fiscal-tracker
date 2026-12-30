@@ -95,7 +95,7 @@ def recalculate(path):
                               capture_output=True,text=True,timeout=240)
         copy_path=d/path.name
         if result.returncode or not copy_path.exists():
-            raise RuntimeError(f"LibreOffice failed: {result.stdout} {result.stderr}")
+            raise RuntimeError(f"LibreOffice failed ({result.returncode}): {result.stdout} {result.stderr}")
         cache_results(path,copy_path)
 
 

@@ -13,7 +13,8 @@ H=f.load_hist(ROOT/'inputs/rtn_history_2026-10.csv')
 XDIR=ROOT/'audits/2026-12-29-2027-expenditure'
 BENCH=f.read_json(ROOT/'audits/2026-12-29-2027-validation/benchmarks.json')
 def number(x):return None if x in ('',None) else float(x)
-def load(p):return list(csv.DictReader(Path(p).open()))
+def load(p):
+    with Path(p).open(encoding='utf-8') as stream:return list(csv.DictReader(stream))
 def exhist():
     return {r['month']:{**r,**{k:number(r[k]) for k in EXP_LEAVES+EXP_TOTALS+MEMO}} for r in load(P/'inputs/expense_history.csv')}
 E=exhist()
@@ -193,13 +194,15 @@ def summary_long(monthly,d=D):
         def val(x):return None if any(number(r['value_brl_bn']) is None for r in x) else sum(float(r['value_brl_bn']) for r in x)
         out.append(dict(year=year,block=block,rubric=k,role=role,official_actual=val(actual),preliminary=val(prelim),forecast=val(forecast),annual=val(rs),official_months=len(actual)))
     return out
-def primary_summary(annual,d=D):
+def primary_summary(annual,d=D,reference=None):
     def a(y,b,k):return next(r['annual'] for r in annual if r['year']==y and r['block']==b and r['rubric']==k)
     out=[]
     for y in ('2026','2027'):
         n,x=a(y,'revenue','net'),a(y,'expenditure','total');g=d['gdp_'+y]
         assert exact(n-x,a(y,'balance','primary'))
-        if y=='2027':
+        if reference is not None:
+            house=reference[y]['primary_pct'];hval=house*reference[y]['gdp']/100
+        elif y=='2027':
             house=d['house_primary_2027_post_PEC_pct'];hval=house*g/100
         else:house=hval=None
         out.append(dict(year=y,net_revenue=n,expenditure=x,primary=n-x,primary_pct_gdp=100*(n-x)/g,house_reference_pct=house,house_reference_brl_bn=hval,pre_PEC_reference_pct=d['house_primary_2027_pre_PEC_pct'] if y=='2027' else None,gap_vs_house_brl_bn=n-x-hval if hval is not None else None,IFI_net=2581 if y=='2026' else 2783.3,IFI_spend=2631.5 if y=='2026' else 2813,IFI_reported_primary=-50.5 if y=='2026' else -29.7))
@@ -233,16 +236,16 @@ def sensitivity(annual,d):
     specs=[('bottom_up_working',x,'Independent working parameters'),('IFI_discretionary_cash',x+257.8-a['2027','expenditure','discretionary'],'Replace our discretionary estimate only; no double count of cap measures'),('IFI_BPC_cash',x+158.5-a['2027','expenditure','bpc'],'Replace only BPC'),('IFI_RGPS_cash',x+1197.2-a['2027','expenditure','rgps'],'Replace only pensions'),('full_ceiling_proxy',cap,'Approximate legal cap plus RPF excluded spending; diagnostic, not proof of cash availability'),('house_reference',n+.004*g,'Expense consistent with house call, not model input')]
     return [dict(scenario=k,net_revenue=n,expense=v,primary=n-v,primary_pct_gdp=100*(n-v)/g,expense_delta_vs_model=v-x,note=why) for k,v,why in specs]
 
-def create(out,ar=None,ae=None,d=D,a=A,ledger=None):
+def create(out,ar=None,ae=None,d=D,a=A,ledger=None,reference=None):
     rev,exp,drivers=projection(ar,ae,d,a,ledger);monthly=dashboard_long(rev,exp);annual=summary_long(monthly,d)
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
     if any(out.iterdir()):raise ValueError('Refusing to overwrite forecast vintage')
-    write(out/'monthly_plan.csv',monthly);write(out/'annual_by_rubric.csv',annual);write(out/'summary.csv',primary_summary(annual,d));write(out/'expense_drivers_2027.csv',drivers)
+    write(out/'monthly_plan.csv',monthly);write(out/'annual_by_rubric.csv',annual);write(out/'summary.csv',primary_summary(annual,d,reference));write(out/'expense_drivers_2027.csv',drivers)
     write(out/'monthly_overview.csv',[dict(month=k,net_revenue=rev[k]['net'],expenditure=exp[k]['total'],primary=rev[k]['net']-exp[k]['total'],revenue_status=rev[k]['status'],expense_status=exp[k]['status']) for k in sorted(rev)])
     comp=benchmark_comparison(annual)
     write(out/'benchmark_comparison.csv',comp)
     write(out/'sensitivity_2027.csv',sensitivity(annual,d))
-    for r in primary_summary(annual,d):print(r)
+    for r in primary_summary(annual,d,reference):print(r)
     return monthly,annual
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);args=p.parse_args();create(args.out)

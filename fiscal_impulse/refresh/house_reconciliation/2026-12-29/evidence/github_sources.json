@@ -1,0 +1,308 @@
+[
+  {
+    "path": "siga_short_term/annual_revenue/forecast.py",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "7b6800d036c27f12f9d3fb9eff310f7a8637e0e2",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/monitor.py",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "3c7e368eb47c7456470038b46357ca7d6c7a23ce",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/expense_detail.py",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "242287d30c749bad639bddb31ce5a2b21456146a",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/model.py",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "c589849994acde478554713fad2cf92c4b85e7c5",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/annual_by_rubric.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "fd9fbffbd81b20200e253974c98b9cd9c6c31c20",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/annual_revision_bridge.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "c89affe67b5b4285c7b36dd7cee1e9eaec291563",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/benchmark_comparison.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "ddbfd16a020ab8145b18b0ef868d8815a05a373e",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/expense_drivers.json",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "ddf850481b34ce456c3b1052980178918564ad5e",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/expense_drivers_2027.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "77dcb41f1c7e58f805a10e612b1cef85eadaba80",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/monthly_overview.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "ddd80f779ba5fb6368134302ac2ddeaed6099126",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/manifest.json",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "27b2992ab4f11e75838db4b636f35ee204c7d1d7",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/monthly_errors.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "7b2176e50ccb811464d695f2af57b79aaa181244",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/monthly_plan.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "8a581b4f887a7d629906a50ccacebc04d0b98614",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/revenue_policy_2027.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "4b55c7c590832b4917068b8b93980bc3f9a43337",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/revenue_drivers.json",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "45e5214b8c93d70ca0394c05f852083405b17cbf",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/rtn_expense_actuals.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "f50a18b283f89f2002cc0c4d4cbb04c0cb013527",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/rtn_revenue_actuals.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "fd4e1eb07d45f75f19ca16b9bcbeb58492aa56fa",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/sensitivity_2027.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "5ec9e62237ce4585db1a025d7d6bb4dbce09de38",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/releases/2026-11_2026-12-29_9b95efdeb917_044c45f0/summary.csv",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "52f628af308817495312a7ce4514f7764f8f9e59",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/acquire.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "0537f0eafbb117e020bfef58128c639cd84600b5",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/build_review_html.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "aca7cc345bb1e1265ad9c74e20df1e79dbe351ad",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/acquire_followup.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "eb61e7cc10dd50547a7b001e0ec3617bc3955af0",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/closeout.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "bea58f16246395c93708c8ab30b9ba604f548768",
+    "match": true
+  },
+  {
+    "path": "siga_short_term/annual_revenue/integrated/test_model.py",
+    "ref": "5d016ef5eeff8e252b14bbaaa8e5f05311aa22a7",
+    "blob": "9db75f7c0a7dbce8504fcbaa8dcd5cc573a9dd01",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/config/assumptions.json",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "ab12d44451399fc8d45adf4a2ea253a3a2b2bb31",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/followup.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "2615bd4992112c394539c78f0e191f4abf29d894",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/annual_regression.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "7e982f169b219bcc97391c4816982da843c3555a",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/monthly_scenarios.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "1fc929ce96eaf5d640e486a72f0e94b8116fa5fa",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/rolling_revisions.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "38d3b07dca368ac17cdbcc0a3e3d2781170bac18",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/anp_royalties.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "eef078abc8f78b2ce357cd75bdebbea796f6e936",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/source_coverage.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "2a10016bddf34862335d0edc4035f23a1e156f44",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/rtn_release.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "fd1c6a144369788117180d77b2bae7614126e363",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/run.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "086ca89c84ea26b5b398d19bff4896b29711565e",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/test_followup.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "8ef5a33e4045bcab37f33d9f0d107d7314392e96",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/test_closeout.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "b7506bf463f1555cbc021fe96f03746902461f55",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/test_refresh.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "4ca7f4b50934d69e4773cd6e8ca5a76b51acb6c7",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/test_rtn_release.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "e8268c55abfc1175a3914b02ea0024f432af93ce",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/verify_outputs.py",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "fb8ace5b2914f41dcac92126fe007fde46dda51f",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "919107988a48e6f37e27336d119a53305dc7523d",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/source_manifest.json",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "0546acd679832b6716370847a0f70fca391f5c7d",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/review_results.json",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "93dfe66362420d7badb0efa07ca2d3812be0277d",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/treasury_debt.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "f1020689c15bcc24e07da5cb49329ee203f30ca2",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/source_rtn.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "c2d71b4a92bfca5e523d416aaecc1e9d362ce573",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/dividend_bridge.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "d28f5178e3030774f88a288f31c40a22bd97cf38",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/review/actual_updates.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "85325ba87edd53a9608bfc0c69dcaeb6c694895e",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-nov/rtn.xlsx",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "2cdf7125819f5507e1913282f9e9a73155ea81d2",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/house_reconciliation/README.md",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "58cf2fe45263df8061e931c12f3bab339e68f674",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/house_reconciliation/Table_1_structural.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "ffe87a6c3f3a2a2ddda02be3079c4c0db36bc8fd",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/house_reconciliation/Table_2_demand.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "47f768afbe13d129d1d0a2c0e2e263f5a37a131f",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/house_reconciliation/approved_calibration.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "778be34e990f29b2589beac3c88bfb27fe307cd1",
+    "match": true
+  },
+  {
+    "path": "fiscal_impulse/refresh/house_reconciliation/house_bridge.csv",
+    "ref": "a342e934f54e756bfa2627f6edaac7231d1a53e6",
+    "blob": "2a6bc749dd75fab0baebed95ee0c4acb1f920b1a",
+    "match": true
+  }
+]

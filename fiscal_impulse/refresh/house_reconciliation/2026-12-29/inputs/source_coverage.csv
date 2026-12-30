@@ -1,0 +1,15 @@
+Series,Latest verified,Target,Treatment,Status
+RTN net revenue and expenditure,2026-11,2026-11,Official series; historical revisions applied,CURRENT
+BCB central government primary,2026-10,2026-11,Next release 30 Dec,PENDING_RELEASE
+BCB rolling nominal GDP,2026-11,2026-11,New retrieval same bytes,CURRENT
+Brent monthly EIA,2026-11,2026-11,New retrieval same bytes; December incomplete,CURRENT
+ANP selected Union royalties,2026-12,2026-11,Official December cash distribution; exact beneficiary scope,CURRENT
+BNDES cash disbursement,2026-09,2026-11,Quarterly/detail datasets agree; October–November estimates separated,PENDING_RELEASE
+RFB tax revenues,2026-11,2026-11,Official RFB November; not total RTN,CURRENT
+Dividend / JCP CGU,2026-12-23,2026-12-23,"RTN issuer detail through Nov, CGU through Dec 23, BNDES matched, Petrobras ordinary date/amount matches, pooled Dec 23 remains unallocated",PARTIAL
+IFI one-offs,2026-11,2026-11,"IFI estimates, not observed cash; January fuel carryover conditional",CURRENT
+SPE structural benchmark,2024,2024,Historical discrepancy isolated numerically; source confirmation pending; no plug in model,BLOCKED
+RPF debt trajectory,2026-12,2026-12,Tables 26 and 28 annual published data,CURRENT
+Siga / SIAFI preliminary execution,2026-12-23,2026-12-23,Pinned daily CGU and short-term model; not RTN,PARTIAL
+PAF maturity and stock,2027 plan,2027 plan,Note vintage preserved; no new plan verified,PINNED
+ANP special participation,Not integrated,2026-11,Not in legacy selected royalty proxy; RTN natural resources separately available,METHODOLOGY_SCOPE

@@ -1,0 +1,28 @@
+{
+  "asof": "2026-12-29",
+  "archived_utc": "2026-12-29T19:49:04.678666+00:00",
+  "latest_rtn_month": "2026-11",
+  "workbook_sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+  "assumption_sha256": "044c45f0d088f8685ed28c6bd58740729ca688da777f1f5948f7489e3e4cf11a",
+  "source": "fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-nov/rtn.xlsx",
+  "source_modified": null,
+  "previous_vintage": "2026-12-29",
+  "fuel_carryover_requires_update": false,
+  "official_house_forecast_unchanged": true,
+  "integrated_release": "2026-11_2026-12-29_9b95efdeb917_044c45f0",
+  "policy_sha256": "a1098e8c4e5e566279db5bf645d83cdc5e02a261692ce4a2673918bada613185",
+  "schema": "v1",
+  "conditional_adjustments_as_of": "2026-12-29",
+  "checksums": {
+    "Table_1_structural.csv": "3c69d392901db40fcc658433b3bcf416441d3c6e2fab20ea5e96efcee399fe4f",
+    "Table_2_demand.csv": "6b3445bc7c1e6a58db3b1091d4fe9893cfa35f1ce3729cc727461c56c0f0d530",
+    "annual.csv": "bc00819ddaddaf154ab240e54769e47b2c3e742b1e1b2ffdf51ff803ce03bf54",
+    "annual_by_rubric.csv": "c0b78995b06c49d0630f369799cb3a0517846f54807491170d2a804734cabf95",
+    "monthly_plan.csv": "6017984ef2638e648843ee54a6f13e5544ab5c83d4246f4ad5e13a7733abacb4",
+    "monthly_scenarios.csv": "8d3937cca6f5fcaffa3917712f972ae9aa76bf1f415e7345e53bb8bb0a67b94b",
+    "policy.json": "a1098e8c4e5e566279db5bf645d83cdc5e02a261692ce4a2673918bada613185",
+    "revenue_drivers.json": "e60207fc27565ec367ec5ab108b62facd956ec8fa202ed00f53fe09796e711a3",
+    "revision_bridge.csv": "12f0333d2864fc5c6026e245ca53265c7645f2b8f9cf9f28409fc598fe380fdf",
+    "weights.csv": "15651b7f13d6740a5508c5b0c92cede2818b60d421caea6618ae9a530ed16f24"
+  }
+}

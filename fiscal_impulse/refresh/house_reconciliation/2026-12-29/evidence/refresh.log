@@ -1,0 +1,30 @@
+test_carryover_cash_equation (test_closeout.CloseoutTests.test_carryover_cash_equation) ... ok
+test_conof_complete_and_no_duplicate (test_closeout.CloseoutTests.test_conof_complete_and_no_duplicate) ... ok
+test_missing_snapshot_is_not_fabricated (test_closeout.CloseoutTests.test_missing_snapshot_is_not_fabricated) ... ok
+test_no_baseline_revision (test_closeout.CloseoutTests.test_no_baseline_revision) ... ok
+test_anp_beneficiaries_nonoverlap_and_identity (test_followup.FollowupTests.test_anp_beneficiaries_nonoverlap_and_identity) ... ok
+test_anp_source_missing_fails (test_followup.FollowupTests.test_anp_source_missing_fails) ... ok
+test_carryover_reclassification_not_demand_easing (test_followup.FollowupTests.test_carryover_reclassification_not_demand_easing) ... ok
+test_dividend_structural_vs_demand (test_followup.FollowupTests.test_dividend_structural_vs_demand) ... ok
+test_accounting_mismatch_detectable (test_refresh.RefreshTests.test_accounting_mismatch_detectable) ... ok
+test_driver_change (test_refresh.RefreshTests.test_driver_change) ... ok
+test_duplicate_source_rejected (test_refresh.RefreshTests.test_duplicate_source_rejected) ... ok
+test_empty_source_rejected (test_refresh.RefreshTests.test_empty_source_rejected) ... ok
+test_invalid_weights (test_refresh.RefreshTests.test_invalid_weights) ... ok
+test_missing_source_is_error (test_refresh.RefreshTests.test_missing_source_is_error) ... ok
+test_revised_history_detectable (test_refresh.RefreshTests.test_revised_history_detectable) ... ok
+test_seasonality_and_exact_total (test_refresh.RefreshTests.test_seasonality_and_exact_total) ... ok
+test_sign (test_refresh.RefreshTests.test_sign) ... ok
+test_zero_denominator_rejected (test_refresh.RefreshTests.test_zero_denominator_rejected) ... ok
+test_accounting_failure (test_rtn_release.RTNReleaseTests.test_accounting_failure) ... ok
+test_current_cash_identities (test_rtn_release.RTNReleaseTests.test_current_cash_identities) ... ok
+test_hash_mismatch (test_rtn_release.RTNReleaseTests.test_hash_mismatch) ... ok
+test_missing_no_stale (test_rtn_release.RTNReleaseTests.test_missing_no_stale) ... ok
+test_replay_and_repeat (test_rtn_release.RTNReleaseTests.test_replay_and_repeat) ... ok
+test_stale_file_rejected (test_rtn_release.RTNReleaseTests.test_stale_file_rejected) ... ok
+test_target_rollover (test_rtn_release.RTNReleaseTests.test_target_rollover) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 6.004s
+
+OK

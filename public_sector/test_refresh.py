@@ -28,6 +28,23 @@ class TestOfficial(unittest.TestCase):
    if nextmonth not in a:a[nextmonth]=a[self.end]
   self.assertEqual(validate(d)[0],nextmonth)
   self.assertNotEqual(digest(d),digest(self.d))
+ def test_rtn_scope(self):
+  import csv
+  from openpyxl import load_workbook
+  with (HERE/'frozen_forecasts.csv').open() as f:
+   anchors=[(i,r) for i,r in enumerate(csv.DictReader(f),9) if r['status']=='Approved on main | RTN only']
+  self.assertEqual(len(anchors),2)
+  with TemporaryDirectory() as t:
+   p=Path(t)/'scope.xlsx';build(p,self.d,self.end,self.asof)
+   w=load_workbook(p,data_only=True)
+   for i,row in anchors:
+    y=row['period'][:4]
+    policy=json.loads((HERE.parent/row['source']).read_text())['years'][y]
+    self.assertEqual(row['scope'],'Central government above line')
+    cells=w['Forecast variance'][i]
+    self.assertEqual(cells[6].value,policy['primary_pct']/100)
+    self.assertEqual((cells[7].value,cells[8].value),(None,None))
+   w.close()
  def test_xlsx(self):
   with TemporaryDirectory() as t:
    p=Path(t)/'check.xlsx';build(p,self.d,self.end,self.asof);validate_book(p,self.d,self.end)

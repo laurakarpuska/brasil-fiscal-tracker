@@ -59,8 +59,29 @@ def validate_forecast(path,data):
     close(w["Dashboard"]["C7"].value,monthly.cell(last,4).value/1000,1e-7,"Dashboard latest primary")
     for r in range(25,30):
         if w["Methodology"].cell(r,6).value!="PASS":raise ValueError(f"Forecast reconciliation check {r} failed")
-    close(w["Dashboard"]["D30"].value,-.004,1e-12,"House reference")
-    close(w["Dashboard"]["D33"].value,-.006,1e-12,"Pre-PEC reference")
+    ds=w["Dashboard"]
+    close(ds["D33"].value,-.006,1e-12,"Pre-PEC reference")
+    frozen=f"{data['prior_basis']} | {data['prior_vintage']}"
+    if any(frozen not in (cell.value or "") for cell in
+           [ds["B35"],variance["B5"],w["Prior forecast"]["B5"],w["Methodology"]["C12"]]):
+        raise ValueError("Missing or incorrect comparison vintage")
+    for year,cl,right,anchor,gdp,stn in (("2026","C","F",-.004,13667.1,-77),
+                                         ("2027","D","G",-.005,14533.4,8)):
+        p=data["house"][year]
+        latest=sum(r["values"]["primary"] for r in rows if r["month"].startswith(year))/1000
+        previous=sum(r["values"]["primary"] for r in prior if r["month"].startswith(year))/1000
+        for rn,value in [(26,latest),(27,previous),(28,latest-previous),(30,anchor),
+                         (31,anchor*gdp),(32,latest-anchor*gdp),(34,gdp)]:
+            close(ds[f"{cl}{rn}"].value,value,1e-12 if rn==30 else .0001,f"{year} dashboard {rn}")
+        close(variance.cell(34+int(year)-2026,4).value,(latest-previous)*1000,.10,f"{year} annual revision")
+        for rn,value in enumerate((p["baseline"],p["tax"],p["pension"],p["bpc"],p["revision"],
+                                   latest-p["baseline"],latest,0),26):
+            close(ds[f"{right}{rn}"].value,value,.0001,f"{year} primary bridge {rn}")
+        if year+"-12">data["cutoff"]:
+            close(latest,anchor*gdp,.0001,f"{year} open-year house forecast")
+        else:
+            close(ds[f"{right}31"].value,0,1e-9,f"{year} closed year adjustment")
+        close(w["Benchmarks"].cell(11+5*(int(year)-2026),4).value,stn*1000,.01,f"{year} reported RPF primary")
     w.close()
     return {"monthly_rows":len(rows),"rubrics":len(cols),"rolling_and_gdp":"PASS","vintage":"PASS","house_reference":"PASS"}
 
@@ -71,7 +92,10 @@ def structural_manual_snapshot(path):
             "CB","CC","CE","CL","CM","CN","CP","CQ")
     s=w["Monthly"]
     out={f"{col}{r}":s[f"{col}{r}"].value for col in manual for r in range(9,s.max_row+1)}
-    for name in ("Methodology","Annual Comparison"):
+    for name in ("Methodology","Annual Comparison","Calibration","Allocation","Bottom up",
+                 "By category","Annual categories","Scenario rollup","Monthly projection","Forecast 12m","Audit"):
+        if name not in w.sheetnames:
+            raise ValueError(f"Missing protected worksheet {name}")
         for row in w[name].iter_rows():
             for c in row:
                 if c.value is not None:out[f"{name}!{c.coordinate}"]=c.value
@@ -80,7 +104,7 @@ def structural_manual_snapshot(path):
     w.close();return out
 
 
-def validate_structural(path,official,prior_manual):
+def validate_manual(path,prior_manual):
     refreshed=structural_manual_snapshot(path)
     if refreshed.keys()!=prior_manual.keys():raise ValueError("Structural manual input locations changed")
     for k,v in prior_manual.items():
@@ -89,6 +113,10 @@ def validate_structural(path,official,prior_manual):
             if not math.isclose(x,v,rel_tol=1e-13,abs_tol=1e-10):
                 raise ValueError(f"Structural manual number changed: {k}")
         elif x!=v:raise ValueError(f"Structural manual input/layout changed: {k}")
+
+
+def validate_structural(path,official,prior_manual):
+    validate_manual(path,prior_manual)
     w=load_workbook(path,data_only=True)
     no_errors(w)
     s=w["Monthly"];g=w["% of GDP"];imp=w["Fiscal Impulse"];dash=w["Dashboard"]

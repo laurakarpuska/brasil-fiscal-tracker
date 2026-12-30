@@ -1,0 +1,114 @@
+{
+  "rtn_month": "2026-11",
+  "asof": "2026-12-30",
+  "source": "fiscal_impulse/refresh/source_snapshots/2026-12-29-rtn-nov/rtn.xlsx",
+  "source_modified": null,
+  "workbook_sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+  "integrated_release": "2026-11_2026-12-29_9b95efdeb917_044c45f0",
+  "previous_vintage": "2026-12-29",
+  "source_coverage": {
+    "bcb_primary": "2026-10",
+    "bcb_gdp": "2026-11",
+    "bndes": "2026-09",
+    "brent": "2026-11",
+    "royalties": "2026-11"
+  },
+  "gdp_observed_through": "2026-11",
+  "pending_sources": [
+    "bcb_primary",
+    "bndes"
+  ],
+  "warnings": [
+    "Replayed signed RTN with archived companion series. No live companion download."
+  ],
+  "structural": {
+    "rtn_actual_through": "2026-11",
+    "complete_windows": {
+      "observed": "2026-10",
+      "structural": "2026-10",
+      "demand": "2026-10"
+    },
+    "review_required": [
+      {
+        "month": "2026-11",
+        "review_columns": [
+          "CL",
+          "CM",
+          "CN"
+        ]
+      }
+    ],
+    "source_identities": "PASS",
+    "impulse_identities": "PASS",
+    "annual_decomposition": "PASS",
+    "manual_preserved": "PASS"
+  },
+  "forecast": {
+    "monthly_rows": 372,
+    "rubrics": 94,
+    "rolling_and_gdp": "PASS",
+    "vintage": "PASS",
+    "house_reference": "PASS"
+  },
+  "fuel_carryover_requires_review": false,
+  "house_release": "2026-11_2026-12-29_9b95efdeb917_044c45f0_a1098e8c4e_v1",
+  "house_policy_sha256": "a1098e8c4e5e566279db5bf645d83cdc5e02a261692ce4a2673918bada613185",
+  "revision_bridge": [
+    {
+      "year": "2026",
+      "remaining_months": 1,
+      "prior_bottom_up": -39.865194319538915,
+      "outturn_revision": 0.0,
+      "projection_revision": 0.0,
+      "current_bottom_up": -39.865194319538915,
+      "approved_tax": -7.803206,
+      "approved_rgps": -6,
+      "approved_bpc": -1,
+      "approved_calibration": -14.803206,
+      "applied_to_open_months": -14.803206,
+      "revision_primary": 0.0,
+      "original_forecast": -54.6684,
+      "calibrated_or_actual": -54.66840031953896,
+      "minus_forecast": -3.1953896240111135e-07,
+      "status": "OPEN"
+    },
+    {
+      "year": "2027",
+      "remaining_months": 12,
+      "prior_bottom_up": -47.296630046517606,
+      "outturn_revision": 0,
+      "projection_revision": 0.0,
+      "current_bottom_up": -47.296630046517606,
+      "approved_tax": -13.37037,
+      "approved_rgps": -10,
+      "approved_bpc": -2,
+      "approved_calibration": -25.37037,
+      "applied_to_open_months": -25.37037,
+      "revision_primary": 0.0,
+      "original_forecast": -72.667,
+      "calibrated_or_actual": -72.66700004651756,
+      "minus_forecast": -4.6517556029357365e-08,
+      "status": "OPEN"
+    }
+  ],
+  "house_workbook": {
+    "status": "PASS",
+    "numeric_checks": 8006,
+    "actual_through": "2026-11",
+    "november_2026": "RTN | BCB pending, conditional adjustments",
+    "years": {
+      "2026": {
+        "open_months": 1,
+        "tax_revision_brl_bn": 0.0,
+        "outturn_minus_anchor_brl_bn": null
+      },
+      "2027": {
+        "open_months": 12,
+        "tax_revision_brl_bn": 0.0,
+        "outturn_minus_anchor_brl_bn": null
+      }
+    }
+  },
+  "validation": "PASS",
+  "annual_structural_scenarios": "RTN cash updated. Conditional macro and classification inputs as of 2026-12-29"
+}

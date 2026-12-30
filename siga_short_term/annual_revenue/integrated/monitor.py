@@ -80,7 +80,10 @@ def run(raw,source,asof,modified=None,release_root=None,driver_override=None):
     if dest.exists():raise ValueError('Release already exists')
     with tempfile.TemporaryDirectory(dir=root) as t:
         p=Path(t)/'release';p.mkdir()
-        current,annual=m.create(p,ar,ae,d,a,ledger)
+        # Keep original frozen vintages reproducible. New bottom-up summaries
+        # compare to the approved call without feeding it into the projection.
+        reference=json.loads((m.P.parents[2]/'fiscal_impulse/refresh/house_reconciliation/2026-12-29/policy.json').read_text())['years']
+        current,annual=m.create(p,ar,ae,d,a,ledger,reference=reference)
         m.write(p/'monthly_errors.csv',compare(previous,current,frozen,asof,prior))
         m.write(p/'annual_revision_bridge.csv',revisions(previous,current))
         m.write(p/'rtn_revenue_actuals.csv',list(ar.values()))

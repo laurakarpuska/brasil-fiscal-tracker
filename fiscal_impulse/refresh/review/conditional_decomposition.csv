@@ -1,0 +1,45 @@
+Treatment,Year,Measure,Old BRL bn,New BRL bn,Revision BRL bn
+Fixed recurring dividend reference,2026,rev,2636.1,2604.46536,-31.634639999999763
+Fixed recurring dividend reference,2026,expense,2677.101,2644.275547,-32.825452999999925
+Fixed recurring dividend reference,2026,primary,-41.001,-39.810187,1.1908129999999986
+Fixed recurring dividend reference,2026,div,32.2,54.241634,22.041633999999995
+Fixed recurring dividend reference,2026,divdev,-15.072685656838154,6.968948343161841,22.041633999999995
+Fixed recurring dividend reference,2026,roy,9.398780426329333,8.61608115045,-0.7826992758793327
+Fixed recurring dividend reference,2026,credit,226.06469,226.06834116529,0.003651165289994651
+Fixed recurring dividend reference,2026,cycle,9.210222708160348,9.099695004472144,-0.11052770368820397
+Fixed recurring dividend reference,2026,oil,0.8343840707437395,0.7648993314102311,-0.0694847393335084
+Fixed recurring dividend reference,2026,struct,-25.64512112206593,-46.31592967904422,-20.670808556978287
+Fixed recurring dividend reference,2026,demand,-139.2098558383439,-159.8823439313556,-20.67248809301168
+Fixed recurring dividend reference,2027,rev,2785.533,2719.057523,-66.47547699999996
+Fixed recurring dividend reference,2027,expense,2858.2,2858.2,0.0
+Fixed recurring dividend reference,2027,primary,-72.66699999999996,-139.142477,-66.47547700000005
+Fixed recurring dividend reference,2027,div,45.8,45.8,0.0
+Fixed recurring dividend reference,2027,divdev,0.0,0.0,0.0
+Fixed recurring dividend reference,2027,roy,6.653069290547729,6.653069290547729,0.0
+Fixed recurring dividend reference,2027,credit,226.06469,226.06469,0.0
+Fixed recurring dividend reference,2027,cycle,-5.278828844946406,-5.151295333456931,0.12753351148947534
+Fixed recurring dividend reference,2027,oil,-2.2488571973423475,-2.2488571973423475,0.0
+Fixed recurring dividend reference,2027,struct,-61.67931395771121,-128.28232446920072,-66.60301051148952
+Fixed recurring dividend reference,2027,demand,-150.24808980956294,-216.85110032105246,-66.60301051148952
+Hold prior net dividend deviation unchanged,2026,rev,2636.1,2604.46536,-31.634639999999763
+Hold prior net dividend deviation unchanged,2026,expense,2677.101,2644.275547,-32.825452999999925
+Hold prior net dividend deviation unchanged,2026,primary,-41.001,-39.810187,1.1908129999999986
+Hold prior net dividend deviation unchanged,2026,div,32.2,54.241634,22.041633999999995
+Hold prior net dividend deviation unchanged,2026,divdev,-15.072685656838154,-15.072685656838154,0.0
+Hold prior net dividend deviation unchanged,2026,roy,9.398780426329333,8.61608115045,-0.7826992758793327
+Hold prior net dividend deviation unchanged,2026,credit,226.06469,226.06834116529,0.003651165289994651
+Hold prior net dividend deviation unchanged,2026,cycle,9.210222708160348,9.099695004472144,-0.11052770368820397
+Hold prior net dividend deviation unchanged,2026,oil,0.8343840707437395,0.7648993314102311,-0.0694847393335084
+Hold prior net dividend deviation unchanged,2026,struct,-25.64512112206593,-24.274295679044215,1.3708254430217153
+Hold prior net dividend deviation unchanged,2026,demand,-139.2098558383439,-159.8823439313556,-20.67248809301168
+Hold prior net dividend deviation unchanged,2027,rev,2785.533,2719.057523,-66.47547699999996
+Hold prior net dividend deviation unchanged,2027,expense,2858.2,2858.2,0.0
+Hold prior net dividend deviation unchanged,2027,primary,-72.66699999999996,-139.142477,-66.47547700000005
+Hold prior net dividend deviation unchanged,2027,div,45.8,45.8,0.0
+Hold prior net dividend deviation unchanged,2027,divdev,0.0,0.0,0.0
+Hold prior net dividend deviation unchanged,2027,roy,6.653069290547729,6.653069290547729,0.0
+Hold prior net dividend deviation unchanged,2027,credit,226.06469,226.06469,0.0
+Hold prior net dividend deviation unchanged,2027,cycle,-5.278828844946406,-5.151295333456931,0.12753351148947534
+Hold prior net dividend deviation unchanged,2027,oil,-2.2488571973423475,-2.2488571973423475,0.0
+Hold prior net dividend deviation unchanged,2027,struct,-61.67931395771121,-128.28232446920072,-66.60301051148952
+Hold prior net dividend deviation unchanged,2027,demand,-150.24808980956294,-216.85110032105246,-66.60301051148952

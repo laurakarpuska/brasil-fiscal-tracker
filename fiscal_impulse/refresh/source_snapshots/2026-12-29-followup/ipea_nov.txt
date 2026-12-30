@@ -1,0 +1,365 @@
+CARTA DE
+CONJUNTURA
+NÚMERO 73 — NOTA DE CONJUNTURA 12 — 4 ° TRIMESTRE DE 2026
+
+
+
+
+ATIVIDADE ECONÔMICA                                                                   Sérgio Fonseca Ferreira
+                                                                                      Analista de planejamento e orçamento
+                                                                                      na Diretoria de Estudos e Políticas
+
+Estimativa preliminar do resultado                                                    Macroeconômicas do Instituto de Pesquisa
+                                                                                      Econômica Aplicada (Dimac) do Ipea
+
+primário do governo central em                                                        sergio.ferreira@ipea.gov.br
+
+novembro de 2026                                                                      Divulgado em 15 de dezembro de 2026.
+
+
+
+Com base nos dados da execução orçamentária registrados no Sistema Integrado de
+Administração Financeira (Siafi), que constituem uma boa aproximação dos dados
+oficiais a serem divulgados pela Secretaria do Tesouro Nacional (STN), estima-se
+que o governo central tenha registrado déficit primário de R$ 9,5 bilhões em no-
+vembro de 2026, ante déficit de R$ 21,0 bilhões em novembro de 2025. Conforme
+a tabela 1, a receita líquida atingiu R$ 191,9 bilhões, com alta real de 10,1% em
+relação a novembro de 2025, enquanto a despesa total somou R$ 201,4 bilhões,
+com acréscimo real de 3,0%. No acumulado de janeiro a novembro, o resultado
+primário foi deficitário em R$ 47,0 bilhões, ante déficit de R$ 86,1 bilhões no
+mesmo período de 2025, redução de R$ 39,1 bilhões. Em doze meses até novem-
+bro, o déficit atingiu R$ 24,0 bilhões, ante R$ 59,9 bilhões no intervalo encerrado
+em novembro de 2025. Os valores estão expressos a preços constantes de novembro
+de 2026.
+
+Em novembro de 2026, a receita cresceu em termos reais, tanto no conceito bruto
+quanto no líquido (tabela 1). A receita total alcançou R$ 254,2 bilhões, alta de
+11,4% em comparação a novembro de 2025, enquanto as transferências por re-
+partição de receita somaram R$ 62,3 bilhões, avanço de 15,8%. No acumulado de
+janeiro a novembro, a receita total atingiu R$ 2.924,7 bilhões, com crescimento
+real de 6,8%, e a receita líquida, R$ 2.349,3 bilhões, com alta de 6,7%. Em doze
+meses até novembro, a receita total somou R$ 3.249,5 bilhões, alta de 6,3%, e a
+receita líquida, R$ 2.609,7 bilhões, avanço de 6,1% em relação aos intervalos en-
+cerrados em novembro de 2025.
+
+O gráfico 1 compara a receita total mensal de 2025 e 2026 e apresenta as taxas de
+variação interanual de janeiro a novembro, a preços constantes de novembro de
+2026. A receita de 2026 superou a de 2025 em todos os meses desse período, com
+as maiores altas reais em setembro (13,0%), novembro (11,4%) e junho (10,2%).
+Em novembro, a receita total passou de R$ 228,1 bilhões para R$ 254,2 bilhões,
+com crescimento real de 11,4%, inferior ao observado em setembro, mas superior
+à alta de 6,8% no acumulado de janeiro a novembro (tabela 1).
+
+A despesa total do governo central somou R$ 201,4 bilhões em novembro de 2026
+(tabela 1), com alta real de 3,0% em relação a novembro de 2025. No acumulado
+de janeiro a novembro, a despesa alcançou R$ 2.396,3 bilhões, ante R$ 2.288,6
+bilhões no mesmo período de 2025, acréscimo real de R$ 107,7 bilhões (4,7%).
+
+
+
+
+                                                                                                                        1
+ Carta de Conjuntura                                    | 73 | Nota 12 | 4˚ trimestre de 2026
+
+
+
+Esse crescimento refletiu a execução mais elevada de benefícios previdenciários, de pessoal e encargos sociais,
+de outras despesas obrigatórias e de despesas do Poder Executivo sujeitas à programação financeira. Em doze
+meses até novembro, a despesa atingiu R$ 2.633,7 bilhões, 4,6% acima do intervalo encerrado em novembro
+de 2025.
+
+O gráfico 2 compara a despesa total mensal de 2025 e 2026 e apresenta as taxas de variação interanual de
+janeiro a novembro, a preços constantes de novembro de 2026. A evolução foi marcada pela forte alta real
+em março (49,2%) e pela retração em julho (-20,7%), enquanto maio e junho registraram aumentos de
+9,4% e 9,0%, respectivamente. Em novembro, a despesa passou de R$ 195,4 bilhões para R$ 201,4 bilhões,
+com crescimento real de 3,0%, inferior à expansão de 4,7% no acumulado de janeiro a novembro (tabela 1).
+No mês, os aumentos em outras despesas obrigatórias e em benefícios previdenciários foram acompanhados
+de alta menor nas despesas sujeitas à programação financeira, enquanto pessoal e encargos sociais recuaram
+(tabela 3).
+
+GRÁFICO 1
+Receita total: evolução da arrecadação (jan. 2025-nov. 2026)1
+(Em R$ bilhões e %)
+      400                                                                                                                           14%
+      350                                                                                                                           12%
+      300
+                                                                                                                                    10%
+      250
+                                                                                                                                    8%
+      200
+                                                                                                                                    6%
+      150
+                                                                                                                                    4%
+      100
+        50                                                                                                                          2%
+
+         0                                                                                                                          0%
+                 Jan        Fev       Mar            Abr     Mai      Jun       Jul     Ago      Set      Out      Nov      Dez
+    2025 (a)   327,51     217,84     228,49        267,47   244,95   230,26   256,47   231,09   226,59   280,60   228,15   324,81
+    2026 (b)   334,18     225,67     240,04        283,56   258,45   253,71   277,64   244,29   256,02   296,99   254,17
+    (b/a)-1     2,0%       3,6%       5,1%          6,0%     5,5%    10,2%     8,3%     5,7%    13,0%     5,8%    11,4%
+Fonte: STN e Siafi.
+Elaboração: Grupo de Conjuntura da Dimac/Ipea.
+Nota: 1 A preços constantes de novembro de 2026.
+
+GRÁFICO 2
+Despesa total: evolução da despesa (jan. 2025-nov. 2026)1
+(Em R$ bilhões e %)
+      300                                                                                                                           60%
+                                                                                                                                    50%
+      250
+                                                                                                                                    40%
+      200                                                                                                                           30%
+                                                                                                                                    20%
+      150
+                                                                                                                                    10%
+      100                                                                                                                           0%
+                                                                                                                                    -10%
+       50
+                                                                                                                                    -20%
+         0                                                                                                                          -30%
+                 Jan        Fev       Mar            Abr     Mai       Jun      Jul     Ago       Set     Out      Nov      Dez
+   2025 (a)    187,40     187,67     184,69        206,47   231,75   224,84   273,62   199,67   195,69   201,37   195,41   237,37
+   2026 (b)    192,64     193,31     275,49        213,28   253,47   245,10   216,94   203,45   200,39   200,88   201,36
+   (b/a)-1      2,8%       3,0%      49,2%          3,3%     9,4%     9,0%    -20,7%    1,9%     2,4%    -0,2%     3,0%
+
+Fonte: STN e Siafi.
+Elaboração: Grupo de Conjuntura da Dimac/Ipea.
+Nota: 1 A preços constantes de novembro de 2026.
+
+
+
+
+                                                                                                                                          2
+ Carta de Conjuntura                                         | 73 | Nota 12 | 4˚ trimestre de 2026
+
+
+
+TABELA 1
+Governo central: resultado primário a preços constantes de novembro de 2026
+(Em R$ bilhões)
+                                                            Mensal           Taxa de     Janeiro-novembro     Taxa de     Acumulado em doze meses        Taxa de
+                        Período                                              variação                         variação                                   variação
+                                                   nov./2025    nov./2026      (%)       2025        2026       (%)      Até nov./2025   Até nov./2026     (%)
+1-Receita Total                                     228,1        254,2         11,4     2.739,4     2.924,7     6,8         3.056,3        3.249,5         6,3
+   1.1 - Receita Administrada pela RFB              151,7        158,8         4,7      1.782,7     1.900,7     6,6         1.950,2         2.082,6        6,8
+   1.2 - Incentivos Fiscais                            -               -        -          -           -         -             -               -            -
+   1.3 - Arrecadação Líquida para o RGPS             60,7            63,1      4,0      652,7        685,4      5,0         743,2           781,2          5,1
+   1.4 - Receitas Não Administradas pela RFB         15,7            32,3     105,1     304,0        338,6     11,4         362,9           385,7          6,3
+2. Transf. Por Repartição de Receita                 53,8            62,3     15,8      536,9        575,4      7,2         597,4           639,9          7,1
+3. Receita Líquida (1-2)                            174,4        191,9        10,0      2.202,5     2.349,3     6,7         2.458,9        2.609,7         6,1
+4. Despesa Total                                    195,4        201,4         3,1      2.288,6     2.396,3     4,7         2.518,8        2.633,7         4,6
+   4.1 Benefícios Previdenciários                    82,9            85,1      2,7      999,5       1.036,3     3,7         1.078,7         1.120,6        3,9
+   4.2 Pessoal e Encargos Sociais                    35,0            34,5     - 1,4     376,4        391,8      4,1         420,5           440,1          4,7
+   4.3 Outras Despesas Obrigatórias                  27,1            30,8     13,7      379,7        415,8      9,5         417,6           448,3          7,4
+   4.4 Despesas do Poder Executivo Sujeitas à
+                                                     50,4            50,9      1,0      533,0        552,4      3,6         601,9           624,8          3,8
+   Programação Financeira
+5. Resultado Primário Governo Central - Acima da
+                                                    - 21,0           - 9,5    54,8      - 86,1       - 47,0    45,4         - 59,9          - 24,0        59,9
+linha (3 - 4)
+Fonte: STN e Siafi.
+Elaboração: Grupo de Conjuntura da Dimac/Ipea.
+Obs. 1: RFB – Receita Federal do Brasil; e RGPS – Regime Geral de Previdência Social. As diferenças em valores monetários mencionadas no texto foram calcula-
+das a partir dos valores arredondados apresentados nas tabelas; as taxas de variação reproduzem as informadas nesses demonstrativos.
+Obs. 2: na linha 5, variação positiva indica redução do déficit.
+
+A abertura da receita, apresentada na tabela 2, mostra que o crescimento em novembro ocorreu nas receitas
+administradas pela RFB, na arrecadação líquida para o RGPS e nas receitas não administradas pela RFB. No
+primeiro grupo, a receita somou R$ 158,8 bilhões, alta de R$ 7,1 bilhões (4,7%) em relação a novembro de
+2025. Destacaram-se o Imposto de Renda, com acréscimo de R$ 4,7 bilhões (7,1%); as outras receitas admi-
+nistradas pela RFB, com R$ 3,7 bilhões (89,7%); o Imposto de Importação, com R$ 2,4 bilhões (30,8%);
+a CSLL, com R$ 1,8 bilhão (16,0%); o PIS/Pasep, com R$ 0,8 bilhão (10,4%); e o IPI, com R$ 0,4 bilhão
+(4,8%). Em sentido oposto, a Cofins recuou R$ 5,8 bilhões (-15,6%), e o IOF, R$ 0,6 bilhão (-6,3%). A
+arrecadação líquida para o RGPS atingiu R$ 63,1 bilhões, avanço de R$ 2,4 bilhões (4,0%). Nas receitas não
+administradas, o total de R$ 32,3 bilhões representou expansão de R$ 16,5 bilhões (105,1%), com destaque
+para as receitas de exploração de recursos naturais, que cresceram R$ 9,2 bilhões (108,5%); para as demais re-
+ceitas não administradas, com R$ 6,3 bilhões; e para dividendos e participações, com R$ 1,2 bilhão (92,3%).
+Esse aumento foi parcialmente compensado pela queda em receitas próprias, de R$ 0,8 bilhão (-38,9%).
+
+No acumulado de janeiro a novembro, o avanço real da receita refletiu o aumento de R$ 118,0 bilhões (6,6%)
+nas receitas administradas pela RFB, de R$ 32,7 bilhões (5,0%) na arrecadação líquida para o RGPS e de R$
+34,6 bilhões (11,4%) nas receitas não administradas pela RFB. Entre os tributos federais, destacaram-se o
+Imposto de Renda, com acréscimo de R$ 37,3 bilhões (4,5%); outras receitas administradas pela RFB, com
+R$ 31,9 bilhões (68,3%); a CSLL, com R$ 14,5 bilhões (8,2%); o Imposto de Importação, com R$ 13,4
+bilhões (15,4%); o IOF, com R$ 11,7 bilhões (14,3%); o IPI, com R$ 10,0 bilhões (11,8%); e a Cofins, com
+R$ 1,5 bilhão (0,4%). Em sentido oposto, o PIS/Pasep recuou R$ 2,2 bilhões (-2,1%). Nas receitas não ad-
+ministradas, a expansão foi sustentada principalmente pelas receitas de exploração de recursos naturais, que
+cresceram R$ 40,7 bilhões (31,3%), e pelas demais receitas não administradas, com alta de R$ 14,7 bilhões
+(27,8%). Esses aumentos foram parcialmente compensados pelas quedas em dividendos e participações, de
+R$ 16,5 bilhões (-39,8%); em receitas próprias, de R$ 5,3 bilhões (-22,8%); e em concessões e permissões,
+de R$ 1,7 bilhão (-27,9%).
+
+
+
+
+                                                                                                                                                                    3
+ Carta de Conjuntura                                            | 73 | Nota 12 | 4˚ trimestre de 2026
+
+
+
+TABELA 2
+Governo central: principais componentes da receita a preços constantes de novembro de 2026
+(Em R$ bilhões)
+                                                                  Mensal           Taxa de     Janeiro-novembro    Taxa de     Acumulado em doze meses        Taxa de
+                       Período                                                     variação                        variação                                   variação
+                                                        nov./2025     nov./2026      (%)       2025       2026       (%)      Até nov./2025   Até nov./2026     (%)
+1-Receita Total                                          228,1             254,2     11,4     2.739,4    2.924,7     6,8         3.056,3         3.249,5        6,3
+1.1 - Receita Administrada pela RFB                      151,7             158,8     4,7      1.782,7    1.900,7     6,6         1.950,2         2.082,6        6,8
+  1.1.01 Imposto de Importação                             7,8             10,1     30,8       87,5       100,9     15,4          95,8           108,9         13,6
+  1.1.02 IPI                                               8,3              8,7      4,8       84,7       94,7      11,8          92,5           103,3         11,6
+  1.1.03 Imposto de Renda                                 65,5             70,2      7,1      824,2       861,6      4,5         910,1           953,9          4,8
+  1.1.04 IOF                                               9,2              8,6     - 6,3      81,9       93,6      14,3          89,1           102,7         15,3
+  1.1.05 Cofins                                           37,5             31,7     - 15,6    375,3       376,8      0,4         409,0           414,7          1,4
+  1.1.06 PIS/Pasep                                         7,5              8,3     10,4      102,2       100,0     - 2,1        111,9           109,6         - 2,0
+  1.1.07 CSLL                                             11,5             13,3     16,0      177,0       191,6      8,2         187,6           202,8          8,1
+  1.1.09 CIDE Combustíveis                                 0,3              0,1     - 79,7      3,2        2,9      - 9,2          3,4             3,2         - 7,1
+  1.1.10 Outras Receitas Administradas pela RFB            4,1              7,8     89,7       46,8       78,7      68,3          50,8            83,5         64,4
+1.2 - Incentivos Fiscais                                    -                -        -          -          -         -             -             - 0,0          -
+1.3 - Arrecadação Líquida para o RGPS                     60,7             63,1      4,0      652,7       685,4      5,0         743,2           781,2          5,1
+1.4 - Receitas Não Administradas pela RFB                 15,7             32,3     105,1     304,0       338,6     11,4         362,9           385,7          6,3
+  1.4.1 Concessões e Permissões                            0,3              0,7     134,6       6,0        4,4      - 27,9        14,2             5,9         - 58,3
+  1.4.2 Dividendos e Participações                         1,3              2,5     92,3       41,6       25,0      - 39,8        66,9            35,9         - 46,3
+  1.4.3 Contr. Plano de Seguridade Social do Servidor      2,0              1,8     - 7,5      17,1       17,9       4,8          18,8            20,8         10,5
+  1.4.4 Receitas de Exploração de Recursos Naturais        8,5             17,8     108,5     130,4       171,1     31,3         139,0           187,9         35,2
+  1.4.5 Receitas Próprias (fontes 50, 81 e 82)             2,0              1,2     - 38,9     23,1       17,8      - 22,8        25,7            20,3         - 20,8
+  1.4.6 Contribuição do Salário Educação                   2,9              3,2     12,3       32,6       34,5       5,8          37,8            39,8          5,4
+  1.4.7 Complemento para o FGTS (LC nº 110/01)              -                -        -         0,2        0,0        -            0,2             0,2         - 6,6
+  1.4.8 Demais Receitas Não Administradas pela RFB        - 1,2             5,0    - 509,5     53,1       67,8      27,8          60,3            74,9         24,0
+2. Transf. Por Repartição de Receita                      53,8             62,3     15,8      536,9       575,4      7,2         597,4           639,9          7,1
+3. Receita Líquida (1-2)                                 174,4             191,9    10,1      2.202,5    2.349,3     6,7         2.458,9         2.609,7        6,1
+Fonte: STN e Siafi.
+Elaboração: Grupo de Conjuntura da Dimac/Ipea.
+Obs.: Cide – Contribuição de Intervenção no Domínio Econômico; Cofins – Contribuição para o Financiamento da Seguridade Social; CSLL – Contribuição
+Social sobre o Lucro Líquido; FGTS – Fundo de Garantia por Tempo de Serviço; IOF – Imposto sobre Operações Financeiras; IPI – Imposto sobre Produtos
+Industrializados; LC – lei complementar; e PIS/Pasep – Programas de Integração Social e de Formação do Patrimônio do Servidor Público.
+
+Pelo lado da despesa, a tabela 3 mostra que a alta real do total em novembro resultou de movimentos dis-
+tintos entre os principais grupos. Os benefícios previdenciários cresceram R$ 2,2 bilhões (2,7%), enquanto
+pessoal e encargos sociais recuaram R$ 0,5 bilhão (-1,4%). As outras despesas obrigatórias somaram R$ 30,8
+bilhões, alta de R$ 3,7 bilhões (13,7%), e as despesas do Poder Executivo sujeitas à programação financeira
+avançaram R$ 0,5 bilhão (1,0%). Entre as outras despesas obrigatórias, destacaram-se as altas em créditos
+extraordinários, de R$ 2,2 bilhões (443,3%); no abono e seguro-desemprego, de R$ 1,3 bilhão (32,0%); na
+complementação da União ao Fundeb, de R$ 0,6 bilhão (11,5%); e nos benefícios de prestação continuada
+da Loas/RMV, de R$ 0,6 bilhão (5,0%). Em sentido contrário, subsídios, subvenções e Proagro recuaram
+R$ 0,5 bilhão (-20,5%); sentenças judiciais e precatórios, R$ 0,3 bilhão (-29,5%); e o impacto primário do
+Fies, R$ 0,2 bilhão (-100,0%). Nas despesas sujeitas à programação financeira, a alta das obrigatórias com
+controle de fluxo, de R$ 0,8 bilhão (2,5%), superou a redução das discricionárias, de R$ 0,3 bilhão (-1,4%).
+
+No acumulado de janeiro a novembro, a despesa cresceu em todos os principais grupos: benefícios previden-
+ciários, R$ 36,8 bilhões (3,7%); pessoal e encargos sociais, R$ 15,5 bilhões (4,1%); outras despesas obriga-
+tórias, R$ 36,1 bilhões (9,5%); e despesas sujeitas à programação financeira, R$ 19,4 bilhões (3,6%). Entre
+as outras despesas obrigatórias, contribuíram para a alta os créditos extraordinários, com acréscimo de R$
+25,2 bilhões (417,8%); os benefícios de prestação continuada da Loas/RMV, com R$ 5,9 bilhões (4,8%); a
+complementação da União ao Fundeb, com R$ 5,2 bilhões (9,0%); e o abono e seguro-desemprego, com R$
+4,4 bilhões (5,0%). Em sentido oposto, sentenças judiciais e precatórios recuaram R$ 3,3 bilhões (-7,6%), e
+
+
+
+                                                                                                                                                                         4
+ Carta de Conjuntura                                          | 73 | Nota 12 | 4˚ trimestre de 2026
+
+
+
+subsídios, subvenções e Proagro, R$ 2,5 bilhões (-11,1%). Nas despesas sujeitas à programação financeira, o
+avanço concentrou-se nas discricionárias, que aumentaram R$ 20,1 bilhões (11,2%), ao passo que as obriga-
+tórias com controle de fluxo recuaram R$ 0,7 bilhão (-0,2%).
+TABELA 3
+Governo central: principais componentes da despesa a preços constantes de novembro de 2026
+(Em R$ bilhões)
+                                                                   Mensal          Taxa de     Janeiro-novembro    Taxa de     Acumulado em doze meses
+                       Período                                                     variação                        variação                                   Mensal
+                                                          nov./2025    nov./2026     (%)       2025       2026       (%)      Até nov./2025   Até nov./2026
+4. Despesa Total                                           195,4        201,4        3,0      2.288,6    2.396,3     4,7        2.518,8         2.633,7        4,6
+  4.1 Benefícios Previdenciários                            82,9            85,1     2,7      999,5      1.036,3     3,7        1.078,7         1.120,6        3,9
+  4.2 Pessoal e Encargos Sociais                            35,0            34,5    - 1,4     376,4       391,8      4,1         420,5           440,1         4,6
+  4.3 Outras Despesas Obrigatórias                          27,1            30,8    13,7      379,7       415,8      9,5         417,6           448,3         7,3
+    4.3.01 Abono e Seguro-Desemprego                         4,1            5,4     32,0       87,9        92,2      5,0          92,8            97,2         4,8
+    4.3.02 Benefícios de Prestação Continuada da
+                                                            11,2            11,8     5,0      123,3       129,3      4,8         133,8           140,2         4,8
+    LOAS/RMV
+    4.3.03 Créditos Extraordinários (exceto PAC)             0,5            2,6     443,3       6,0        31,2     417,8         16,1            31,9         98,4
+    4.3.04 Compensação ao RGPS pelas Desonerações
+                                                              -              -        -          -          -         -             -               -            -
+    da Folha
+    4.3.05 FUNDEB (Complem. União)                           5,1            5,7     11,5       58,1        63,3      9,0          62,5            68,4         9,4
+    4.3.06 Legislativo/Judiciário/MPU/DPU (Custeio e
+                                                             1,7            1,8      4,6       17,8        18,8      5,6          21,1            21,9         3,6
+    Capital)
+    4.3.07 Lei Kandir (LC nº 87/96 e 102/00) e LC nº
+                                                             0,3            0,3     - 4,6       3,9        3,7      - 4,3          4,2             4,0         - 4,2
+    176 de 2020
+    4.3.08 Sentenças Judiciais e Precatórios (Custeio e
+                                                             0,9            0,6     - 29,5     43,8        40,5     - 7,6         44,2            41,6         - 5,8
+    Capital)
+    4.3.09 Subsídios, Subvenções e Proagro                   2,2            1,8     - 20,5     22,7        20,1     - 11,1        25,5            24,4         - 4,2
+    4.3.10 Impacto Primário do FIES                          0,2            0,0    - 100,0      2,1        1,8      - 13,2         2,2             2,0         - 9,6
+    4.3.11 Demais Despesas Obrigatórias                      0,8            0,8     - 2,0      14,0        14,7      4,9          15,3            16,6         9,0
+  4.4 Despesas do Poder Executivo Sujeitas à
+                                                            50,4            50,9     1,0      533,0       552,4      3,6         601,9           624,8         3,8
+  Programação Financeira
+    4.4.1 Obrigatórias com Controle de Fluxo                31,3            32,1     2,5      354,1       353,4     - 0,2        390,9           389,1         - 0,5
+    4.4.2 Despesas Discricionárias                          19,1            18,8    - 1,4     178,9       199,0     11,2         211,0           235,7         11,7
+Fonte: STN e Siafi.
+Elaboração: Grupo de Conjuntura da Dimac/Ipea.
+Obs.: DPU – Defensoria Pública da União; Fies – Fundo de Financiamento ao Estudante do Ensino Superior; Fundeb – Fundo de Manutenção e Desenvolvimento da
+Educação Básica e de Valorização dos Profissionais da Educação; Loas – Lei Orgânica da Assistência Social; MPU – Ministério Público da União; PAC – Programa de
+Aceleração do Crescimento; Proagro – Programa de Garantia da Atividade Agropecuária; e RMV – Renda Mensal Vitalícia.
+
+
+
+
+                                                                                                                                                                       5
+ Carta de Conjuntura                            | 73 | Nota 12 | 4˚ trimestre de 2026
+
+
+
+Diretoria de Estudos e Políticas Macroeconômicas (Dimac):
+
+Claudio Roberto Amitrano (Diretor)
+Mônica Mora y Araujo (Coordenadora-Geral de Estudos e Políticas Macroeconômicas)
+
+Corpo Editorial da Carta de Conjuntura:
+
+Claudio Hamilton Matos dos Santos (Editor)
+Estêvão Kopschitz Xavier Bastos
+Leonardo Mello de Carvalho
+Marco Antônio Freitas de Hollanda Cavalcanti
+Maria Andréia Parente Lameiras
+Mônica Mora y Araujo
+Sandro Sacchet de Carvalho
+Sergio Fonseca Ferreira
+
+Equipe de Assistentes:
+
+Ana Muanis Roquete
+Caio Rodrigues Gomes Leite
+Juliana Alves de Souza França;
+Maria Natalina Ferrera Costa
+Marcelo Guedes Pecly
+Tarsylla da Silva de Godoy Oliveira
+Thaíssa Soares Machado Dutra
+
+Equipe Administrativa:
+
+Aline Conceição Santos
+Carla Nunes Menezes
+Rosanne Rodrigues Barbosa
+
+Design/Diagramação:
+
+Augusto Lopes dos Santos Borges
+Leonardo Simão Lago Alvite
+
+
+
+
+As opiniões emitidas nesta publicação são de exclusiva e inteira responsabilidade dos autores, não exprimindo, necessariamente, o ponto
+de vista do Instituto de Pesquisa Econômica Aplicada ou do Ministério do Planejamento.
+É permitida a reprodução deste texto e dos dados nele contidos, desde que citada a fonte. Reproduções para fins comerciais são proibidas.
+
+
+
+
+                                                                                                                                        6
+
