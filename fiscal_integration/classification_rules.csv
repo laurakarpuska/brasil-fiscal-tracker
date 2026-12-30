@@ -1,0 +1,16 @@
+category,chartbook_comparable_cash,structural_primary,demand_equivalent,review_constraint
+Official RTN cash actuals,Retain reported series,Starting cash bridge,Starting cash bridge,Do not overwrite actuals
+Activity cycle,Retain,Adjust with signed tax base elasticities,Adjust with signed cycle convention,Statistical not cash event
+Oil price cycle,Retain,Remove signed cycle deviation,Remove signed cycle deviation,Do not confuse resource revenues with export tax
+Temporary crude oil export tax,Separate when verified,Remove temporary amount,Retain demand-relevant tax,No invented historical split
+Atypical corporate taxes,Separate when verified,Remove approved atypical component,Retain demand-relevant tax,Reconcile IFI and RFB coverage
+Temporary fuel tax relief,Separate signed reduction,Remove temporary relief effect,Retain demand-relevant relief,Not subsidy cash
+Dividends,Retain reported and show memo,Remove deviation from approved recurring reference,Remove all dividends,Signed dividend reference and actuals distinct
+Extraordinary credits and fuel subsidies,Separate in appropriate expenditure group,Remove approved temporary portion,Retain demand-relevant cash expenditure,Never subtract mandatory credits from discretionary
+Election expenditure,Retain unless separately comparable series,Remove approved temporary amount,Retain cash expenditure,Verify timing and rubric
+Precatórios payment calendar,Show reported and optional timing comparison,Normalize documented calendar effect,Retain actual cash timing,Legal exclusions separate
+SOE capitalization,Remove verified comparable event in its official rubric,Remove only approved temporary amount,Remove verified non-demand financial outflow,Reconcile period and aggregate overlap
+FIPEM,Retain unless separately labeled timing sensitivity,Retain recurring program,Retain demand-relevant spending,Do not confuse one-time budget inclusion with nonrecurring program
+Campo de Marte,Remove verified discretionary event,Reconcile SPE aggregate before changing,Review accounting and cash effect,No additive duplicate
+BNDES disbursements,Memo separate from fiscal actuals,Not a primary expenditure adjustment,Apply approved coefficient 0.46,No change to signed calibration
+Target exclusions,Separate legal target bridge,Not automatic structural adjustment,Not automatic demand adjustment,Distinct from economics

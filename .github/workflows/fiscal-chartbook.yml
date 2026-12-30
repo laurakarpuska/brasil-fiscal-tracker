@@ -8,6 +8,7 @@ on:
       - 'chartbook/*.json'
       - 'chartbook/*.csv'
       - 'chartbook/requirements.txt'
+      - 'fiscal_integration/**'
       - '.github/workflows/fiscal-chartbook.yml'
   workflow_run:
     workflows: ['Fiscal trackers — RTN release', 'Fiscal trackers — BCB release']
@@ -37,6 +38,10 @@ jobs:
       - run: python -m pip install -r chartbook/requirements.txt
       - name: Refresh chartbook and validate
         run: python chartbook/refresh.py
+      - name: Reconcile structural and chartbook actuals
+        run: |
+          python -m unittest discover -s fiscal_integration -v
+          python fiscal_integration/reconcile.py --rtn-state fiscal_refresh/state.json --output chartbook/latest/integration_audit.json
       - name: Publish chartbook only, never force push
         shell: bash
         run: |
@@ -54,6 +59,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python chartbook/refresh.py
+            python fiscal_integration/reconcile.py --rtn-state fiscal_refresh/state.json --output chartbook/latest/integration_audit.json
             git add -- chartbook/latest
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Refresh audited fiscal chartbook"
