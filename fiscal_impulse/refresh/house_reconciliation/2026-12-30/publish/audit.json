@@ -24,5 +24,14 @@
   ],
   "original_exhibits_unchanged": true,
   "independent_recalculation": "LibreOffice",
-  "input_test": "Changing M049 lowers the direct count by one and restoring it restores the original count."
+  "input_test": "Changing M049 lowers the direct count by one and restoring it restores the original count.",
+  "editorial": {
+    "numeric_cell_comparisons": 1465,
+    "unchanged_formulas": 210,
+    "unchanged_html_numeric_attributes": 461,
+    "all_chart_references_and_caches_unchanged": true,
+    "five_bullets_and_figures": true,
+    "data_rows_unchanged": true,
+    "units_check": true
+  }
 }

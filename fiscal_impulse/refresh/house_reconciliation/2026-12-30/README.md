@@ -26,3 +26,11 @@ Requirements are Python 3.10+, lxml, openpyxl for read-only verification, Node w
 ## Release checks
 
 Eight negative tests cover duplicate IDs, missing sources, unsupported direct effects, discarded measures, amendments outside the cohort, an inverted expansion sign, double counting LC 239 and premature assent. The signed base and assumptions remain untouched. The two final local runs of this release produced identical bytes for the three CSV outputs, HTML, Excel, tables, audit and manifest. For later releases, create a new dated folder and revise the cohort and policy tests alongside the underlying evidence. Keep subsequent changes separate from this cutoff.
+
+## Final editorial review
+
+The editorial pass is part of build.py and runs after the original numerical and independent spreadsheet recalculation checks. [editorial.py](editorial.py) revises the output presentation only. The headline, structural and demand impulses use % of GDP and one decimal. Reconciliation detail uses two decimals and pp for changes in GDP ratios. The chart data and formulas retain full precision. Policy-rate forecasts and the BNDES additionality coefficient retain their original precision. The December initiative counts, debt paths, primary-balance anchors and funding scenarios are unchanged.
+
+The review incorporates the author's annotated draft and reader review, emphasizing the 2026 versus 2025 comparison, the different composition and magnitude of the Treasury forecast, the direct drivers of mandatory spending, explicit calibration assumptions, and the distinction between central government and consolidated public sector debt arithmetic. It keeps the approved first bullet and the five-bullet structure. The original December 29 publication is preserved.
+
+The audit compares the numeric attributes of every HTML exhibit, the original workbook's formula text and numeric cell values, the chart references and caches, and all numeric exhibit arrays before and after the presentation pass. The editorial pass also checks that the impulse rows use one decimal and structural reconciliation uses two decimals. Rounding is exclusively a display operation.

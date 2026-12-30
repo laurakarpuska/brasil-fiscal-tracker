@@ -57,11 +57,11 @@
     {
       "id": "bridge",
       "title": "What drives the change in the structural primary balance?",
-      "unit": "2027 versus 2026, pp of GDP. Positive values improve the balance.",
+      "unit": "2027 versus 2026, pp. Positive values improve the balance.",
       "source": "November RTN, calibrated forecast and our calculations. IPI compensation deducted from both sides.",
       "columns": [
         "Contribution to the change in the structural primary balance",
-        "pp of GDP"
+        "pp"
       ],
       "rows": [
         [
@@ -146,7 +146,7 @@
     {
       "id": "t1",
       "title": "Table 1. From the primary balance to the structural fiscal impulse",
-      "unit": "Central government. Levels in % of GDP unless noted. Contributions in pp of GDP. Positive impulses indicate easing.",
+      "unit": "Central government. Balances and fiscal impulses, % of GDP. Contributions in pp. Positive impulses indicate easing.",
       "source": "Treasury, BCB, SPE, IFI, Receita Federal and our estimates.",
       "columns": [
         "Item",
@@ -394,7 +394,7 @@
     {
       "id": "t2",
       "title": "Table 2. Measuring the fiscal impulse to domestic demand",
-      "unit": "Central government and BNDES. Levels in % of GDP unless noted. Contributions in pp of GDP. Positive impulses indicate easing.",
+      "unit": "Central government and BNDES. Balances and fiscal impulses, % of GDP. Contributions in pp. Positive impulses indicate easing.",
       "source": "As in Table 1, BNDES and Barboza and Vasconcelos (2019). ¹ As in Table 1.",
       "columns": [
         "Item",
@@ -589,7 +589,7 @@
     {
       "id": "fig1",
       "title": "Figure 1. Underlying fiscal adjustment versus demand impulse",
-      "unit": "Rolling 12-month impulses in pp of GDP. Positive values indicate easing.",
+      "unit": "Rolling 12-month impulses, % of GDP. Positive values indicate easing.",
       "source": "Monthly fiscal tracker, December 29 vintage. Dashed lines show November Treasury cash flows and our December forecast. BNDES flows after September are estimates.",
       "columns": [
         "Month",

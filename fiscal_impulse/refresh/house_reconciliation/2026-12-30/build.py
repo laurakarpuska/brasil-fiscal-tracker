@@ -181,6 +181,8 @@ def main():
         shutil.copyfile(dst,OUT/BOOK)
     audit.update(cutoff=HERE.name,announced=model['all']['announced'],december=model['decisions'],blocked_cases=neg,
         original_exhibits_unchanged=True,independent_recalculation='LibreOffice',input_test='Changing M049 lowers the direct count by one and restoring it restores the original count.')
+    from editorial import apply
+    audit['editorial']=apply(OUT)
     (OUT/'audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')
     files=[*sorted(I.glob('*.csv')),*sorted(TRACK.glob('*.csv')),*[BASE/k for k in (NOTE,BOOK,'tables.json')],*[OUT/k for k in (NOTE,BOOK,'tables.json','audit.json')]]
     (OUT/'manifest.json').write_text(json.dumps({str(k.relative_to(ROOT)):sha(k) for k in files},indent=2)+'\n')
