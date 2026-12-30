@@ -4,7 +4,7 @@
 
 The validated RTN vintage is authoritative for central-government above-the-line cash actuals; SGS is authoritative for BCB below-the-line balance, nominal GDP, debt and credit. The RTN–BCB bridge must remain explicit. The official RTN amounts, reported real series and BCB stocks/flows are never overwritten by analytical adjustments. The signed house plan and archived research releases are separate, immutable vintages.
 
-The chartbook is the operational view of actuals and the structural workbook calculates the underlying position and demand impulse. Both should consume one nominal event register, not independently identify or subtract the same event. The chartbook's current discretionary event ledger is not a complete structural event register. The structural base includes statistical/cycle adjustments, historical SPE/IFI estimates and monthly allocation assumptions, which are not necessarily cash events.
+The chartbook is the operational view of actuals and the structural workbook calculates the underlying position and demand impulse. Both are being connected to one event register, not independently identify or subtract the same event. The chartbook's current discretionary event ledger is not a complete structural event register. The structural base includes statistical/cycle adjustments, historical SPE/IFI estimates and monthly allocation assumptions, which are not necessarily cash events.
 
 ## Implemented phase 1: reconciliation without changing calibration
 
@@ -17,7 +17,11 @@ Checks the common RTN rubrics across the whole observed history with BRL 0.1mn t
 
 Baseline (RTN and BCB November 2026): 359 months × 14 RTN rubrics = 5,026 matching pairs; two BCB series × 359 months = 718 matching pairs. November primary balance and GDP below the line match exactly. Three pre-2024 event months include two outside the structural monthly adjustment coverage; do not convert missing estimates to zero.
 
-## Phase 2: common event registry (requires analyst-approved reconciliation)
+## Implemented phase 2a: common evidence registry; structural reclassifications pending
+
+`event_registry.csv` replaces the two legacy chartbook ledgers as calculation input. Its 17 initial rows preserve the approved chartbook treatment and carry structural, demand and overlap decisions. Both the chartbook generator and reconciliation consume this file. The structural workbook still computes its original formulas; no new deduction or forecast revision is authorized by the registry. Each refresh exports the observed structural crosswalk and hashes both snapshots. The standalone ZIP uses those exact released snapshots. The two old chartbook CSV files are migration references only.
+
+## Phase 2b: analyst-approved reconciliation
 
 One event ID, official source/date/revision, RTN parent and leaf rubric, accounting perimeter, cash month and accrual month if different, nominal amount in BRL million, observed/estimated/forecast status, source vintage/hash, evidence and reviewer. Add independent columns for recurring cash presentation, structural adjustment, demand treatment, fiscal-target exclusions, and existing SPE/IFI benchmark overlap (allocated/replaced/residual). Maintain a separate versioned forecast overlay and statistical adjustment table for output gap, oil price, recurring dividend reference, BNDES and tax elasticities. Missing amounts stay null. Aggregate estimates represent a parent with explicit allocations and residuals, not additive to its children. Corrections append a vintage rather than rewriting old releases.
 

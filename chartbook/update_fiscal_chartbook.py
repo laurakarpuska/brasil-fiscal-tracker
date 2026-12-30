@@ -2,13 +2,17 @@
 Downloads official releases; writes auditable Excel calculations with cached values.
 Never updates house forecasts or imputes missing observations.
 """
-import argparse, csv, datetime as dt, hashlib, json, math, pathlib, shutil, tempfile
+import argparse, csv, datetime as dt, hashlib, json, math, pathlib, shutil, tempfile, sys
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
 from html.parser import HTMLParser
 import openpyxl, xlsxwriter
 from xlsxwriter.utility import xl_col_to_name as col
 P=pathlib.Path
+# In the repository and in the self-contained ZIP, use the same canonical registry module.
+_registry_dir=P(__file__).resolve().parent.parent/'fiscal_integration'
+if _registry_dir.is_dir():sys.path.insert(0,str(_registry_dir))
+from fiscal_event_registry import discretionary_view, memo_view, fingerprint, load as load_events, REGISTRY
 SGS={4649:'Consolidated primary',4639:'Central primary (BCB)',4642:'Regional primary',4643:'States primary',4644:'Municipal primary',4645:'SOE primary',4616:'Nominal interest',4583:'Consolidated nominal',4478:'Net debt (DLSP)',13761:'Gross debt (DBGG)',4382:'Nominal GDP 12m',4513:'Net debt published % GDP',13762:'Gross debt published % GDP'}
 FLOW=list(SGS)[:8]; BAL=[4649,4639,4642,4643,4644,4645,4583]
 RTN_URL='https://thot-arquivos.tesouro.gov.br/publicacao-anexo/30134'
@@ -101,7 +105,7 @@ def complete_sum(seq):return sum(seq) if all(num(x) for x in seq) else None
 def weighted(row,weights):return sum(row[k]*v for k,v in weights.items()) if all(num(row.get(k)) for k in weights) else None
 def growth(a,b):return a/b-1 if num(a) and num(b) and b>0 else None
 def sheetref(s,r,c):return f"'{s}'!{col(c)}{r+1}"
-def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bridge):
+def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bridge,structural_reference=None):
     first=min(rtndates[0],min(min(v) for v in bcb.values())); last=max(rtndates[-1],end)
     dates=[addm(first,i) for i in range((last.year-first.year)*12+last.month-first.month+1)]; idx={d:i for i,d in enumerate(dates)}
     ri={d:i for i,d in enumerate(rtndates)}; br={d:i for i,d in enumerate(dates)}
@@ -297,9 +301,10 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
     # Reviewed discretionary one-offs: nominal event amounts, indexed with the
     # official same-month row 145 real/nominal ratio, never with an annual deflator.
     here=P(__file__).resolve().parent
-    with (here/'expenditure_oneoffs.csv').open(encoding='utf-8') as f: ledger=list(csv.DictReader(f))
-    with (here/'structural_expense_reference.csv').open(encoding='utf-8') as f: structural={r['Month']:r for r in csv.DictReader(f)}
-    lk=sheet('One-off ledger','Reviewed discretionary events',['Month','Event','Nominal BRL mn','RTN row','Decision','Source','Reason'],
+    ledger=discretionary_view()
+    event_details=[r for r in load_events() if r['chartbook_treatment']!='memo']
+    with (structural_reference or here/'structural_expense_reference.csv').open(encoding='utf-8') as f: structural={r['Month']:r for r in csv.DictReader(f)}
+    lk=sheet('One-off ledger','Reviewed discretionary events',['Month','Event','Nominal BRL mn','RTN row','Decision','Source','Reason','Event ID','Structural treatment','Demand treatment','Benchmark overlap'],
         'Include = explicit monthly amount and RTN discretionary classification. Review = not deducted. No event is inferred from an unusual growth rate.',width=25)
     lk.set_column(2,2,47);lk.set_column(6,6,65);lk.set_column(7,7,85)
     for i,e in enumerate(ledger):
@@ -310,10 +315,11 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         if e['Source'].startswith('https://'):lk.write_url(rr,6,e['Source'],link,'Official source')
         else:wr(lk,rr,6,e['Source'])
         lk.write(rr,7,e['Reason'],note);lk.set_row(rr,30)
+        for k,key in enumerate(('event_id','structural_treatment','demand_treatment','benchmark_overlap'),8):wr(lk,rr,k,event_details[i][key])
         if e['Decision']=='Include':assert e['RTN row']=='145' and float(e['Nominal BRL mn'])>0
     stfields=list(next(iter(structural.values())))[1:]
-    st=sheet('Structural crosswalk','Structural primary expense input snapshot',['Month']+stfields+['RTN discretionary difference (mn)','Classification review'],
-        'Source: fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx, Monthly. Only observed expense fields. Extraordinary credits, election, state aid and PSI cash are mandatory; PSI accrual and precatório calendar are not discretionary cash. SOE capitalization requires event-level proof. Blank = unavailable.',width=23)
+    st=sheet('Structural crosswalk','Structural and demand input snapshot',['Month']+stfields+['RTN discretionary difference (mn)','Classification review'],
+        'Source: fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx, Monthly. Observed-period approved structural/demand inputs, including estimated items and aggregate benchmarks; not additive. Extraordinary credits, election, state aid and PSI cash are mandatory; PSI accrual and precatório calendar are not discretionary cash. SOE capitalization requires event-level proof. Blank = unavailable.',width=23)
     st.set_column(len(stfields)+1,len(stfields)+1,72);st.set_column(len(stfields)+3,len(stfields)+3,85)
     adj=sheet('One-off monthly','Discretionary excluding identified one-offs',['Month','Reported nominal (mn)','Reported real (mn)','RTN deflator','Approved nominal one-offs (mn)','One-offs real (mn)','Adjusted real (mn)','Reported rolling real (mn)','Adjusted rolling real (mn)','Reported growth','Adjusted growth','Growth difference (pp)','Coverage / review','Adjusted total real (mn)','Adjusted total rolling real (mn)','Adjusted total growth'],
         'Monthly cash / accounting entries only. Identified-event adjustment is partial, not a structural spending estimate. No assumption of zero unknown one-offs. Official raw series unchanged.',width=23)
@@ -325,7 +331,7 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         if x:
             for k,n in enumerate(stfields,2):
                 v=x[n]
-                if v!='':wr(st,rr,k,float(v) if n not in ('Coverage','Source SHA256') else v,rawnum)
+                if v!='':wr(st,rr,k,float(v) if n not in ('Coverage','Source SHA256','One-off coverage') else v,rawnum)
             v=x['Discretionary RTN'];a=rref('Monthly nominal',j,'Discretionary')
             if v!='' and num(nom):
                 q=float(v)-nom;form(st,rr,len(stfields)+2,f'=F{er}-{a}',q)
@@ -517,10 +523,10 @@ def main():
         t=P(tmp)/'rtn.xlsx';t.write_bytes(rb);dates,labels,raw=load_rtn(t,json.loads((here/'mapping_registry.json').read_text()))
     if a.rtn_period:assert period(dates[-1])==a.rtn_period,'RTN site returned stale period'
     bcb,end=load_bcb(rawb);assert dates[-1].date()<=dt.date.fromisoformat(a.asof) and end.date()<=dt.date.fromisoformat(a.asof)
-    manifest={'rtn_period':period(dates[-1]),'bcb_period':period(end),'asof':a.asof,'rtn_url':a.rtn_url,'rtn_sha256':sha(rb),'bcb_sha256':sha(bb),'bcb_codes':SGS}
+    manifest={'rtn_period':period(dates[-1]),'bcb_period':period(end),'asof':a.asof,'rtn_url':a.rtn_url,'rtn_sha256':sha(rb),'bcb_sha256':sha(bb),'bcb_codes':SGS,'event_registry_sha256':fingerprint()}
     def readcsv(name):
         with (here/name).open(encoding='utf-8',newline='') as f:return list(csv.reader(f))[1:]
-    events=readcsv('release_memos.csv');bridge=readcsv('debt_factors.csv')
+    events=memo_view();bridge=readcsv('debt_factors.csv')
     a.output.parent.mkdir(parents=True,exist_ok=True)
     temp=a.output.with_name(a.output.stem+'.tmp.xlsx')
     build(temp,dates,labels,raw,bcb,end,a.asof,a.rtn_url,manifest,events,bridge)

@@ -1,13 +1,6 @@
 name: Fiscal chartbook standalone package
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'chartbook/standalone/*.py'
-      - 'chartbook/standalone/*.txt'
-      - 'chartbook/standalone/README.md'
-      - '.github/workflows/fiscal-chartbook-standalone.yml'
   workflow_run:
     workflows: ['Fiscal chartbook — RTN and BCB']
     types: [completed]
@@ -52,3 +45,4 @@ jobs:
             python chartbook/standalone/make_package.py
           done
           exit 1
+

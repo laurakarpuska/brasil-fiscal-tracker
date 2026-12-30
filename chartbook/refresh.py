@@ -2,8 +2,9 @@
 import argparse,csv,datetime as dt,hashlib,io,json,re,shutil,subprocess,sys,tempfile
 from pathlib import Path
 from pypdf import PdfReader
-from update_fiscal_chartbook import load_bcb,load_rtn,period,sha,fetch,build,addm
+from update_fiscal_chartbook import load_bcb,load_rtn,period,sha,fetch,build,addm,memo_view,fingerprint,REGISTRY
 from render_charts import render
+from expenditure_oneoffs import export as export_structural
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parent
 def canonical(o):return json.dumps(o,sort_keys=True,separators=(',',':')).encode()
 def get_debt_row(pdf,month,url):
@@ -67,14 +68,21 @@ def refresh(a):
             rows[tuple(r[:3])]=r
         except Exception as e:print('::warning::Official debt factor chart not refreshed; previous vintage retained:',e)
     bridge=sorted(rows.values(),key=lambda r:(r[0],r[1],r[2]));dm=max(r[0] for r in bridge if r[1:3]==['YTD','DBGG'] and r[0]<=bm)
-    code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','expenditure_oneoffs.csv','structural_expense_reference.csv','expenditure_oneoffs.py','requirements.txt']))
-    manifest={'rtn_period':rm,'bcb_period':bm,'rtn_sha256':rh,'bcb_sha256':bh,'debt_factors_period':dm,'debt_factors_current':dm==bm,'chartbook_code_sha256':code_hash,'debt_ledger_sha256':sha(canonical(bridge)),'rtn_url':f'https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/{rm[:4]}/{rm[5:]}','asof':a.asof,'bcb_origin':origin,'house_forecasts':'UNCHANGED'}
-    identity=['rtn_sha256','bcb_sha256','debt_ledger_sha256','chartbook_code_sha256']
+    structural_path=a.structural_workbook or ROOT/'fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx'
+    # Official production always requires its live structural workbook; local fixtures may pass it explicitly.
+    if not structural_path.exists():raise FileNotFoundError('Structural workbook missing; supply --structural-workbook')
+    out.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=out.parent) as d:
+        ref=Path(d)/'structural.csv';export_structural(structural_path,ref,rtndates[-1]);reference=ref.read_bytes()
+    code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','debt_factors.csv','expenditure_oneoffs.py','requirements.txt'])+(REGISTRY.parent/'fiscal_event_registry.py').read_bytes())
+    manifest={'rtn_period':rm,'bcb_period':bm,'rtn_sha256':rh,'bcb_sha256':bh,'debt_factors_period':dm,'debt_factors_current':dm==bm,'chartbook_code_sha256':code_hash,'debt_ledger_sha256':sha(canonical(bridge)),'rtn_url':f'https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/{rm[:4]}/{rm[5:]}','asof':a.asof,'bcb_origin':origin,'house_forecasts':'UNCHANGED','event_registry_sha256':fingerprint(),'structural_reference_sha256':sha(reference)}
+    identity=['rtn_sha256','bcb_sha256','debt_ledger_sha256','chartbook_code_sha256','event_registry_sha256','structural_reference_sha256']
     if all(prev.get(k)==manifest[k] for k in identity):print('No source or chartbook changes');return
     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
         tmp=Path(tmp);book=tmp/'Brazil_Fiscal_Chartbook.xlsx'
-        events=read(HERE/'release_memos.csv')[1:]
-        build(book,rtndates,labels,raw,bcb,end,a.asof,manifest['rtn_url'],manifest,events,bridge)
+        events=memo_view();ref=tmp/'structural_expense_reference.csv';ref.write_bytes(reference)
+        shutil.copy2(REGISTRY,tmp/'event_registry.csv')
+        build(book,rtndates,labels,raw,bcb,end,a.asof,manifest['rtn_url'],manifest,events,bridge,structural_reference=ref)
         subprocess.run([sys.executable,str(HERE/'validate_chartbook.py'),str(book)],check=True)
         render(book,tmp/'figures')
         assert len(list((tmp/'figures').glob('*.csv')))==10
@@ -88,4 +96,4 @@ def refresh(a):
             else:shutil.copy2(p,target)
     print('PASS',manifest)
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--rtn-file',type=Path);p.add_argument('--bcb-json',type=Path);p.add_argument('--press-pdf',type=Path);p.add_argument('--asof',default=dt.date.today().isoformat());p.add_argument('--output',type=Path,default=HERE/'latest');refresh(p.parse_args())
+    p=argparse.ArgumentParser();p.add_argument('--structural-workbook',type=Path);p.add_argument('--rtn-file',type=Path);p.add_argument('--bcb-json',type=Path);p.add_argument('--press-pdf',type=Path);p.add_argument('--asof',default=dt.date.today().isoformat());p.add_argument('--output',type=Path,default=HERE/'latest');refresh(p.parse_args())

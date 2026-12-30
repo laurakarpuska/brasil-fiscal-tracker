@@ -9,6 +9,10 @@ on:
       - 'chartbook/*.csv'
       - 'chartbook/requirements.txt'
       - 'fiscal_integration/**'
+      - 'chartbook/standalone/*.py'
+      - 'chartbook/standalone/*.txt'
+      - 'chartbook/standalone/README.md'
+      - '.github/workflows/fiscal-chartbook-standalone.yml'
       - '.github/workflows/fiscal-chartbook.yml'
   workflow_run:
     workflows: ['Fiscal trackers — RTN release', 'Fiscal trackers — BCB release']
@@ -70,3 +74,4 @@ jobs:
           name: Brazil-Fiscal-Chartbook
           path: chartbook/latest/
           retention-days: 90
+

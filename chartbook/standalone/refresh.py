@@ -3,7 +3,7 @@ import argparse,csv,datetime as dt,io,json,re,shutil,subprocess,sys,tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from pypdf import PdfReader
-from update_fiscal_chartbook import load_bcb,load_rtn,period,sha,fetch,build,addm,rtn_link,SGS,BASE
+from update_fiscal_chartbook import load_bcb,load_rtn,period,sha,fetch,build,addm,rtn_link,SGS,BASE,memo_view,fingerprint,REGISTRY
 from render_charts import render
 HERE=Path(__file__).resolve().parent
 SEED=HERE/'latest'
@@ -137,21 +137,21 @@ def refresh(a):
         if not (stage/'BCB_press.pdf').exists() and (baseline/'BCB_press.pdf').exists():
             shutil.copyfile(baseline/'BCB_press.pdf',stage/'BCB_press.pdf')
         bridge=sorted(rows.values(),key=lambda r:(r[0],r[1],r[2]));dm=max(r[0] for r in bridge if r[1:3]==['YTD','DBGG'] and r[0]<=bm)
-        code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','expenditure_oneoffs.csv','structural_expense_reference.csv','expenditure_oneoffs.py','requirements.txt']))
+        code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','debt_factors.csv','expenditure_oneoffs.py','requirements.txt'])+(REGISTRY.parent/'fiscal_event_registry.py').read_bytes())
         manifest={'rtn_period':rm,'bcb_period':bm,'asof':a.asof,'rtn_url':url,'rtn_sha256':rh,'bcb_sha256':bh,'rtn_origin':r_origin,'bcb_origin':b_origin,
             'debt_factors_period':dm,'debt_factors_current':dm==bm,'chartbook_code_sha256':code_hash,'debt_ledger_sha256':sha(canonical(bridge)),
-            'requested_source':a.source,'house_forecasts':'UNCHANGED','source_status':'OFFLINE' if a.offline else 'OK' if r_ok and b_ok else 'PARTIAL: cached source retained','validation':'PASS'}
-        identity=['rtn_sha256','bcb_sha256','debt_ledger_sha256','chartbook_code_sha256']
+            'event_registry_sha256':fingerprint(),'structural_reference_sha256':sha((HERE/'structural_expense_reference.csv').read_bytes()),'requested_source':a.source,'house_forecasts':'UNCHANGED','source_status':'OFFLINE' if a.offline else 'OK' if r_ok and b_ok else 'PARTIAL: cached source retained','validation':'PASS'}
+        identity=['rtn_sha256','bcb_sha256','debt_ledger_sha256','chartbook_code_sha256','event_registry_sha256','structural_reference_sha256']
         print(f"RTN {rm} ({r_origin}); BCB {bm} ({b_origin}); debt factors {dm}",flush=True)
         if not a.force and (out/'Brazil_Fiscal_Chartbook.xlsx').exists() and all(state.get(k)==manifest[k] for k in identity):
             print('No source/calculation changes; existing validated workbook retained.',flush=True)
         else:
             book=stage/'Brazil_Fiscal_Chartbook.xlsx'
-            build(book,dates,labels,raw,bcb,end,a.asof,url,manifest,readcsv(HERE/'release_memos.csv')[1:],bridge)
+            build(book,dates,labels,raw,bcb,end,a.asof,url,manifest,memo_view(),bridge)
             subprocess.run([sys.executable,str(HERE/'validate_chartbook.py'),str(book)],check=True)
             render(book,stage/'figures')
             assert len(list((stage/'figures').glob('*.csv')))==10
-            shutil.copyfile(rtn,stage/'RTN_raw.xlsx');(stage/'BCB_raw.json').write_bytes(canonical(bb))
+            shutil.copy2(REGISTRY,stage/'event_registry.csv');shutil.copy2(HERE/'structural_expense_reference.csv',stage/'structural_expense_reference.csv');shutil.copyfile(rtn,stage/'RTN_raw.xlsx');(stage/'BCB_raw.json').write_bytes(canonical(bb))
             with (stage/'debt_factors.csv').open('w',newline='',encoding='utf-8') as f:csv.writer(f).writerows([ledger[0],*bridge])
             (stage/'state.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
             if out.exists():snapshot(out,archive)
