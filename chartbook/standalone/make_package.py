@@ -9,6 +9,18 @@ state=json.loads((chart/'latest/state.json').read_text())
 rtn=json.loads((root/'fiscal_refresh/state.json').read_text())
 assert rtn['rtn_month']==state['rtn_period'] and rtn['workbook_sha256']==state['rtn_sha256'], 'RTN and chartbook cutoffs differ; wait for chartbook refresh'
 src=root/rtn['source'];assert hashlib.sha256(src.read_bytes()).hexdigest()==state['rtn_sha256']
+# Avoid repeated multi-megabyte commits when an upstream poll finds no source changes.
+inputs=[HERE/f for f in ['refresh.py','README.md','requirements.txt','test_standalone.py','make_package.py']]
+inputs += [chart/f for f in ['update_fiscal_chartbook.py','render_charts.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','latest/debt_factors.csv']]
+key=hashlib.sha256(json.dumps({'rtn':state['rtn_sha256'],'bcb':state['bcb_sha256'],'files':[hashlib.sha256(f.read_bytes()).hexdigest() for f in inputs]},sort_keys=True).encode()).hexdigest()
+if out.exists():
+    try:
+        with zipfile.ZipFile(out) as z:
+            manifest=json.loads(z.read('Brazil_Fiscal_Chartbook/PACKAGE_BUILD.json'))
+            if manifest['build_key']==key and z.testzip() is None:
+                print('Package already validated for identical source and code hashes:',out)
+                sys.exit(0)
+    except (KeyError,ValueError,zipfile.BadZipFile):pass
 with tempfile.TemporaryDirectory() as tmp:
     t=Path(tmp);pkg=t/'Brazil_Fiscal_Chartbook';seed=pkg/'latest';seed.mkdir(parents=True)
     for f in ['refresh.py','README.md','requirements.txt','test_standalone.py']:shutil.copy2(HERE/f,pkg/f)
@@ -30,6 +42,7 @@ with tempfile.TemporaryDirectory() as tmp:
         (seed/'BCB_press.pdf').write_bytes(b)
     except Exception as e:print('Official press PDF not bundled:',e)
     subprocess.run([sys.executable,'test_standalone.py'],cwd=pkg,check=True)
+    (pkg/'PACKAGE_BUILD.json').write_text(json.dumps({'build_key':key,'rtn_period':state['rtn_period'],'bcb_period':state['bcb_period']},indent=2)+'\n')
     out.parent.mkdir(parents=True,exist_ok=True)
     temp=out.with_suffix('.tmp.zip')
     with zipfile.ZipFile(temp,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
