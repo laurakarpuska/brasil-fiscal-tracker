@@ -86,6 +86,27 @@ def gdp_file(prior,ancillary,out,cutoff):
     return series!=before, min(max(series),cutoff)
 
 
+def recover_validated_rtn(raw_path, old_archives, state, latest, catalog_month, catalog, source_dir):
+    """An older CKAN file cannot roll back the model or block companion updates."""
+    release=state.get("integrated_release")
+    sha=state.get("workbook_sha256")
+    if (state.get("validation")!="PASS" or state.get("rtn_month")!=latest
+            or not sha or not any(d.name==release and m["workbook_sha256"]==sha
+                                  and m["latest_rtn_month"]==latest for m,d in old_archives)):
+        raise ValueError("No validated RTN release matching state and archive")
+    archived=source_dir/f"{latest}_{sha[:12]}.xlsx"
+    if not archived.is_file() or house.digest(archived)!=sha:
+        raise ValueError("Archived RTN missing or altered")
+    shutil.copyfile(archived,raw_path)
+    official=read_table(raw_path)
+    if max(official)!=latest:
+        raise ValueError("Archived RTN coverage mismatch")
+    return official,dict(source=f"fiscal_refresh/sources/rtn/{archived.name}",
+                         source_modified=state.get("source_modified"),workbook_sha256=sha,
+                         catalog_month=catalog_month,catalog_workbook_sha256=catalog["workbook_sha256"],
+                         catalog_url=catalog["source"],rtn_mode="validated_archive_catalog_behind")
+
+
 def execute(args):
     state=load_json(STATE,{})
     with tempfile.TemporaryDirectory(prefix="fiscal-refresh-") as t:
@@ -105,8 +126,11 @@ def execute(args):
         latest=max((m["latest_rtn_month"] for m,_ in old_archives),default="2026-10")
         if cutoff<latest:
             if args.rtn:raise ValueError(f"Refusing local rollback: {cutoff} < {latest}")
-            print(f"Official catalog still at {cutoff}; last archived RTN {latest}. Wait for updated official workbook.")
-            return None
+            print(f"Official catalog still at {cutoff}. Retaining validated RTN {latest} and checking companion inputs.")
+            official,provenance=recover_validated_rtn(raw_path,old_archives,state,latest,cutoff,
+                                                      provenance,HERE/"sources"/"rtn")
+            cutoff=max(official)
+            sha=provenance["workbook_sha256"]
         house.policy()
         if cutoff < state.get("rtn_month",""):
             raise ValueError("RTN older than current calibrated vintage")
@@ -151,6 +175,8 @@ def execute(args):
             warnings=["Ancillary sources supplied from local fixture; not a live download."]
         else:
             ancillary,warnings=fetch_ancillary(cutoff)
+        if provenance.get("catalog_month"):
+            warnings.append(f"CKAN at {provenance['catalog_month']}. RTN {cutoff} retained from the validated archive.")
         staged_gdp=stage/"source_bcb_gdp.csv"
         gdp_changed,gdp_cutoff=gdp_file(GDP,ancillary,staged_gdp,cutoff)
         staged_struct=stage/STRUCT_XLSX.name;staged_wide=stage/WIDE_XLSX.name

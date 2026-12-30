@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 import house as h
-from run import model, INTEGRATED
+from run import model, INTEGRATED, recover_validated_rtn
 from house_workbook import _release
 
 
@@ -45,6 +45,30 @@ class HouseTests(unittest.TestCase):
                 fh.write('corruption')
             with self.assertRaises(ValueError):
                 h.check_archive(dest)
+
+    def test_stale_catalog_requires_exact_validated_rtn(self):
+        src=INTEGRATED/'releases'/self.policy['release']
+        meta=h.js(src/'manifest.json')
+        sha=meta['workbook_sha256']
+        state=dict(validation='PASS',workbook_sha256=sha,rtn_month='2026-11',integrated_release=src.name)
+        catalog=dict(source='stale-test',workbook_sha256='0'*64)
+        archive=h.ROOT/'fiscal_refresh/sources/rtn'
+        with tempfile.TemporaryDirectory() as td:
+            stage=Path(td)/'current.xlsx'
+            def recover(inputs,folder):
+                return recover_validated_rtn(stage,[(meta,src)],inputs,'2026-11','2026-10',catalog,folder)
+            rows,report=recover(state,archive)
+            self.assertEqual(max(rows),'2026-11')
+            self.assertEqual(h.digest(stage),sha)
+            self.assertEqual(report['catalog_month'],'2026-10')
+            self.assertEqual(report['workbook_sha256'],sha)
+            with self.assertRaises(ValueError):
+                recover(dict(state,validation='FAIL'),archive)
+            with self.assertRaises(ValueError):
+                recover(dict(state,workbook_sha256='a'*64),archive)
+            (Path(td)/f'2026-11_{sha[:12]}.xlsx').write_bytes(b'wrong bytes')
+            with self.assertRaises(ValueError):
+                recover(state,Path(td))
 
     def test_regression(self):
         plan,_,_,bridge=self.resolve()

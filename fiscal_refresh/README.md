@@ -11,6 +11,10 @@ The scheduled workflow `annual-revenue-monitor.yml` checks the Treasury CKAN cat
 
 `python fiscal_refresh/run.py` discovers the latest monthly RTN workbook, downloads it once, records its SHA-256, and rejects rollback or an incompatible schema. The same bytes drive the detailed revenue/spending forecast and the structural workbook. The integrated model preserves the prior and original frozen vintages, isolates historical revisions, scores actual forecast errors by rubric, and rebases remaining 2027 months on new 2026 actuals using the existing approved drivers. The legacy revenue-only archive is also maintained. The [approved policy](../fiscal_impulse/refresh/house_reconciliation/2026-12-29/policy.json) fixes the central-government primary before target exclusions at −0.4% of GDP for 2026 and −0.5% for 2027. The [dated research package](../fiscal_impulse/refresh/house_reconciliation/2026-12-29/publish/) stays frozen. Use [state.json](state.json) and its `house_release` under [sources/house](sources/house/) for the current plan.
 
+### If CKAN serves an older month
+
+Read the reference month inside table 1.2. If it predates the latest release, recheck the last successful state, integrated manifest, RTN archive checksum and report month before using the exact last validated workbook. Record the stale catalog month, URL and hash separately on a refresh. Continue checking BCB, ANP and Brent. The job stops if the archive fails validation or a local file would roll back the series. The next scheduled job queries CKAN again. A newer valid release automatically supersedes the archive.
+
 ### How a new print changes the forecast
 
 1. Reproduce the unadjusted integrated model from the exact RTN bytes and signed driver set. Compare every line to the archived plan at published precision. Reject already-calibrated input or a silent change to the approved parameters.
