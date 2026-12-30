@@ -127,6 +127,7 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
     def form(s,r,c,f,v,format=numf):s.write_formula(r,c,f,format,'' if v is None else v)
     # dashboard first, then chart dashboard + tables, then raw/audit.
     dash=sheet('Charts','Brazil fiscal chartbook',[],f'Actuals: RTN {period(rtndates[-1])}; BCB {period(end)}. Vintage {asof}. Editable native Excel charts.');dash.set_column(1,19,13);dash.freeze_panes(0,0)
+    cd=sheet('Chart data','Chart source series',[],'All native charts link here. Real growth is 12 months / previous 12 months; debt and balances as % of GDP. Contribution bars use pp. Full history retained.')
     latest=sheet('Latest','Latest fiscal figures',['Series','Month YoY','YTD YoY','12m YoY','YTD nominal BRL bn','Real YTD change BRL bn'],f'RTN {period(rtndates[-1])}; rates use official IPCA-adjusted figures. Positive revenue/expenditure levels.')
     tables={}
     for sn in ['Monthly nominal','Monthly real','Rolling nominal','Rolling real','Monthly YoY','YTD YoY','Rolling YoY','RTN GDP']:
@@ -293,6 +294,70 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         for n in NAMES:
             a=rref('Rolling nominal',j,n);v=calc['Rolling nominal'][j][n];q=v/gd if num(v) and gd else None
             form(s,rr,nc[n],f'=IF(AND(COUNT({a},{g})=2,{g}>0),{a}/{g},"")',q,pct)
+    # Reviewed discretionary one-offs: nominal event amounts, indexed with the
+    # official same-month row 145 real/nominal ratio, never with an annual deflator.
+    here=P(__file__).resolve().parent
+    with (here/'expenditure_oneoffs.csv').open(encoding='utf-8') as f: ledger=list(csv.DictReader(f))
+    with (here/'structural_expense_reference.csv').open(encoding='utf-8') as f: structural={r['Month']:r for r in csv.DictReader(f)}
+    lk=sheet('One-off ledger','Reviewed discretionary events',['Month','Event','Nominal BRL mn','RTN row','Decision','Source','Reason'],
+        'Include = explicit monthly amount and RTN discretionary classification. Review = not deducted. No event is inferred from an unusual growth rate.',width=25)
+    lk.set_column(2,2,47);lk.set_column(6,6,65);lk.set_column(7,7,85)
+    for i,e in enumerate(ledger):
+        assert e['Decision'] in ('Include','Review')
+        rr=start+i;wr(lk,rr,1,dt.datetime.strptime(e['Month'],'%Y-%m'));wr(lk,rr,2,e['Event'])
+        if e['Nominal BRL mn']:wr(lk,rr,3,float(e['Nominal BRL mn']),rawnum)
+        wr(lk,rr,4,int(e['RTN row']));wr(lk,rr,5,e['Decision'])
+        if e['Source'].startswith('https://'):lk.write_url(rr,6,e['Source'],link,'Official source')
+        else:wr(lk,rr,6,e['Source'])
+        lk.write(rr,7,e['Reason'],note);lk.set_row(rr,30)
+        if e['Decision']=='Include':assert e['RTN row']=='145' and float(e['Nominal BRL mn'])>0
+    stfields=list(next(iter(structural.values())))[1:]
+    st=sheet('Structural crosswalk','Structural primary expense input snapshot',['Month']+stfields+['RTN discretionary difference (mn)','Classification review'],
+        'Source: fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx, Monthly. Only observed expense fields. Extraordinary credits, election, state aid and PSI cash are mandatory; PSI accrual and precatório calendar are not discretionary cash. SOE capitalization requires event-level proof. Blank = unavailable.',width=23)
+    st.set_column(len(stfields)+1,len(stfields)+1,72);st.set_column(len(stfields)+3,len(stfields)+3,85)
+    adj=sheet('One-off monthly','Discretionary excluding identified one-offs',['Month','Reported nominal (mn)','Reported real (mn)','RTN deflator','Approved nominal one-offs (mn)','One-offs real (mn)','Adjusted real (mn)','Reported rolling real (mn)','Adjusted rolling real (mn)','Reported growth','Adjusted growth','Growth difference (pp)','Coverage / review','Adjusted total real (mn)','Adjusted total rolling real (mn)','Adjusted total growth'],
+        'Monthly cash / accounting entries only. Identified-event adjustment is partial, not a structural spending estimate. No assumption of zero unknown one-offs. Official raw series unchanged.',width=23)
+    adj.set_column(13,13,58)
+    av=[]; rolling_adj=[]; adjusted_growth=[]; total_adj=[]; total_roll=[]
+    for j,d in enumerate(dates):
+        rr=start+j;er=rr+1;wr(st,rr,1,d);wr(adj,rr,1,d)
+        x=structural.get(period(d));nom=calc['Monthly nominal'][j]['Discretionary'];real=calc['Monthly real'][j]['Discretionary']
+        if x:
+            for k,n in enumerate(stfields,2):
+                v=x[n]
+                if v!='':wr(st,rr,k,float(v) if n not in ('Coverage','Source SHA256') else v,rawnum)
+            v=x['Discretionary RTN'];a=rref('Monthly nominal',j,'Discretionary')
+            if v!='' and num(nom):
+                q=float(v)-nom;form(st,rr,len(stfields)+2,f'=F{er}-{a}',q)
+                if abs(q)>=.1: print('STRUCTURAL VINTAGE DIFFERENCE (review):',d,q)
+            wr(st,rr,len(stfields)+3,'Mandatory components not deducted; capitalization review; aggregate temporary expense not used')
+        nref=rref('Monthly nominal',j,'Discretionary');rref_=rref('Monthly real',j,'Discretionary')
+        for c,ref,v in [(2,nref,nom),(3,rref_,real)]:form(adj,rr,c,f'=IF(COUNT({ref})=1,{ref},"")',v)
+        factor=real/nom if num(nom) and nom>0 and num(real) else None
+        form(adj,rr,4,f'=IF(AND(COUNT(C{er}:D{er})=2,C{er}>0),D{er}/C{er},"")',factor)
+        ev=sum(float(e['Nominal BRL mn']) for e in ledger if e['Month']==period(d) and e['Decision']=='Include')
+        if ev:assert num(nom) and ev<=nom and factor is not None,(d,ev,nom)
+        last_l=start+len(ledger)
+        form(adj,rr,5,f"""=IF(COUNT(C{er})=1,SUMIFS('One-off ledger'!$D${start+1}:$D${last_l},'One-off ledger'!$B${start+1}:$B${last_l},B{er},'One-off ledger'!$F${start+1}:$F${last_l},"Include"),"")""",ev if num(nom) else None)
+        evreal=ev*factor if factor is not None else (0 if num(real) and ev==0 else None)
+        form(adj,rr,6,f'=IF(COUNT(D{er},F{er})=2,IF(F{er}=0,0,IF(COUNT(E{er})=1,F{er}*E{er},"")),"")',evreal)
+        v=real-evreal if num(real) and num(evreal) else None;av.append(v)
+        form(adj,rr,7,f'=IF(COUNT(D{er},G{er})=2,D{er}-G{er},"")',v)
+        tot=calc['Monthly real'][j]['Primary expenditure'];tv=tot-evreal if num(tot) and num(evreal) else None;total_adj.append(tv);tref=rref('Monthly real',j,'Primary expenditure')
+        form(adj,rr,14,f'=IF(COUNT({tref},G{er})=2,{tref}-G{er},"")',tv)
+        ra=complete_sum(av[j-11:j+1]) if j>=11 else None;rolling_adj.append(ra)
+        tr=complete_sum(total_adj[j-11:j+1]) if j>=11 else None;total_roll.append(tr)
+        rep=calc['Rolling real'][j]['Discretionary'];ref=rref('Rolling real',j,'Discretionary')
+        form(adj,rr,8,f'=IF(COUNT({ref})=1,{ref},"")',rep)
+        if j>=11:
+            for c,l,vv in [(9,'H',ra),(15,'O',tr)]:form(adj,rr,c,f'=IF(COUNT({l}{er-11}:{l}{er})=12,SUM({l}{er-11}:{l}{er}),"")',vv)
+        rg=calc['Rolling YoY'][j]['Discretionary'];ag=growth(ra,rolling_adj[j-12]) if j>=12 else None;adjusted_growth.append(ag)
+        ref=rref('Rolling YoY',j,'Discretionary');form(adj,rr,10,f'=IF(COUNT({ref})=1,{ref},"")',rg,pct)
+        if j>=12:
+            form(adj,rr,11,f'=IF(AND(COUNT(J{er},J{er-12})=2,J{er-12}>0),J{er}/J{er-12}-1,"")',ag,pct)
+            form(adj,rr,12,f'=IF(COUNT(K{er}:L{er})=2,(L{er}-K{er})*100,"")',(ag-rg)*100 if num(ag) and num(rg) else None)
+            tg=growth(tr,total_roll[j-12]);form(adj,rr,16,f'=IF(AND(COUNT(P{er},P{er-12})=2,P{er-12}>0),P{er}/P{er-12}-1,"")',tg,pct)
+        if d in ri:wr(adj,rr,13,'Identified event(s) deducted; partial coverage' if ev else ('Structural reference; no approved discretionary event' if x else 'Beyond structural vintage; review required'))
     # Summary with formulas and exact cached calculations
     j=idx[rtndates[-1]];m=rtndates[-1].month
     for z,n in enumerate(DISPLAY):
@@ -353,9 +418,37 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         audit.conditional_format(start,c,start+len(dates)-1,c,{'type':'formula','criteria':f'=AND(COUNT({col(c)}{start+1})=1,ABS({col(c)}{start+1})>{threshold})','format':fail})
     # Native charts with monthly history, no quarterly thinning.
     palette=['#233B50','#C18745','#00838A','#B8433B','#687B8A']
+    chart_cols={}
+    for j,d in enumerate(dates):wr(cd,start+j,1,d)
+    cd.write(frow,1,'Month',hdr)
+    def chartcol(sn,c,name=None):
+        key=(sn,c)
+        if key in chart_cols:return chart_cols[key]
+        z=2+len(chart_cols);chart_cols[key]=z
+        if sn in ('Rolling YoY','RTN GDP'):n=next(n for n,i in nc.items() if i==c)
+        elif sn=='BCB GDP':n=next(n for n,i in bc.items() if i==c)
+        elif sn=='One-off monthly':n='Discretionary adjusted'
+        else:n=categories[c-4] if c<11 else 'Gross revenue growth'
+        cd.write(frow,z,name or f'{sn} | {SGS[n] if isinstance(n,int) else n}',hdr);cd.set_column(z,z,24)
+        for j,d in enumerate(dates):
+            rr=start+j;a=sheetref(sn,rr,c)
+            if sn=='Rolling YoY':v=calc[sn][j][n]
+            elif sn=='BCB GDP':v=bcalc[sn][j][n]
+            elif sn=='RTN GDP':
+                x=calc['Rolling nominal'][j][n];g=bcalc['BCB monthly'][j][4382];v=x/g if num(x) and g else None
+            elif sn=='One-off monthly':v=adjusted_growth[j]
+            else:
+                real=calc['Rolling real'][j];prior=calc['Rolling real'][j-12] if j>=12 else {};pg=prior.get('Gross revenue');cg=real['Gross revenue']
+                if c==12:v=(cg/pg-1)*100 if num(cg) and num(pg) and pg>0 else None
+                else:
+                    x=weighted(real,REVENUE_PARTITION[n]);y=weighted(prior,REVENUE_PARTITION[n]);v=(x-y)/pg*100 if num(x) and num(y) and num(pg) and pg>0 else None
+            form(cd,rr,z,f'=IF(COUNT({a})=1,{a},"")',v,numf if sn=='Revenue growth contributions' else pct)
+        return z
     def chart(sn,columns,labels,title,pos,axis='0%'):
         sh=w.add_chart({'type':'line'});a=idx[dt.datetime(2014,1,1)]+start;lastj=idx[rtndates[-1] if sn.startswith('RTN') or sn=='Rolling YoY' else end]+start
-        for k,(c,n) in enumerate(zip(columns,labels)):sh.add_series({'name':n,'categories':[sn,a,1,lastj,1],'values':[sn,a,c,lastj,c],'line':{'color':palette[k%len(palette)],'width':1.8}})
+        for k,(c,n) in enumerate(zip(columns,labels)):
+            src,sc=c if isinstance(c,tuple) else (sn,c);z=chartcol(src,sc)
+            sh.add_series({'name':n,'categories':['Chart data',a,1,lastj,1],'values':['Chart data',a,z,lastj,z],'line':{'color':palette[k%len(palette)],'width':1.8,'dash_type':'dash' if src=='One-off monthly' else 'solid'}})
         sh.set_title({'name':title,'name_font':{'name':'Calibri','size':12}});sh.set_legend({'position':'top','font':{'name':'Calibri','size':9}})
         sh.set_x_axis({'date_axis':True,'num_format':'yyyy','major_unit':2,'major_unit_type':'years','major_gridlines':{'visible':False},'num_font':{'name':'Calibri','size':9}})
         sh.set_y_axis({'num_format':axis,'major_gridlines':{'visible':True,'line':{'color':'#E2E6E9'}},'num_font':{'name':'Calibri','size':9}})
@@ -363,7 +456,7 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
     chart('BCB GDP',[bc[4649],bc[4583]],['Primary','Nominal'],'Public sector balances (% GDP)','B8')
     chart('Rolling YoY',[nc['Net revenue'],nc['Primary expenditure']],['Net revenue','Primary expenditure'],'Real revenue and expenditure growth (12m oya)','M8')
     chart('Rolling YoY',[nc['Natural resources'],nc['Cofins'],nc['IRRF labor'],nc['Corporate income taxes']],[['Revenue shares',start+k,23] for k in range(4)],'Selected revenue categories (12m/12m real growth; latest gross revenue shares)','B27')
-    chart('Rolling YoY',[nc['Primary expenditure'],nc['Mandatory'],nc['Discretionary']],['Total','Mandatory','Discretionary'],'Mandatory and discretionary expenditure (12m oya)','M27')
+    chart('Rolling YoY',[nc['Mandatory'],nc['Discretionary'],nc['Primary expenditure'],('One-off monthly',11)],['Mandatory','Discretionary reported','Total','Discretionary ex identified one-offs'],'Primary expenditure (12m/12m real growth)','M27')
     chart('BCB GDP',[bc[13762],bc[4513]],['Gross debt','Net debt'],'Gross and net public debt (% GDP)','B46')
     chart('Rolling YoY',[nc['Dividends'],nc['RGPS contributions']],['Dividends','Social security contributions'],'Dividends and social security revenue (12m oya)','M46')
     chart('RTN GDP',[nc['Net revenue'],nc['Primary expenditure']],['Net revenue','Primary expenditure'],'Central government revenue and spending (% GDP)','B65')
@@ -376,24 +469,33 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         for k,(name,c) in enumerate([('Accrued interest',4),('Net issuance',5),('GDP growth',10),('Reported change',11)]):
             bd.write(h+1+k,1,name,txt);v=e[c-1]
             if v!='':form(bd,h+1+k,2,f'={col(c)}{rr+1}',float(v))
-        c=w.add_chart({'type':'column'});c.add_series({'name':'pp of GDP','categories':['Debt factors',h+1,1,h+4,1],'values':['Debt factors',h+1,2,h+4,2],'fill':{'color':'#233B50'},'invert_if_negative':True,'invert_color':'#C18745'})
+        h2=start+len(dates)+3
+        cd.write_row(h2,1,['Debt factors (latest YTD)','pp GDP'],hdr)
+        for k,(name,cc) in enumerate([('Accrued interest',4),('Net issuance',5),('GDP growth',10),('Other / rounding',None),('Reported change',11)]):
+            wr(cd,h2+1+k,1,name)
+            if cc is not None:
+                v=float(e[cc-1]) if e[cc-1]!='' else 0;form(cd,h2+1+k,2,f'=SUM({sheetref("Debt factors",rr,cc)})',v)
+            else:
+                v=float(e[10])-sum(float(e[q-1] or 0) for q in [4,5,10]);form(cd,h2+1+k,2,f'=C{h2+6}-SUM(C{h2+2}:C{h2+4})',v)
+        c=w.add_chart({'type':'column'});c.add_series({'name':'pp of GDP','categories':['Chart data',h2+1,1,h2+5,1],'values':['Chart data',h2+1,2,h2+5,2],'fill':{'color':'#233B50'},'invert_if_negative':True,'invert_color':'#C18745'})
         c.set_title({'name':f'Gross debt accumulation, YTD {e[0]} (pp of GDP)'});c.set_legend({'none':True});c.set_y_axis({'num_format':'0.0','major_gridlines':{'visible':True,'line':{'color':'#E2E6E9'}}});c.set_size({'width':720,'height':350});c.set_chartarea({'border':{'none':True}});dash.insert_chart('B84',c)
 
     c=w.add_chart({'type':'column','subtype':'stacked'});line=w.add_chart({'type':'line'})
     a=idx[dt.datetime(2014,1,1)]+start;b=last_row
     colors=['#C18745','#00838A','#687B8A','#537A9D','#233B50','#B8433B','#B4A99B']
     for k,n in enumerate(categories):
-        c.add_series({'name':['Revenue growth contributions',frow,4+k],'categories':['Revenue growth contributions',a,1,b,1],
-            'values':['Revenue growth contributions',a,4+k,b,4+k],'fill':{'color':colors[k]},'border':{'none':True},'gap':30})
-    line.add_series({'name':'Gross revenue growth','categories':['Revenue growth contributions',a,1,b,1],
-        'values':['Revenue growth contributions',a,12,b,12],'line':{'color':'#171717','width':2.3}})
+        c.add_series({'name':['Revenue growth contributions',frow,4+k],'categories':['Chart data',a,1,b,1],
+            'values':['Chart data',a,chartcol('Revenue growth contributions',4+k),b,chartcol('Revenue growth contributions',4+k)],'fill':{'color':colors[k]},'border':{'none':True},'gap':30})
+    line.add_series({'name':'Gross revenue growth','categories':['Chart data',a,1,b,1],
+        'values':['Chart data',a,chartcol('Revenue growth contributions',12),b,chartcol('Revenue growth contributions',12)],'line':{'color':'#171717','width':2.3}})
     c.combine(line);c.set_title({'name':'Contributions to real gross revenue growth (12m/12m, pp)'})
     c.set_legend({'position':'top','font':{'name':'Calibri','size':9}})
     c.set_x_axis({'date_axis':True,'num_format':'yyyy','major_unit':2,'major_unit_type':'years','major_gridlines':{'visible':False}})
     c.set_y_axis({'num_format':'0.0','major_gridlines':{'visible':True,'line':{'color':'#E2E6E9'}}})
     c.set_chartarea({'border':{'none':True}});c.set_size({'width':720,'height':350});dash.insert_chart('J84',c)
 
-    steps=[('RTN release','Use --rtn-period YYYY-MM to resolve the official release or --rtn-url with the new official historical series XLSX link, or --rtn-file with the downloaded original. Current source: tables 1.2 and 1.2-A.'),('BCB release','Default fetches all 13 SGS series directly. --bcb-json permits a frozen vintage. Independent cutoff is validated; incomplete release fails.'),('Refresh','python update_fiscal_chartbook.py --rtn-file RTN_Nov2026.xlsx --bcb-json BCB_SGS_Nov2026.json --output Brazil_Fiscal_Chartbook.xlsx --asof 2026-12-30'),('New data','Python regenerates all formula ranges and native charts. Keep original archives. Use fresh output paths; approved house projections are not updated.'),('Mapping','Mapping table shows exact source row and definition. Registry rejects changed Portuguese labels; review code and mapping_registry.json if schema changes.'),('Real growth','Official constant-price RTN 1.2-A. Sum 12 complete months, compare with previous 12. Negative/zero prior base or incomplete windows blank.'),('Debt and flows','BCB raw signs preserved; balances flipped to surplus positive; accrued interest remains positive. Debt stocks not summed; GDP denominator is BCB 4382.'),('Scope','Mandatory = pension, payroll, other mandatory, flow-controlled. NOT fiscal-rule covered expenditure. Pre-2008 legacy programmed spending is not classified as mandatory or discretionary. Residuals are visible. Corporate taxes and consumption proxies overlap published totals.'),('Manual release facts','release_memos.csv and debt_factors.csv record only explicitly reported numbers. Add new period rows by hand after reading official release notes; never infer missing data.'),('Checks','Audit shows independent identities; nonzero historical mapping gaps not replaced by zero. BRL million tolerance 0.1; published ratio gap tolerance 0.02pp.'),('RTN raw SHA256',manifest['rtn_sha256']),('BCB raw SHA256',manifest['bcb_sha256']),('Cutoffs',f'RTN {period(rtndates[-1])}, BCB {period(end)}.')]
+    cd.autofilter(frow,1,start+len(dates)-1,1+len(chart_cols));cd.freeze_panes(start,2)
+    steps=[('One-off adjustment','One-off ledger, Structural crosswalk, One-off monthly: review event-level evidence; only Include entries are deducted; adjusted growth is partial. Chart data is the shared source of all charts.'),('RTN release','Use --rtn-period YYYY-MM to resolve the official release or --rtn-url with the new official historical series XLSX link, or --rtn-file with the downloaded original. Current source: tables 1.2 and 1.2-A.'),('BCB release','Default fetches all 13 SGS series directly. --bcb-json permits a frozen vintage. Independent cutoff is validated; incomplete release fails.'),('Refresh','python update_fiscal_chartbook.py --rtn-file RTN_Nov2026.xlsx --bcb-json BCB_SGS_Nov2026.json --output Brazil_Fiscal_Chartbook.xlsx --asof 2026-12-30'),('New data','Python regenerates all formula ranges and native charts. Keep original archives. Use fresh output paths; approved house projections are not updated.'),('Mapping','Mapping table shows exact source row and definition. Registry rejects changed Portuguese labels; review code and mapping_registry.json if schema changes.'),('Real growth','Official constant-price RTN 1.2-A. Sum 12 complete months, compare with previous 12. Negative/zero prior base or incomplete windows blank.'),('Debt and flows','BCB raw signs preserved; balances flipped to surplus positive; accrued interest remains positive. Debt stocks not summed; GDP denominator is BCB 4382.'),('Scope','Mandatory = pension, payroll, other mandatory, flow-controlled. NOT fiscal-rule covered expenditure. Pre-2008 legacy programmed spending is not classified as mandatory or discretionary. Residuals are visible. Corporate taxes and consumption proxies overlap published totals.'),('Manual release facts','release_memos.csv and debt_factors.csv record only explicitly reported numbers. Add new period rows by hand after reading official release notes; never infer missing data.'),('Checks','Audit shows independent identities; nonzero historical mapping gaps not replaced by zero. BRL million tolerance 0.1; published ratio gap tolerance 0.02pp.'),('RTN raw SHA256',manifest['rtn_sha256']),('BCB raw SHA256',manifest['bcb_sha256']),('Cutoffs',f'RTN {period(rtndates[-1])}, BCB {period(end)}.')]
     for i,(a,b) in enumerate(steps):guide.write(start+i,1,a,label);guide.write(start+i,2,b,note);guide.set_row(start+i,35)
     dash.activate();w.close()
     # Verify live November benchmarks (not hardcoded for future updates).

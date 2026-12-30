@@ -67,7 +67,7 @@ def refresh(a):
             rows[tuple(r[:3])]=r
         except Exception as e:print('::warning::Official debt factor chart not refreshed; previous vintage retained:',e)
     bridge=sorted(rows.values(),key=lambda r:(r[0],r[1],r[2]));dm=max(r[0] for r in bridge if r[1:3]==['YTD','DBGG'] and r[0]<=bm)
-    code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','requirements.txt']))
+    code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','expenditure_oneoffs.csv','structural_expense_reference.csv','expenditure_oneoffs.py','requirements.txt']))
     manifest={'rtn_period':rm,'bcb_period':bm,'rtn_sha256':rh,'bcb_sha256':bh,'debt_factors_period':dm,'debt_factors_current':dm==bm,'chartbook_code_sha256':code_hash,'debt_ledger_sha256':sha(canonical(bridge)),'rtn_url':f'https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/{rm[:4]}/{rm[5:]}','asof':a.asof,'bcb_origin':origin,'house_forecasts':'UNCHANGED'}
     identity=['rtn_sha256','bcb_sha256','debt_ledger_sha256','chartbook_code_sha256']
     if all(prev.get(k)==manifest[k] for k in identity):print('No source or chartbook changes');return

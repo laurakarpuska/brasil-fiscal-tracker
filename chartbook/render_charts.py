@@ -6,7 +6,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 from openpyxl import load_workbook
-COLORS=['#173B60','#C18042','#008A89','#757D8C']
+COLORS=['#173B60','#C18042','#008A89','#B8433B']
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,'axes.spines.right':False,'axes.grid':True,'grid.alpha':.18,'axes.axisbelow':True,'svg.fonttype':'none','svg.hashsalt':'fiscal-chartbook'})
 SPECS=[
 ('01_fiscal_balance','Public sector fiscal balances','12-month trailing, % of GDP','BCB GDP',['Consolidated primary','Consolidated nominal'],['Primary','Nominal']),
@@ -32,7 +32,9 @@ def render(book,out):
     latest_share=ss[max(ss)]
     shares={n:latest_share[sh.index(n)] for n in ['Natural resources','Corporate income taxes','Labor income tax','Cofins share (memo)','Selected four share (memo)']}
     for name,title,subtitle,sheet,cols,labels in SPECS:
-        rows=list(w[sheet].values);h=rows[7];ix=[h.index(c) for c in cols]
+        rows=list(w['Chart data'].values);h=rows[7];ix=[h.index(f'{sheet} | {c}') for c in cols]
+        if name=='04_expenditure':
+            ix.append(h.index('One-off monthly | Discretionary adjusted'));labels=[*labels,'Discretionary ex identified one-offs'];subtitle='12m/12m real growth, % | Dashed: partial one-off adjustment'
         data=[(r[1],*[r[i]*100 if isinstance(r[i],(int,float)) else None for i in ix]) for r in rows[8:] if isinstance(r[1],dt.datetime) and r[1].year>=2014]
         data=[r for r in data if any(x is not None for x in r[1:])];assert data,name
         end=max(r[0] for r in data).strftime('%b %Y')
@@ -44,10 +46,11 @@ def render(book,out):
             subtitle=f'12m/12m real growth, % | Legend: gross revenue shares (total {shares["Selected four share (memo)"]:.1%})'
         for i,l in enumerate(labels):
             v=[r[i+1] if r[i+1] is not None else float('nan') for r in data]; last=next(r[i+1] for r in reversed(data) if r[i+1] is not None)
-            ax.plot([r[0] for r in data],v,label=f'{l} ({display_shares[i]:.1%})' if name=='03_selected_revenue' else f'{l} ({last:.1f})',color=COLORS[i],lw=2); 
+            ax.plot([r[0] for r in data],v,label=f'{l} ({display_shares[i]:.1%})' if name=='03_selected_revenue' else f'{l} ({last:.1f})',color=COLORS[i],lw=2,linestyle='--' if name=='04_expenditure' and i==3 else '-') 
         if name!='05_debt' and name!='09_revenue_expenditure_gdp':ax.axhline(0,color='#697781',lw=.8)
         ax.xaxis.set_major_locator(mdates.YearLocator(2));ax.xaxis.set_major_formatter(mdates.DateFormatter('%Y'));ax.margins(x=.015)
-        ax.legend(loc='best',frameon=True,facecolor='white',framealpha=.90,fontsize=8,ncol=2 if len(labels)>2 else 1)
+        ax.legend(loc='lower left' if name=='04_expenditure' else 'best',bbox_to_anchor=(0,1.015) if name=='04_expenditure' else None,frameon=name!='04_expenditure',facecolor='white',framealpha=.90,fontsize=8,ncol=2 if len(labels)>2 else 1)
+        if name=='04_expenditure':fig.subplots_adjust(top=.70)
         header(fig,title,subtitle,end,'BCB' if sheet=='BCB GDP' else 'National Treasury (RTN)'+(' / BCB' if sheet=='RTN GDP' else ''))
         save(fig,out,name)
     rows=list(w['Revenue growth contributions'].values);h=rows[7]

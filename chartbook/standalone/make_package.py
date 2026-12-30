@@ -11,7 +11,7 @@ assert rtn['rtn_month']==state['rtn_period'] and rtn['workbook_sha256']==state['
 src=root/rtn['source'];assert hashlib.sha256(src.read_bytes()).hexdigest()==state['rtn_sha256']
 # Avoid repeated multi-megabyte commits when an upstream poll finds no source changes.
 inputs=[HERE/f for f in ['refresh.py','README.md','requirements.txt','test_standalone.py','make_package.py']]
-inputs += [chart/f for f in ['update_fiscal_chartbook.py','render_charts.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','latest/debt_factors.csv']]
+inputs += [chart/f for f in ['update_fiscal_chartbook.py','render_charts.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','expenditure_oneoffs.csv','structural_expense_reference.csv','expenditure_oneoffs.py','latest/debt_factors.csv']]
 key=hashlib.sha256(json.dumps({'rtn':state['rtn_sha256'],'bcb':state['bcb_sha256'],'files':[hashlib.sha256(f.read_bytes()).hexdigest() for f in inputs]},sort_keys=True).encode()).hexdigest()
 if out.exists():
     try:
@@ -24,7 +24,7 @@ if out.exists():
 with tempfile.TemporaryDirectory() as tmp:
     t=Path(tmp);pkg=t/'Brazil_Fiscal_Chartbook';seed=pkg/'latest';seed.mkdir(parents=True)
     for f in ['refresh.py','README.md','requirements.txt','test_standalone.py']:shutil.copy2(HERE/f,pkg/f)
-    for f in ['update_fiscal_chartbook.py','render_charts.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv']:shutil.copy2(chart/f,pkg/f)
+    for f in ['update_fiscal_chartbook.py','render_charts.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','expenditure_oneoffs.csv','structural_expense_reference.csv','expenditure_oneoffs.py']:shutil.copy2(chart/f,pkg/f)
     for f in ['state.json','BCB_raw.json','debt_factors.csv']:shutil.copy2(chart/'latest'/f,seed/f)
     shutil.copy2(src,seed/'RTN_raw.xlsx')
     subprocess.run([sys.executable,'refresh.py','--offline','--force','--asof',state['asof'],'--archive',str(t/'archive')],cwd=pkg,check=True)

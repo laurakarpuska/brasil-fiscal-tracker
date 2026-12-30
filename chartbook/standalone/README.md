@@ -84,3 +84,7 @@ Retorno 0 = dados consultados conforme opção e validação OK; 2 = consulta li
 - test_standalone.py: testes de integridade/fontes em memória, sem efeitos sobre latest.
 
 Fontes: https://www.tesourotransparente.gov.br/ e https://www.bcb.gov.br/estatisticas/estatisticasfiscais (API https://api.bcb.gov.br/). Fonte de cada vintage registrada no manifesto e Excel.
+
+### Expenditure one-offs and chart data
+
+All editable charts have their own shared **Chart data** sheet. **One-off ledger** is the event-level review log, **Structural crosswalk** is a dated expense-only snapshot of the house structural workbook, and **One-off monthly** shows the original RTN observation, same-month official real/nominal ratio, approved nominal deduction, real deduction and rolling growth formula. The adjusted series excludes only identified discretionary events, never all temporary spending. No forecasts are modified. Before adding an event, verify its actual month, amount, classification and primary cash/accounting perimeter; add an Include row with source in expenditure_oneoffs.csv. Unverified candidates remain Review. After structural workbook updates, export the observed crosswalk with expenditure_oneoffs.py STRUCTURAL.xlsx structural_expense_reference.csv --through YYYY-MM and rerun refresh.py --force; do not treat unreviewed months as exhaustive. The bundled reference is the November 2026 vintage.

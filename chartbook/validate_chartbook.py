@@ -3,7 +3,7 @@ import argparse, zipfile, re
 from openpyxl import load_workbook
 p=argparse.ArgumentParser();p.add_argument('xlsx');p.add_argument('--november-fixture',action='store_true');args=p.parse_args()
 w=load_workbook(args.xlsx,read_only=True,data_only=True)
-assert len(w.sheetnames)==24
+assert len(w.sheetnames)==28
 r=[x for x in w['Audit'].values][8:]; checked=0
 for row in r:
     for i,v in enumerate(row[2:14],2):
@@ -57,14 +57,37 @@ for r,q in zip(shares,contrib):
     else:assert q[12] is None or q[12]==''
 assert nshares>0 and ncontrib>0
 print(f'PASS: {nshares} complete nominal share windows and {ncontrib} real contribution windows independently reconstructed from RTN raw rows.')
+# Independently reconstruct discretionary adjustments from the approved ledger and official raw row 145.
+ledger={}
+for r in list(w['One-off ledger'].values)[8:]:
+    if r[5]=='Include':
+        assert r[4]==145 and r[3]>0
+        ledger[r[1]]=ledger.get(r[1],0)+r[3]
+a=list(w['One-off monthly'].values)[8:]
+corrected={};reported={}
+for r in a:
+    d=r[1]
+    if d not in real or not isinstance(real[d][145],(int,float)):continue
+    raw=real[d][145];n=nom[d][145];deduct=ledger.get(d,0)
+    expected=deduct*raw/n if deduct else 0
+    assert abs(r[6]-expected)<1e-6 and abs(r[7]-(raw-expected))<1e-6,(d,r[6],expected)
+    corrected[d]=raw-expected;reported[d]=raw
+for r in a:
+    d=r[1]
+    if d not in corrected:continue
+    ds=sorted(corrected);j=ds.index(d)
+    if j>=23 and all(ds[k].year*12+ds[k].month==ds[j].year*12+ds[j].month-(j-k) for k in range(j-23,j+1)):
+        cur=sum(corrected[x] for x in ds[j-11:j+1]);prev=sum(corrected[x] for x in ds[j-23:j-11])
+        if prev>0:assert abs(r[11]-(cur/prev-1))<1e-9,(d,r[11])
+print(f'PASS: {len(corrected)} expenditure months reconstructed; {len(ledger)} adjusted months.')
 w.close()
 with zipfile.ZipFile(args.xlsx) as z:
     assert z.testzip() is None
     charts=[n for n in z.namelist() if re.fullmatch(r'xl/charts/chart\d+\.xml',n)]
     assert len(charts)==10
-    assert b'Rolling YoY' in z.read('xl/charts/chart3.xml')
+    assert all(b'Chart data' in z.read(n) for n in charts)
     assert b'Revenue shares' in z.read('xl/charts/chart3.xml')
-    combo=[n for n in charts if b'Revenue growth contributions' in z.read(n)]
+    combo=[n for n in charts if b'<c:barChart>' in z.read(n) and b'<c:lineChart>' in z.read(n)]
     assert len(combo)==1 and b'<c:barChart>' in z.read(combo[0]) and b'<c:lineChart>' in z.read(combo[0])
     for n in z.namelist():
         if re.fullmatch(r'xl/worksheets/sheet\d+\.xml',n):assert b't="e"' not in z.read(n),n

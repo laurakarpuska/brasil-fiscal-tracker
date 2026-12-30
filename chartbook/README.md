@@ -24,3 +24,9 @@ python chartbook/refresh.py
 python chartbook/validate_chartbook.py chartbook/latest/Brazil_Fiscal_Chartbook.xlsx
 ```
 For a frozen fixture use `--rtn-file`, `--bcb-json`, `--press-pdf`, `--asof` and a separate `--output`. The special `--november-fixture` validator checks November 2026 values against the frozen official input, not new vintages.
+
+### Historical discretionary one-off adjustment (November 2026 vintage)
+- **Charts** contains editable charts; **Chart data** contains formula-linked series for all charts, including contribution/debt data. All histories remain in the workbook.
+- **One-off ledger** records verified amount, month, RTN row, classification and source. **Structural crosswalk** is a dated export of observed expenditure components from the structural primary workbook (not forecasts). **One-off monthly** reconciles reported and adjusted real values and both rolling growth rates, using the official monthly RTN 1.2-A/1.2 deflator. It excludes only vetted discretionary events. Mandatory one-offs and revenue adjustments are not removed from discretionary spending.
+- The ledger is deliberately partial: 2010 Petrobras capitalization, 2019 Petrobras contract payment and Emgepron, 2022 Campo de Marte. FIPEM capitalization in 2026 is documented but retained in the baseline because Pé-de-Meia is recurring and its 2026 budget inclusion changes the comparison basis. Do not infer one-offs from growth spikes.
+- Run `python chartbook/expenditure_oneoffs.py fiscal_impulse/monthly/Brasil_Impulso_Fiscal_12m.xlsx chartbook/structural_expense_reference.csv --through YYYY-MM` to refresh the structural reference for the latest observed RTN month; amend the event CSV only after source-level review. New months without a structural snapshot are flagged. Existing vintages and house forecasts are not touched.

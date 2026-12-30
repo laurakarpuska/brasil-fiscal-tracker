@@ -137,7 +137,7 @@ def refresh(a):
         if not (stage/'BCB_press.pdf').exists() and (baseline/'BCB_press.pdf').exists():
             shutil.copyfile(baseline/'BCB_press.pdf',stage/'BCB_press.pdf')
         bridge=sorted(rows.values(),key=lambda r:(r[0],r[1],r[2]));dm=max(r[0] for r in bridge if r[1:3]==['YTD','DBGG'] and r[0]<=bm)
-        code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','requirements.txt']))
+        code_hash=sha(b''.join((HERE/p).read_bytes() for p in ['refresh.py','render_charts.py','update_fiscal_chartbook.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv','expenditure_oneoffs.csv','structural_expense_reference.csv','expenditure_oneoffs.py','requirements.txt']))
         manifest={'rtn_period':rm,'bcb_period':bm,'asof':a.asof,'rtn_url':url,'rtn_sha256':rh,'bcb_sha256':bh,'rtn_origin':r_origin,'bcb_origin':b_origin,
             'debt_factors_period':dm,'debt_factors_current':dm==bm,'chartbook_code_sha256':code_hash,'debt_ledger_sha256':sha(canonical(bridge)),
             'requested_source':a.source,'house_forecasts':'UNCHANGED','source_status':'OFFLINE' if a.offline else 'OK' if r_ok and b_ok else 'PARTIAL: cached source retained','validation':'PASS'}
