@@ -1,0 +1,66 @@
+name: Fiscal chartbook — RTN and BCB
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'chartbook/*.py'
+      - 'chartbook/*.json'
+      - 'chartbook/*.csv'
+      - 'chartbook/requirements.txt'
+      - '.github/workflows/fiscal-chartbook.yml'
+  workflow_run:
+    workflows: ['Fiscal trackers — RTN release', 'Fiscal trackers — BCB release']
+    types: [completed]
+    branches: [main]
+  schedule:
+    # Retry after the upstream checks; times UTC (Brasília UTC-3).
+    - cron: '25 12,15,18,21 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: fiscal-chartbook-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r chartbook/requirements.txt
+      - name: Refresh chartbook and validate
+        run: python chartbook/refresh.py
+      - name: Publish chartbook only, never force push
+        shell: bash
+        run: |
+          git add -- chartbook/latest
+          if git diff --cached --quiet; then
+            echo "No source or calculation change"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh audited fiscal chartbook"
+          # Rebuild rather than rebase output if main changed during rendering:
+          # another release could have arrived with newer inputs.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git reset --hard origin/main
+            python chartbook/refresh.py
+            git add -- chartbook/latest
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Refresh audited fiscal chartbook"
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Brazil-Fiscal-Chartbook
+          path: chartbook/latest/
+          retention-days: 90

@@ -1,0 +1,8 @@
+period,horizon,measure,value,source,treatment
+2026-11,Month,Atypical IRPJ + CSLL,8,RTN Nov26 page 5 notes 2 and 4,Combined amount; no split or taxpayer disclosed
+2026-11,YTD,Atypical IRPJ + CSLL,22,RTN Nov26 page 9 notes 3 and 5,Combined amount; not additive to November amount
+2026-11,Month,Crude oil export tax,3.6,RTN Nov26 page 5 note 5,Included in other RFB taxes; do not add to total
+2026-11,YTD,Fuel subsidies,20.7,RTN Nov26 page 10 note 15,Nominal paid; in extraordinary credits
+2026-11,YTD,FIPEM discretionary spending increase,8.7,RTN Nov26 page 10 note 16,Real change; included in education
+2026-11,Month,FX swap loss,8.8,BCB press note 30 Dec 2026,Accrued interest component; nominal BRL bn
+2025-11,Month,FX swap gain,5.4,BCB press note 30 Dec 2026,Accrued interest component; nominal BRL bn
