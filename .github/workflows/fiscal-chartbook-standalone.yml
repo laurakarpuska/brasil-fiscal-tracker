@@ -1,0 +1,54 @@
+name: Fiscal chartbook standalone package
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'chartbook/standalone/*.py'
+      - 'chartbook/standalone/*.txt'
+      - 'chartbook/standalone/README.md'
+      - '.github/workflows/fiscal-chartbook-standalone.yml'
+  workflow_run:
+    workflows: ['Fiscal chartbook — RTN and BCB']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: fiscal-chartbook-standalone
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r chartbook/standalone/requirements.txt
+      - name: Build and test self-contained package
+        run: python chartbook/standalone/make_package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Brazil-Fiscal-Chartbook-Standalone
+          path: chartbook/standalone/dist/Brazil_Fiscal_Chartbook.zip
+      - name: Publish validated ZIP (no force push)
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git add -- chartbook/standalone/dist/Brazil_Fiscal_Chartbook.zip
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Publish tested standalone fiscal chartbook'
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git reset --hard origin/main
+            python chartbook/standalone/make_package.py
+          done
+          exit 1

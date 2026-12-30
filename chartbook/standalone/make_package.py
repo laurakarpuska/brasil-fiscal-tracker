@@ -1,0 +1,40 @@
+"""Build distributable ZIP from committed official chartbook vintage (build-time only)."""
+import argparse, hashlib, json, shutil, subprocess, sys, tempfile, zipfile
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parents[1]
+p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=ROOT);p.add_argument('--zip',type=Path,default=HERE/'dist/Brazil_Fiscal_Chartbook.zip');a=p.parse_args()
+root=a.root.resolve();chart=root/'chartbook';out=a.zip.resolve()
+state=json.loads((chart/'latest/state.json').read_text())
+rtn=json.loads((root/'fiscal_refresh/state.json').read_text())
+assert rtn['rtn_month']==state['rtn_period'] and rtn['workbook_sha256']==state['rtn_sha256'], 'RTN and chartbook cutoffs differ; wait for chartbook refresh'
+src=root/rtn['source'];assert hashlib.sha256(src.read_bytes()).hexdigest()==state['rtn_sha256']
+with tempfile.TemporaryDirectory() as tmp:
+    t=Path(tmp);pkg=t/'Brazil_Fiscal_Chartbook';seed=pkg/'latest';seed.mkdir(parents=True)
+    for f in ['refresh.py','README.md','requirements.txt','test_standalone.py']:shutil.copy2(HERE/f,pkg/f)
+    for f in ['update_fiscal_chartbook.py','render_charts.py','validate_chartbook.py','mapping_registry.json','release_memos.csv','debt_factors.csv']:shutil.copy2(chart/f,pkg/f)
+    for f in ['state.json','BCB_raw.json','debt_factors.csv']:shutil.copy2(chart/'latest'/f,seed/f)
+    shutil.copy2(src,seed/'RTN_raw.xlsx')
+    subprocess.run([sys.executable,'refresh.py','--offline','--force','--asof',state['asof'],'--archive',str(t/'archive')],cwd=pkg,check=True)
+    subprocess.run([sys.executable,'test_standalone.py'],cwd=pkg,check=True)
+    check=[sys.executable,'validate_chartbook.py','latest/Brazil_Fiscal_Chartbook.xlsx']
+    if state['rtn_period']==state['bcb_period']=='2026-11':check.append('--november-fixture')
+    subprocess.run(check,cwd=pkg,check=True)
+    # Try to bundle the official note for independent document audit; core workbook remains usable offline.
+    sys.path.insert(0,str(pkg))
+    import refresh
+    try:
+        pub=refresh.addm(refresh.dt.datetime.strptime(state['bcb_period'],'%Y-%m'),1).strftime('%Y%m')
+        url=f'https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/{pub}_Texto_de_estatisticas_fiscais.pdf'
+        b=refresh.fetch(url);refresh.get_debt_row(b,state['bcb_period'],url)
+        (seed/'BCB_press.pdf').write_bytes(b)
+    except Exception as e:print('Official press PDF not bundled:',e)
+    subprocess.run([sys.executable,'test_standalone.py'],cwd=pkg,check=True)
+    out.parent.mkdir(parents=True,exist_ok=True)
+    temp=out.with_suffix('.tmp.zip')
+    with zipfile.ZipFile(temp,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+        for f in sorted(pkg.rglob('*')):
+            if f.is_file() and '__pycache__' not in f.parts:z.write(f,f.relative_to(t))
+    with zipfile.ZipFile(temp) as z:assert z.testzip() is None
+    temp.replace(out)
+print('Package:',out,'SHA256:',hashlib.sha256(out.read_bytes()).hexdigest())
