@@ -22,10 +22,8 @@
     "bndes"
   ],
   "warnings": [
-    "H: unavailable (The read operation timed out)",
-    "ANP 2024: unavailable (could not convert string to float: '')",
-    "ANP 2025: unavailable (could not convert string to float: '')",
-    "ANP 2026: unavailable (HTTP Error 404: Not Found)",
+    "H: unavailable (HTTP Error 403: Forbidden)",
+    "Brent backup unavailable (The read operation timed out)",
     "CKAN at 2026-10. RTN 2026-11 retained from the validated archive."
   ],
   "structural": {
