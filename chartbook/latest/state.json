@@ -1,0 +1,14 @@
+{
+  "rtn_period": "2026-11",
+  "bcb_period": "2026-11",
+  "rtn_sha256": "9b95efdeb917ea9245ba70e5957690469f2bd8d4069954f6787fba0e8dadb1d2",
+  "bcb_sha256": "a26cb9bcec0deae53f5141fa6bab833f8bb300451e9b91c6424957ceab2fdc09",
+  "debt_factors_period": "2026-11",
+  "debt_factors_current": true,
+  "chartbook_code_sha256": "bbaaf7a43d409a54c4ebbc9c48162488c457ec55af1d43d2a2f21deb29aed32c",
+  "debt_ledger_sha256": "2409579a5c222439f8557a9ee2574d5139dd11f417f73a24eb39dfdbd7997dfe",
+  "rtn_url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/11",
+  "asof": "2026-12-30",
+  "bcb_origin": "live official BCB SGS",
+  "house_forecasts": "UNCHANGED"
+}
