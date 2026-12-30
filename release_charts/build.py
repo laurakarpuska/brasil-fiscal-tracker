@@ -2,7 +2,7 @@
 import argparse, csv, json, sys, math
 from datetime import datetime
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request,urlopen
 import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
@@ -14,10 +14,26 @@ sys.path.insert(0,str(ROOT/'public_sector'))
 from refresh import acquire,convert,validate,clean,CODES
 NAVY='#163B61'; TEAL='#00838A'; RED='#B8433B'; GRAY='#687B8A'; GOLD='#BD8D38'
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.titlesize':12,'axes.spines.top':False,'axes.spines.right':False,'axes.grid':True,'grid.alpha':.18,'axes.axisbelow':True,'figure.facecolor':'white','axes.facecolor':'white'})
-def ipca():
-    with urlopen('https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/1997',timeout=40) as r: raw=json.load(r)
+def parse_ipca(raw):
     x=pd.Series({pd.Timestamp(datetime.strptime(i['data'],'%d/%m/%Y')):float(i['valor']) for i in raw}).sort_index()
+    if x.empty or not x.index.equals(pd.date_range(x.index[0],x.index[-1],freq='MS')) or not x.map(math.isfinite).all():
+        raise ValueError('Invalid or incomplete IPCA data')
     return (1+x/100).cumprod()
+def ipca_raw():
+    fallback=ROOT/'release_charts/latest/ipca_raw.json'
+    archived=json.loads(fallback.read_text()) if fallback.exists() else None
+    try:
+        req=Request('https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/1997',
+                    headers={'User-Agent':'Fiscal tracker','Accept':'application/json'})
+        with urlopen(req,timeout=40) as r:raw=json.load(r)
+        current=parse_ipca(raw)
+        if archived and current.index[-1]<parse_ipca(archived).index[-1]:
+            raise ValueError('IPCA source behind archived data')
+        return raw
+    except Exception as exc:
+        if archived is None:raise
+        print(f'IPCA live unavailable ({exc}); using archived official observations. RTN cutoff still validated.')
+        return archived
 def read_rtn(p):
     w=load_workbook(p,read_only=True,data_only=True); rows=w['Source data'].values
     for _ in range(7):next(rows)
@@ -71,6 +87,31 @@ def chart_rtn(out,cpi,p,gdp):
     f=n[['Net revenue','Primary expenditure','Primary balance']].astype(float).rolling(12,min_periods=12).sum().div(n['Nominal GDP 12m'],axis=0)*100
     # Only actual GDP periods from official BCB vintage are accepted in main().
     f.to_csv(out/'rtn_12m_gdp.csv',index_label='month',float_format='%.8f')
+    # Front-page chart pack: same comparison month in each calendar year.
+    real_primary=z['Net revenue']-z['Primary expenditure']
+    roll=real_primary.rolling(12,min_periods=12).sum()
+    ytd_balance=ytd(real_primary)
+    annual=pd.DataFrame({'Primary balance (real BRL bn)':ytd_balance,
+                         'Net revenue (real YoY %)':yy['Net revenue'],
+                         'Primary expenditure (real YoY %)':yy['Primary expenditure']})
+    annual=annual.loc[annual.index.month==end.month].copy()
+    annual.index=annual.index.year
+    roll.to_csv(out/'rtn_primary_12m_real.csv',header=['Primary balance (real BRL bn)'],index_label='month',float_format='%.8f')
+    annual.to_csv(out/'rtn_same_month_ytd_history.csv',index_label='year',float_format='%.8f')
+    fig,ax=plt.subplots(2,2,figsize=(12,7.1),layout='constrained')
+    fig.suptitle(f'Brazil | Central government fiscal results — {label_month(end)}',fontsize=18,fontweight='bold',color=NAVY)
+    r=roll.loc['2009':]
+    ax[0,0].plot(r.index,r,color=NAVY,lw=2);ax[0,0].axhline(0,color=GRAY,lw=.8);ax[0,0].set_title('Primary balance | 12m, real BRL bn',loc='left');ax[0,0].xaxis.set_major_locator(mdates.YearLocator(3));ax[0,0].xaxis.set_major_formatter(mdates.DateFormatter('%Y'))
+    ax[0,0].scatter([r.index[-1]],[r.iloc[-1]],color=NAVY,zorder=4);ax[0,0].annotate(f'{r.iloc[-1]:,.1f}',(r.index[-1],r.iloc[-1]),xytext=(-6,12),textcoords='offset points',ha='right',color=NAVY,fontweight='bold')
+    a=annual.tail(5).iloc[:,1:]
+    a.plot.bar(ax=ax[0,1],color=[TEAL,NAVY],width=.72,rot=0);ax[0,1].axhline(0,color=GRAY,lw=.8);ax[0,1].set_title(f'Revenue and expenditure | Jan–{end:%b}, real YoY %',loc='left');ax[0,1].set_xlabel('');ax[0,1].legend(handles=ax[0,1].containers[:2],labels=['Net revenue','Primary expenditure'],frameon=False,fontsize=8,loc='best');ax[0,1].margins(y=.16)
+    for c in ax[0,1].containers:ax[0,1].bar_label(c,fmt='%.1f',fontsize=8,padding=2)
+    a=annual.tail(15).iloc[:,0]
+    ax[1,0].bar(a.index.astype(str),a,color=[TEAL if v>=0 else RED for v in a]);ax[1,0].axhline(0,color=GRAY,lw=.8);ax[1,0].set_title(f'Primary balance | Jan–{end:%b}, real BRL bn',loc='left');ax[1,0].tick_params(axis='x',rotation=45,labelsize=8);ax[1,0].margins(y=.16)
+    for c in ax[1,0].containers:ax[1,0].bar_label(c,fmt='%.1f',fontsize=7,padding=2)
+    lines(ax[1,1],f.loc['1998':,['Net revenue','Primary expenditure']],[TEAL,NAVY],zero=False);ax[1,1].set_title('Revenue and expenditure | 12m, % of GDP',loc='left');ax[1,1].xaxis.set_major_locator(mdates.YearLocator(4));ax[1,1].margins(x=.025)
+    fig.text(.01,-.02,f'Source: National Treasury RTN table 1.2; BCB SGS 433 and 4382. Real values at {label_month(end)} prices; above-the-line balance.',fontsize=8,color=GRAY)
+    save(fig,out,'RTN_release_summary')
     fig,ax=plt.subplots(1,2,figsize=(12,4),layout='constrained')
     fig.suptitle('Brazil: central government fiscal position (RTN)',fontsize=17,fontweight='bold',color=NAVY)
     lines(ax[0],f.loc['2014':,['Net revenue','Primary expenditure']],[TEAL,NAVY],zero=False);ax[0].set_title('Revenue and expenditure | 12m, % of GDP',loc='left')
@@ -103,9 +144,9 @@ def chart_bcb(out,raw,asof):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--out',default='release_charts/latest');p.add_argument('--live-bcb',action='store_true');p.add_argument('--bcb-json');p.add_argument('--ipca-json');p.add_argument('--rtn',default=str(ROOT/'siga_short_term/annual_revenue/integrated/presentation/Brasil_Fiscal_Forecast.xlsx'));p.add_argument('--asof',default=datetime.now().date().isoformat());args=p.parse_args()
     out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
-    if args.ipca_json:
-        q=json.loads(Path(args.ipca_json).read_text());cpi=(1+pd.Series({pd.Timestamp(datetime.strptime(i['data'],'%d/%m/%Y')):float(i['valor']) for i in q}).sort_index()/100).cumprod()
-    else:cpi=ipca()
+    ipca_obs=json.loads(Path(args.ipca_json).read_text()) if args.ipca_json else ipca_raw()
+    cpi=parse_ipca(ipca_obs)
+    (out/'ipca_raw.json').write_text(json.dumps(ipca_obs,separators=(',',':'))+'\n')
     state=json.loads((ROOT/'public_sector/state.json').read_text())
     if args.live_bcb:raw=acquire(args.asof)
     elif args.bcb_json:raw=json.loads(Path(args.bcb_json).read_text())
