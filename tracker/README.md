@@ -1,6 +1,12 @@
 # Acompanhamento de pacotes e medidas fiscais
 
-**Corte: 16/11/2026.** Esta pasta reorganiza a [base de Vinicius](https://github.com/vgm236/lula-fiscal-packages) por pacote, medida e etapas de debate político. O acompanhamento existente do PLP 299 permanece preservado.
+[Base consolidada de 30/12](structural_adjustment/2026-12-30/initiatives.csv) · [Metodologia e reconciliação](structural_adjustment/2026-12-30/README.md) · [Anúncio de dezembro e texto aprovado](structural_adjustment/2026-12-30/december.md) · [Nota e Excel](../fiscal_impulse/refresh/house_reconciliation/2026-12-30/publish/)
+
+A edição de 30 de dezembro agrega o anúncio de 7 de dezembro e a situação das iniciativas anteriores. Para a nota, use a base consolidada. As fichas abaixo preservam os registros originais.
+
+## Acervo de 16/11/2026
+
+ Esta pasta reorganiza a [base de Vinicius](https://github.com/vgm236/lula-fiscal-packages) por pacote, medida e etapas de debate político. O acompanhamento existente do PLP 299 permanece preservado.
 
 - [Índice navegável de todos os pacotes e medidas](index.md)
 - [Pacotes, dados editáveis](pacotes.csv)

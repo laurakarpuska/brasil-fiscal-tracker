@@ -4,7 +4,7 @@ Repositório de acompanhamento das medidas fiscais, de sua proposta à execuçã
 
 ## Comece aqui
 
-- [**Brazil’s Fiscal Outlook: A Near-Neutral Impulse and a Wide Fiscal Gap**](fiscal_impulse/refresh/house_reconciliation/2026-12-29/publish/) · [Premissas aprovadas](fiscal_impulse/refresh/house_reconciliation/2026-12-29/policy.json) · [Última atualização do RTN](fiscal_refresh/state.json) · [Projeções mensais e pontes de revisão](fiscal_refresh/sources/house/).
+- [**Brazil’s Fiscal Outlook: A Near-Neutral Impulse and a Wide Fiscal Gap**](fiscal_impulse/refresh/house_reconciliation/2026-12-30/publish/) · [Premissas aprovadas](fiscal_impulse/refresh/house_reconciliation/2026-12-29/policy.json) · [Última atualização do RTN](fiscal_refresh/state.json) · [Projeções mensais e pontes de revisão](fiscal_refresh/sources/house/).
 
 - [**Public Sector & Debt Tracker — BCB**](public_sector/README.md): histórico oficial, primário/juros/nominal, DBGG/DLSP, vintages, testes e gatilho próprio de Estatísticas Fiscais.
 
@@ -45,6 +45,10 @@ A planilha tem um resumo vinculado às abas de cada medida, um quadro de destaqu
 As tabelas não devem ser somadas entre si. Aprovação do texto-base não equivale a lei nem a economia realizada. Não há atualização automática agendada.
 
 ## Tracker 2023–2026
+
+- [**Iniciativas fiscais atualizadas em 30/12/2026**](tracker/structural_adjustment/2026-12-30/README.md) · [Base por iniciativa](tracker/structural_adjustment/2026-12-30/initiatives.csv) · [Pacote de dezembro](tracker/structural_adjustment/2026-12-30/december.md) · [Figura 4 e fontes em Excel](fiscal_impulse/refresh/house_reconciliation/2026-12-30/publish/Brazil_Fiscal_Outlook_Charts.xlsx)
+
+### Acervo original de novembro
 
 - [Planilha consolidada, com resumo e 55 abas individuais](tracker/tracker_fiscal_2023_2026.xlsx)
 - [Índice navegável de pacotes e medidas](tracker/index.md)

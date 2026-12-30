@@ -1,0 +1,28 @@
+{
+  "legacy_cells_compared": 631,
+  "formulas": 210,
+  "native_charts": 6,
+  "linked_chart_points": 404,
+  "evidence_links": 169,
+  "cutoff": "2026-12-30",
+  "announced": 77,
+  "december": {
+    "enacted": 12,
+    "modified": 6,
+    "partial": 2,
+    "dropped": 3
+  },
+  "blocked_cases": [
+    "duplicate initiative",
+    "drop a source",
+    "treat a review as direct",
+    "count a discarded proposal",
+    "mix in payroll amendment",
+    "reverse Bolsa Familia sign",
+    "double count LC 239",
+    "assume assent"
+  ],
+  "original_exhibits_unchanged": true,
+  "independent_recalculation": "LibreOffice",
+  "input_test": "Changing M049 lowers the direct count by one and restoring it restores the original count."
+}
