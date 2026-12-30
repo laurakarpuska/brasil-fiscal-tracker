@@ -77,7 +77,7 @@ def refresh(a):
         build(book,rtndates,labels,raw,bcb,end,a.asof,manifest['rtn_url'],manifest,events,bridge)
         subprocess.run([sys.executable,str(HERE/'validate_chartbook.py'),str(book)],check=True)
         render(book,tmp/'figures')
-        assert len(list((tmp/'figures').glob('*.csv')))==9
+        assert len(list((tmp/'figures').glob('*.csv')))==10
         (tmp/'BCB_raw.json').write_bytes(canonical(bb))
         with (tmp/'debt_factors.csv').open('w',newline='') as f:csv.writer(f).writerows([ledger[0],*bridge])
         (tmp/'state.json').write_text(json.dumps(manifest,indent=2)+'\n')

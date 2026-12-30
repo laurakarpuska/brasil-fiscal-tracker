@@ -27,6 +27,10 @@ def save(fig,out,name):
     plt.close(fig)
 def render(book,out):
     out.mkdir(parents=True,exist_ok=True);w=load_workbook(book,read_only=True,data_only=True)
+    sr=list(w['Revenue shares'].values);sh=sr[7]
+    ss={r[1]:r for r in sr[8:] if isinstance(r[1],dt.datetime) and isinstance(r[2],(float,int))}
+    latest_share=ss[max(ss)]
+    shares={n:latest_share[sh.index(n)] for n in ['Natural resources','Corporate income taxes','Labor income tax','Cofins share (memo)','Selected four share (memo)']}
     for name,title,subtitle,sheet,cols,labels in SPECS:
         rows=list(w[sheet].values);h=rows[7];ix=[h.index(c) for c in cols]
         data=[(r[1],*[r[i]*100 if isinstance(r[i],(int,float)) else None for i in ix]) for r in rows[8:] if isinstance(r[1],dt.datetime) and r[1].year>=2014]
@@ -35,14 +39,34 @@ def render(book,out):
         with (out/(name+'.csv')).open('w',newline='') as f:
             c=csv.writer(f);c.writerow(['Month',*labels]);c.writerows([[r[0].strftime('%Y-%m'),*r[1:]] for r in data])
         fig,ax=plt.subplots(figsize=(7.3,4.0));fig.subplots_adjust(left=.12,right=.97,top=.80,bottom=.19)
+        if name=='03_selected_revenue':
+            display_shares=[shares[n] for n in ['Natural resources','Corporate income taxes','Cofins share (memo)','Labor income tax']]
+            subtitle=f'12m/12m real growth, % | Legend: gross revenue shares (total {shares["Selected four share (memo)"]:.1%})'
         for i,l in enumerate(labels):
             v=[r[i+1] if r[i+1] is not None else float('nan') for r in data]; last=next(r[i+1] for r in reversed(data) if r[i+1] is not None)
-            ax.plot([r[0] for r in data],v,label=f'{l} ({last:.1f})',color=COLORS[i],lw=2); 
+            ax.plot([r[0] for r in data],v,label=f'{l} ({display_shares[i]:.1%})' if name=='03_selected_revenue' else f'{l} ({last:.1f})',color=COLORS[i],lw=2); 
         if name!='05_debt' and name!='09_revenue_expenditure_gdp':ax.axhline(0,color='#697781',lw=.8)
         ax.xaxis.set_major_locator(mdates.YearLocator(2));ax.xaxis.set_major_formatter(mdates.DateFormatter('%Y'));ax.margins(x=.015)
         ax.legend(loc='best',frameon=True,facecolor='white',framealpha=.90,fontsize=8,ncol=2 if len(labels)>2 else 1)
         header(fig,title,subtitle,end,'BCB' if sheet=='BCB GDP' else 'National Treasury (RTN)'+(' / BCB' if sheet=='RTN GDP' else ''))
         save(fig,out,name)
+    rows=list(w['Revenue growth contributions'].values);h=rows[7]
+    labels=h[4:11];data=[r for r in rows[8:] if isinstance(r[1],dt.datetime) and r[1].year>=2014 and isinstance(r[12],(float,int))]
+    assert data
+    with (out/'10_revenue_growth_contributions.csv').open('w',newline='') as f:
+        c=csv.writer(f);c.writerow(['Month',*labels,'Gross revenue growth']);c.writerows([[r[1].strftime('%Y-%m'),*r[4:11],r[12]] for r in data])
+    fig,ax=plt.subplots(figsize=(10.5,5.5));fig.subplots_adjust(left=.10,right=.97,top=.70,bottom=.16)
+    ds=[r[1] for r in data];positive=[0.]*len(data);negative=[0.]*len(data)
+    colors=['#C18745','#00838A','#687B8A','#537A9D','#233B50','#B8433B','#B4A99B']
+    for k,l in enumerate(labels):
+        vals=[r[4+k] for r in data];bot=[positive[i] if v>=0 else negative[i] for i,v in enumerate(vals)]
+        ax.bar(ds,vals,bottom=bot,width=26,color=colors[k],label=l,linewidth=0)
+        positive=[x+max(0,v) for x,v in zip(positive,vals)];negative=[x+min(0,v) for x,v in zip(negative,vals)]
+    ax.plot(ds,[r[12] for r in data],color='#171717',lw=2,label='Gross revenue growth');ax.axhline(0,color='#697781',lw=.7)
+    ax.xaxis.set_major_locator(mdates.YearLocator(2));ax.xaxis.set_major_formatter(mdates.DateFormatter('%Y'));ax.margins(x=.015)
+    ax.legend(loc='lower left',bbox_to_anchor=(0,1.02),ncol=4,frameon=False,fontsize=8)
+    header(fig,'Central government: Contributions to gross revenue growth','12m/12m real growth, percentage points (black line: total growth, %)',ds[-1].strftime('%b %Y'),'National Treasury (RTN)')
+    save(fig,out,'10_revenue_growth_contributions')
     rows=list(w['Debt factors'].values)
     r=max((r for r in rows[8:] if r[2]=='YTD' and r[3]=='DBGG'),key=lambda r:r[1])
     labels=['Accrued interest','Net issuance','Nominal GDP growth','Other / rounding','Reported change'];vals=[r[4] or 0,r[5] or 0,r[10] or 0,0,r[11]]

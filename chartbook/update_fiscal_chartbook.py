@@ -29,6 +29,17 @@ GROUPS={
 'Expenditure residual':{'Primary expenditure':1,'Mandatory':-1,'Discretionary':-1,'Legacy unclassified programmed spending':-1},
 'Mandatory flow residual':{'Mandatory flow-controlled':1,**{x:-1 for x in ['Public servant benefits','Bolsa Familia','Mandatory health','Mandatory education','Other mandatory flow']}},
 'Discretionary detail residual':{'Discretionary':1,**{x:-1 for x in ['Discretionary health','Discretionary education','Discretionary defense','Discretionary transport','Discretionary administration','Discretionary science/tech','Discretionary public security','Discretionary social assistance','Other discretionary']}}}
+# Exhaustive partition of gross revenue, using non-overlapping RTN parent/child lines.
+# Other is built from official parents, NOT gross revenue minus the displayed categories.
+REVENUE_PARTITION={
+'Corporate income taxes':{'Corporate income taxes':1},
+'Labor income tax':{'IRRF labor':1},
+'Consumption taxes':{'Consumption tax proxies':1},
+'Social security contributions':{'RGPS contributions':1},
+'Natural resources':{'Natural resources':1},
+'Dividends':{'Dividends':1},
+'Other revenues':{'RFB-administered revenue':1,'Non-administered revenue':1,'Tax incentives':1,
+    'Corporate income taxes':-1,'IRRF labor':-1,'Consumption tax proxies':-1,'Natural resources':-1,'Dividends':-1}}
 # Nonexclusive analytical groups: never sum them together as total revenue.
 DISPLAY=['Net revenue','Primary expenditure','Mandatory','Discretionary','Primary balance','Natural resources','Natural resources net of sharing','Cofins','IRRF labor','Corporate income taxes','RGPS contributions','Dividends','Other RFB taxes','RFB-administered revenue','Pension benefits','Payroll','BPC/LOAS','Extraordinary credits','Discretionary education','Discretionary health','Other mandatory','Mandatory flow-controlled','Gross revenue','Revenue sharing','Non-administered revenue']
 NAMES=DISPLAY+[x for x in list(DIRECT)+list(GROUPS) if x not in DISPLAY]
@@ -120,6 +131,12 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
     tables={}
     for sn in ['Monthly nominal','Monthly real','Rolling nominal','Rolling real','Monthly YoY','YTD YoY','Rolling YoY','RTN GDP']:
         tables[sn]=sheet(sn,sn,['Month']+NAMES,{'Monthly nominal':'BRL million; links to RTN 1.2.','Monthly real':'BRL million at latest RTN prices; links to official RTN 1.2-A.','Rolling nominal':'BRL million, 12 complete months.','Rolling real':'BRL million at latest RTN prices; 12 complete months.','Monthly YoY':'Real month-on-year growth; nonpositive base or missing = blank.','YTD YoY':'Real same-period YTD growth.','Rolling YoY':'Real latest 12 months / prior 12 months − 1.','RTN GDP':'Nominal 12-month flows / BCB nominal 12-month GDP. Not growth.'}[sn])
+    categories=list(REVENUE_PARTITION)
+    shares=sheet('Revenue shares','Gross revenue composition',['Month','Gross revenue (BRL mn)']+[n+' (BRL mn)' for n in categories]+['Sum of categories (BRL mn)','Gap (BRL mn)']+categories+['Total share','Cofins share (memo)','Selected four share (memo)'],
+        'Nominal trailing 12 months. Shares of gross revenue before revenue sharing. Cofins is included in consumption taxes; memo columns are not added. Other includes remaining RFB and non-RFB revenue and signed tax incentives.',width=21)
+    contrib=sheet('Revenue growth contributions','Contributions to gross revenue growth',['Month','Prior gross revenue (real BRL mn)','Current gross revenue (real BRL mn)']+categories+['Sum of contributions (pp)','Gross revenue growth (%)','Gap (pp)'],
+        'Real 12m/12m: change in each category divided by prior 12-month gross revenue, times 100. All groups are mutually exclusive. Oil export tax is not separately identified in RTN historical tables and remains in Other revenues.',width=23)
+    shares.set_column(2,21,21);contrib.set_column(2,13,23)
     bcbs={sn:sheet(sn,sn,['Month']+list(SGS.values()),description) for sn,description in [('BCB monthly','BRL million, surplus positive; interest positive; stocks at month-end; published ratios fractional.'),('BCB rolling','12 complete months for flows; end-month debt/GDP stocks and published ratios.'),('BCB GDP','12-month flows or debt stocks divided by nominal GDP; published ratios retained separately.')]}
     annual=sheet('Annual','Calendar year totals',['Year','Coverage']+NAMES+list(SGS.values()),'Nominal BRL million. Complete years only; latest incomplete year shown as matched YTD. BCB stocks at period-end.'); annual.set_column(1,2,17)
     mp=sheet('Mapping','Auditable classification map',['Output variable','Source row(s) / calculation','Role','Definition'], 'Direct source rows are fixed to validated Portuguese labels. Derived groups are nonexclusive; do not add overlapping memo lines.',width=36);mp.set_column(1,1,34);mp.set_column(2,2,65);mp.set_column(3,3,23);mp.set_column(4,4,75)
@@ -192,6 +209,59 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
                 row[n]=v
             arr.append(row)
         calc[sn]=arr
+    # Two auditable schedules. Formulas preserve missing windows and independently reconcile official gross.
+    share_data=[]; contribution_data=[]
+    share_col={n:12+k for k,n in enumerate(categories)} # M:S; B month, C gross, D:J amounts, K sum, L gap
+    def refs_expr(sn,j,weights):
+        refs=[rref(sn,j,n) for n in weights]
+        expr=''.join(('+' if m>0 else '-')+r for r,m in zip(refs,weights.values())).lstrip('+')
+        return refs,expr
+    for j,d in enumerate(dates):
+        rr=start+j;er=rr+1;wr(shares,rr,1,d);wr(contrib,rr,1,d)
+        nom=calc['Rolling nominal'][j];real=calc['Rolling real'][j];gross=nom['Gross revenue']
+        gref=rref('Rolling nominal',j,'Gross revenue')
+        form(shares,rr,2,f'=IF(COUNT({gref})=1,{gref},"")',gross)
+        amounts=[]
+        for k,(name,weights) in enumerate(REVENUE_PARTITION.items()):
+            refs,expr=refs_expr('Rolling nominal',j,weights);v=weighted(nom,weights);amounts.append(v)
+            form(shares,rr,3+k,f'=IF(COUNT({",".join(refs)})={len(refs)},{expr},"")',v)
+            a=f'{col(3+k)}{er}';vshare=v/gross if num(v) and num(gross) and gross>0 else None
+            form(shares,rr,12+k,f'=IF(AND(COUNT({a},$C{er})=2,$C{er}>0),{a}/$C{er},"")',vshare,pct)
+        total=complete_sum(amounts);gap=total-gross if num(total) and num(gross) else None
+        form(shares,rr,10,f'=IF(COUNT(D{er}:J{er})=7,SUM(D{er}:J{er}),"")',total)
+        form(shares,rr,11,f'=IF(COUNT(K{er},C{er})=2,K{er}-C{er},"")',gap)
+        form(shares,rr,19,f'=IF(COUNT(M{er}:S{er})=7,SUM(M{er}:S{er}),"")',total/gross if num(total) and num(gross) and gross>0 else None,pct)
+        co=nom['Cofins'];co_ref=rref('Rolling nominal',j,'Cofins');cov=co/gross if num(co) and num(gross) and gross>0 else None
+        form(shares,rr,20,f'=IF(AND(COUNT({co_ref},C{er})=2,C{er}>0),{co_ref}/C{er},"")',cov,pct)
+        selected=complete_sum([nom[n] for n in ['Natural resources','Corporate income taxes','Cofins','IRRF labor']])
+        form(shares,rr,21,f'=IF(COUNT(M{er},N{er},Q{er},U{er})=4,SUM(M{er},N{er},Q{er},U{er}),"")',selected/gross if num(selected) and num(gross) and gross>0 else None,pct)
+        share_data.append({**{n:v/gross if num(v) and num(gross) and gross>0 else None for n,v in zip(categories,amounts)},'Cofins':cov})
+        if num(gap):assert abs(gap)<.1,(d,'nominal revenue partition',gap)
+        if j<12:continue
+        prior=calc['Rolling real'][j-12];pg=prior['Gross revenue'];cg=real['Gross revenue']
+        pr=rref('Rolling real',j-12,'Gross revenue');cr=rref('Rolling real',j,'Gross revenue')
+        for cc,ref,v in [(2,pr,pg),(3,cr,cg)]:form(contrib,rr,cc,f'=IF(COUNT({ref})=1,{ref},"")',v)
+        values=[]
+        for k,(name,weights) in enumerate(REVENUE_PARTITION.items()):
+            ar,ae=refs_expr('Rolling real',j,weights);br_,be=refs_expr('Rolling real',j-12,weights)
+            a=weighted(real,weights);b=weighted(prior,weights)
+            v=(a-b)/pg*100 if num(a) and num(b) and num(pg) and pg>0 else None;values.append(v)
+            form(contrib,rr,4+k,f'=IF(AND(COUNT({",".join(ar+br_)})={len(ar+br_)},COUNT($C{er})=1,$C{er}>0),(({ae})-({be}))/$C{er}*100,"")',v)
+        agg=(cg/pg-1)*100 if num(cg) and num(pg) and pg>0 else None;total=complete_sum(values)
+        gap=total-agg if num(total) and num(agg) else None
+        form(contrib,rr,11,f'=IF(COUNT(E{er}:K{er})=7,SUM(E{er}:K{er}),"")',total)
+        form(contrib,rr,12,f'=IF(AND(COUNT(C{er},D{er})=2,C{er}>0),(D{er}/C{er}-1)*100,"")',agg)
+        form(contrib,rr,13,f'=IF(COUNT(L{er},M{er})=2,L{er}-M{er},"")',gap)
+        if num(gap):assert abs(gap)<1e-6,(d,'real growth contribution gap',gap)
+    last_rt=idx[rtndates[-1]];last_row=start+last_rt;last_er=last_row+1
+    # Dynamic Excel chart series names link to formula-backed legend cells.
+    selected_legend=[('Natural resources','Natural resources',16),('Cofins','Cofins',20),('Labor income tax','Labor income tax',13),('Corporate income taxes','Corporate income taxes',12)]
+    shares.set_column(23,23,43);shares.write(7,23,'Chart legend (latest nominal share)',hdr)
+    for k,(label_,name,c) in enumerate(selected_legend):
+        v=share_data[last_rt][name];assert num(v)
+        form(shares,start+k,23,f'="{label_} ("&TEXT({col(c)}{last_er},"0.0%")&")"',f'{label_} ({v:.1%})',txt)
+    shares.conditional_format(start,11,start+len(dates)-1,11,{'type':'cell','criteria':'not between','minimum':-.1,'maximum':.1,'format':fail})
+    contrib.conditional_format(start,13,start+len(dates)-1,13,{'type':'cell','criteria':'not between','minimum':-1e-6,'maximum':1e-6,'format':fail})
     bcalc={}
     for sn in ['BCB monthly','BCB rolling','BCB GDP']:
         s=bcbs[sn];arr=[]
@@ -256,6 +326,10 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         if n in DIRECT:i=DIRECT[n];mp.write(r,2,f'RTN 1.2 / 1.2-A, row {i}',txt);mp.write(r,3,'Official line',txt);mp.write(r,4,labels['1.2'][i],txt)
         else:
             expr=' '.join(('+' if v>0 else '−')+' '+k for k,v in GROUPS[n].items());mp.write(r,2,expr,txt);mp.write(r,3,'Check / residual' if 'residual' in n else 'Analytical group',txt);mp.write(r,4,('Pre-2008: programmed spending lacking mandatory/discretionary split.' if n.startswith('Legacy') else 'Nonexclusive memo group') if 'residual' not in n else 'Reported parent minus mapped children; do not force to zero.',txt);mp.set_row(r,30);mp.write(r,2,expr,note)
+    for k,(name,weights) in enumerate(REVENUE_PARTITION.items()):
+        rr=start+len(NAMES)+k
+        expr=' '.join(('+' if v>0 else '−')+' '+n for n,v in weights.items())
+        mp.write_row(rr,1,[name,expr.lstrip('+ '),'Revenue partition','Mutually exclusive gross revenue category; other includes oil export tax within RFB residual and signed tax incentives.'],note);mp.set_row(rr,46)
     # Independent tests and formula checks.
     maximum={}
     for j,d in enumerate(dates):
@@ -288,7 +362,7 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
         sh.set_chartarea({'border':{'none':True}});sh.set_plotarea({'border':{'none':True}});sh.set_size({'width':720,'height':350});sh.show_blanks_as('gap');dash.insert_chart(pos.replace('M','J'),sh)
     chart('BCB GDP',[bc[4649],bc[4583]],['Primary','Nominal'],'Public sector balances (% GDP)','B8')
     chart('Rolling YoY',[nc['Net revenue'],nc['Primary expenditure']],['Net revenue','Primary expenditure'],'Real revenue and expenditure growth (12m oya)','M8')
-    chart('Rolling YoY',[nc['Natural resources'],nc['Cofins'],nc['IRRF labor'],nc['Corporate income taxes']],['Natural resources','Cofins','Labor income tax','Corporate income taxes'],'Selected revenue categories (12m real oya)','B27')
+    chart('Rolling YoY',[nc['Natural resources'],nc['Cofins'],nc['IRRF labor'],nc['Corporate income taxes']],[['Revenue shares',start+k,23] for k in range(4)],'Selected revenue categories (12m/12m real growth; latest gross revenue shares)','B27')
     chart('Rolling YoY',[nc['Primary expenditure'],nc['Mandatory'],nc['Discretionary']],['Total','Mandatory','Discretionary'],'Mandatory and discretionary expenditure (12m oya)','M27')
     chart('BCB GDP',[bc[13762],bc[4513]],['Gross debt','Net debt'],'Gross and net public debt (% GDP)','B46')
     chart('Rolling YoY',[nc['Dividends'],nc['RGPS contributions']],['Dividends','Social security contributions'],'Dividends and social security revenue (12m oya)','M46')
@@ -304,6 +378,20 @@ def build(output,rtndates,labels,raw,bcb,end,asof,source_url,manifest,events,bri
             if v!='':form(bd,h+1+k,2,f'={col(c)}{rr+1}',float(v))
         c=w.add_chart({'type':'column'});c.add_series({'name':'pp of GDP','categories':['Debt factors',h+1,1,h+4,1],'values':['Debt factors',h+1,2,h+4,2],'fill':{'color':'#233B50'},'invert_if_negative':True,'invert_color':'#C18745'})
         c.set_title({'name':f'Gross debt accumulation, YTD {e[0]} (pp of GDP)'});c.set_legend({'none':True});c.set_y_axis({'num_format':'0.0','major_gridlines':{'visible':True,'line':{'color':'#E2E6E9'}}});c.set_size({'width':720,'height':350});c.set_chartarea({'border':{'none':True}});dash.insert_chart('B84',c)
+
+    c=w.add_chart({'type':'column','subtype':'stacked'});line=w.add_chart({'type':'line'})
+    a=idx[dt.datetime(2014,1,1)]+start;b=last_row
+    colors=['#C18745','#00838A','#687B8A','#537A9D','#233B50','#B8433B','#B4A99B']
+    for k,n in enumerate(categories):
+        c.add_series({'name':['Revenue growth contributions',frow,4+k],'categories':['Revenue growth contributions',a,1,b,1],
+            'values':['Revenue growth contributions',a,4+k,b,4+k],'fill':{'color':colors[k]},'border':{'none':True},'gap':30})
+    line.add_series({'name':'Gross revenue growth','categories':['Revenue growth contributions',a,1,b,1],
+        'values':['Revenue growth contributions',a,12,b,12],'line':{'color':'#171717','width':2.3}})
+    c.combine(line);c.set_title({'name':'Contributions to real gross revenue growth (12m/12m, pp)'})
+    c.set_legend({'position':'top','font':{'name':'Calibri','size':9}})
+    c.set_x_axis({'date_axis':True,'num_format':'yyyy','major_unit':2,'major_unit_type':'years','major_gridlines':{'visible':False}})
+    c.set_y_axis({'num_format':'0.0','major_gridlines':{'visible':True,'line':{'color':'#E2E6E9'}}})
+    c.set_chartarea({'border':{'none':True}});c.set_size({'width':720,'height':350});dash.insert_chart('J84',c)
 
     steps=[('RTN release','Use --rtn-period YYYY-MM to resolve the official release or --rtn-url with the new official historical series XLSX link, or --rtn-file with the downloaded original. Current source: tables 1.2 and 1.2-A.'),('BCB release','Default fetches all 13 SGS series directly. --bcb-json permits a frozen vintage. Independent cutoff is validated; incomplete release fails.'),('Refresh','python update_fiscal_chartbook.py --rtn-file RTN_Nov2026.xlsx --bcb-json BCB_SGS_Nov2026.json --output Brazil_Fiscal_Chartbook.xlsx --asof 2026-12-30'),('New data','Python regenerates all formula ranges and native charts. Keep original archives. Use fresh output paths; approved house projections are not updated.'),('Mapping','Mapping table shows exact source row and definition. Registry rejects changed Portuguese labels; review code and mapping_registry.json if schema changes.'),('Real growth','Official constant-price RTN 1.2-A. Sum 12 complete months, compare with previous 12. Negative/zero prior base or incomplete windows blank.'),('Debt and flows','BCB raw signs preserved; balances flipped to surplus positive; accrued interest remains positive. Debt stocks not summed; GDP denominator is BCB 4382.'),('Scope','Mandatory = pension, payroll, other mandatory, flow-controlled. NOT fiscal-rule covered expenditure. Pre-2008 legacy programmed spending is not classified as mandatory or discretionary. Residuals are visible. Corporate taxes and consumption proxies overlap published totals.'),('Manual release facts','release_memos.csv and debt_factors.csv record only explicitly reported numbers. Add new period rows by hand after reading official release notes; never infer missing data.'),('Checks','Audit shows independent identities; nonzero historical mapping gaps not replaced by zero. BRL million tolerance 0.1; published ratio gap tolerance 0.02pp.'),('RTN raw SHA256',manifest['rtn_sha256']),('BCB raw SHA256',manifest['bcb_sha256']),('Cutoffs',f'RTN {period(rtndates[-1])}, BCB {period(end)}.')]
     for i,(a,b) in enumerate(steps):guide.write(start+i,1,a,label);guide.write(start+i,2,b,note);guide.set_row(start+i,35)
