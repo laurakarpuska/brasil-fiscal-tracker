@@ -881,10 +881,10 @@ L 509.832 233.28
    <g id="legend_1">
     <g id="patch_5">
      <path d="M 68.672 88.00125 
-L 324.2645 88.00125 
-Q 325.8645 88.00125 325.8645 86.40125 
-L 325.8645 63.2 
-Q 325.8645 61.6 324.2645 61.6 
+L 331.49075 88.00125 
+Q 333.09075 88.00125 333.09075 86.40125 
+L 333.09075 63.2 
+Q 333.09075 61.6 331.49075 61.6 
 L 68.672 61.6 
 Q 67.072 61.6 67.072 63.2 
 L 67.072 86.40125 
@@ -899,7 +899,7 @@ L 86.272 68.07875
 " style="fill: none; stroke: #173b60; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_14">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="92.672" y="70.87875" transform="rotate(-0 92.672 70.87875)">Natural resources (35.2)</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="92.672" y="70.87875" transform="rotate(-0 92.672 70.87875)">Natural resources (5.8%)</text>
     </g>
     <g id="line2d_33">
      <path d="M 70.272 80.079375 
@@ -908,25 +908,25 @@ L 86.272 80.079375
 " style="fill: none; stroke: #c18042; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_15">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="92.672" y="82.879375" transform="rotate(-0 92.672 82.879375)">IRPJ + CSLL (5.5)</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="92.672" y="82.879375" transform="rotate(-0 92.672 82.879375)">IRPJ + CSLL (16.3%)</text>
     </g>
     <g id="line2d_34">
-     <path d="M 206.08825 68.07875 
-L 214.08825 68.07875 
-L 222.08825 68.07875 
+     <path d="M 208.5995 68.07875 
+L 216.5995 68.07875 
+L 224.5995 68.07875 
 " style="fill: none; stroke: #008a89; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_16">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="228.48825" y="70.87875" transform="rotate(-0 228.48825 70.87875)">Cofins (1.4)</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="230.9995" y="70.87875" transform="rotate(-0 230.9995 70.87875)">Cofins (12.8%)</text>
     </g>
     <g id="line2d_35">
-     <path d="M 206.08825 80.079375 
-L 214.08825 80.079375 
-L 222.08825 80.079375 
+     <path d="M 208.5995 80.079375 
+L 216.5995 80.079375 
+L 224.5995 80.079375 
 " style="fill: none; stroke: #757d8c; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_17">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="228.48825" y="82.879375" transform="rotate(-0 228.48825 82.879375)">Labor income tax (-4.1)</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="230.9995" y="82.879375" transform="rotate(-0 230.9995 82.879375)">Labor income tax (6.6%)</text>
     </g>
    </g>
   </g>
@@ -934,7 +934,7 @@ L 222.08825 80.079375
    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #173b60" x="63.072" y="21.397969" transform="rotate(-0 63.072 21.397969)">Central government: Selected revenue categories</text>
   </g>
   <g id="text_19">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="63.072" y="39.958594" transform="rotate(-0 63.072 39.958594)">12-month real growth, %oya</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="63.072" y="39.997969" transform="rotate(-0 63.072 39.997969)">12m/12m real growth, % | Legend: gross revenue shares (total 41.5%)</text>
   </g>
   <g id="text_20">
    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="63.072" y="277.92" transform="rotate(-0 63.072 277.92)">Source: National Treasury (RTN) | Through Nov 2026</text>
