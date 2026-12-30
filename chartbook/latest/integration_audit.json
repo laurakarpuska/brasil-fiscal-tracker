@@ -1,0 +1,291 @@
+{
+  "rtn_cutoff": "2026-11",
+  "bcb_cutoff": "2026-11",
+  "rtn_status": "PASS",
+  "rtn_numeric_pairs": 5026,
+  "tolerance_brl_mn": 0.1,
+  "rtn_checks": [
+    {
+      "series": "Net revenue",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 5.820766091346741e-11,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Gross revenue",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 5.820766091346741e-11,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Revenue sharing",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 7.275957614183426e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Primary expenditure",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 5.820766091346741e-11,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Primary balance",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 2.9103830456733704e-11,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Dividends",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 3.637978807091713e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Concessions",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 1.8189894035458565e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Pension benefits",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 1.4551915228366852e-11,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Payroll",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 7.275957614183426e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Other mandatory",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 2.9103830456733704e-11,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Mandatory flow-controlled",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 7.275957614183426e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Discretionary",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 7.275957614183426e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Extraordinary credits",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 7.275957614183426e-12,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Election financing",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 9.094947017729282e-13,
+      "mismatches": [],
+      "one_sided_missing": []
+    }
+  ],
+  "bcb_diagnostic": [
+    {
+      "series": "Central primary (BCB)",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 0.0,
+      "mismatches": [],
+      "one_sided_missing": []
+    },
+    {
+      "series": "Nominal GDP 12m",
+      "compared": 359,
+      "first": "1997-01",
+      "last": "2026-11",
+      "max_abs_difference_brl_mn": 0.0,
+      "mismatches": [],
+      "one_sided_missing": []
+    }
+  ],
+  "event_overlap_review": [
+    {
+      "month": "2010-09",
+      "event": "Petrobras capitalization",
+      "nominal_brl_mn": 42927.8,
+      "chartbook_decision": "Include",
+      "source": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/25889_826617/Nimset2010.pdf#page=11",
+      "structural_coverage": null,
+      "legacy_net_temporary_brl_mn": null,
+      "structural_soe_capitalization_brl_mn": null,
+      "structural_temporary_cash_expense_brl_mn": null,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "Historical structural coverage missing"
+    },
+    {
+      "month": "2019-12",
+      "event": "Petrobras transfer (cession onerosa contract revision)",
+      "nominal_brl_mn": 34400.0,
+      "chartbook_decision": "Include",
+      "source": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/31547_1016534/anexos/7113_304217/sumario_dez19.pdf#page=2",
+      "structural_coverage": null,
+      "legacy_net_temporary_brl_mn": null,
+      "structural_soe_capitalization_brl_mn": null,
+      "structural_temporary_cash_expense_brl_mn": null,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "Historical structural coverage missing"
+    },
+    {
+      "month": "2019-12",
+      "event": "Emgepron capitalization",
+      "nominal_brl_mn": 7600.0,
+      "chartbook_decision": "Include",
+      "source": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/31547_1016534/anexos/7113_304217/sumario_dez19.pdf#page=2",
+      "structural_coverage": null,
+      "legacy_net_temporary_brl_mn": null,
+      "structural_soe_capitalization_brl_mn": null,
+      "structural_temporary_cash_expense_brl_mn": null,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "Historical structural coverage missing"
+    },
+    {
+      "month": "2022-08",
+      "event": "Campo de Marte settlement",
+      "nominal_brl_mn": 23900.0,
+      "chartbook_decision": "Include",
+      "source": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/44855_2185539/Relat%C3%B3rio%202%C2%BA%20Quadrimestral%202022_TT.pdf#page=10",
+      "structural_coverage": "SPE quarter / est.",
+      "legacy_net_temporary_brl_mn": 11455.1401035832,
+      "structural_soe_capitalization_brl_mn": null,
+      "structural_temporary_cash_expense_brl_mn": null,
+      "structural_non_demand_brl_mn": 5637.34089045292,
+      "migration_status": "Reconcile with existing structural aggregate before migration"
+    },
+    {
+      "month": "2024-12",
+      "event": "Structural SOE capitalization",
+      "nominal_brl_mn": 233.0,
+      "chartbook_decision": "Review",
+      "source": "structural_expense_reference.csv",
+      "structural_coverage": "SPE quarter / est.",
+      "legacy_net_temporary_brl_mn": 35529.0105027116,
+      "structural_soe_capitalization_brl_mn": 233,
+      "structural_temporary_cash_expense_brl_mn": 9524.06893238591,
+      "structural_non_demand_brl_mn": 9394.05637696305,
+      "migration_status": "No new structural adjustment approved; source review required"
+    },
+    {
+      "month": "2025-12",
+      "event": "Structural SOE capitalization",
+      "nominal_brl_mn": 355.0,
+      "chartbook_decision": "Review",
+      "source": "structural_expense_reference.csv",
+      "structural_coverage": "IFI/SPE / est.",
+      "legacy_net_temporary_brl_mn": -705.349707676667,
+      "structural_soe_capitalization_brl_mn": 355,
+      "structural_temporary_cash_expense_brl_mn": 1932.04383390682,
+      "structural_non_demand_brl_mn": 1529.1406364545,
+      "migration_status": "No new structural adjustment approved; source review required"
+    },
+    {
+      "month": "2026-11",
+      "event": "FIPEM / education increase",
+      "nominal_brl_mn": null,
+      "chartbook_decision": "Review",
+      "source": "RTN November release",
+      "structural_coverage": "IFI / reconstructed",
+      "legacy_net_temporary_brl_mn": -32.2634537012011,
+      "structural_soe_capitalization_brl_mn": null,
+      "structural_temporary_cash_expense_brl_mn": null,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "No new structural adjustment approved; source review required"
+    },
+    {
+      "month": "2026-11",
+      "event": "Health spending increase",
+      "nominal_brl_mn": null,
+      "chartbook_decision": "Review",
+      "source": "RTN historical table 1.2-A",
+      "structural_coverage": "IFI / reconstructed",
+      "legacy_net_temporary_brl_mn": -32.2634537012011,
+      "structural_soe_capitalization_brl_mn": null,
+      "structural_temporary_cash_expense_brl_mn": null,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "No new structural adjustment approved; source review required"
+    },
+    {
+      "month": "2026-02",
+      "event": "FIPEM capitalization for recurring school retention program",
+      "nominal_brl_mn": 3500.0,
+      "chartbook_decision": "Review",
+      "source": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/54224_1685003/boletim_fev26.pdf#page=6",
+      "structural_coverage": "IFI / reconstructed",
+      "legacy_net_temporary_brl_mn": -12.7662136118162,
+      "structural_soe_capitalization_brl_mn": 0,
+      "structural_temporary_cash_expense_brl_mn": 260.94543201,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "No new structural adjustment approved; source review required"
+    },
+    {
+      "month": "2026-03",
+      "event": "FIPEM capitalization for recurring school retention program",
+      "nominal_brl_mn": 5500.0,
+      "chartbook_decision": "Review",
+      "source": "https://legis.senado.gov.br/sdleg-getter/documento/download/695b2779-adff-457f-815d-f793cad7e224?disposition=inline&ts=1795522543574#page=127",
+      "structural_coverage": "IFI / reconstructed",
+      "legacy_net_temporary_brl_mn": -315.324048596221,
+      "structural_soe_capitalization_brl_mn": 0,
+      "structural_temporary_cash_expense_brl_mn": 303.522379,
+      "structural_non_demand_brl_mn": null,
+      "migration_status": "No new structural adjustment approved; source review required"
+    }
+  ],
+  "classification_migration": "PENDING_ANALYST_REVIEW",
+  "approved_forecast_changes": false,
+  "structural_workbook_sha256": "e7950d3ab428d3c382604df5460d58a9b4a54d1da832ae44a7d779cf84d8f534",
+  "chartbook_workbook_sha256": "1400b6f12aee06b50819de9ffd3f8c3b0a773fe76c7d546feb08827bfb133192"
+}
