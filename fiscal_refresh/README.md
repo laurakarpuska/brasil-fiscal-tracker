@@ -27,6 +27,8 @@ The 2026 dividend reference is R$47.272686bn. Only the excess is removed from th
 
 The pipeline refreshes BCB primary/GDP/BNDES series, Brent and ANP royalties where available. BCB below-the-line data never substitutes for the Treasury above-the-line result, or vice versa. Missing observations and uncleared exceptional classifications are not zeros. The structural workbook retains reviewed inputs and stale/pending coverage explicitly: a new RTN does not by itself establish a new complete observed/structural/demand rolling window. The state reports missing classifications, source coverage and fuel carryover review. It will retry lagged sources even when the RTN checksum has not changed.
 
+Monthly Brent comes from EIA, with FRED as a secondary source. The operational oil history starts in January 2014. For 2026 use the same ANP beneficiary workbook as the approved note. Check concession plus production sharing and select the Navy, science ministry and Social Fund by cash month. Limit official cells to the RTN cutoff even if ANP already reports December. For 2027 the CSV reader requires both production years to capture carryover. If either is unavailable, retain prior inputs and flag missing coverage. No oil update changes the signed macro scenario automatically.
+
 ## Validation and publication
 
 1. Run revenue and integrated-model tests, plus release-discovery, accounting, idempotency and missing-input tests.

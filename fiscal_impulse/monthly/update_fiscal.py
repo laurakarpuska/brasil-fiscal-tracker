@@ -6,6 +6,7 @@ Official data refreshed; exceptional items are classified manually, not extrapol
 """
 import argparse
 import tempfile
+import sys
 import csv
 import io
 import json
@@ -16,11 +17,16 @@ from datetime import datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 
+from lxml import html
 from openpyxl import load_workbook
 from openpyxl.workbook.properties import CalcProperties
 from openpyxl.utils.datetime import from_excel
 
 FILE = Path(__file__).with_name("Brasil_Impulso_Fiscal_12m.xlsx")
+REVIEW = FILE.parents[1] / "refresh"
+sys.path.append(str(REVIEW))
+import followup
+FEEDS = json.loads((REVIEW/"config/followup_urls.json").read_text())
 CKAN = "https://www.tesourotransparente.gov.br/ckan/"
 DATASET = "ab56485b-9c40-4efb-8563-9ce3e1973c4b"
 from rtn_source import discover, download, read_table
@@ -49,10 +55,35 @@ def rtn(local=None):
         return read_table(path)
 
 
+def eia_monthly(raw):
+    # The signed input is the monthly spot table. Keep blank months missing.
+    data={}
+    for row in html.fromstring(raw).xpath("//tr"):
+        values=[c.text_content().strip() for c in row.xpath("./td")]
+        if len(values)!=13 or not re.fullmatch(r"[0-9]{4}",values[0]):
+            continue
+        for index,amount in enumerate(values[1:],1):
+            if not re.fullmatch(r"[0-9]+(?:[.][0-9]+)?",amount):
+                continue
+            key=f"{values[0]}-{index:02}"
+            if key in data or float(amount)<=0:
+                raise ValueError("Invalid monthly Brent observation "+key)
+            data[key]=float(amount)
+    if not data:
+        raise ValueError("EIA Brent table unavailable")
+    return data
+
+
 def brent():
-    url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU"
-    return {r[0][:7]: float(r[1]) for r in list(csv.reader(io.StringIO(get(url).decode())))[1:]
-            if len(r) == 2 and r[1] not in ("", ".")}
+    return eia_monthly(get(FEEDS["eia_brent.html"]))
+
+
+def selected_union_2026(raw):
+    # This ANP table is organized by cash month. Do not add carryover a second time.
+    values=followup.rows(io.BytesIO(raw))
+    if len(values)!=12 or any(not math.isfinite(t[6]) or t[6]<=0 or t[-1]>=.02 for t in values):
+        raise ValueError("ANP cash and beneficiary totals do not reconcile")
+    return {t[0]:t[6] for t in values}
 
 
 def royalties(year):
@@ -61,10 +92,13 @@ def royalties(year):
     result = defaultdict(float)
     for row in records:
         row = {k.lower().strip(): v for k, v in row.items()}
+        if not (row["caixa"] or "").strip():
+            continue  # Blank cash date is an unreported transfer, never zero.
         date = from_excel(float(row["caixa"].replace(",", ".")))
         values = [row[c] for c in ("comando da marinha", "mct", "fundo social")]
-        if all(v not in ("", None) for v in values):
-            result[date.strftime("%Y-%m")] += sum(float(v.replace(",", ".")) for v in values) / 1e6
+        if any(not (v or "").strip() for v in values):
+            raise ValueError("Missing ANP amount on a reported cash date")
+        result[date.strftime("%Y-%m")] += sum(float(v.replace(",", ".")) for v in values) / 1e6
     return result
 
 
@@ -82,18 +116,29 @@ def fetch_ancillary(cutoff):
             series[key] = {}
     for column, code, sign in [("C", 4639, -1), ("D", 4382, 1), ("G", 7415, 1)]:
         attempt(column, lambda n=code,s=sign: bcb(n,s,year-1))
-    attempt("H",brent)
-    oil = {}
-    for y in range(year-2,year+1):
-        try: oil[y] = royalties(y)
-        except Exception as exc: warnings.append(f"ANP {y}: unavailable ({exc})")
-    combined = defaultdict(float)
-    for series_year, observations in oil.items():
-        for key,value in observations.items():
-            cash_year=int(key[:4])
-            if key<=cutoff and cash_year in oil and cash_year-1 in oil:
-                combined[key]+=value
-    series["I"]=dict(combined)
+    # Historical oil inputs start in January 2014 in the reviewed workbook.
+    attempt("H",lambda: {k:v for k,v in brent().items() if k>="2014-01"})
+    if not series["H"] or max(series["H"])<cutoff:
+        try:
+            raw=get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU")
+            for row in list(csv.reader(io.StringIO(raw.decode())))[1:]:
+                if len(row)==2 and "2014-01"<=row[0][:7]<=cutoff and row[1] not in ("", "."):
+                    series["H"].setdefault(row[0][:7],float(row[1]))
+        except Exception as exc:
+            warnings.append(f"Brent backup unavailable ({exc})")
+    # The verified annual ANP cash table covers all 2026 distributions,
+    # including payments from the preceding production year. Older years stay frozen.
+    attempt("I",lambda: selected_union_2026(get(FEEDS["anp_royalties_2026.xlsx"])))
+    if year>2026:
+        try:
+            combined=defaultdict(float)
+            for y in (year-1,year):
+                for key,value in royalties(y).items():
+                    if key[:4]==str(year) and key<=cutoff:
+                        combined[key]+=value
+            series["I"].update(combined)
+        except Exception as exc:
+            warnings.append(f"ANP {year} carryover or current cash unavailable ({exc})")
     return series,warnings
 
 
